@@ -1,0 +1,208 @@
+{
+ "maps": [
+  {
+   "id": "map-japan-tokyo",
+   "subject": "Japan locator with Tokyo pin",
+   "period": "present day",
+   "asset": "src/japan.js (Natural Earth 1:10m admin-0, simplified)",
+   "rights": "Natural Earth, public domain",
+   "details": "Main islands inside lon 128.6-146.2, lat 30.9-45.7; Okinawa and small islands omitted at this scale. Pin at Tokyo 35.6895N 139.6917E.",
+   "verification": "Outline drawn from the dataset through one equirectangular transform; pin projected with the same transform.",
+   "sources": [
+    "https://www.naturalearthdata.com/",
+    "https://github.com/nvkelso/natural-earth-vector"
+   ],
+   "shots": [
+    "curb"
+   ],
+   "intro": "curb",
+   "anchors": [
+    [
+     139.6917,
+     35.6895
+    ]
+   ]
+  },
+  {
+   "id": "map-japan-hibiya",
+   "subject": "Japan locator with Hibiya pin",
+   "period": "present-day outline used for 1930 context",
+   "asset": "src/japan.js",
+   "rights": "Natural Earth, public domain",
+   "details": "Same outline; pin at Hibiya, Chiyoda, Tokyo 35.6745N 139.7590E. Coastline is modern (Tokyo Bay reclamation differs from 1930; not visible at this scale).",
+   "verification": "Pin projected through the same transform as the outline.",
+   "sources": [
+    "https://www.naturalearthdata.com/",
+    "https://en.wikipedia.org/wiki/Hibiya"
+   ],
+   "shots": [
+    "hibiya"
+   ],
+   "intro": "hibiya",
+   "anchors": [
+    [
+     139.759,
+     35.6745
+    ]
+   ]
+  }
+ ],
+ "models": [
+  {
+   "id": "signal-modern-jp",
+   "subject": "Modern Japanese horizontal vehicle signal",
+   "period": "present day",
+   "asset": "src/sets.js signal()",
+   "rights": "original geometry",
+   "details": "Horizontal housing, go lamp on the left, yellow centre, red right, hooded lenses; go colour a single blue-green (#14d8c0) throughout.",
+   "verification": "Lamp order and blue-green go colour match common Japanese signals; housing simplified.",
+   "method": "reconstructed",
+   "sources": [
+    "https://www.jalopnik.com/1979625/why-japan-has-blue-traffic-lights-instead-of-green/",
+    "https://kuruma-news.jp/post/516219"
+   ],
+   "shots": [
+    "curb",
+    "look",
+    "word",
+    "problem",
+    "dial",
+    "glow",
+    "return"
+   ]
+  },
+  {
+   "id": "signal-1930-hibiya",
+   "subject": "Japan's first electric traffic signal, Hibiya",
+   "period": "1930",
+   "asset": "src/sets.js signal1930()",
+   "rights": "original geometry",
+   "details": "Sources describe an American-made three-colour signal on a centre pole at the Hibiya intersection. Exact housing design not verified, so the model is a schematic vertical three-lamp head with a pure green lamp.",
+   "verification": "Only sourced facts are shown: 1930, Hibiya, imported from the US, red/yellow/green. Shape is schematic.",
+   "method": "schematic",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hibiya",
+    "https://trafficnews.jp/post/129844"
+   ],
+   "shots": [
+    "hibiya"
+   ]
+  }
+ ],
+ "textures": [
+  {
+   "id": "photo-surfaces",
+   "subject": "Photographed ground, wall, wood, bark, grass and terrain surfaces (r3)",
+   "period": "present day",
+   "asset": "assets/tex/<name>.jpg and <name>_n.jpg (1k diffuse and OpenGL normal maps)",
+   "rights": "Poly Haven, CC0 1.0 (public domain)",
+   "details": "Used at real-world tile sizes listed in src/photo.js TILE. Names: asphalt_02, concrete_pavement, brushed_concrete, coast_sand_01, leafy_grass, aerial_grass_rock, bark_brown_02, plywood, fine_grained_wood, old_wood_floor, concrete_floor_02, beige_wall_001, dark_paneled_wood, brick_pavement_02, metal_plate.",
+   "verification": "Downloaded from Poly Haven's file API on 2026-12-17; licence stated on each asset page.",
+   "sources": [
+    "https://polyhaven.com/license",
+    "https://polyhaven.com/a/asphalt_02",
+    "https://polyhaven.com/a/concrete_pavement",
+    "https://polyhaven.com/a/brushed_concrete",
+    "https://polyhaven.com/a/coast_sand_01",
+    "https://polyhaven.com/a/leafy_grass",
+    "https://polyhaven.com/a/aerial_grass_rock",
+    "https://polyhaven.com/a/bark_brown_02",
+    "https://polyhaven.com/a/plywood",
+    "https://polyhaven.com/a/fine_grained_wood",
+    "https://polyhaven.com/a/old_wood_floor",
+    "https://polyhaven.com/a/concrete_floor_02",
+    "https://polyhaven.com/a/beige_wall_001",
+    "https://polyhaven.com/a/dark_paneled_wood",
+    "https://polyhaven.com/a/brick_pavement_02",
+    "https://polyhaven.com/a/metal_plate"
+   ],
+   "shots": [
+    "curb",
+    "look",
+    "word",
+    "colors",
+    "market",
+    "hibiya",
+    "paper",
+    "law",
+    "problem",
+    "dial",
+    "glow",
+    "return"
+   ]
+  },
+  {
+   "id": "photo-facades",
+   "subject": "Photographed building facades (r3)",
+   "period": "present day; 018A, 019A, 020A, 021A stand in for 1930s-40s brick and stone offices",
+   "asset": "assets/tex/FacadeNNN.jpg and FacadeNNN_n.jpg",
+   "rights": "ambientCG, CC0 1.0 (public domain)",
+   "details": "Generic modern facades, not identifiable Tokyo buildings. The Hibiya and 1947 scenes use older-looking brick and stone facades as an impression only; they are not a reconstruction of the real streets. Names: Facade001, Facade006, Facade007, Facade009, Facade017, Facade018A, Facade019A, Facade020A, Facade021A, Facade022A, Facade024A, Facade025A.",
+   "verification": "Downloaded as 1K-JPG packages on 2026-12-17; licence stated on ambientCG.",
+   "sources": [
+    "https://docs.ambientcg.com/license/",
+    "https://ambientcg.com/view?id=Facade001",
+    "https://ambientcg.com/view?id=Facade006",
+    "https://ambientcg.com/view?id=Facade007",
+    "https://ambientcg.com/view?id=Facade009",
+    "https://ambientcg.com/view?id=Facade017",
+    "https://ambientcg.com/view?id=Facade018A",
+    "https://ambientcg.com/view?id=Facade019A",
+    "https://ambientcg.com/view?id=Facade020A",
+    "https://ambientcg.com/view?id=Facade021A",
+    "https://ambientcg.com/view?id=Facade022A",
+    "https://ambientcg.com/view?id=Facade024A",
+    "https://ambientcg.com/view?id=Facade025A"
+   ],
+   "shots": [
+    "curb",
+    "look",
+    "word",
+    "market",
+    "hibiya",
+    "law",
+    "problem",
+    "glow",
+    "return"
+   ]
+  },
+  {
+   "id": "photo-skies",
+   "subject": "Sky panoramas (r3)",
+   "period": "present day",
+   "asset": "assets/tex/sky_day.jpg (kloofendal_48d_partly_cloudy_puresky), assets/tex/sky_dusk.jpg (belfast_sunset_puresky)",
+   "rights": "Poly Haven, CC0 1.0 (public domain)",
+   "details": "Tonemapped panoramas, top 60% kept for the sky dome; fog colour sampled from each horizon (assets/tex/fog.json). Not Tokyo skies.",
+   "verification": "Downloaded on 2026-12-17.",
+   "sources": [
+    "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
+    "https://polyhaven.com/a/belfast_sunset_puresky"
+   ],
+   "shots": [
+    "curb",
+    "look",
+    "word",
+    "colors",
+    "market",
+    "hibiya",
+    "law",
+    "problem",
+    "glow",
+    "return"
+   ]
+  },
+  {
+   "id": "terrain-mountains",
+   "subject": "Mountains around the bay and the grass bank (r3)",
+   "period": "timeless",
+   "asset": "src/shots.js colors(), src/photo.js terrain()",
+   "rights": "original procedural geometry; Poly Haven CC0 textures",
+   "details": "Generic coastal mountains for the old colour-words scene; not a specific Japanese place.",
+   "verification": "Visual check of rendered frames.",
+   "sources": [],
+   "shots": [
+    "colors"
+   ]
+  }
+ ]
+}

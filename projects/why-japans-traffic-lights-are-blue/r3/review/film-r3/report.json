@@ -1,0 +1,256 @@
+{
+  "step8": {
+    "state": "pending",
+    "fps": 30,
+    "movie": "film-r3.mp4"
+  },
+  "windows": [
+    {
+      "start": 670,
+      "end": 908,
+      "reason": "Hand elder-right at rest or swinging",
+      "continuous": true,
+      "cutsInside": [],
+      "peakFrame": 880,
+      "peakDelta": 4.444465160369873
+    },
+    {
+      "start": 908,
+      "end": 966,
+      "reason": "Hand elder-right points at sea",
+      "continuous": true,
+      "cutsInside": [],
+      "peakFrame": 961,
+      "peakDelta": 3.656728506088257
+    },
+    {
+      "start": 966,
+      "end": 1008,
+      "reason": "Hand elder-right at rest or swinging",
+      "continuous": true,
+      "cutsInside": [],
+      "peakFrame": 1003,
+      "peakDelta": 3.8619136810302734
+    },
+    {
+      "start": 1008,
+      "end": 1196,
+      "reason": "Hand host-right at rest or swinging",
+      "continuous": true,
+      "cutsInside": [],
+      "peakFrame": 1018,
+      "peakDelta": 3.13677978515625
+    },
+    {
+      "start": 1196,
+      "end": 1268,
+      "reason": "Hand host-right points at apples",
+      "continuous": true,
+      "cutsInside": [],
+      "peakFrame": 1243,
+      "peakDelta": 3.7074179649353027
+    },
+    {
+      "start": 1268,
+      "end": 1384,
+      "reason": "Hand host-right at rest or swinging",
+      "continuous": true,
+      "cutsInside": [],
+      "peakFrame": 1375,
+      "peakDelta": 4.150390625
+    },
+    {
+      "start": 1008,
+      "end": 1262,
+      "reason": "Hand leo-right at rest or swinging",
+      "continuous": true,
+      "cutsInside": [],
+      "peakFrame": 1243,
+      "peakDelta": 3.7074179649353027
+    },
+    {
+      "start": 1262,
+      "end": 1322,
+      "reason": "Hand leo-right points at twig",
+      "continuous": true,
+      "cutsInside": [],
+      "peakFrame": 1301,
+      "peakDelta": 3.63142991065979
+    },
+    {
+      "start": 1322,
+      "end": 1334,
+      "reason": "Hand leo-right at rest or swinging",
+      "continuous": true,
+      "cutsInside": [],
+      "peakFrame": 1327,
+      "peakDelta": 3.1362552642822266
+    },
+    {
+      "start": 1334,
+      "end": 1384,
+      "reason": "Hand leo-right points at greens",
+      "continuous": true,
+      "cutsInside": [],
+      "peakFrame": 1375,
+      "peakDelta": 4.150390625
+    },
+    {
+      "start": 150,
+      "end": 175,
+      "reason": "Cut from the wide to the look-up",
+      "continuous": false,
+      "cutsInside": [
+        160
+      ],
+      "peakFrame": 160,
+      "peakDelta": 38.665611267089844
+    },
+    {
+      "start": 280,
+      "end": 305,
+      "reason": "Go lamp switch-on",
+      "continuous": false,
+      "cutsInside": [],
+      "peakFrame": 301,
+      "peakDelta": 1.2679115533828735
+    },
+    {
+      "start": 560,
+      "end": 670,
+      "reason": "Crane up over the street grid, keep it smooth",
+      "continuous": true,
+      "cutsInside": [],
+      "peakFrame": 612,
+      "peakDelta": 18.358476638793945
+    },
+    {
+      "start": 1370,
+      "end": 1400,
+      "reason": "Dissolve into 1930",
+      "continuous": false,
+      "cutsInside": [
+        1384
+      ],
+      "peakFrame": 1387,
+      "peakDelta": 7.721100330352783
+    },
+    {
+      "start": 1480,
+      "end": 1520,
+      "reason": "1930 switch-on and locator",
+      "continuous": false,
+      "cutsInside": [],
+      "peakFrame": 1519,
+      "peakDelta": 3.963045358657837
+    },
+    {
+      "start": 2600,
+      "end": 2670,
+      "reason": "Slider settles at the bluest allowed green",
+      "continuous": true,
+      "cutsInside": [],
+      "peakFrame": 2609,
+      "peakDelta": 1.9332613945007324
+    },
+    {
+      "start": 2900,
+      "end": 2960,
+      "reason": "Return switch-on matches opening",
+      "continuous": true,
+      "cutsInside": [],
+      "peakFrame": 2905,
+      "peakDelta": 1.7060081958770752
+    },
+    {
+      "start": 3100,
+      "end": 3210,
+      "reason": "Final reaction and tail",
+      "continuous": false,
+      "cutsInside": [],
+      "peakFrame": 3105,
+      "peakDelta": 2.3798866271972656
+    }
+  ],
+  "cuts": [
+    {
+      "frame": 160,
+      "seconds": 5.3333,
+      "delta": 38.665611267089844
+    },
+    {
+      "frame": 362,
+      "seconds": 12.0667,
+      "delta": 63.935184478759766
+    },
+    {
+      "frame": 392,
+      "seconds": 13.0667,
+      "delta": 64.75555419921875
+    },
+    {
+      "frame": 670,
+      "seconds": 22.3333,
+      "delta": 43.640235900878906
+    },
+    {
+      "frame": 1008,
+      "seconds": 33.6,
+      "delta": 55.16032791137695
+    },
+    {
+      "frame": 1384,
+      "seconds": 46.1333,
+      "delta": 1.6924896240234375
+    },
+    {
+      "frame": 1672,
+      "seconds": 55.7333,
+      "delta": 65.87828063964844
+    },
+    {
+      "frame": 1964,
+      "seconds": 65.4667,
+      "delta": 60.467716217041016
+    },
+    {
+      "frame": 2168,
+      "seconds": 72.2667,
+      "delta": 83.86407470703125
+    },
+    {
+      "frame": 2326,
+      "seconds": 77.5333,
+      "delta": 50.15068054199219
+    },
+    {
+      "frame": 2450,
+      "seconds": 81.6667,
+      "delta": 45.50337600708008
+    },
+    {
+      "frame": 2758,
+      "seconds": 91.9333,
+      "delta": 40.6168327331543
+    },
+    {
+      "frame": 2872,
+      "seconds": 95.7333,
+      "delta": 59.45713806152344
+    }
+  ],
+  "handleFrames": 8,
+  "sheets": 36,
+  "sha256": "c0a13d80ee77bc95bb23895697aa122e37352ba1b33bc78eb54fb7b4e444c820",
+  "frames": 3210,
+  "seconds": 107.0,
+  "approvedAudio": "SHA256=4f6aecd418e90693bccedf1e6902adf829107bad69b5e3813e8db63382482f38",
+  "reviewFrames": 1436,
+  "flags": [],
+  "manual": "Pending visual and listening review. Inspect flagged frames with handles and document decisions separately.",
+  "gestures": {
+    "index": "gestures.json",
+    "sheets": 10,
+    "state": "pending"
+  }
+}

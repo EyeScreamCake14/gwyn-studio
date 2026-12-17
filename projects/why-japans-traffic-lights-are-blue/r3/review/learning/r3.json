@@ -1,0 +1,218 @@
+{
+ "episode": "Why Japan's Traffic Lights Are Blue",
+ "revision": 3,
+ "previous": {
+  "file": "../../../blue-light-r2/review/learning/r2.json",
+  "hash": "46dd8380162dc3e1731d100ba30497b0ef923e34d57aaeb584da7610bf2b778b"
+ },
+ "feedback": "User asked: reread the GWYN skill, change the world's textures to photorealistic ones, stop the world from showing its edge, and add buildings in city scenes and mountains in nature scenes.",
+ "outputs": [
+  {
+   "movie": "../../film-r3.mp4",
+   "report": "../film-r3/report.json",
+   "digest": "c0a13d80ee77bc95bb23895697aa122e37352ba1b33bc78eb54fb7b4e444c820",
+   "reportDigest": "a4b851784503686be570868e6b72f4c7b02be03b50c1a9599931b283022332ad",
+   "frames": 3210,
+   "fps": 30,
+   "format": "portrait",
+   "audio": "SHA256=4f6aecd418e90693bccedf1e6902adf829107bad69b5e3813e8db63382482f38",
+   "flags": []
+  },
+  {
+   "movie": "../../mobile-r3.mp4",
+   "report": "../mobile-r3/report.json",
+   "digest": "2e43d6a05409dfd05bce8e776f1a797cb46f5bbaab1699323f5b5c93e05023da",
+   "reportDigest": "d84defffee9700651db4d3b327f2327f45564666b5f5fb464a4f66b24c7d71b5",
+   "frames": 3210,
+   "fps": 30,
+   "format": "portrait",
+   "audio": "SHA256=4f6aecd418e90693bccedf1e6902adf829107bad69b5e3813e8db63382482f38",
+   "flags": [
+    {
+     "frame": 394,
+     "warning": "possible hold"
+    },
+    {
+     "frame": 2345,
+     "warning": "possible hold"
+    }
+   ]
+  }
+ ],
+ "decisions": [
+  [],
+  [
+   {
+    "status": "intentional",
+    "evidence": "Possible hold at frame 394: first frames of the word close-up easing in after the cut at 392; decoded frames 390, 394 and 398 inspected. Same eased start was flagged and accepted in r2."
+   },
+   {
+    "status": "intentional",
+    "evidence": "Possible hold at frame 2345: the planned held shot of the driver after the internal cut at 2326 (static camera, driver calm until 2392); decoded frames 2341, 2345 and 2349 inspected."
+   }
+  ]
+ ],
+ "strengths": "Recording, timing, captions, gestures and story are unchanged from r2; only the sets changed. One shared texture module gave every set real-scale photo surfaces, and the city grid and height-field mountains fill the frame out to the haze with few draw calls, so the full render ran at about 5 fps, faster than expected.",
+ "efficiency": "Revision elapsed 00:27:13 wall clock (08:47:41 to 09:14:54 UTC), including texture downloads, renders and waits. One full render (3210 frames at about 5 fps, roughly 11 minutes); 37 test frames across three quick passes caught both defects before the full render. Tokens were not measured.",
+ "baselines": [],
+ "comparisons": [
+  {
+   "baseline": "revision",
+   "area": "World surfaces",
+   "before": "Flat colours and drawn textures",
+   "now": "CC0 photographed asphalt, paving, brick, wood, bark, grass, facades and two real sky panoramas",
+   "result": "improved",
+   "reason": "Every set in the decoded contact sheet uses photo surfaces",
+   "from": "strengths",
+   "to": "checks"
+  },
+  {
+   "baseline": "revision",
+   "area": "Visible world edges",
+   "before": "Road ended in a wedge, city stopped with sky behind it, crane shot showed floating street, sea had nothing behind it, lab floor edge in frame",
+   "now": "Ground, roads and sea run past the haze; city blocks fill to the horizon; lab and office walls and floors extend past the frame",
+   "result": "improved",
+   "reason": "No edge found in test frames for every scene or in the decoded contact sheet",
+   "from": "checks",
+   "to": "checks"
+  },
+  {
+   "baseline": "revision",
+   "area": "Scenery",
+   "before": "One row of buildings in city scenes; open sea only in the seaside scene",
+   "now": "City grids around the crossing, market, Hibiya, plaza and road scenes; mountains wrap the bay",
+   "result": "improved",
+   "reason": "Mountains confirmed in frames after the C1 fix",
+   "from": "checks",
+   "to": "C1"
+  },
+  {
+   "baseline": "revision",
+   "area": "File size",
+   "before": "Master 23.3 MB, mobile 9.7 MB",
+   "now": "Master 64.3 MB, mobile 14.5 MB",
+   "result": "regressed",
+   "reason": "Photographic detail costs bitrate; the phone copy stays well below the master",
+   "from": "checks",
+   "to": "checks"
+  }
+ ],
+ "usage": {
+  "time": {
+   "value": 1633,
+   "scope": "Production through Step 7",
+   "method": "Elapsed wall clock (HH:MM:SS)",
+   "source": "2026-12-17T08:47:41.182Z to 2026-12-17T09:14:53.833Z"
+  },
+  "tokens": null
+ },
+ "bugReview": {
+  "scope": "Confirmed production defects found in this revision before delivery",
+  "basis": "Test renders of every scene, complete preflight, hand sheets, flag inspection and a decoded contact sheet",
+  "ids": [
+   "C1",
+   "C2"
+  ]
+ },
+ "issues": [
+  {
+   "id": "C1",
+   "where": "colors, frames 670-1008",
+   "observation": "Test frames 700, 930 and 1000 showed only sea and sky: the new mountains were outside the camera's narrow horizontal view (about 32 degrees)",
+   "origin": "observed",
+   "cause": "The open-water gap in the mountain height field (x 30 plus or minus 70-330 m) was wider than the view at 400-1000 m",
+   "causeStatus": "verified",
+   "missed": "Preflight cannot judge scenery; only rendered frames showed it",
+   "correction": "Narrowed the gap to plus or minus 25-120 m around x 45, moved the range in to z -230, and lowered the haze to 0.0021 so it reads",
+   "verification": "Frames 672, 800, 880, 930 and 1000 re-rendered, and decoded final frames 690, 870 and 960 show mountains on both sides of the bay with open water where the elder points",
+   "prevention": "Render one wide test frame per new scenery element before the full render",
+   "source": "scratchpad test sheets t1 and t3; review/film-r3",
+   "status": "verified"
+  },
+  {
+   "id": "C2",
+   "where": "dial, frames 2450-2758",
+   "observation": "The lab floor (concrete_floor_02) read as dirt in frames 2500 and 2600",
+   "origin": "observed",
+   "cause": "A weathered outdoor concrete texture used for an indoor lab floor",
+   "causeStatus": "verified",
+   "missed": "Chosen from the texture name without a look at it in the set",
+   "correction": "Replaced with lighter brushed concrete",
+   "verification": "Re-rendered frame 2600 and decoded final frames 2560 and 2680 show a clean grey floor",
+   "prevention": "Preview each texture in its set before committing",
+   "source": "scratchpad test sheets t1 and t3",
+   "status": "verified"
+  }
+ ],
+ "lessons": [
+  {
+   "category": "camera",
+   "scope": "reusable",
+   "lesson": "A portrait frame's horizontal view is narrow (about 32 degrees at 54 mm-equivalent fov 54), so scenery placed by eye in plan view can sit entirely out of shot",
+   "evidence": "C1",
+   "action": "Fixed by moving the mountains into the view",
+   "issue": "C1",
+   "test": "Project the scenery's bounding box per shot and require it inside the frame",
+   "integrated": false
+  },
+  {
+   "category": "models",
+   "scope": "reusable",
+   "lesson": "Ground and walls that run past the fog distance, with fog matched to the sky's horizon colour, remove world edges in every direction",
+   "evidence": "Contact sheet and test frames of all 12 shots",
+   "action": "Used throughout r3 (src/photo.js)",
+   "test": "Render each shot's widest frame and check the horizon band for background colour",
+   "integrated": false
+  },
+  {
+   "category": "references",
+   "scope": "candidate",
+   "lesson": "Preview a texture in its set before committing; names like concrete_floor can look like dirt",
+   "evidence": "C2",
+   "action": "Swapped the lab floor",
+   "issue": "C2",
+   "integrated": false
+  }
+ ],
+ "checks": "Plan checks 33/33. Complete preflight: 3210 frames, 0 framing warnings, 0 hand failures. Both exports: 3210 frames, 30 fps, 107.0 s, H.264/AAC, decoded audio equal to the approved mix (same SHA-256 as r1 and r2). Master 0 flags; mobile 2 flags, both inspected as deliberate. Ten master hand sheets inspected. Decoded contact sheet at 26 points plus two full-size frames inspected for world edges: none found in any scene.",
+ "limits": "No listening review (audio unchanged and never checked by ear). Visual review was sampled, not every frame. Mobile hand sheets generated but not viewed. The 1930 and 1947 streets use generic old brick and stone facades as an impression, not a reconstruction. Characters stay inked cartoons against photographic sets, as the style intends. Tokens not measured.",
+ "followUp": "User should watch on a phone with sound on and say whether the photographic look suits the cartoon characters. Candidate skill improvements: a photo-texture and no-edge world module for the Three.js starter, tested in a release.",
+ "release": {
+  "from": "3.1",
+  "to": "3.1",
+  "change": "None. The photo-texture and city/terrain code lives in this project; it is a candidate for the skill after testing.",
+  "tests": "Not run for a release.",
+  "installation": "Unchanged: GWYN 3.1 in the gwyn-studio repo.",
+  "package": ""
+ },
+ "rechecks": [
+  {
+   "id": "Issue B1",
+   "result": "Hand sheet 5 (master): the apples are clear of Leo at 1196, 1232 and 1267 against the new brick street."
+  },
+  {
+   "id": "Issue B2",
+   "result": "Hand sheet 10 (master): the greens are clear of the host at 1334, 1359 and 1383."
+  },
+  {
+   "id": "Issue B3",
+   "result": "Decoded frames 1760 and 1900: the chief keeps his arms at rest behind the desk; no hidden hand."
+  },
+  {
+   "id": "Issue B4",
+   "result": "Complete preflight over 3210 frames: 0 framing warnings, 0 hand failures."
+  },
+  {
+   "id": "Issue B5",
+   "result": "Complete preflight caption clearance passed on every frame; contact sheet shows captions in the dock."
+  },
+  {
+   "id": "Issue B6",
+   "result": "Hand sheet 3: the elder lowers his arm for the leaves; no sleeve over his face at 966-1007."
+  },
+  {
+   "id": "Issue A7",
+   "result": "Mobile 14.5 MB, master 64.3 MB: the phone copy stays smaller."
+  }
+ ]
+}
