@@ -1,0 +1,67 @@
+{
+  "title": "One Last Bounce",
+  "demo": true,
+  "fps": 30,
+  "durationInFrames": 90,
+  "throughline": "A loose orange ball wakes a miniature harbor beacon.",
+  "continuity": "Teal jacket, striped cap, orange ball, red beacon at right. Blue harbor behind.",
+  "scenes": [
+    {
+      "shot": "drop",
+      "cut": 0,
+      "transitionIn": "cut",
+      "action": "The ball drops onto a spring switch.",
+      "camera": "Push along the pier and settle at frame 25 before contact.",
+      "sound": "One click at frame 32.",
+      "verify": "Watch for contact before the light."
+    },
+    {
+      "shot": "light",
+      "cut": 46,
+      "transitionIn": "cut",
+      "action": "The ball settles. The light shines and the keeper grins.",
+      "camera": "Move closer to the reaction.",
+      "sound": "Bright chime decays.",
+      "verify": "Keep the lit lens and face clear of captions."
+    }
+  ],
+  "phrases": [
+    {
+      "start": 0,
+      "end": 32,
+      "text": "One last bounce."
+    },
+    {
+      "start": 49,
+      "end": 86,
+      "text": "Lights on!"
+    }
+  ],
+  "review": [
+    {
+      "start": 24,
+      "end": 60,
+      "reason": "Contact and reaction cut"
+    },
+    {
+      "start": 0,
+      "end": 46,
+      "reason": "Continuous approach to switch",
+      "sightlines": ["ball"],
+      "continuous": true
+    },
+    {
+      "start": 26,
+      "end": 45,
+      "reason": "Hold the background while the ball bounces",
+      "still": {
+        "box": [
+          0.01,
+          0.03,
+          0.22,
+          0.18
+        ]
+      }
+    }
+  ]
+}
