@@ -2,7 +2,7 @@
 
 Use [Hands, props and pointing](HANDS.md) before animating a hand action. The point pose needs a live pointAt target, registered review ranges and a complete preflight. Inspect the decoded gesture sheets from each encode. Use a shared handPalette for all appearances, including ordinary poses.
 
-Use a new directory for each production. This starter tests a portrait pipeline with a three-second original harbor scene. The only sample audio is a locally synthesized click and chime made by the demo command. Keep it out of production.
+Use a new directory for each production. This starter tests a portrait pipeline with a three-second original harbor scene in a procedural photoreal world. It needs no downloads. The only sample audio is a locally synthesized click and chime made by the demo command. Keep it out of production.
 
 ## Test a new installation
 
@@ -22,7 +22,7 @@ The local viewer is viewer.html. The two camera views use the same actor and pro
 
 ## Create an episode
 
-1. Make a fresh project with three.mjs init. Install dependencies. Replace assets/timing.json and src/shots.js. Remove the demo flag. Replace the performer details in src/ink.js as needed. Keep assets/sound.m4a outside version control. Use a working AAC mix, preserving the approved take at its original speed. Copy AAC losslessly when possible. Supply the whole mix with intentional silence and decay up to the chosen length. Use one 30 fps timeline.
+1. Make a fresh project with three.mjs init. Install dependencies. Complete the Step 4 world (below), then replace assets/timing.json and src/shots.js. Remove the demo flag. Replace the performer details in src/ink.js as needed. Keep assets/sound.m4a outside version control. Use a working AAC mix, preserving the approved take at its original speed. Copy AAC losslessly when possible. Supply the whole mix with intentional silence and decay up to the chosen length. Use one 30 fps timeline.
 2. Use unique shot IDs. Each factory builds one scene and returns a function receiving the normalized shot time, local frame, shot plan and absolute frame. Set the camera, poses, all state and effects directly from frame time. At each frame return one or more objects with name, x, y, z, r and optional margin for important subjects. Use screen() for virtual 540 × 960 coordinates and projected depth. Set r to a conservative projected face or prop radius in virtual pixels. A guard checks framing when the subject should be seen. Inspect actual occlusion, grip and acting visually. List intended cuts inside a factory under internalCuts in the plan. Check changes across cuts. Use review ranges in frames to mark moves that need extra scrutiny.
 3. Run npm run check to validate the plan, create plan.md and captions.srt, and test the rules. Use W=360 DIR=draft npm run render for motion checks. Render the frames needed to review a range with DIR=detail node render.mjs 10 47, or selected frames with DIR=contact node render.mjs 0,14,46. Use fresh outputs after changes. An export with guard errors needs a correction. For text-free delivery set captions to false and remove any printed signs from the art.
 4. For the full 720 × 1280 export and compact version, run the following commands. The encoder refuses to overwrite an existing MP4. Use a separate output name for each revision. The width must be a multiple of 9, with an even value for H.264 delivery.
@@ -35,6 +35,17 @@ python3 verify.py mobile.mp4
 npm run viewer
 ```
 5. Read review/<movie name>/report.json and the numbered strips of consecutive frames. They cover cut boundaries, the tail and marked ranges. The verifier checks decoding, dimensions, H.264/AAC, every presentation timestamp and decoded audio equality to the mix. Flags are leads to review, including low variation, short flashes, reversals or an abrupt speed change. A missed flag is possible. Resolve visual issues on real playback and listen to both versions. Verify changed ranges again. The source, viewer and raw audio stay local unless authorized for delivery.
+
+## World generation
+
+New films build a photoreal world in GWYN Step 4. Read the skill's references/world.md for the full procedure. In this starter:
+
+- `assets/timing.json` holds the `world` record: look, place, period, sun, scale in metres, reference, reconstruction and the recorded assets. `npm run check` validates it and the md5 of every file in assets/world.
+- `src/photoreal.js` provides `realWorld()`, `terrain()`, `surface()`, `scatter()`, `model()`, `water()` and `inked()`. A shot calls `realWorld()` in place of `world()`. Guards, sightlines, `camera()`, `screen()` and `player()` work unchanged.
+- Fetch CC0 skies, surfaces and models with the skill's `scripts/world.mjs fetch`, or record your own licensed files with `world.mjs add`. Never place unrecorded files in assets/world.
+- `QUALITY=draft` skips ambient occlusion and multisampling for faster motion checks. Deliver only final quality. Frames are identical whether rendered in sequence or by seeking.
+- The renderer warns when a photographed sky's sun sits more than 12° from `world.sun`. The warning stops preflight and rendering like a framing warning. Choose a better-matched sky, or set `world.hdriRotation` explicitly after checking the light by eye.
+- The packed viewer embeds every recorded world file. Keep skies at 2k and textures at 1k–2k.
 
 ## Motion and contact
 
@@ -85,13 +96,13 @@ ffmpeg -v error -xerror -n -ss 59 -i revised.mp4 -t 5 -map 0:v:0 -map 0:a:0 -c:v
 ffmpeg -v error -xerror -i excerpt.mp4 -f null -
 ```
 
-## Preflight and Step 8
+## Preflight and Step 9
 
 Run `npm run preflight` before the first expensive render or `npm run preflight -- 20 46` for an inclusive range. The sweep evaluates each pose, camera and returned guard without rasterizing the film or exporting JPEGs. Results go to review/preflight. Inspect any flagged frames at full size. This pass skips overlays and dissolves. Always keep the visual and decoded checks above.
 
 For a subject that must stay visible, add e.g. `"sightlines":["tip","left corner","right corner"]` to the relevant review interval. Start is inclusive and end is exclusive. Return a separate `sightline` per named point using posed world coordinates and the visible solid blockers, including foreground terrain. The sweep and final render flag missing tests, empty blocker sets, occlusions and crop failures. Exclude deliberate disappearances from those windows. Visibility rays cannot certify every intersection or the entire silhouette.
 
-After both files pass verification, use both report.json files for the GWYN Step 8 retrospective. Keep their hashes and each alert's decision with the episode. Reopen on later feedback. An export report alone leaves the retrospective pending.
+After both files pass verification, use both report.json files for the GWYN Step 9 retrospective. Keep their hashes and each alert's decision with the episode. Reopen on later feedback. An export report alone leaves the retrospective pending.
 
 ## Factual films
 

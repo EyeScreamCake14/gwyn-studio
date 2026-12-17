@@ -1,0 +1,756 @@
+// Step 4 · World generation. A physically based Three.js world for the inked GWYN cast.
+// Everything is a function of the frame and fixed seeds, so direct seeks match sequential renders.
+// External files load only from assets/world and must be declared in the plan's world.assets.
+import { Sky } from 'three/addons/objects/Sky.js'
+import { HDRLoader } from 'three/addons/loaders/HDRLoader.js'
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js'
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js'
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js'
+import { GTAOPass } from 'three/addons/postprocessing/GTAOPass.js'
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js'
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js'
+import { T, V, adopt, cached, canvas, rand, clamp, mix, PI, TAU, floor, sin, cos, max, min } from './world.js'
+
+let renderer = null,
+  size = [540, 960],
+  plan = null,
+  pipe = null
+const files = new Map(),
+  envs = new Map()
+
+const tones = {
+  neutral: T.NeutralToneMapping,
+  agx: T.AgXToneMapping,
+  aces: T.ACESFilmicToneMapping,
+}
+
+// Called once by film.js after the renderer exists.
+// quality 'draft' skips ambient occlusion and multisampling for fast motion checks. Deliver only 'final'.
+let draft = false
+export function bindRenderer(r, w, h, quality = 'final') {
+  renderer = r
+  size = [w, h]
+  draft = quality === 'draft'
+  r.shadowMap.type = T.PCFSoftShadowMap
+}
+
+// Resolve a project path to the served file or to the data URL that pack.mjs embedded in the viewer.
+function locate(path) {
+  if (typeof window === 'undefined') return path
+  const base = new URL('./', location.href).href,
+    full = new URL(path, location.href).href,
+    key = full.startsWith(base) ? decodeURIComponent(full.slice(base.length)) : path
+  return window.worldFiles?.[key] ?? full
+}
+
+// Load every declared file before the first frame. Shot factories then read them synchronously.
+export async function preloadWorld(film) {
+  plan = film
+  const assets = film.world?.assets ?? []
+  if (!assets.length) return
+  const manager = new T.LoadingManager()
+  manager.setURLModifier(locate)
+  const hdr = new HDRLoader(manager),
+    tex = new T.TextureLoader(manager),
+    gltf = new GLTFLoader(manager)
+  await Promise.all(
+    assets.flatMap((a) =>
+      a.files
+        .filter((f) =>
+          ['environment', 'color', 'normal', 'arm', 'roughness', 'ao', 'height', 'model'].includes(f.role),
+        )
+        .map(async (f) => {
+          const url = './' + f.path
+          let value
+          if (f.role === 'environment') {
+            value = await hdr.loadAsync(url)
+            value.mapping = T.EquirectangularReflectionMapping
+          } else if (f.role === 'model') value = await gltf.loadAsync(url)
+          else {
+            value = await tex.loadAsync(url)
+            value.colorSpace = f.role === 'color' ? T.SRGBColorSpace : T.NoColorSpace
+            value.wrapS = value.wrapT = T.RepeatWrapping
+            value.anisotropy = min(8, renderer?.capabilities.getMaxAnisotropy() ?? 1)
+          }
+          files.set(a.id + ':' + f.role, value)
+        }),
+    ),
+  )
+}
+
+function file(id, role, required = true) {
+  const v = files.get(id + ':' + role)
+  if (!v && required)
+    throw Error('World asset ' + id + ' has no loaded ' + role + ' file. Declare it in world.assets.')
+  return v
+}
+
+// Azimuth is measured clockwise from true north. Scene north is −z and east is +x unless world.north turns it.
+export function sunVector(elevation, azimuth, north = plan?.world?.north ?? 0) {
+  const e = (elevation * PI) / 180,
+    a = ((azimuth - north) * PI) / 180
+  return V(cos(e) * sin(a), sin(e), -cos(e) * cos(a)).normalize()
+}
+
+function sunColor(elevation) {
+  const k = clamp(elevation / 25)
+  return new T.Color('#ff9a52').lerp(new T.Color('#fff3e2'), k)
+}
+
+// Build a physically lit scene and make it the active world for screen(), camera(), player() and guards.
+export function realWorld(opt = {}) {
+  const w = plan?.world ?? {},
+    sunSpec = opt.sun ?? w.sun ?? { elevation: 35, azimuth: 200 },
+    sky = { turbidity: 3, rayleigh: 1.2, mie: 0.004, g: 0.82, ...w.sky, ...opt.sky },
+    shadow = { area: 30, center: [0, 0, 0], map: 2048, ...w.shadow, ...opt.shadow },
+    post = opt.post === false ? false : { ao: 1, bloom: 0.12, ...w.post, ...opt.post }
+  const scene = new T.Scene(),
+    cam = new T.PerspectiveCamera(opt.fov ?? 50, 9 / 16, opt.near ?? 0.05, opt.far ?? 6000),
+    dir = sunVector(sunSpec.elevation, sunSpec.azimuth)
+  // Sky and image-based light. A matching HDRI can replace both.
+  const hdri = opt.hdri ?? w.hdri
+  const dome = new Sky()
+  dome.name = 'sky'
+  dome.scale.setScalar(5000)
+  const u = dome.material.uniforms
+  u.turbidity.value = sky.turbidity
+  u.rayleigh.value = sky.rayleigh
+  u.mieCoefficient.value = sky.mie
+  u.mieDirectionalG.value = sky.g
+  u.sunPosition.value.copy(dir)
+  const warnings = []
+  if (hdri) {
+    const map = file(hdri, 'environment'),
+      fixed = opt.hdriRotation ?? w.hdriRotation,
+      found = hdriSun(map)
+    scene.background = map
+    scene.environment = environment('hdri:' + hdri, () => map)
+    // By default turn the photographed sky so its sun stands behind the planned key light.
+    let turn = fixed === undefined ? 0 : (fixed * PI) / 180
+    if (fixed === undefined && found) {
+      turn = Math.atan2(dir.x, dir.z) - Math.atan2(found.dir.x, found.dir.z)
+      if (Math.abs(found.elevation - sunSpec.elevation) > 12)
+        warnings.push({
+          name: 'world sun',
+          message:
+            'HDRI ' +
+            hdri +
+            ' has its sun at ' +
+            found.elevation.toFixed(1) +
+            '° but world.sun is ' +
+            sunSpec.elevation +
+            '°. Choose a matching sky or set world.hdriRotation after checking the light by eye.',
+        })
+    }
+    scene.backgroundRotation.set(0, turn, 0)
+    scene.environmentRotation.set(0, turn, 0)
+    scene.backgroundIntensity = opt.backgroundIntensity ?? w.backgroundIntensity ?? 1
+  } else {
+    scene.add(dome)
+    scene.environment = environment('sky:' + [dir.toArray(), Object.values(sky)].join(), () => {
+      // Light from the sky dome only. The sun disc is left out because the shadowed key light carries it.
+      const s = new T.Scene(),
+        d = new Sky(),
+        disc = /L0 \+= \( vSunE \* 19000\.0 \* Fex \) \* sundisk;/
+      if (!disc.test(d.material.fragmentShader))
+        throw Error('Sky shader changed. Recheck the sun disc removal.')
+      d.material.fragmentShader = d.material.fragmentShader.replace(disc, '')
+      d.scale.setScalar(1000)
+      Object.entries(u).forEach(
+        ([k, v]) => d.material.uniforms[k].value?.copy?.(v.value) ?? (d.material.uniforms[k].value = v.value),
+      )
+      s.add(d)
+      return s
+    })
+  }
+  scene.environmentIntensity = opt.environment ?? w.environment ?? 0.85
+  // Key light from the sun, with shadows fitted to the action area.
+  // Direct sun fades near the horizon as the light path through the air lengthens.
+  const fade = clamp(1 - Math.exp(-(sunSpec.elevation + 1) / 7)),
+    sun = new T.DirectionalLight(
+      sunColor(sunSpec.elevation),
+      (opt.sunIntensity ?? w.sunIntensity ?? 8) * fade,
+    )
+  const c = V(...shadow.center)
+  sun.position.copy(c).addScaledVector(dir, 300)
+  sun.target.position.copy(c)
+  sun.castShadow = sunSpec.elevation > 0
+  sun.shadow.mapSize.setScalar(draft ? min(1024, shadow.map) : shadow.map)
+  Object.assign(sun.shadow.camera, {
+    left: -shadow.area / 2,
+    right: shadow.area / 2,
+    top: shadow.area / 2,
+    bottom: -shadow.area / 2,
+    near: 1,
+    far: 700,
+  })
+  sun.shadow.bias = shadow.bias ?? -0.0002
+  sun.shadow.normalBias = shadow.normalBias ?? 0.03
+  sun.shadow.camera.updateProjectionMatrix()
+  scene.add(sun, sun.target)
+  // Aerial perspective. Match the colour to the horizon in the reference photographs.
+  const fog = { density: 0.0011, color: sunSpec.elevation < 8 ? '#d9b9a0' : '#b9c8d6', ...w.fog, ...opt.fog }
+  if (fog.density > 0) scene.fog = new T.FogExp2(fog.color, fog.density)
+  scene.userData.photoreal = {
+    exposure: opt.exposure ?? w.exposure ?? 1,
+    toneMapping: opt.toneMapping ?? w.toneMapping ?? 'neutral',
+    post,
+    ticks: [],
+    sun,
+    dir,
+    warnings,
+  }
+  adopt(scene, cam)
+  return { scene, cam, sun, dir, tick: (fn) => scene.userData.photoreal.ticks.push(fn) }
+}
+
+// Find the sun in an equirectangular HDRI: the brightest texel, if it clearly outshines the sky.
+// Overcast skies return null and keep their authored rotation.
+const suns = new WeakMap()
+export function hdriSun(tex) {
+  if (suns.has(tex)) return suns.get(tex)
+  const { data, width: W, height: H } = tex.image,
+    half = data instanceof Uint16Array,
+    lum = (i) => {
+      const f = half ? (k) => T.DataUtils.fromHalfFloat(data[k]) : (k) => data[k]
+      return 0.2126 * f(i) + 0.7152 * f(i + 1) + 0.0722 * f(i + 2)
+    }
+  let best = 0,
+    at = 0,
+    sum = 0
+  for (let i = 0, n = W * H; i < n; i++) {
+    const l = lum(i * 4)
+    sum += l
+    if (l > best) {
+      best = l
+      at = i
+    }
+  }
+  let out = null
+  if (best > 30 * (sum / (W * H))) {
+    const r = floor(at / W),
+      c = at % W,
+      el = (0.5 - (r + 0.5) / H) * PI,
+      phi = ((c + 0.5) / W - 0.5) * TAU
+    out = { elevation: (el * 180) / PI, dir: V(cos(el) * cos(phi), sin(el), cos(el) * sin(phi)) }
+  }
+  suns.set(tex, out)
+  return out
+}
+
+function environment(key, make) {
+  if (!envs.has(key)) {
+    const pm = new T.PMREMGenerator(renderer),
+      src = make()
+    envs.set(key, (src.isScene ? pm.fromScene(src, 0, 0.1, 2000) : pm.fromEquirectangular(src)).texture)
+    pm.dispose()
+  }
+  return envs.get(key)
+}
+
+// Ambient occlusion that ignores sprites, transparent effects and shadow proxies.
+// GTAOPass builds its denoise noise with Math.random, so seed it to keep renders repeatable.
+class WorldAO extends GTAOPass {
+  _generateNoise(n) {
+    const random = Math.random
+    let k = 0x2545f491
+    Math.random = () => (k = (Math.imul(k, 1664525) + 1013904223) >>> 0) / 4294967296
+    try {
+      return super._generateNoise(n)
+    } finally {
+      Math.random = random
+    }
+  }
+  _overrideVisibility() {
+    super._overrideVisibility()
+    this.scene.traverse((o) => {
+      if (o.visible && (o.isSprite || o.material?.transparent || o.userData.noAO)) {
+        o.visible = false
+        this._visibilityCache.push(o)
+      }
+    })
+  }
+}
+
+// Draw one frame. Stylized scenes keep the original direct render.
+export function present(scene, cam, f) {
+  const cfg = scene.userData.photoreal
+  if (!cfg) {
+    renderer.toneMapping = T.NoToneMapping
+    renderer.shadowMap.enabled = false
+    return renderer.render(scene, cam)
+  }
+  renderer.toneMapping = tones[cfg.toneMapping] ?? T.NeutralToneMapping
+  renderer.toneMappingExposure = cfg.exposure
+  renderer.shadowMap.enabled = true
+  for (const fn of cfg.ticks) fn(f)
+  if (!cfg.post) return renderer.render(scene, cam)
+  if (pipe?.scene !== scene) {
+    if (pipe) {
+      pipe.composer.passes.forEach((p) => p.dispose?.())
+      pipe.composer.dispose()
+    }
+    const [w, h] = size,
+      target = new T.WebGLRenderTarget(w, h, { type: T.HalfFloatType, samples: draft ? 0 : 4 }),
+      composer = new EffectComposer(renderer, target)
+    composer.setPixelRatio(1)
+    composer.setSize(w, h)
+    composer.addPass(new RenderPass(scene, cam))
+    if (cfg.post.ao && !draft) {
+      const ao = new WorldAO(scene, cam, w, h)
+      ao.blendIntensity = cfg.post.ao
+      ao.updateGtaoMaterial({
+        radius: cfg.post.aoRadius ?? 0.6,
+        distanceFallOff: 1,
+        thickness: 1,
+        samples: 12,
+      })
+      composer.addPass(ao)
+    }
+    if (cfg.post.bloom) composer.addPass(new UnrealBloomPass(new T.Vector2(w, h), cfg.post.bloom, 0.4, 0.92))
+    composer.addPass(new OutputPass())
+    pipe = { scene, composer }
+  }
+  pipe.composer.render()
+}
+
+// ---------- Surfaces ----------
+
+// Tileable value noise, seeded and periodic so repeated textures have no seams.
+function field(n, seed, periodX, periodY = periodX, octaves = 5, ridge = false) {
+  const out = new Float32Array(n * n)
+  let total = 0
+  for (let o = 0; o < octaves; o++) {
+    const px = periodX << o,
+      py = periodY << o,
+      amp = 0.5 ** o,
+      s = seed * 131 + o * 17
+    total += amp
+    const lat = (i, j) => rand((((i % px) + px) % px) * 0.6131 + (((j % py) + py) % py) * 7.7193 + s * 3.137)
+    for (let y = 0; y < n; y++) {
+      const fy = (y / n) * py,
+        j = floor(fy),
+        v = fy - j,
+        sv = v * v * (3 - 2 * v)
+      for (let x = 0; x < n; x++) {
+        const fx = (x / n) * px,
+          i = floor(fx),
+          q = fx - i,
+          sq = q * q * (3 - 2 * q)
+        let h = mix(mix(lat(i, j), lat(i + 1, j), sq), mix(lat(i, j + 1), lat(i + 1, j + 1), sq), sv)
+        if (ridge) h = 1 - Math.abs(h * 2 - 1)
+        out[y * n + x] += h * amp
+      }
+    }
+  }
+  for (let i = 0; i < out.length; i++) out[i] /= total
+  return out
+}
+
+function ramp(colors, t) {
+  const k = clamp(t) * (colors.length - 1),
+    i = min(colors.length - 2, floor(k))
+  return colors[i].clone().lerp(colors[i + 1], k - i)
+}
+
+const presets = {
+  soil: { colors: ['#2f241c', '#4a3829', '#68513b', '#86705a'], rough: [0.82, 1], bump: 3, period: 6 },
+  sand: { colors: ['#8f7556', '#b0946f', '#c9ad86', '#dcc7a2'], rough: [0.78, 0.95], bump: 1.4, period: 10 },
+  rock: {
+    colors: ['#34312e', '#524d48', '#736c64', '#9a9288'],
+    rough: [0.68, 0.95],
+    bump: 5,
+    period: 4,
+    ridge: true,
+  },
+  grass: { colors: ['#27331a', '#3c4b20', '#566428', '#78783c'], rough: [0.88, 1], bump: 1.6, period: 18 },
+  wood: {
+    colors: ['#3e281a', '#5c3d29', '#7b573b', '#9a7553'],
+    rough: [0.5, 0.82],
+    bump: 1.8,
+    period: 3,
+    stretch: 12,
+  },
+  concrete: {
+    colors: ['#6f6c67', '#85827c', '#9b9891', '#b3afa7'],
+    rough: [0.75, 0.95],
+    bump: 1.2,
+    period: 8,
+  },
+  metal: {
+    colors: ['#5e6266', '#7b8085', '#999ea3', '#b9bdc1'],
+    rough: [0.28, 0.55],
+    bump: 0.6,
+    period: 6,
+    metal: 1,
+  },
+  paint: { colors: ['#8d2a1f', '#a8341f', '#bb4126', '#c95735'], rough: [0.4, 0.7], bump: 0.5, period: 6 },
+  snow: { colors: ['#b8c3cf', '#d3dbe3', '#e8edf2', '#f7f9fb'], rough: [0.6, 0.85], bump: 1.2, period: 8 },
+}
+
+// Procedural physically based surface for offline work and quick drafts.
+// Prefer a photographed texture set from world.assets for hero surfaces.
+export function procedural(kind = 'soil', opt = {}) {
+  const p = { ...presets[kind], ...opt },
+    n = p.size ?? 512,
+    seed = p.seed ?? 1,
+    key = 'pbr:' + JSON.stringify([kind, opt])
+  if (!p.colors) throw Error('Unknown surface ' + kind)
+  return cached(key, () => {
+    const h = field(n, seed, p.period, p.period * (p.stretch ?? 1), 6, p.ridge),
+      fine = field(n, seed + 9, p.period * 8, p.period * 8 * (p.stretch ?? 1), 3),
+      cols = p.colors.map((c) => new T.Color(c)),
+      paint = (fn) => {
+        const c = canvas(n),
+          d = c.getContext('2d'),
+          img = d.createImageData(n, n)
+        for (let i = 0; i < n * n; i++) fn(img.data, i * 4, i)
+        d.putImageData(img, 0, 0)
+        return c
+      }
+    const albedo = paint((px, o, i) => {
+      const c = ramp(cols, h[i] * 0.85 + fine[i] * 0.3 - 0.08)
+      px[o] = c.r * 255
+      px[o + 1] = c.g * 255
+      px[o + 2] = c.b * 255
+      px[o + 3] = 255
+    })
+    const at = (x, y) => h[((y + n) % n) * n + ((x + n) % n)] + fine[((y + n) % n) * n + ((x + n) % n)] * 0.25
+    const normal = paint((px, o, i) => {
+      const x = i % n,
+        y = floor(i / n),
+        dx = (at(x + 1, y) - at(x - 1, y)) * p.bump * (n / 64),
+        dy = (at(x, y + 1) - at(x, y - 1)) * p.bump * (n / 64),
+        v = V(-dx, dy, 1).normalize()
+      px[o] = (v.x * 0.5 + 0.5) * 255
+      px[o + 1] = (v.y * 0.5 + 0.5) * 255
+      px[o + 2] = (v.z * 0.5 + 0.5) * 255
+      px[o + 3] = 255
+    })
+    const rough = paint((px, o, i) => {
+      const r = mix(p.rough[1], p.rough[0], h[i]) * 255
+      px[o] = px[o + 1] = px[o + 2] = r
+      px[o + 3] = 255
+    })
+    const tex = (c, srgb) => {
+      const t = new T.CanvasTexture(c)
+      t.wrapS = t.wrapT = T.RepeatWrapping
+      t.colorSpace = srgb ? T.SRGBColorSpace : T.NoColorSpace
+      t.anisotropy = min(8, renderer?.capabilities.getMaxAnisotropy() ?? 1)
+      return t
+    }
+    return {
+      map: tex(albedo, true),
+      normalMap: tex(normal),
+      roughnessMap: tex(rough),
+      metalness: p.metal ?? 0,
+    }
+  })
+}
+
+// Material from a declared texture set (surface asset) or a procedural preset.
+// repeat is in tiles across the UV range; use metres ÷ texture coverage for ground planes.
+export function surface(source, opt = {}) {
+  const repeat = opt.repeat ?? [1, 1],
+    r = Array.isArray(repeat) ? repeat : [repeat, repeat]
+  let maps
+  if (files.has(source + ':color')) {
+    const arm = file(source, 'arm', false)
+    maps = {
+      map: file(source, 'color'),
+      normalMap: file(source, 'normal', false),
+      roughnessMap: arm ?? file(source, 'roughness', false),
+      aoMap: arm ?? file(source, 'ao', false),
+      metalnessMap: arm,
+      metalness: arm ? 1 : 0,
+    }
+  } else maps = procedural(source, opt.procedural)
+  const m = new T.MeshStandardMaterial({ roughness: 1, ...opt.material })
+  for (const [k, v] of Object.entries(maps)) {
+    if (!v?.isTexture) {
+      if (v !== undefined) m[k] = v
+      continue
+    }
+    const t = v.clone()
+    t.repeat.set(...r)
+    t.needsUpdate = true
+    m[k] = t
+  }
+  if (opt.tint) m.color.set(opt.tint)
+  if (opt.normalScale) m.normalScale.setScalar(opt.normalScale)
+  if (opt.metalness !== undefined) m.metalness = opt.metalness
+  return m
+}
+
+// ---------- Ground, water and set dressing ----------
+
+// Heightfield terrain in metres. heightAt(x, z) follows the rendered triangles exactly,
+// so feet and props sit on the surface the camera sees.
+export function terrain(parent, opt = {}) {
+  const sizeM = opt.size ?? 400,
+    seg = opt.segments ?? 200,
+    amp = opt.height ?? 12,
+    scale = opt.scale ?? 120,
+    seed = opt.seed ?? 3,
+    flats = opt.flat ?? [],
+    noise = (x, z) => {
+      let s = 0,
+        a = 1,
+        f = 1 / scale,
+        tot = 0
+      for (let o = 0; o < 6; o++) {
+        const nx = x * f + seed * 17.3,
+          nz = z * f - seed * 9.1,
+          i = floor(nx),
+          j = floor(nz),
+          u = nx - i,
+          v = nz - j,
+          su = u * u * (3 - 2 * u),
+          sv = v * v * (3 - 2 * v),
+          L = (p, q) => rand(p * 0.731 + q * 5.117 + o * 31.7 + seed)
+        let n = mix(mix(L(i, j), L(i + 1, j), su), mix(L(i, j + 1), L(i + 1, j + 1), su), sv)
+        if (opt.ridge) n = 1 - Math.abs(n * 2 - 1)
+        s += n * a
+        tot += a
+        a *= 0.5
+        f *= 2
+      }
+      return s / tot
+    }
+  // A declared heightmap (for example a licensed elevation model exported as greyscale) replaces the noise.
+  // heightRange gives the metres for black and white. The world is centred on the image.
+  let sample = null
+  if (opt.heightmap) {
+    const img = file(opt.heightmap, 'height').image,
+      c = canvas(img.width, img.height),
+      d = c.getContext('2d', { willReadFrequently: true })
+    d.drawImage(img, 0, 0)
+    const px = d.getImageData(0, 0, img.width, img.height).data,
+      [lo, hi] = opt.heightRange ?? [0, amp],
+      at = (i, j) =>
+        px[(min(img.height - 1, max(0, j)) * img.width + min(img.width - 1, max(0, i))) * 4] / 255
+    sample = (x, z) => {
+      const u = clamp((x - (opt.center?.[0] ?? 0)) / sizeM + 0.5) * (img.width - 1),
+        v = clamp((z - (opt.center?.[1] ?? 0)) / sizeM + 0.5) * (img.height - 1),
+        i = floor(u),
+        j = floor(v)
+      return mix(
+        lo,
+        hi,
+        mix(mix(at(i, j), at(i + 1, j), u - i), mix(at(i, j + 1), at(i + 1, j + 1), u - i), v - j),
+      )
+    }
+  }
+  const g = new T.PlaneGeometry(sizeM, sizeM, seg, seg)
+  g.rotateX(-PI / 2)
+  const pos = g.attributes.position,
+    heights = new Float32Array(pos.count),
+    colors = new Float32Array(pos.count * 3),
+    tint = new T.Color(),
+    low = new T.Color(opt.lowTint ?? '#d8d2c8'),
+    high = new T.Color(opt.highTint ?? '#ffffff')
+  for (let i = 0; i < pos.count; i++) {
+    const x = pos.getX(i) + (opt.center?.[0] ?? 0),
+      z = pos.getZ(i) + (opt.center?.[1] ?? 0)
+    let y = sample ? sample(x, z) : (noise(x, z) - 0.5) * 2 * amp + (opt.base ?? 0)
+    for (const f of flats) {
+      const d = Math.hypot(x - f.x, z - f.z),
+        k = 1 - clamp((d - f.r) / (f.blend ?? f.r))
+      y = mix(y, f.y ?? 0, k * k * (3 - 2 * k))
+    }
+    if (opt.rim) y += opt.rim * clamp((Math.hypot(x, z) - sizeM * 0.25) / (sizeM * 0.25)) ** 2
+    pos.setY(i, y)
+    heights[i] = y
+    tint.copy(low).lerp(high, clamp(noise(x * 3.1 + 40, z * 3.1 - 40) * 1.3 - 0.15))
+    tint.toArray(colors, i * 3)
+  }
+  g.translate(opt.center?.[0] ?? 0, 0, opt.center?.[1] ?? 0)
+  g.setAttribute('color', new T.BufferAttribute(colors, 3))
+  g.computeVertexNormals()
+  const m = opt.material ?? surface(opt.surface ?? 'soil', { repeat: sizeM / (opt.tile ?? 4) })
+  m.vertexColors = true
+  const mesh = new T.Mesh(g, m)
+  mesh.receiveShadow = true
+  // Off by default: a hill's shadow is cut off at the edge of the shadow box and leaves a straight line.
+  mesh.castShadow = opt.castShadow ?? false
+  mesh.name = opt.name ?? 'terrain'
+  parent.add(mesh)
+  const cell = sizeM / seg,
+    ox = (opt.center?.[0] ?? 0) - sizeM / 2,
+    oz = (opt.center?.[1] ?? 0) - sizeM / 2,
+    H = (i, j) => heights[min(seg, max(0, j)) * (seg + 1) + min(seg, max(0, i))]
+  mesh.heightAt = (x, z) => {
+    const fx = (x - ox) / cell,
+      fz = (z - oz) / cell,
+      i = min(seg - 1, max(0, floor(fx))),
+      j = min(seg - 1, max(0, floor(fz))),
+      u = clamp(fx - i),
+      v = clamp(fz - j)
+    const a = H(i, j),
+      b = H(i, j + 1),
+      c = H(i + 1, j + 1),
+      d = H(i + 1, j)
+    return u + v <= 1 ? a + (d - a) * u + (b - a) * v : c + (b - c) * (1 - u) + (d - c) * (1 - v)
+  }
+  return mesh
+}
+
+// Water with sky reflections and a deterministic moving normal map.
+export function water(parent, world, opt = {}) {
+  const s = opt.size ?? 2000,
+    maps = procedural('concrete', {
+      period: 8,
+      bump: opt.waves ?? 0.9,
+      size: 512,
+      seed: opt.seed ?? 5,
+      colors: ['#000', '#fff'],
+    }),
+    normal = maps.normalMap.clone()
+  normal.repeat.set(s / (opt.tile ?? 6), s / (opt.tile ?? 6))
+  normal.needsUpdate = true
+  const m = new T.MeshPhysicalMaterial({
+    color: opt.color ?? '#14313d',
+    roughness: opt.roughness ?? 0.08,
+    metalness: 0,
+    normalMap: normal,
+    normalScale: new T.Vector2(0.35, 0.35),
+    envMapIntensity: 1,
+  })
+  const o = new T.Mesh(new T.PlaneGeometry(s, s), m)
+  o.rotation.x = -PI / 2
+  o.position.y = opt.level ?? 0
+  o.receiveShadow = true
+  o.name = 'water'
+  parent.add(o)
+  const speed = opt.speed ?? [0.004, 0.0025]
+  world.tick((f) => normal.offset.set(f * speed[0], f * speed[1]))
+  return o
+}
+
+// A copy of a declared glTF model with shadows enabled. Scale is in metres.
+export function model(id, opt = {}) {
+  const root = file(id, 'model').scene.clone(true)
+  root.traverse((o) => {
+    if (o.isMesh) {
+      o.castShadow = opt.castShadow ?? true
+      o.receiveShadow = true
+    }
+  })
+  if (opt.scale) root.scale.setScalar(opt.scale)
+  return root
+}
+
+// Separate a model (or a list of meshes) into variants that sit on y = 0 at their own origin.
+function variants(source) {
+  const list = []
+  const add = (mesh) => {
+    mesh.updateWorldMatrix(true, false)
+    const g = mesh.geometry.clone()
+    g.applyMatrix4(
+      new T.Matrix4()
+        .extractRotation(mesh.matrixWorld)
+        .scale(new T.Vector3().setFromMatrixScale(mesh.matrixWorld)),
+    )
+    g.computeBoundingBox()
+    const b = g.boundingBox
+    g.translate(-(b.min.x + b.max.x) / 2, -b.min.y, -(b.min.z + b.max.z) / 2)
+    list.push({ geometry: g, material: mesh.material })
+  }
+  if (typeof source === 'string') {
+    const root = file(source, 'model').scene
+    root.updateWorldMatrix(true, true)
+    root.traverse((o) => o.isMesh && add(o))
+  } else if (source.isMesh) add(source)
+  else for (const m of source) list.push(m)
+  return list
+}
+
+// Seeded placement of instanced rocks, plants or debris on a terrain. Keep the action area clear with avoid.
+export function scatter(parent, source, opt = {}) {
+  const kinds = variants(source),
+    count = opt.count ?? 200,
+    area = opt.area ?? [-50, -50, 50, 50],
+    seed = opt.seed ?? 7,
+    [s0, s1] = opt.scale ?? [0.6, 1.4],
+    picks = kinds.map(() => [])
+  for (let i = 0, tries = 0; i < count && tries < count * 20; tries++) {
+    const k = seed * 1000 + tries,
+      x = mix(area[0], area[2], rand(k * 1.37)),
+      z = mix(area[1], area[3], rand(k * 2.91 + 4))
+    if ((opt.avoid ?? []).some((a) => Math.hypot(x - a.x, z - a.z) < a.r)) continue
+    if (opt.density && rand(k * 5.3 + 2) > opt.density(x, z)) continue
+    const y = opt.ground?.heightAt?.(x, z) ?? 0,
+      sc = mix(s0, s1, rand(k * 3.7 + 1)) * (opt.base ?? 1),
+      m = new T.Matrix4().compose(
+        V(x, y - (opt.sink ?? 0.05) * sc, z),
+        new T.Quaternion().setFromEuler(
+          new T.Euler(
+            (rand(k + 8) - 0.5) * (opt.tilt ?? 0.15),
+            rand(k + 9) * TAU,
+            (rand(k + 10) - 0.5) * (opt.tilt ?? 0.15),
+          ),
+        ),
+        V(sc, sc * mix(0.85, 1.15, rand(k + 11)), sc),
+      )
+    picks[floor(rand(k + 12) * kinds.length) % kinds.length].push(m)
+    i++
+  }
+  const out = new T.Group()
+  out.name = opt.name ?? 'scatter'
+  kinds.forEach((v, j) => {
+    if (!picks[j].length) return
+    const inst = new T.InstancedMesh(v.geometry, v.material, picks[j].length)
+    picks[j].forEach((m, i) => inst.setMatrixAt(i, m))
+    inst.castShadow = opt.castShadow ?? true
+    inst.receiveShadow = true
+    inst.computeBoundingSphere()
+    out.add(inst)
+  })
+  parent.add(out)
+  return out
+}
+
+// ---------- The inked cast in a real world ----------
+
+// Ground an inked performer from player(): keep the soft contact shadow, drop the painted
+// directional blob and let the drawing cast a real sun shadow onto the set.
+export function inked(show, opt = {}) {
+  const spr = show.o,
+    cfg = spr.parent?.userData.photoreal,
+    [contact, painted] = show.shadows ?? []
+  if (!cfg) throw Error('Call realWorld() before inked()')
+  if (painted) painted.visible = false
+  if (contact) contact.material.opacity = opt.contact ?? 0.42
+  if (opt.grade) spr.material.color.set(opt.grade)
+  let proxy = null
+  if (opt.castShadow !== false && cfg.sun.castShadow) {
+    const map = spr.material.map,
+      g = new T.PlaneGeometry(1, 1)
+    g.translate(0, 0.5 - spr.center.y, 0)
+    // The shadow pass copies map and alphaTest from this material, so the cast shadow keeps the drawn silhouette.
+    // colorWrite and depthWrite are off, so the camera never sees the card itself.
+    proxy = new T.Mesh(
+      g,
+      new T.MeshBasicMaterial({
+        map,
+        alphaTest: 0.5,
+        colorWrite: false,
+        depthWrite: false,
+        side: T.DoubleSide,
+      }),
+    )
+    proxy.castShadow = true
+    proxy.userData.noAO = proxy.userData.shadowProxy = true
+    proxy.rotation.y = Math.atan2(cfg.dir.x, cfg.dir.z)
+    spr.parent.add(proxy)
+  }
+  const wrapped = (x, y, z, pose, extra) => {
+    show(x, y, z, pose, extra)
+    if (proxy) {
+      proxy.position.set(x, y, z)
+      proxy.scale.set(spr.scale.x, spr.scale.y, 1)
+      proxy.visible = spr.visible
+    }
+  }
+  return Object.assign(wrapped, show, { proxy })
+}

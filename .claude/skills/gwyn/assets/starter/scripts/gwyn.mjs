@@ -186,7 +186,7 @@ async function main() {
     run('node', ['scripts/review.mjs', movie, dest], env);
     console.log('Checkpoints A–C:', resolve(dest, 'review.md'));
   }
-  if (command === 'render') console.log('Step 8 · review this delivery and any prior fixes before closing the episode.', resolve(dest));
+  if (command === 'render') console.log('Step 9 · review this delivery and any prior fixes before closing the episode.', resolve(dest));
   console.log('Verified movie:', resolve(movie));
   console.log('Inspect scenes:', resolve(sheet));
 }

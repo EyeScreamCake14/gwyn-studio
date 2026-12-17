@@ -349,6 +349,12 @@ export function release() {
   })
   garbage.forEach((o) => o.dispose())
 }
+// Photoreal sets from photoreal.js hand their scene and camera to the shared helpers here.
+export function adopt(nextScene, nextCam) {
+  scene = nextScene
+  cam = nextCam
+  sunset = false
+}
 export function world(dusk = false, fog = 0.007) {
   scene = new T.Scene()
   cam = new T.PerspectiveCamera(55, 9 / 16, 0.045, 1100)
@@ -382,7 +388,7 @@ export function camera(pos, at, fov = 55, roll = 0) {
   cam.updateProjectionMatrix()
   cam.updateMatrixWorld()
   let sky = scene.getObjectByName('sky')
-  sky.position.copy(cam.position)
+  sky?.position.copy(cam.position)
 }
 export function screen(x, y, z) {
   let q = V(x, y, z).project(cam)
@@ -512,5 +518,6 @@ export function player(id, scale = 1, ground = true, res = 640) {
   }
   show.o = spr
   show.k = k
+  show.shadows = [sh, sh2].filter(Boolean)
   return show
 }

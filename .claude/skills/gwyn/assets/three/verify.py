@@ -82,5 +82,5 @@ if hands is not None:
     print(report['gestures']['sheets'],'hand sheets for manual review in',dest/'gestures.json')
 (dest/'report.json').write_text(json.dumps(report,indent=2))
 for f,issue in sorted(flags):print(f'{f/fps:.3f}s  frame {f}  {issue}')
-print('Step 8 evidence ready in',dest/'report.json','· review decisions still pending')
+print('Step 9 evidence ready in',dest/'report.json','· review decisions still pending')
 print(movie,n,'frames verified.',len(flags),'review flags.',count,'review frames.',dest)

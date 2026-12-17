@@ -1,7 +1,7 @@
 // Tie the full hand pass to the actual shot code and edit. No source or voice
 // recordings leave the project. Partial previews cannot certify a full export.
 import { createHash } from 'node:crypto'
-import { readFileSync, readdirSync, existsSync } from 'node:fs'
+import { readFileSync, readdirSync, existsSync, statSync } from 'node:fs'
 import { gestureZones } from './src/gestures.js'
 export function signature() {
   const hash = createHash('sha256')
@@ -10,6 +10,12 @@ export function signature() {
     'index.html',
     'render.mjs',
     'hand-pass.mjs',
+    ...(existsSync('assets/world')
+      ? readdirSync('assets/world', { recursive: true })
+          .map((p) => 'assets/world/' + p)
+          .filter((p) => statSync(p).isFile())
+          .sort()
+      : []),
     ...readdirSync('src', { recursive: true })
       .filter((p) => /\.m?js$/.test(p))
       .sort()

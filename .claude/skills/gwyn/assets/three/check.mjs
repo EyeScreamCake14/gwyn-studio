@@ -1,8 +1,17 @@
-import { readFileSync, writeFileSync } from 'node:fs'
+import { readFileSync, writeFileSync, existsSync } from 'node:fs'
+import { createHash } from 'node:crypto'
 import { shots } from './src/shots.js'
 import { validate } from './src/rules.js'
+import { worldSummary } from './src/worldplan.js'
 const plan = JSON.parse(readFileSync('assets/timing.json', 'utf8'))
 validate(plan, Object.keys(shots))
+// Step 4: every declared world file must be present and unchanged since it was recorded.
+for (const a of plan.world?.assets ?? [])
+  for (const f of a.files) {
+    if (!existsSync(f.path)) throw Error('world: missing ' + f.path)
+    if (createHash('md5').update(readFileSync(f.path)).digest('hex') !== f.md5)
+      throw Error('world: ' + f.path + ' differs from its recorded md5')
+  }
 const time = (f) => new Date(Math.round((f * 1000) / plan.fps)).toISOString().slice(11, 23).replace('.', ',')
 writeFileSync(
   'captions.srt',
@@ -16,6 +25,7 @@ writeFileSync(
     '# ' + plan.title,
     plan.throughline,
     plan.continuity,
+    ...worldSummary(plan.world),
     ...(plan.proof
       ? [
           '## Factual review',

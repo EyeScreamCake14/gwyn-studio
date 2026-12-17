@@ -1,5 +1,26 @@
 # GWYN release history
 
+## 3.2 · 17 December 2026 · Photoreal world generation
+
+### A new Step 4 builds the world before the shots
+
+- New Three.js films are now set in a photorealistic world. World generation is Step 4, between the recorded voice and the timecoded plan. Production becomes Steps 5–8 and the post-production review becomes Step 9. Every finished film now runs nine steps.
+- The inked GWYN cast stays drawn. `inked()` gives each performer a real sun shadow cut from its own silhouette and a soft contact shadow, and can grade a performer for shade.
+- The starter adds src/photoreal.js: a physical sky or a photographed HDRI, image-based light, a shadowed sun, aerial fog, PBR surfaces, heightfield or elevation-model terrain with exact `heightAt`, instanced scatter, glTF models, reflective water, ambient occlusion, bloom and neutral, AgX or ACES tone mapping. Shots call `realWorld()` in place of `world()`. Guards, sightlines, hands and captions are unchanged.
+- A `world` record in assets/timing.json sets the look, place, period, sun, scale in metres, references, reconstruction notes and every asset with its source, licence, author and md5. `npm run check` validates it and every checksum, and plan.md repeats it.
+- The new scripts/world.mjs computes the real sun for a place, date and local time, downloads CC0 skies, surfaces and models from Poly Haven with md5 verification, and records your own licensed files.
+- A photographed sky turns automatically so its sun stands behind the key light. A sky whose sun is more than 12° from the planned sun stops preflight with a warning. Removing the sun disc from the sky's own lighting keeps shadows from washing out.
+- Rendering stays deterministic. The ambient occlusion noise is seeded, so seeking and sequential renders match exactly. `QUALITY=draft` skips ambient occlusion and multisampling for motion checks.
+- The harbor installation test now runs in a procedural photoreal world and needs no downloads. The viewer packer embeds recorded world files, and the hand evidence signature includes them.
+
+### Compatibility
+
+Projects without a `world` record, and records with `look: "stylized"`, keep the original renderer and the railroad look. Classic 2D Remotion keeps its own artwork. Step 4 there is the backdrop design. step8.mjs keeps its name and record fields. A production clock recorded before 3.2 as "Production through Step 7" still compares with the new "Production through Step 8".
+
+### Checks
+
+Ran the skill tests (including the new world helper tests), the portrait starter tests (including the world plan tests) and the classic studio tests. Rendered the harbor test in final and draft quality and checked seeking against sequential renders, which matched to the pixel. Fetched a real CC0 sky, ground texture and rock set, then confirmed the sky's sun and the shadows agree within a fraction of a degree. Encoded and verified both MP4s. Software WebGL renders a final 720 × 1280 frame in 1 to 2 seconds. Physical iPad playback and a full 65-second photoreal production remain untested.
+
 ## 3.1 · 16 December 2026 · Consistent hands and pointing
 
 - A separate shaded glove could make a close-up look like a different character. Inked actors now use one jointed drawing, palette, silhouette and cuff across full shots and inserts. Choose palm or back to match the camera. Both arms can keep their wardrobe through ordinary poses.

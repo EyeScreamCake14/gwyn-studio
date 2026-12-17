@@ -32,21 +32,30 @@ const sign = inspect ? signature() : null
 if (complete && inspect) writeFileSync(dir + '/hands.json', JSON.stringify({ failures: 1 }))
 import { createServer } from 'node:http'
 const srv = createServer((req, res) => {
-  let rel = req.url.slice(1).split('?')[0]
+  let rel = decodeURIComponent(req.url.slice(1).split('?')[0])
   if (
     rel.includes('..') ||
-    !/^(index.html|node_modules\/three\/build\/|src\/|assets\/)/.test(rel) ||
+    !/^(index.html|node_modules\/three\/(build|examples\/jsm)\/|src\/|assets\/)/.test(rel) ||
     !existsSync(rel) ||
-    !/\.(html|js|json|woff2)$/.test(rel)
+    !/\.(html|js|json|woff2|hdr|exr|jpe?g|png|webp|ktx2|gltf|glb|bin)$/i.test(rel)
   ) {
     res.writeHead(404)
     return res.end()
   }
   res.setHeader(
     'Content-Type',
-    { html: 'text/html', js: 'text/javascript', woff2: 'font/woff2', json: 'application/json' }[
-      rel.split('.').pop()
-    ] || 'application/octet-stream',
+    {
+      html: 'text/html',
+      js: 'text/javascript',
+      woff2: 'font/woff2',
+      json: 'application/json',
+      gltf: 'model/gltf+json',
+      glb: 'model/gltf-binary',
+      jpg: 'image/jpeg',
+      jpeg: 'image/jpeg',
+      png: 'image/png',
+      webp: 'image/webp',
+    }[rel.split('.').pop()] || 'application/octet-stream',
   )
   res.end(readFileSync(rel))
 })
@@ -78,7 +87,9 @@ try {
       '&aa=' +
       (opts.AA || 1) +
       '&sub=' +
-      (opts.SUB || 1),
+      (opts.SUB || 1) +
+      '&quality=' +
+      (opts.QUALITY === 'draft' ? 'draft' : 'final'),
   )
   await p.waitForFunction('window.paint', { timeout: 90000 })
   const issues = [],

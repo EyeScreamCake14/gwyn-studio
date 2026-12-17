@@ -4,6 +4,7 @@ import { gestureSamples } from './gestures.js'
 import { T, I, posedHands, canvas, scene, cam, fx, frame, release, world, s, clamp } from './world.js'
 import { shots } from './shots.js'
 import { frameWarnings } from './rules.js'
+import { bindRenderer, preloadWorld, present } from './photoreal.js'
 const query = new URLSearchParams(location.search),
   preflight = query.has('offline') && query.has('preflight'),
   w = +(query.get('w') || 540),
@@ -16,6 +17,8 @@ const renderer = new T.WebGLRenderer({
 })
 renderer.setSize(w, h, false)
 renderer.setClearColor(0x6fb3ef)
+bindRenderer(renderer, w, h, query.get('quality') || 'final')
+await preloadWorld(film)
 const movie = document.querySelector('canvas'),
   c = movie.getContext('2d', { alpha: false }),
   prev = canvas(w, h),
@@ -54,6 +57,7 @@ function draw(f, blend = true) {
   const guards = [...(update(u, delta, sc, f) || []), ...posedHands]
   window.handSamples = gestureSamples(guards, film, f)
   window.warnings = frameWarnings(guards, film, f)
+  window.warnings.push(...(scene.userData.photoreal?.warnings ?? []))
   if (film.proof) {
     const q = film.phrases.find((v) => f >= v.start && f < v.end)
     c.font = '900 38px "Nunito Sans"'
@@ -61,7 +65,7 @@ function draw(f, blend = true) {
   }
   if (preflight) return
   active = f
-  renderer.render(scene, cam)
+  present(scene, cam, f)
   c.drawImage(renderer.domElement, 0, 0, w, h)
   c.save()
   c.scale(w / 540, w / 540)

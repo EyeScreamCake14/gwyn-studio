@@ -61,6 +61,6 @@ For a timestamp report, offer a short excerpt with context alongside the correct
 
 ## Recheck before the next production
 
-An in-frame subject can disappear behind the landscape in the final few frames before an edit. Test the center and the important edges against solid terrain and props through the last required frame. Check both sides of each cut. In the new Three.js starter declare `review[].sightlines` and run [preflight](../assets/three/README.md#preflight-and-step-8). It checks returned guards. It cannot see unregistered geometry or replace decoded playback review.
+An in-frame subject can disappear behind the landscape in the final few frames before an edit. Test the center and the important edges against solid terrain and props through the last required frame. Check both sides of each cut. In the new Three.js starter declare `review[].sightlines` and run [preflight](../assets/three/README.md#preflight-and-step-9). It checks returned guards. It cannot see unregistered geometry or replace decoded playback review.
 
-Preserve the original alert, adjacent frames, exact file digest and a reason for each decision in [Step 8](step8.md). Recheck any previous fix when its asset, camera, clock or adjacent transition changes. Reopen on a playback or access report even when local decoding passed.
+Preserve the original alert, adjacent frames, exact file digest and a reason for each decision in [Step 9](step8.md). Recheck any previous fix when its asset, camera, clock or adjacent transition changes. Reopen on a playback or access report even when local decoding passed.

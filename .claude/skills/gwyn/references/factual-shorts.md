@@ -32,7 +32,7 @@ Joel speaks as an off-camera, third-person narrator. Keep the main track convers
 
 Use separate named ElevenLabs takes for necessary dialogue. Preserve approved casting, including Joel for Ren and Bella for his sister in that series. Attribute supported quotes accurately. Avoid invented dialogue in documentary scenes. For an illustration, make any imagined speech and speaker clear. Do not borrow lines or voices from unrelated recordings. A local test read is only for an identified technical demo or requested audition. Production uses the approved recording and word or phrase onsets. Voice branding is a preference, never permission to clone a voice.
 
-## 4–7 · One timecoded, testable production plan
+## 4 · Generate the world
 
 From the episode directory, set S to the skill directory. The following uses the selected draft. Omit the last argument for a directly requested factual premise.
 
@@ -42,14 +42,18 @@ cd film
 npm ci
 ```
 
-The initializer imports fields into assets/timing.json and saves direction.json for the writer. The draft is intentionally incomplete. Finish the scenes, replace src/shots.js, and set integer frame boundaries from the actual recording. Keep all factual work on this path. The plain initializer retains the familiar harbor smoke test and supports fiction. Existing projects stay in their own format.
+The initializer imports fields into assets/timing.json and saves direction.json for the writer. The draft is intentionally incomplete. It also opens an empty photoreal `world` record. Follow [world generation](world.md): set the real place, period and sun for the documented date and time, gather licensed skies, surfaces and models with checksums, and build one physically lit set in metres. Check world plates against the reference photographs before planning shots. Keep all factual work on this path. The plain initializer retains the harbor smoke test, now in a photoreal world, and supports fiction. Existing projects stay in their own format.
 
-- **Picture.** Set the proof fields in the [renderer guide](../assets/three/README.md#factual-films). Map each claim to a shot. Show [real maps and models](real-world.md) where applicable. Build volume, parallax and contact shadows. Maintain the cast’s silhouette, props and costume. Use a glance, a lean, a hand or a change of grip to motivate camera travel. End each move on a piece of evidence. Settle the camera before the change. A geometry, pose or material change must carry the explanation even with effects disabled. Diagram arrows and a repeating color may explain an invisible force. Keep reaction motion local to the actor.
+## 5–8 · One timecoded, testable production plan
+
+Finish the scenes, replace src/shots.js, and set integer frame boundaries from the actual recording. Stage every shot inside the Step 4 world.
+
+- **Picture.** Set the proof fields in the [renderer guide](../assets/three/README.md#factual-films). Map each claim to a shot. Show [real maps and models](real-world.md) where applicable. Use the Step 4 world for volume, parallax and real sun shadows, and ground the inked cast with `inked()`. Maintain the cast’s silhouette, props and costume. Use a glance, a lean, a hand or a change of grip to motivate camera travel. End each move on a piece of evidence. Settle the camera before the change. A geometry, pose or material change must carry the explanation even with effects disabled. Diagram arrows and a repeating color may explain an invisible force. Keep reaction motion local to the actor.
 - **Continuity.** Establish a landmark and scale, reuse the lens, change one condition and update both views from a shared clock. For a mechanism, choose units, equations or measured paths and describe assumptions. State which quantities are illustrative. Validate first motion, contact, result and settling independently. Protect the decisive interval with sightlines and an uninterrupted view. Cut on the resulting state. Apply [continuity checks](motion-review.md) to every new angle.
 - **Voice and captions.** Preserve the approved take. Align each clean phrase to audible speech, including first and last consonants. In a 540 × 960 logical view the factual dock defaults to x 239, y 636. The width leaves room for the Shorts action rail. Choose a higher y position on screen by decreasing its value. Split phrases that would compress too far. Check badges and outline against faces, hands, signs and the moving proof. Honor text-free requests.
 - **Music and effects.** Score the prediction with space, thin the music before the change, accent actual contact and resolve after the result. Use sound perspective. Distinguish a musical accent from a physical sound that would be impossible in the scene. Duck music under syllables. Verify effects against frames, then listen to the encoded mix through the tail.
 - **Verification.** Check the timing schema, subject guards and complete renders. Inspect the decisive action muted at phone scale. Then listen without picture. Both should communicate the same result. Compare first and final sightings of the clue, shot transitions and nearby frames. Reopen sources if the final words or images add a factual claim. Test both actual exports for decode, playback and seeking, and report the device or emulator used. Report unverified physical-device playback explicitly.
 
-## 8 · Learn from evidence
+## 9 · Learn from evidence
 
 Use the [production review](step8.md) for every final and revision. Record any simulated conditions, unresolved factual uncertainties, correction and recheck. Keep the learning report separate from public-facing captions. Track [average percentage viewed](https://support.google.com/youtube/answer/12220281?hl=en) as a test objective of 80–120%. For 65 seconds, this corresponds to 52–78 seconds of average viewing among those who stayed. Track “Stayed to watch” separately. Only use actual channel data for outcomes. With user-provided analytics, record the exact cut and reporting window, inspect drop-offs at specific frames, and try one measured change per revision. A spike can also indicate confusion. Never claim guaranteed performance.
