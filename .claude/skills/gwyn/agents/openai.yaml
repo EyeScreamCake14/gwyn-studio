@@ -1,0 +1,4 @@
+interface:
+  display_name: "GWYN 2.8"
+  short_description: "Make, verify and improve GWYN films with an eight-step workflow"
+  default_prompt: "Use $gwyn to create my next film in its default Three.js style. Introduce real locations with sourced maps and model real subjects accurately. Keep my voiceover and sync the action, camera, sound and captions. Check sightlines, contact, motion and cuts in both MP4 exports. Run Step 8 on every final and revision and show a comparison table against earlier videos with measured time and token savings, bugs and verified fixes."

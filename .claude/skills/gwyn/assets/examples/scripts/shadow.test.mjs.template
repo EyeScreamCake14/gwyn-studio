@@ -1,0 +1,23 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { storyFrom } from './story.mjs';
+import { draft } from './cinema.mjs';
+import { reviewRows } from './review.mjs';
+import { narration } from './voice.mjs';
+import { rate } from './sound.mjs';
+test('a two-and-a-half minute composition retains its last shots, the pilot stays one minute', async () => {
+  const story = storyFrom({ EPISODE: 'episode-003', VOICE: 'off' });
+  const audio = { sha256: 'test', duration: 150, windows: [] };
+  assert.equal(story.scenes.length, 34);
+  assert.equal(draft(story, audio).end, 3600);
+  assert.equal(draft(storyFrom({}), audio).end, 1440);
+  assert.equal((await narration(story, rate)).length, 150 * rate);
+  const marks = reviewRows(story);
+  assert.equal(marks.at(-1).frames[2], 3599);
+  assert.equal(story.scenes.at(-1).state.shadow, 'home');
+  assert.ok(story.scenes.every((s) => s.cue >= s.at * 24));
+});
+test('new voiceovers use independent timing and choreography', () => {
+  const story = storyFrom({ EPISODE: 'episode-003', NARRATION_FILE: 'different-take.wav' });
+  assert.ok(story.scenes.every((s) => s.cue === undefined));
+});
