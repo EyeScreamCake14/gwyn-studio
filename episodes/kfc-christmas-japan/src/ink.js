@@ -166,6 +166,18 @@ function steam(x, y, s = 1, side = 1) {
 }
 // The hats use the same attachment in close-ups, full figures and detached flight.
 function hat(id, j = 0) {
+  if (id === 'party') {
+    path([-34, 4, 0, -96, 34, 4], ['#ffd04a', '#5ac8ff', '#ff8ad0', '#7ad37a'][j % 4], 4)
+    for (let i = 1; i < 4; i++) line(-34 + i * 8.5, 4 - i * 25, 34 - i * 8.5, 4 - i * 25, '#ffffff', 5)
+    circle(0, -98, 10, '#ff5a4f', 3)
+    return
+  }
+  if (id === 'santa') {
+    path([-60, 2, -36, -60, 10, -92, 62, -70, 70, -40, 52, 2], v(-90, 0, '#ff5a46', '#d8262d', '#a3171f'), 4)
+    circle(70, -36, 15, '#fffdf4', 3.5)
+    box(-70, -12, 140, 26, '#fffdf4', 4, K, 13)
+    return
+  }
   if (id === 'kid') {
     box(-66, -10, 132, 26, '#24426b', 4, K, 12)
     oval(17, 6, 70, 12, '#193450', 4, K, -3)
@@ -224,6 +236,11 @@ function head(id, em, opt) {
     turn = 0,
     sweat = 0,
     beard = false,
+    hair = null,
+    cap = null,
+    beardColor = null,
+    glasses = false,
+    goatee = false,
   } = opt
   let kid = id === 'kid',
     boss = id === 'boss',
@@ -233,9 +250,19 @@ function head(id, em, opt) {
     smirk = em === 'smug',
     worry = em === 'worry'
   let skin = color('#fffdf5', '#a649c0', flush)
+  if (hair && hair.long) path([-74, -10, -80, 52, -52, 70, 52, 70, 80, 52, 74, -10], hair.color, 4)
   circle(0, 0, 73, v(-50, 72, skin, skin, color('#ead4ce', '#642f8a', flush)), 5)
+  if (hair) {
+    c.beginPath()
+    c.moveTo(-74, 4)
+    c.bezierCurveTo(-82, -78, 82, -88, 74, 4)
+    c.bezierCurveTo(52, -30, hair.part ?? -10, -36, -20, -28)
+    c.bezierCurveTo(-44, -26, -60, -12, -74, 4)
+    paint(hair.color, 4)
+    curve(-40, -58, -6, -70, 30, -60, '#ffffff40', 4)
+  }
   if (kid || boss || id === 'baron' || beard) {
-    let col = kid ? '#87462a' : boss || beard ? '#99858a' : '#30233b'
+    let col = kid ? '#87462a' : beardColor || (boss || beard ? '#99858a' : '#30233b')
     for (let a of [-1, 1]) {
       group(0, 0, a, 0, 1)
       path([34, -50, 64, -36, 71, -22, 70, -9, 64, -13, 59, -4, 53, -22], col, 2.5)
@@ -278,9 +305,10 @@ function head(id, em, opt) {
   if (id === 'baron' || beard) {
     for (let a of [-1, 1]) {
       group(0, 19, a, 0, 1)
-      path([0, 0, 7, -4, 21, -1, 34, 5, 43, 1, 34, 13, 19, 14, 0, 7], beard ? '#b4a3a0' : '#3a2431', 2)
+      path([0, 0, 7, -4, 21, -1, 34, 5, 43, 1, 34, 13, 19, 14, 0, 7], beardColor || (beard ? '#b4a3a0' : '#3a2431'), 2)
       end()
     }
+    if (beard === 'full') path([-46, 30, -40, 70, -14, 94, 0, 98, 14, 94, 40, 70, 46, 30, 22, 52, 0, 50, -22, 52], beardColor || '#f4f0ea', 3.5)
   }
   let Y = beard || id === 'baron' ? 38 : 32
   if (shock || talk > 0.1) {
@@ -308,6 +336,19 @@ function head(id, em, opt) {
     curve(-44, 6, -70, 23, -51, 55, '#b67e32', 2)
   }
   end()
+  if (goatee) {
+    path([-20, 44, -14, 70, 0, 88, 14, 70, 20, 44, 8, 52, -8, 52], beardColor || '#f6f2ea', 3.5)
+  }
+  if (glasses) {
+    for (let a of [-1, 1]) {
+      c.beginPath()
+      c.roundRect(24 * a - 17 + look * 8, -12 + down * 7, 34, 28, 9)
+      c.lineWidth = 5.5
+      c.strokeStyle = K
+      c.stroke()
+    }
+    line(-7 + look * 8, 0 + down * 7, 7 + look * 8, 0 + down * 7, K, 5)
+  }
   if (sweat) {
     group(55, 4 + 29 * sweat, 0.85)
     path([0, -15, 9, 2, 8, 9, 2, 13, -4, 13, -10, 7, -9, 0], '#61dbfe', 2.8)
@@ -317,7 +358,7 @@ function head(id, em, opt) {
   if (steamOn) for (let a of [-1, 1]) steam(a * 58, -12, 0.78, a)
   if (!off) {
     group(0, -37 - hatLift, 1, 2 - hatLift * 0.16)
-    hat(id, j)
+    hat(cap || id, j)
     end()
   }
 }
@@ -342,6 +383,11 @@ function actor(id, x, y, s, opt = {}) {
     left,
     right,
     tip = 0,
+    suit = null,
+    trim = null,
+    collar = true,
+    hold = null,
+    stringTie = false,
   } = opt
   group(x, y, s * dir, 0, s)
   if (shadow && !sit) oval(2, 1, 58, 8, '#20152f58')
@@ -376,12 +422,23 @@ function actor(id, x, y, s, opt = {}) {
           ? '#244e79'
           : ['#cc533d', '#33796c', '#d38138', '#745088', '#29698c'][j % 5]
   let bright = kid ? '#45e4c2' : boss ? '#ffe06c' : baron ? '#c77494' : chief ? '#447ca7' : col
+  if (suit) {
+    col = suit[0]
+    bright = suit[1] ?? suit[0]
+  }
   box(-42, -118, 84, 126, h(-45, 45, col, bright, col), 5, K, [34, 34, 20, 20])
   path([-42, -25, -19, -10, 36, -13, 40, 0, 27, 8, -28, 8, -40, 0], '#292036b0')
   line(4, -77, 4, -13, '#452739', 2)
-  if (!kid) {
+  if (trim) {
+    box(-42, -10, 84, 16, trim, 3, K, 6)
+    box(-4, -118, 14, 124, trim, 3, K, 5)
+    box(-42, -48, 84, 12, K, 2, K, 3)
+    box(-6, -50, 18, 16, gold, 2.5, K, 3)
+  } else if (!kid && collar) {
     path([-22, -102, 26, -102, 4, -58], egg, 2.5)
     path([0, -89, 9, -89, 12, -73, 4, -60, -3, -73], K)
+  } else if (!kid) {
+    path([-24, -116, 26, -116, 2, -96], egg, 2.5)
   } else {
     for (let a of [-1, 1]) {
       line(a * 30, -90, a * 26, -17, '#194558', 7)
@@ -392,7 +449,14 @@ function actor(id, x, y, s, opt = {}) {
     for (let i = 0; i < 4; i++) circle(i * 9 - 9, -74 - 3 * (i % 2), 2, white)
     path([-29, -89, -69, -85 + 5 * sin(t * 8), -59, -77, -66, -69 + 4 * cos(t * 7), -22, -80], '#e44729', 3)
   }
-  for (let i = 0; i < 3; i++) circle(7, -50 + 15 * i, 3.1, egg, 1.4)
+  if (!trim) for (let i = 0; i < 3; i++) circle(7, -50 + 15 * i, 3.1, egg, 1.4)
+  if (stringTie) {
+    path([-20, -104, 4, -96, -20, -86], K)
+    path([28, -104, 4, -96, 28, -86], K)
+    circle(4, -96, 5, K)
+    line(1, -94, -4, -62, K, 2.5)
+    line(7, -94, 12, -62, K, 2.5)
+  }
   if (boss || baron) {
     for (let i = 0; i <= 12; i++) circle(9 + i * 2.1, -25 + 10 * sin((i * PI) / 12) - i * 1.2, 2.2, gold, 1.2)
     line(25, -40, 38, -40, K, 3)
@@ -431,6 +495,12 @@ function actor(id, x, y, s, opt = {}) {
   }
   arm(-32, -76, ...L)
   arm(33, -76, ...R, pose === 'point')
+  if (hold) {
+    group(R[0], R[1])
+    hold(c)
+    end()
+    circle(R[0], R[1], 7.4, K)
+  }
   group(0, -152, 1, tilt)
   head(id, em, opt)
   end()
@@ -445,6 +515,16 @@ export function stride(distance, side, running) {
   const x = phase < stance ? cycle * (stance / 2 - phase) : cycle * stance * (e(swing) - 0.5)
   const y = -(running ? 42 : 21) * Math.sin(Math.PI * swing) ** 2
   return { x, y, planted: phase < stance }
+}
+export function handPoint(opt = {}) {
+  // Right-hand position in actor units, matching actor() pose rules.
+  let R = opt.right || [43, -12, 51, -46]
+  if (opt.pose === 'hips') R = [31, -29]
+  if (opt.pose === 'fold') R = [-29, -50]
+  if (opt.pose === 'point') R = [112, -68 + (opt.tip || 0)]
+  if (opt.pose === 'cheer') R = [88, -130]
+  if (opt.pose === 'pockets') R = [23, -18]
+  return R
 }
 function subtitle(f) {
   let q = film.phrases.find((p) => f >= p.start && f < p.end)
@@ -465,4 +545,5 @@ export function ink(ctx, frame, script) {
   c.lineCap = c.lineJoin = 'round'
   if (script) film = script
 }
-export { actor, hat, star, group, end, box, path, v, glow, sparks, subtitle, label, circle, line, whoa }
+export { actor, hat, star, group, end, box, path, v, glow, sparks, subtitle, label, circle, line, whoa, oval, curve, h, fade }
+export const ctx = () => c

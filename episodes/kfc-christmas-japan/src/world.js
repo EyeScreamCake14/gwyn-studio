@@ -21,10 +21,13 @@ export let scene,
   fx = [],
   basis = V(),
   sunset = false
+let actors = []
 export function frame(f) {
   F = f
   t = f / 30
   fx = []
+  // Every actor is hidden at the start of a frame and shown only when posed.
+  actors.forEach((hide) => hide())
 }
 const shared = new Set()
 export function canvas(w, h = w) {
@@ -345,6 +348,7 @@ export function release() {
   garbage.forEach((o) => o.dispose())
 }
 export function world(dusk = false, fog = 0.007) {
+  actors = []
   scene = new T.Scene()
   cam = new T.PerspectiveCamera(55, 9 / 16, 0.045, 1100)
   sunset = dusk
@@ -452,7 +456,14 @@ export function player(id, scale = 1, ground = true, res = 640) {
   if (sh2) sh2.rotation.z = -0.44
   let k = scale * 0.0076
   spr.scale.set(k * 512, k * 512, 1)
+  const vis = (v) => {
+    spr.visible = v
+    if (sh) sh.visible = sh2.visible = v
+  }
+  vis(false)
+  actors.push(() => vis(false))
   function show(x, y, z, opt = {}, extra) {
+    vis(true)
     spr.position.set(x, y, z)
     if (sh) {
       sh.position.set(x, y + 0.013, z)

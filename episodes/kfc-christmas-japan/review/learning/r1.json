@@ -1,0 +1,390 @@
+{
+ "episode": "Kentucky for Christmas",
+ "revision": 1,
+ "previous": null,
+ "feedback": "Mid-production the user said: 'rearead the gwyn skill then redo your work'. On rereading I found four deviations: the runtime was padded to 102 s instead of the take rounded up; the bucket, statue and 1974 ad were generic instead of reconstructions honouring the user's two reference images; the maps had no on-screen data credit; and there was no single Steps 4–7 plan. All four were redone.",
+ "outputs": [
+  {
+   "movie": "../../film-r2.mp4",
+   "report": "../film-r2/report.json",
+   "digest": "f9e3638f10e56fe66f25985f3e0d5dc1077f7326fa17f824ba07d50b66f5d312",
+   "reportDigest": "f133271473e0577ce9b8814b29c4062bf5cb0aa6fdead21b6c1d652e21641b31",
+   "frames": 2971,
+   "fps": 30,
+   "format": "portrait",
+   "audio": "SHA256=670dea2b078dc1f5223ebdd516f36b505e7a69420df0439b20b3f1cb545df7a9",
+   "flags": [
+    {
+     "frame": 2415,
+     "warning": "possible abrupt motion"
+    },
+    {
+     "frame": 2852,
+     "warning": "possible abrupt motion"
+    },
+    {
+     "frame": 2853,
+     "warning": "possible abrupt motion"
+    },
+    {
+     "frame": 2854,
+     "warning": "possible abrupt motion"
+    }
+   ]
+  },
+  {
+   "movie": "../../mobile-r2.mp4",
+   "report": "../mobile-r2/report.json",
+   "digest": "c3eab9e7c2bc924a5bdd9d32621c0e6fde6931a924aed2fc3164710c71ec62f3",
+   "reportDigest": "9e8cc5a36fc8884c5d17ae2771490d2cdf6466f85443f1e659406f2b636f98f8",
+   "frames": 2971,
+   "fps": 30,
+   "format": "portrait",
+   "audio": "SHA256=670dea2b078dc1f5223ebdd516f36b505e7a69420df0439b20b3f1cb545df7a9",
+   "flags": [
+    {
+     "frame": 2415,
+     "warning": "possible abrupt motion"
+    },
+    {
+     "frame": 2852,
+     "warning": "possible abrupt motion"
+    },
+    {
+     "frame": 2853,
+     "warning": "possible abrupt motion"
+    },
+    {
+     "frame": 2854,
+     "warning": "possible abrupt motion"
+    }
+   ]
+  }
+ ],
+ "decisions": [
+  [
+   {
+    "status": "intentional",
+    "evidence": "Frames 2413–2419 inspected: a 6-frame warm-white flash centred on 2417 marks the planned era change. The framing is identical either side."
+   },
+   {
+    "status": "intentional",
+    "evidence": "Frames 2849–2856 inspected: the planned 6-frame dissolve from the slip-return insert into the final table. There are no double-exposed props or jumps."
+   },
+   {
+    "status": "intentional",
+    "evidence": "Frames 2849–2856 inspected: the planned 6-frame dissolve from the slip-return insert into the final table. There are no double-exposed props or jumps."
+   },
+   {
+    "status": "intentional",
+    "evidence": "Frames 2849–2856 inspected: the planned 6-frame dissolve from the slip-return insert into the final table. There are no double-exposed props or jumps."
+   }
+  ],
+  [
+   {
+    "status": "intentional",
+    "evidence": "Frames 2413–2419 inspected: a 6-frame warm-white flash centred on 2417 marks the planned era change. The framing is identical either side."
+   },
+   {
+    "status": "intentional",
+    "evidence": "Frames 2849–2856 inspected: the planned 6-frame dissolve from the slip-return insert into the final table. There are no double-exposed props or jumps."
+   },
+   {
+    "status": "intentional",
+    "evidence": "Frames 2849–2856 inspected: the planned 6-frame dissolve from the slip-return insert into the final table. There are no double-exposed props or jumps."
+   },
+   {
+    "status": "intentional",
+    "evidence": "Frames 2849–2856 inspected: the planned 6-frame dissolve from the slip-return insert into the final table. There are no double-exposed props or jumps."
+   }
+  ]
+ ],
+ "strengths": "The paper-slip callback reads clearly. It opens the film in the queue, returns in the October booking shot and closes on the fridge and in the slip-return handoff. The Natural Earth maps land the Osaka and Nagoya pins correctly. The reconstructed logo bucket, Colonel statue and 1974 ad follow the user's references and stay consistent across shots. The voice is the untouched take, synced at 0 ms offset.",
+ "efficiency": "Wall clock from kickoff to the end of Step 7 was 00:56:53. That includes the first pass and the redo after the user's reread request. The redo reused the take, alignment, script, research and the motion fixes. Token usage counters are not available in this session.",
+ "baselines": [],
+ "comparisons": [],
+ "usage": {
+  "time": {
+   "value": 3413,
+   "scope": "Production through Step 7, including the redo",
+   "method": "Elapsed wall clock (HH:MM:SS)",
+   "source": "review/clock-elapsed.json: 2026-12-17T07:34:48.810Z to 2026-12-17T08:31:42.283Z"
+  },
+  "tokens": null
+ },
+ "bugReview": {
+  "scope": "Confirmed production defects in the film, its source and its tooling",
+  "basis": "Reviewed every finding from preflight, verify.py, the cut and caption sheets, and the user's reread request",
+  "ids": [
+   "A1",
+   "A2",
+   "A3",
+   "A4",
+   "A5",
+   "A6",
+   "A7",
+   "A8",
+   "A9",
+   "A10",
+   "A11",
+   "A12",
+   "A13"
+  ]
+ },
+ "issues": [
+  {
+   "id": "A1",
+   "where": "Whole film",
+   "observation": "Production deviated from the skill: the runtime was padded to 3,060 frames, the real subjects were generic, the maps had no credit and there was no single Steps 4–7 plan.",
+   "origin": "reported",
+   "cause": "Production started from the starter README and a partial read of the guides, so the real-world and runtime rules were not applied.",
+   "causeStatus": "verified",
+   "missed": "The first contact sheets were judged against my own plan, not against the skill.",
+   "correction": "Runtime set to 2,971 frames (take rounded up). Bucket, Colonel statue and 1974 ad reconstructed from the user's references. Natural Earth credit added. story/plan.md written.",
+   "verification": "ffprobe shows 2,971 frames and 99.033 s for both files. Contact frames 0060, 0255, 0525, 2010, 2290, 2350 and 2940 were inspected. The reference check passed.",
+   "prevention": "Reread SKILL.md, real-world.md and three.md at kickoff, and check runtime and references against them before the first render.",
+   "source": "User message; review/contact4",
+   "status": "verified"
+  },
+  {
+   "id": "A2",
+   "where": "Shots with overlays built at factory time (snow, map credit)",
+   "observation": "Overlays registered while a shot was built never appeared.",
+   "origin": "observed",
+   "cause": "world.frame() resets the fx list every frame, wiping pushes made at build time.",
+   "causeStatus": "verified",
+   "missed": "Nothing failed; the overlays were just missing.",
+   "correction": "A hook list in kit.js (resetHooks/runHooks) re-registers overlays every frame.",
+   "verification": "Snow and the map credit are visible in frames 0060, 0700 and 2700.",
+   "prevention": "Register per-frame overlays as hooks, never at build time.",
+   "source": "src/kit.js, src/world.js",
+   "status": "verified"
+  },
+  {
+   "id": "A3",
+   "where": "generations, street shots",
+   "observation": "Actors and their shadows stayed visible after an era switch and sat at the origin.",
+   "origin": "observed",
+   "cause": "The starter player() never hid sprites that were not called in a frame.",
+   "causeStatus": "verified",
+   "missed": "Only visible when the cast changes within a shot.",
+   "correction": "frame() hides every registered actor, and player() shows it when called.",
+   "verification": "The generations eras (2380–2490) show only the intended cast; strips were inspected.",
+   "prevention": "Starter candidate: reset actor visibility each frame.",
+   "source": "src/world.js",
+   "status": "verified"
+  },
+  {
+   "id": "A4",
+   "where": "slip-return 2766",
+   "observation": "The slip jumped between hands at the handoff, flagged as abrupt motion.",
+   "origin": "observed",
+   "cause": "The slip was re-parented to the staff hand's socket without matching the grip position.",
+   "causeStatus": "verified",
+   "missed": "Caught by verify.py.",
+   "correction": "The staff hand's grip is computed from the slip position, so the slip transfers without moving.",
+   "verification": "Mobile strips 2745–2784 show a continuous transfer, with no flag at 2766.",
+   "prevention": "Compute grips from the held object's position at handoff.",
+   "source": "review/mobile-r2/strip-025.jpg",
+   "status": "verified"
+  },
+  {
+   "id": "A5",
+   "where": "calendar 353–359, map, campaign, generations 2393",
+   "observation": "Frozen-looking holds were flagged before cuts.",
+   "origin": "observed",
+   "cause": "Eased camera moves finished early, then held still until the cut.",
+   "causeStatus": "verified",
+   "missed": "The intended stills read as freezes at 30 fps.",
+   "correction": "Camera moves now run through the cut, with drift on the map and a slow push on generations.",
+   "verification": "The final verify.py run shows no hold flags.",
+   "prevention": "Let camera eases end after the cut frame.",
+   "source": "review/film-r2/report.json",
+   "status": "verified"
+  },
+  {
+   "id": "A6",
+   "where": "home and xmas-1970 window (841, 959, 964)",
+   "observation": "The snowy window flickered between frames, flagged as one-frame reversals.",
+   "origin": "observed",
+   "cause": "The glass plate was coplanar with the window frame's front face (z-fighting).",
+   "causeStatus": "verified",
+   "missed": "Thumbnails hid the flicker until the frames were viewed at full size.",
+   "correction": "Glass moved 6 mm in front of the frame.",
+   "verification": "Frames 839–843 and 957–961 are stable, with no reversal flags.",
+   "prevention": "Never place two faces in one plane; offset decals at least 5 mm.",
+   "source": "src/kit.js snowWindow",
+   "status": "verified"
+  },
+  {
+   "id": "A7",
+   "where": "slip-return, statue, october, slogan, campaign-1974",
+   "observation": "Captions covered hands, the statue's waving hand and the poster slogan.",
+   "origin": "observed",
+   "cause": "The default caption dock sat on the story object in several shots.",
+   "causeStatus": "verified",
+   "missed": "The automatic checks guard faces, not hands or held props.",
+   "correction": "Per-shot docks were set. The staff arm now enters from the right, and the October slip moved nearer the lens.",
+   "verification": "One frame per caption phrase (91) inspected, plus handoff frames 2750–2800.",
+   "prevention": "Review a frame per phrase before the final render.",
+   "source": "/tmp sheets phr0/phr1; review/contact6–8",
+   "status": "verified"
+  },
+  {
+   "id": "A8",
+   "where": "final-table 2940",
+   "observation": "The pinned slip left the frame and the kid's face was hidden by the cake.",
+   "origin": "observed",
+   "cause": "The fridge sat too far left for the closing pull-back, and the cake sat between the camera and the kid.",
+   "causeStatus": "verified",
+   "missed": "Caught by the framing guard and a contact frame.",
+   "correction": "Fridge and slip moved to x −2.2. Cake moved to the left end of the table.",
+   "verification": "Frames 2860–2970 inspected; no framing warning.",
+   "prevention": "Check the guarded object at the shot's last frame.",
+   "source": "review/contact5",
+   "status": "verified"
+  },
+  {
+   "id": "A9",
+   "where": "Viewer build",
+   "observation": "npm run viewer failed to bundle.",
+   "origin": "observed",
+   "cause": "kit.js loaded the map with a Node-only fs import, which esbuild cannot bundle for the browser.",
+   "causeStatus": "verified",
+   "missed": "The renderer used fetch, so only the bundler hit the Node branch.",
+   "correction": "The map data is a plain JS module (src/japan-data.js).",
+   "verification": "The viewer loads headlessly with no console errors. Map frames 0060 and 0700 are unchanged.",
+   "prevention": "Keep data as ES modules in the starter.",
+   "source": "viewer.html",
+   "status": "verified"
+  },
+  {
+   "id": "A10",
+   "where": "slip-insert, portrait framing",
+   "observation": "The first hand insert showed a giant arm, and several shots were too tight for portrait.",
+   "origin": "observed",
+   "cause": "The hand model's sleeve pointed at the lens, and the cameras were set as for landscape.",
+   "causeStatus": "verified",
+   "missed": "Seen in the first contact sheet.",
+   "correction": "hand3D was redesigned. Cameras moved back with a 46–50° field of view.",
+   "verification": "Cut sheets show readable inserts and full figures.",
+   "prevention": "Block portrait framing on the first contact sheet.",
+   "source": "review/contact1–3",
+   "status": "verified"
+  },
+  {
+   "id": "A11",
+   "where": "Alignment",
+   "observation": "faster-whisper failed while opening the take.",
+   "origin": "observed",
+   "cause": "The installed PyAV rejected the metadata_errors argument.",
+   "causeStatus": "verified",
+   "missed": "Tooling, not film.",
+   "correction": "The take is decoded with ffmpeg and passed as an array.",
+   "verification": "305 aligned words, matching the script.",
+   "prevention": "Decode audio separately before ASR.",
+   "source": "tools/build_timing.py",
+   "status": "verified"
+  },
+  {
+   "id": "A12",
+   "where": "Mix",
+   "observation": "The first mix's score was too loud under the voice.",
+   "origin": "observed",
+   "cause": "The ducking was too light.",
+   "causeStatus": "verified",
+   "missed": "Stem levels printed by mix.py.",
+   "correction": "Ducking deepened: the score sits at −36.9 dB under speech against the voice at −24.2 dB RMS.",
+   "verification": "Master measures −16.5 LUFS and −3.7 dBFS peak.",
+   "prevention": "Print stem levels on every mix.",
+   "source": "tools/mix.py",
+   "status": "verified"
+  },
+  {
+   "id": "A13",
+   "where": "october 2514–2572",
+   "observation": "The pen is hidden behind the fist, so the shot reads as a hand on the slip rather than clearly writing.",
+   "origin": "observed",
+   "cause": "The hand's orientation hides the pen, which is held in the socket.",
+   "causeStatus": "verified",
+   "missed": "Found during caption review.",
+   "correction": "Not corrected in this cut.",
+   "verification": "Frames 2505, 2528 and 2560.",
+   "prevention": "Check that a held tool is visible in a writing pose.",
+   "source": "out/2528.jpg",
+   "status": "open"
+  }
+ ],
+ "lessons": [
+  {
+   "category": "references",
+   "scope": "episode",
+   "lesson": "Reread the skill's real-world and runtime rules at kickoff. Real brands and figures named in the story are reconstructed from the user's references, not made generic.",
+   "evidence": "A1",
+   "action": "Applied in the redo: logo bucket, Colonel statue and 1974 ad.",
+   "issue": "A1"
+  },
+  {
+   "category": "render",
+   "scope": "candidate",
+   "lesson": "Overlays pushed at build time are wiped by frame(). The starter should offer per-frame hooks.",
+   "evidence": "A2",
+   "action": "Candidate for the starter; integrated here only in kit.js.",
+   "issue": "A2"
+  },
+  {
+   "category": "animation",
+   "scope": "candidate",
+   "lesson": "player() should hide actors that are not called in a frame.",
+   "evidence": "A3",
+   "action": "Candidate starter change (world.js).",
+   "issue": "A3"
+  },
+  {
+   "category": "models",
+   "scope": "reusable",
+   "lesson": "Separate coplanar faces by at least 5 mm, or the render flickers and verify.py reports one-frame reversals.",
+   "evidence": "A6",
+   "action": "Fixed in snowWindow.",
+   "issue": "A6",
+   "test": "verify.py reports no one-frame reversals on static sets.",
+   "integrated": false
+  },
+  {
+   "category": "sound",
+   "scope": "candidate",
+   "lesson": "Captions need a per-shot dock check against hands and held props, not only faces.",
+   "evidence": "A7",
+   "action": "Review one frame per phrase. Candidate: a guard that tests the caption box against g2d anchors.",
+   "issue": "A7"
+  },
+  {
+   "category": "camera",
+   "scope": "reusable",
+   "lesson": "End camera eases after the cut frame, so a planned still does not read as a frozen frame.",
+   "evidence": "A5",
+   "action": "Applied to calendar, map, campaign and generations.",
+   "issue": "A5",
+   "test": "verify.py reports no possible holds.",
+   "integrated": false
+  },
+  {
+   "category": "story",
+   "scope": "episode",
+   "lesson": "A small, ordinary returning object (the order slip) carries a factual explainer's payoff well.",
+   "evidence": "Slip appears at 112, 2490, 2722 and on the fridge at 2940.",
+   "action": "Keep a tangible callback object for explainers."
+  }
+ ],
+ "checks": "npm run check (0 failures); reference check (7 records); full preflight (2,971 frames); every cut c−2…c+4; one frame per caption; risky windows frame by frame; verify.py on master and mobile (4 intentional flags each); A/V sync by cross-correlation (0 ms at 5, 50 and 95 s); loudness −16.5 LUFS, −3.7 dBFS peak; the viewer loads without errors.",
+ "limits": "I cannot listen to the audio, so the mix balance rests on measured levels, the ducking math and correlation, not on ears. Playback was checked by decoding, not on the user's iPad. Token counts are unavailable. The October pen remains hidden (A13).",
+ "followUp": "Optionally re-pose the October hand so the pen shows. Propose the starter candidates (A2, A3, A9) for a future skill release after validation on a second film.",
+ "release": {
+  "from": "2.8",
+  "to": "2.8",
+  "change": "No skill change in this film. The candidates are recorded, not integrated, because they have not been validated on a second production.",
+  "tests": "None run against the skill; the episode checks are listed above.",
+  "installation": "Unchanged: Gwyn 2.8 remains installed.",
+  "package": "None"
+ }
+}

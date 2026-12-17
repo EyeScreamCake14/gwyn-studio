@@ -1,0 +1,274 @@
+{
+  "title": "Kentucky for Christmas",
+  "fps": 30,
+  "durationInFrames": 2971,
+  "throughline": "A paper order slip in a Christmas Eve queue opens a 1970s mystery and comes back as proof of an order placed weeks ahead.",
+  "continuity": "Yui (black bob, teal coat) holds the cream order slip with a red top band, always in her right hand. The bucket follows the user's reference: red-and-white stripes with a white front panel carrying the Colonel roundel and KFC wordmark, carried right-handed. The shop has a red-and-white striped awning on a night street lit warm from the left, with cool blue distance. Okawara has short black hair and a mustard 1970s jacket. The Colonel statue (white hair, black-rimmed glasses, white goatee, string tie, white suit) stands on a plinth left of the shop door in every street shot, dressed in a Santa coat in the present day. Map: Natural Earth Japan with north up.",
+  "captions": true,
+  "scenes": [
+    {
+      "shot": "street-queue",
+      "cut": 0,
+      "transitionIn": "cut",
+      "captionY": 760,
+      "action": "Christmas Eve night street in Tokyo. A queue snakes toward a striped-awning KFC with a red logo sign and the Colonel statue in a Santa suit, while snow falls. A Natural Earth Japan locator pins Tokyo as the word lands.",
+      "camera": "Low dolly along the queue toward the shop, settling by frame 100.",
+      "sound": "Street ambience, soft bells and a door chime at frame 70.",
+      "verify": "The queue reads as a line, the shop glows, and the Tokyo pin appears by frame 40 and stays clear of the caption."
+    },
+    {
+      "shot": "slip-insert",
+      "cut": 112,
+      "transitionIn": "cut",
+      "captionY": 820,
+      "action": "Close on Yui's gloved hand lifting the paper slip into the light. The red band and printed rows are visible.",
+      "camera": "Close, slow push in. The hand stays centred.",
+      "sound": "Paper rustle at frame 128.",
+      "verify": "The slip stays attached to the hand, and the hand and slip read at phone size."
+    },
+    {
+      "shot": "counter-reveal",
+      "cut": 177,
+      "transitionIn": "cut",
+      "action": "A turkey thought bubble pops and is crossed out. Behind the counter a staff member lifts a striped bucket into view at frame 248.",
+      "camera": "Rise from queue height to the counter, settling before the handoff.",
+      "sound": "Bubble pop at 205, door swish at 236, sizzle under 'fried chicken'.",
+      "verify": "The bucket rides on the staff member's raised hand and the turkey reads as rejected."
+    },
+    {
+      "shot": "calendar",
+      "cut": 280,
+      "transitionIn": "cut",
+      "action": "A desk calendar for December. Holidays are printed in red, but the 25th is plain black. A ring settles around the 25.",
+      "camera": "Gentle push into the 25, still easing when the cut lands.",
+      "sound": "Pencil circle scratch at frame 330.",
+      "verify": "The 25 reads as black next to a red Sunday column, and the ring is complete."
+    },
+    {
+      "shot": "hundred",
+      "cut": 360,
+      "transitionIn": "cut",
+      "action": "A 10 × 10 crowd of tiny figures on a plaza. One figure lights up gold on the word 'one'.",
+      "camera": "High three-quarter view, slow drift.",
+      "sound": "Single bell ting at frame 376.",
+      "verify": "Exactly one figure is highlighted out of 100."
+    },
+    {
+      "shot": "question",
+      "cut": 442,
+      "transitionIn": "cut",
+      "action": "A family table under a small tree. A logo bucket with a Japanese flag pick (from the user's reference image) lands on the table. Yui's child shrugs with a question mark.",
+      "camera": "Eye-level two-shot, slight push.",
+      "sound": "Soft thump as the bucket lands at frame 520.",
+      "verify": "The bucket lands with a contact shadow before the line ends."
+    },
+    {
+      "shot": "map-1970",
+      "cut": 558,
+      "transitionIn": "dissolve",
+      "captionY": 820,
+      "action": "A 3D relief map of Japan from Natural Earth coastlines. Pins rise at the Expo '70 site in Suita, Osaka (frame 659) and at Nagoya (frame 755), joined by a short dashed hop.",
+      "camera": "Overhead tilt that drifts east from Osaka toward Nagoya.",
+      "sound": "Pin pops at 659 and 755.",
+      "verify": "The pins land on the correct coordinates and the map is not mirrored."
+    },
+    {
+      "shot": "slow-store",
+      "cut": 783,
+      "transitionIn": "cut",
+      "action": "An empty 1970 shop interior. The young manager Okawara leans on the counter with his chin in his hand as a fan turns lazily.",
+      "camera": "Static wide, slight drift.",
+      "sound": "Clock tick.",
+      "verify": "The empty stools read and the manager's face is visible."
+    },
+    {
+      "shot": "xmas-1970",
+      "cut": 820,
+      "transitionIn": "cut",
+      "action": "A 1970s living room. String lights blink on at frame 867, then a strawberry cake appears at 881. At 'dinner everyone shared' a spotlight finds an empty plate at the table's centre.",
+      "camera": "Slow lateral drift past the table.",
+      "sound": "Light switch click at 867 and a cake chime at 881.",
+      "verify": "The lights and cake are visible and the empty centre plate reads."
+    },
+    {
+      "shot": "fork",
+      "cut": 975,
+      "transitionIn": "cut",
+      "action": "A snowy path splits around a signpost into two arrows: one painted with a striped bucket, the other with a Santa hat.",
+      "camera": "Crane up from the path to the signpost.",
+      "sound": "Whoosh at frame 1000.",
+      "verify": "Both arrows read with distinct icons."
+    },
+    {
+      "shot": "kfc-version",
+      "cut": 1037,
+      "transitionIn": "cut",
+      "action": "A 1970s Tokyo counter. A tall foreign customer sighs while a turkey bubble gets crossed out. At 'overhears' (frame 1268) a blue-suited sales-team member, deliberately not Okawara's design, perks up with an idea spark.",
+      "camera": "Over-the-counter two-shot, slow push toward the staff member near the end.",
+      "sound": "Sigh, cross-out scratch, then a sparkle at 1268.",
+      "verify": "The customer's face and the staff reaction are both visible, with the spark after 'overhears'."
+    },
+    {
+      "shot": "okawara-santa",
+      "cut": 1290,
+      "transitionIn": "cut",
+      "action": "Okawara in a Santa suit enters a kindergarten party carrying a striped bucket. The children cheer.",
+      "camera": "Low dolly that follows him in.",
+      "sound": "Sleigh bells, then children's cheer at 1500.",
+      "verify": "The bucket stays in his hand and the children's faces read."
+    },
+    {
+      "shot": "tv-claim",
+      "cut": 1530,
+      "transitionIn": "cut",
+      "action": "A 1970s TV studio. An interviewer holds a mic to Okawara, who nods. At frame 1703 the boxy TV picture shakes into static with a big question mark.",
+      "camera": "Push in to the two-shot, then pull back to the TV set at 1690.",
+      "sound": "Studio hum, then static at 1703.",
+      "verify": "The interviewer and Okawara face each other and the static reads as doubt."
+    },
+    {
+      "shot": "campaign-1974",
+      "cut": 1776,
+      "transitionIn": "cut",
+      "action": "A spotlit 1974 pedestal. On 'nationwide' a Natural Earth silhouette of Japan fills red (illustrative). The bucket drops in at 1915 and a wine bottle at 1951, then the 1974 ad poster unfurls above at 2006. It is reconstructed in ink from the user's reference: a red Colonel logo square, the slogan and a family in party hats around the bucket.",
+      "camera": "Slow arc around the pedestal, settling by 1900.",
+      "sound": "Thump at 1915, glass clink at 1951, unfurl at 2006.",
+      "verify": "Bucket, bottle and poster arrive on their words, and the poster matches the user's reference layout.",
+      "captionY": 770
+    },
+    {
+      "shot": "slogan",
+      "cut": 2020,
+      "transitionIn": "cut",
+      "action": "Push into the poster's slogan クリスマスにはケンタッキー while confetti falls, then settle on the family.",
+      "camera": "Push in, then hold.",
+      "sound": "A bright chime chord on the slogan.",
+      "verify": "The Japanese lettering is legible and the caption sits below the banner.",
+      "captionY": 140
+    },
+    {
+      "shot": "carry-home",
+      "cut": 2125,
+      "transitionIn": "cut",
+      "action": "A father carries a striped bucket home along a snowy lane toward a lit window.",
+      "camera": "Side tracking shot.",
+      "sound": "Footsteps in snow.",
+      "verify": "The bucket stays in his hand and the feet stay planted on the ground.",
+      "captionY": 850
+    },
+    {
+      "shot": "statue",
+      "cut": 2235,
+      "transitionIn": "cut",
+      "action": "The Colonel statue by the shop door (white hair, glasses, white goatee, black string tie, white suit). At frame 2336 a Santa hat drops and the suit turns Santa red, as Japanese stores dress their statues each December.",
+      "camera": "Low hero angle, slight push.",
+      "sound": "Fabric whoosh and bell at 2336.",
+      "verify": "The same statue, plinth and position as in the street shots. The costume changes on 'Santa red'.",
+      "captionY": 860
+    },
+    {
+      "shot": "generations",
+      "cut": 2380,
+      "transitionIn": "cut",
+      "action": "The same family table in three eras with the same camera: 1970s child, then that child as a parent with their own kid, then a grandparent. The bucket stays at the centre each time.",
+      "camera": "Same framing in all three eras with a slow push, so the change reads and the shot never freezes.",
+      "sound": "A soft music-box swell at each era change.",
+      "verify": "The same framing and same bucket position across the era changes."
+    },
+    {
+      "shot": "october",
+      "cut": 2490,
+      "transitionIn": "cut",
+      "action": "A wall calendar flips to October. A hand fills in a paper slip, the same slip design as in the queue.",
+      "camera": "Close, slight push. The slip sits near the lens so captions dock between the calendar and the hand.",
+      "sound": "Page flip at 2500 and pen scratch.",
+      "verify": "The slip design matches the opening insert.",
+      "captionY": 548
+    },
+    {
+      "shot": "rush",
+      "cut": 2580,
+      "transitionIn": "cut",
+      "action": "The same shop as the opening, with a fixed camera. 'Average day': one customer. At frame 2657 the street fills with ten customers in a snaking queue.",
+      "camera": "Locked wide matching the opening landmark.",
+      "sound": "Crowd murmur swells at 2657.",
+      "verify": "One customer, then ten, in the same framing."
+    },
+    {
+      "shot": "slip-return",
+      "cut": 2722,
+      "transitionIn": "cut",
+      "action": "Return to the opening insert framing: Yui's hand holds out the slip, a staff hand reaches in from the right, clear of the top caption, takes it and a striped bucket is handed back.",
+      "camera": "Matches the slip-insert framing.",
+      "sound": "Paper rustle and a warm chime.",
+      "verify": "The slip transfers between hands with no floating frames.",
+      "captionY": 150
+    },
+    {
+      "shot": "final-table",
+      "cut": 2850,
+      "transitionIn": "dissolve",
+      "action": "Yui's family at home under the tree: Yui, her partner, her child and the grandmother, with the bucket in the centre, the cake at the left and the October slip pinned to the fridge. The child laughs on 'it's just Christmas'. The film ends with the take at frame 2971.",
+      "camera": "Slow pull back to a warm wide, ending on the last frame.",
+      "sound": "Music resolves under the last line and fades with the take's own tail.",
+      "verify": "The family faces, bucket and slip are visible on the final frame."
+    }
+  ],
+  "review": [
+    {
+      "start": 0,
+      "end": 112,
+      "continuous": true,
+      "reason": "Opening dolly toward the shop is one move",
+      "sightlines": [
+        "shop"
+      ]
+    },
+    {
+      "start": 100,
+      "end": 124,
+      "reason": "Cut into the slip insert"
+    },
+    {
+      "start": 236,
+      "end": 262,
+      "reason": "Bucket handoff over the counter"
+    },
+    {
+      "start": 540,
+      "end": 580,
+      "reason": "Dissolve into the map"
+    },
+    {
+      "start": 645,
+      "end": 790,
+      "reason": "Pins land on Osaka and Nagoya, then the cut out"
+    },
+    {
+      "start": 2320,
+      "end": 2352,
+      "reason": "Statue costume change"
+    },
+    {
+      "start": 2380,
+      "end": 2490,
+      "reason": "Generations: same framing across the era changes"
+    },
+    {
+      "start": 2580,
+      "end": 2722,
+      "reason": "Rush comparison with a locked camera",
+      "continuous": true
+    },
+    {
+      "start": 2722,
+      "end": 2850,
+      "reason": "Slip handoff between hands"
+    },
+    {
+      "start": 2830,
+      "end": 2971,
+      "reason": "Final dissolve and end hold"
+    }
+  ]
+}

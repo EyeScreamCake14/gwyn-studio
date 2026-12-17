@@ -1,0 +1,166 @@
+{
+  "maps": [
+    {
+      "id": "japan-locator",
+      "subject": "Japan locator inset with a Tokyo pin",
+      "period": "Present-day coastline (Natural Earth 1:50m, v5.x)",
+      "asset": "assets/japan.json (18 largest JPN rings), drawn by kit.js locator()",
+      "rights": "Natural Earth is public domain",
+      "details": "North up, equirectangular with cos(36°) longitude scaling. Tokyo at 139.692E 35.690N.",
+      "verification": "Contact frames 0060 and 0150: the Tokyo pin sits on Tokyo Bay on Honshu's Pacific coast and the inset is not mirrored.",
+      "sources": [
+        "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_admin_0_countries.geojson"
+      ],
+      "shots": [
+        "street-queue"
+      ],
+      "intro": "street-queue",
+      "anchors": [
+        [
+          139.692,
+          35.69
+        ]
+      ]
+    },
+    {
+      "id": "japan-relief-1970",
+      "subject": "3D relief map with pins at the Expo '70 site (Suita, Osaka) and Nagoya",
+      "period": "Present-day coastline used as context for 1970. Coastal reclamation since 1970 is below map scale.",
+      "asset": "kit.js relief(): ExtrudeGeometry from assets/japan.json, shared proj()",
+      "rights": "Natural Earth is public domain",
+      "details": "Expo '70 Commemorative Park at 135.532E 34.809N. Nagoya city centre at 136.907E 35.182N. Pins mark cities only, not store addresses.",
+      "verification": "Draft frames 0660–0780: the Osaka pin is north of Osaka Bay, Nagoya is at the head of Ise Bay, and Nagoya is east of Osaka.",
+      "sources": [
+        "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_admin_0_countries.geojson",
+        "https://en.wikipedia.org/wiki/KFC_in_Japan"
+      ],
+      "shots": [
+        "map-1970"
+      ],
+      "intro": "map-1970",
+      "anchors": [
+        [
+          135.532,
+          34.809
+        ],
+        [
+          136.907,
+          35.182
+        ],
+        [
+          139.692,
+          35.69
+        ]
+      ]
+    },
+    {
+      "id": "japan-nationwide-sweep",
+      "subject": "Japan silhouette filling red for 'the idea goes nationwide'",
+      "period": "Illustrative, for 1974",
+      "asset": "kit.js japanSweep() using assets/japan.json",
+      "rights": "Natural Earth is public domain",
+      "details": "A south-west to north-east sweep that marks no store locations and implies no rollout order.",
+      "verification": "Check frames 1850 and 1880.",
+      "sources": [
+        "https://global.kfc.com/stories/how-kentucky-for-christmas-began-in-japan/"
+      ],
+      "shots": [
+        "campaign-1974"
+      ],
+      "intro": "campaign-1974",
+      "anchors": [
+        [
+          135.0,
+          35.0
+        ]
+      ]
+    }
+  ],
+  "models": [
+    {
+      "id": "party-bucket",
+      "subject": "KFC Christmas bucket (striped bucket with the Colonel roundel and KFC wordmark)",
+      "period": "1974 to the present",
+      "asset": "kit.js bucketTex(), roundel(), wordmark(); bucket3D() and drawBucket()",
+      "rights": "KFC marks belong to KFC / Yum! Brands. Shown in GWYN stylization for factual commentary; not an official asset.",
+      "details": "Red-and-white vertical stripes, white rim, chicken top and a white front panel with an inked Colonel roundel (white hair, glasses, goatee, string tie, red apron) above an italic KFC wordmark, following user reference image 1. The question shot adds a Japanese flag pick from the same image. Stripe count (36), panel and rim match in 3D and inked versions.",
+      "verification": "Contact frames 0255, 0525, 2010, 2940: the panel faces the camera and the roundel and KFC read at phone size. The 3D and inked buckets match.",
+      "sources": [
+        "user-supplied reference image 1",
+        "user-supplied reference image 2",
+        "https://global.kfc.com/stories/how-kentucky-for-christmas-began-in-japan/"
+      ],
+      "shots": [
+        "counter-reveal",
+        "question",
+        "okawara-santa",
+        "campaign-1974",
+        "slogan",
+        "carry-home",
+        "generations",
+        "rush",
+        "slip-return",
+        "final-table"
+      ],
+      "method": "reconstructed"
+    },
+    {
+      "id": "storefront-statue",
+      "subject": "Colonel Sanders storefront statue, white suit then Santa costume",
+      "period": "1970s to the present",
+      "asset": "Inked actors 'statue' and 'statueSanta' in shots.js, on a plinth at STATUE",
+      "rights": "Colonel Sanders likeness and KFC marks belong to KFC / Yum! Brands. Shown in GWYN stylization for factual commentary.",
+      "details": "White hair, black-rimmed glasses, white moustache and goatee, white double-breasted suit and black string tie, the statue's identifying details. On 'Santa red' the suit changes to a red Santa coat and hat, as KFC Japan statues are dressed each December. The same statue stands outside the shop in the street-queue and rush shots.",
+      "verification": "Contact frames 0060, 2290, 2350, 2700: the same glasses, goatee and plinth appear in every shot, and the costume swap lands at frame 2336.",
+      "sources": [
+        "https://fortune.com/2025/12/22/christmas-traditions-kfc-japan-since-1970s/",
+        "https://global.kfc.com/stories/how-kentucky-for-christmas-began-in-japan/",
+        "user-supplied reference image 2"
+      ],
+      "shots": [
+        "street-queue",
+        "statue",
+        "rush"
+      ],
+      "method": "reconstructed"
+    },
+    {
+      "id": "okawara",
+      "subject": "Takeshi Okawara",
+      "period": "1970 (store manager) and a later interview",
+      "asset": "Inked actors 'oka', 'okaOld' and 'okaSanta'",
+      "rights": "Original stylized figure; no photograph reproduced",
+      "details": "GWYN stick-figure stylization with no likeness claimed. The mustard jacket is a continuity device, not a documented costume. The TV studio is an illustrative reconstruction because no recording of the interview has been found.",
+      "verification": "The sales-team member in kfc-version uses a different design, so KFC's version and Okawara's version are not conflated.",
+      "sources": [
+        "https://www.timeout.com/tokyo/things-to-do/whats-the-deal-with-kfc-and-christmas-in-japan",
+        "https://www.foxnews.com/food-drink/christmas-with-kfc-man-who-popularized-japanese-tradition-claims-he-regrets-his-lie",
+        "https://www.atlasobscura.com/articles/what-is-japanese-christmas"
+      ],
+      "shots": [
+        "slow-store",
+        "okawara-santa",
+        "tv-claim"
+      ],
+      "method": "schematic"
+    },
+    {
+      "id": "slogan-1974",
+      "subject": "1974 campaign ad with the slogan クリスマスにはケンタッキー",
+      "period": "1974",
+      "asset": "shots.js posterTex() (WenQuanYi Zen Hei glyphs)",
+      "rights": "Short slogan quoted for commentary. The ad is redrawn in GWYN stylization; it is not a scan of the original.",
+      "details": "Layout follows the vintage ad the user supplied: a red Colonel and KFC square at top left, the two-line katakana slogan, and a family in party hats around the bucket. Wording follows that ad. Other sources give クリスマスはケンタッキー or ケンタッキーはクリスマス！",
+      "verification": "Frames 2010, 2080, 2115: the katakana and logo square are legible at phone size.",
+      "sources": [
+        "user-supplied reference image 2",
+        "https://en.wikipedia.org/wiki/KFC_in_Japan"
+      ],
+      "shots": [
+        "campaign-1974",
+        "slogan"
+      ],
+      "method": "reconstructed"
+    }
+  ]
+}

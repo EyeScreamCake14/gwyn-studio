@@ -1,0 +1,1517 @@
+[
+{
+"word": "It's",
+"start": 0.0,
+"end": 0.36
+},
+{
+"word": "Christmas",
+"start": 0.36,
+"end": 0.62
+},
+{
+"word": "Eve",
+"start": 0.62,
+"end": 0.84
+},
+{
+"word": "in",
+"start": 0.84,
+"end": 1.02
+},
+{
+"word": "Tokyo,",
+"start": 1.02,
+"end": 1.44
+},
+{
+"word": "and",
+"start": 1.84,
+"end": 1.92
+},
+{
+"word": "the",
+"start": 1.92,
+"end": 2.04
+},
+{
+"word": "line",
+"start": 2.04,
+"end": 2.24
+},
+{
+"word": "wraps",
+"start": 2.24,
+"end": 2.68
+},
+{
+"word": "around",
+"start": 2.68,
+"end": 2.94
+},
+{
+"word": "the",
+"start": 2.94,
+"end": 3.1
+},
+{
+"word": "block.",
+"start": 3.1,
+"end": 3.46
+},
+{
+"word": "Everyone's",
+"start": 3.9,
+"end": 4.28
+},
+{
+"word": "holding",
+"start": 4.28,
+"end": 4.46
+},
+{
+"word": "a",
+"start": 4.46,
+"end": 4.64
+},
+{
+"word": "little",
+"start": 4.64,
+"end": 4.8
+},
+{
+"word": "paper",
+"start": 4.8,
+"end": 5.12
+},
+{
+"word": "slip.",
+"start": 5.12,
+"end": 5.48
+},
+{
+"word": "They're",
+"start": 5.96,
+"end": 6.18
+},
+{
+"word": "not",
+"start": 6.18,
+"end": 6.3
+},
+{
+"word": "waiting",
+"start": 6.3,
+"end": 6.56
+},
+{
+"word": "for",
+"start": 6.56,
+"end": 6.82
+},
+{
+"word": "turkey.",
+"start": 6.82,
+"end": 7.18
+},
+{
+"word": "They're",
+"start": 7.68,
+"end": 7.78
+},
+{
+"word": "waiting",
+"start": 7.78,
+"end": 8.0
+},
+{
+"word": "for",
+"start": 8.0,
+"end": 8.28
+},
+{
+"word": "fried",
+"start": 8.28,
+"end": 8.48
+},
+{
+"word": "chicken.",
+"start": 8.48,
+"end": 8.92
+},
+{
+"word": "In",
+"start": 9.46,
+"end": 9.56
+},
+{
+"word": "Japan,",
+"start": 9.56,
+"end": 9.9
+},
+{
+"word": "Christmas",
+"start": 10.52,
+"end": 10.52
+},
+{
+"word": "isn't",
+"start": 10.52,
+"end": 11.0
+},
+{
+"word": "a",
+"start": 11.0,
+"end": 11.14
+},
+{
+"word": "public",
+"start": 11.14,
+"end": 11.34
+},
+{
+"word": "holiday.",
+"start": 11.34,
+"end": 11.78
+},
+{
+"word": "Only",
+"start": 12.12,
+"end": 12.3
+},
+{
+"word": "about",
+"start": 12.3,
+"end": 12.52
+},
+{
+"word": "one",
+"start": 12.52,
+"end": 12.82
+},
+{
+"word": "percent",
+"start": 12.82,
+"end": 13.12
+},
+{
+"word": "of",
+"start": 13.12,
+"end": 13.28
+},
+{
+"word": "people",
+"start": 13.28,
+"end": 13.5
+},
+{
+"word": "here",
+"start": 13.5,
+"end": 13.76
+},
+{
+"word": "are",
+"start": 13.76,
+"end": 13.92
+},
+{
+"word": "Christian.",
+"start": 13.92,
+"end": 14.28
+},
+{
+"word": "So",
+"start": 14.86,
+"end": 14.96
+},
+{
+"word": "how",
+"start": 15.12,
+"end": 15.34
+},
+{
+"word": "did",
+"start": 15.34,
+"end": 15.5
+},
+{
+"word": "a",
+"start": 15.5,
+"end": 15.64
+},
+{
+"word": "bucket",
+"start": 15.64,
+"end": 15.88
+},
+{
+"word": "of",
+"start": 15.88,
+"end": 16.08
+},
+{
+"word": "Kentucky",
+"start": 16.08,
+"end": 16.44
+},
+{
+"word": "Fried",
+"start": 16.44,
+"end": 16.74
+},
+{
+"word": "Chicken",
+"start": 16.74,
+"end": 17.1
+},
+{
+"word": "become",
+"start": 17.1,
+"end": 17.48
+},
+{
+"word": "Christmas",
+"start": 17.48,
+"end": 17.9
+},
+{
+"word": "dinner?",
+"start": 17.9,
+"end": 18.22
+},
+{
+"word": "Rewind",
+"start": 18.82,
+"end": 19.14
+},
+{
+"word": "to",
+"start": 19.14,
+"end": 19.3
+},
+{
+"word": "1970.",
+"start": 19.3,
+"end": 19.94
+},
+{
+"word": "KFC",
+"start": 20.38,
+"end": 20.7
+},
+{
+"word": "tests",
+"start": 20.7,
+"end": 21.0
+},
+{
+"word": "a",
+"start": 21.0,
+"end": 21.18
+},
+{
+"word": "stand",
+"start": 21.18,
+"end": 21.5
+},
+{
+"word": "at",
+"start": 21.5,
+"end": 21.64
+},
+{
+"word": "the",
+"start": 21.64,
+"end": 21.76
+},
+{
+"word": "World",
+"start": 21.76,
+"end": 21.96
+},
+{
+"word": "Expo",
+"start": 21.96,
+"end": 22.32
+},
+{
+"word": "in",
+"start": 22.32,
+"end": 22.52
+},
+{
+"word": "Osaka.",
+"start": 22.52,
+"end": 22.82
+},
+{
+"word": "That",
+"start": 23.24,
+"end": 23.36
+},
+{
+"word": "November,",
+"start": 23.36,
+"end": 23.7
+},
+{
+"word": "a",
+"start": 24.04,
+"end": 24.16
+},
+{
+"word": "full",
+"start": 24.16,
+"end": 24.46
+},
+{
+"word": "restaurant",
+"start": 24.46,
+"end": 24.88
+},
+{
+"word": "opens",
+"start": 24.88,
+"end": 25.22
+},
+{
+"word": "in",
+"start": 25.22,
+"end": 25.42
+},
+{
+"word": "Nagoya.",
+"start": 25.42,
+"end": 25.72
+},
+{
+"word": "Business",
+"start": 26.22,
+"end": 26.42
+},
+{
+"word": "is",
+"start": 26.42,
+"end": 26.68
+},
+{
+"word": "slow.",
+"start": 26.68,
+"end": 27.06
+},
+{
+"word": "Christmas",
+"start": 27.6,
+"end": 27.88
+},
+{
+"word": "here",
+"start": 27.88,
+"end": 28.16
+},
+{
+"word": "already",
+"start": 28.16,
+"end": 28.54
+},
+{
+"word": "had",
+"start": 28.54,
+"end": 28.9
+},
+{
+"word": "lights",
+"start": 28.9,
+"end": 29.14
+},
+{
+"word": "and",
+"start": 29.14,
+"end": 29.36
+},
+{
+"word": "cake.",
+"start": 29.36,
+"end": 29.6
+},
+{
+"word": "What",
+"start": 29.6,
+"end": 30.02
+},
+{
+"word": "it",
+"start": 30.02,
+"end": 30.18
+},
+{
+"word": "didn't",
+"start": 30.18,
+"end": 30.5
+},
+{
+"word": "have",
+"start": 30.5,
+"end": 30.76
+},
+{
+"word": "was",
+"start": 30.76,
+"end": 31.0
+},
+{
+"word": "a",
+"start": 31.0,
+"end": 31.18
+},
+{
+"word": "dinner",
+"start": 31.18,
+"end": 31.34
+},
+{
+"word": "everyone",
+"start": 31.34,
+"end": 31.74
+},
+{
+"word": "shared.",
+"start": 31.74,
+"end": 32.14
+},
+{
+"word": "And",
+"start": 32.68,
+"end": 32.74
+},
+{
+"word": "this",
+"start": 32.74,
+"end": 33.04
+},
+{
+"word": "is",
+"start": 33.04,
+"end": 33.34
+},
+{
+"word": "where",
+"start": 33.34,
+"end": 33.5
+},
+{
+"word": "the",
+"start": 33.5,
+"end": 33.66
+},
+{
+"word": "story",
+"start": 33.66,
+"end": 33.84
+},
+{
+"word": "splits.",
+"start": 33.84,
+"end": 34.24
+},
+{
+"word": "In",
+"start": 34.72,
+"end": 34.82
+},
+{
+"word": "KFC's",
+"start": 34.82,
+"end": 35.36
+},
+{
+"word": "version,",
+"start": 35.36,
+"end": 35.6
+},
+{
+"word": "a",
+"start": 35.92,
+"end": 36.04
+},
+{
+"word": "foreign",
+"start": 36.04,
+"end": 36.28
+},
+{
+"word": "customer",
+"start": 36.28,
+"end": 36.6
+},
+{
+"word": "in",
+"start": 36.6,
+"end": 36.8
+},
+{
+"word": "Tokyo",
+"start": 36.8,
+"end": 37.08
+},
+{
+"word": "says",
+"start": 37.08,
+"end": 37.38
+},
+{
+"word": "he",
+"start": 37.38,
+"end": 37.6
+},
+{
+"word": "can't",
+"start": 37.6,
+"end": 37.88
+},
+{
+"word": "find",
+"start": 37.88,
+"end": 38.06
+},
+{
+"word": "turkey",
+"start": 38.06,
+"end": 38.32
+},
+{
+"word": "in",
+"start": 38.32,
+"end": 38.56
+},
+{
+"word": "Japan,",
+"start": 38.56,
+"end": 38.9
+},
+{
+"word": "so",
+"start": 39.18,
+"end": 39.38
+},
+{
+"word": "Kentucky",
+"start": 39.5,
+"end": 39.76
+},
+{
+"word": "Fried",
+"start": 39.76,
+"end": 40.04
+},
+{
+"word": "Chicken",
+"start": 40.04,
+"end": 40.26
+},
+{
+"word": "will",
+"start": 40.26,
+"end": 40.48
+},
+{
+"word": "have",
+"start": 40.48,
+"end": 40.62
+},
+{
+"word": "to",
+"start": 40.62,
+"end": 40.76
+},
+{
+"word": "do.",
+"start": 40.76,
+"end": 40.96
+},
+{
+"word": "Someone",
+"start": 41.3,
+"end": 41.5
+},
+{
+"word": "on",
+"start": 41.5,
+"end": 41.66
+},
+{
+"word": "the",
+"start": 41.66,
+"end": 41.8
+},
+{
+"word": "sales",
+"start": 41.8,
+"end": 41.98
+},
+{
+"word": "team",
+"start": 41.98,
+"end": 42.28
+},
+{
+"word": "overhears.",
+"start": 42.28,
+"end": 42.94
+},
+{
+"word": "Takeshi",
+"start": 43.32,
+"end": 43.66
+},
+{
+"word": "Okawara,",
+"start": 43.66,
+"end": 44.08
+},
+{
+"word": "who",
+"start": 44.38,
+"end": 44.44
+},
+{
+"word": "managed",
+"start": 44.44,
+"end": 44.7
+},
+{
+"word": "one",
+"start": 44.7,
+"end": 44.9
+},
+{
+"word": "of",
+"start": 44.9,
+"end": 45.04
+},
+{
+"word": "Japan's",
+"start": 45.04,
+"end": 45.42
+},
+{
+"word": "first",
+"start": 45.42,
+"end": 45.62
+},
+{
+"word": "stores,",
+"start": 45.62,
+"end": 46.04
+},
+{
+"word": "tells",
+"start": 46.24,
+"end": 46.38
+},
+{
+"word": "it",
+"start": 46.38,
+"end": 46.58
+},
+{
+"word": "differently.",
+"start": 46.58,
+"end": 46.92
+},
+{
+"word": "He",
+"start": 47.3,
+"end": 47.44
+},
+{
+"word": "says",
+"start": 47.44,
+"end": 47.66
+},
+{
+"word": "he",
+"start": 47.66,
+"end": 47.86
+},
+{
+"word": "dressed",
+"start": 47.86,
+"end": 48.06
+},
+{
+"word": "as",
+"start": 48.06,
+"end": 48.28
+},
+{
+"word": "Santa",
+"start": 48.28,
+"end": 48.54
+},
+{
+"word": "and",
+"start": 48.54,
+"end": 48.88
+},
+{
+"word": "brought",
+"start": 48.88,
+"end": 49.06
+},
+{
+"word": "chicken",
+"start": 49.06,
+"end": 49.34
+},
+{
+"word": "to",
+"start": 49.34,
+"end": 49.54
+},
+{
+"word": "a",
+"start": 49.54,
+"end": 49.68
+},
+{
+"word": "kindergarten",
+"start": 49.68,
+"end": 50.04
+},
+{
+"word": "Christmas",
+"start": 50.04,
+"end": 50.46
+},
+{
+"word": "party.",
+"start": 50.46,
+"end": 50.9
+},
+{
+"word": "Decades",
+"start": 51.24,
+"end": 51.56
+},
+{
+"word": "later,",
+"start": 51.56,
+"end": 51.9
+},
+{
+"word": "he",
+"start": 52.08,
+"end": 52.26
+},
+{
+"word": "said",
+"start": 52.26,
+"end": 52.44
+},
+{
+"word": "he'd",
+"start": 52.44,
+"end": 52.64
+},
+{
+"word": "once",
+"start": 52.64,
+"end": 52.82
+},
+{
+"word": "told",
+"start": 52.82,
+"end": 53.02
+},
+{
+"word": "a",
+"start": 53.02,
+"end": 53.22
+},
+{
+"word": "TV",
+"start": 53.22,
+"end": 53.52
+},
+{
+"word": "interviewer",
+"start": 53.52,
+"end": 53.94
+},
+{
+"word": "that",
+"start": 53.94,
+"end": 54.3
+},
+{
+"word": "Americans",
+"start": 54.3,
+"end": 54.7
+},
+{
+"word": "eat",
+"start": 54.7,
+"end": 55.02
+},
+{
+"word": "fried",
+"start": 55.02,
+"end": 55.38
+},
+{
+"word": "chicken",
+"start": 55.38,
+"end": 55.66
+},
+{
+"word": "at",
+"start": 55.66,
+"end": 55.84
+},
+{
+"word": "Christmas.",
+"start": 55.84,
+"end": 56.22
+},
+{
+"word": "KFC",
+"start": 56.76,
+"end": 57.28
+},
+{
+"word": "says",
+"start": 57.28,
+"end": 57.6
+},
+{
+"word": "it",
+"start": 57.6,
+"end": 57.82
+},
+{
+"word": "didn't",
+"start": 57.82,
+"end": 58.16
+},
+{
+"word": "happen",
+"start": 58.16,
+"end": 58.42
+},
+{
+"word": "quite",
+"start": 58.42,
+"end": 58.8
+},
+{
+"word": "like",
+"start": 58.8,
+"end": 59.06
+},
+{
+"word": "that.",
+"start": 59.06,
+"end": 59.3
+},
+{
+"word": "Either",
+"start": 59.3,
+"end": 59.76
+},
+{
+"word": "way,",
+"start": 59.76,
+"end": 60.06
+},
+{
+"word": "in",
+"start": 60.28,
+"end": 60.46
+},
+{
+"word": "December",
+"start": 60.46,
+"end": 60.74
+},
+{
+"word": "1974,",
+"start": 60.74,
+"end": 61.5
+},
+{
+"word": "the",
+"start": 62.06,
+"end": 62.08
+},
+{
+"word": "idea",
+"start": 62.08,
+"end": 62.38
+},
+{
+"word": "goes",
+"start": 62.38,
+"end": 62.68
+},
+{
+"word": "nationwide.",
+"start": 62.68,
+"end": 63.22
+},
+{
+"word": "A",
+"start": 63.8,
+"end": 63.82
+},
+{
+"word": "bucket",
+"start": 63.82,
+"end": 64.02
+},
+{
+"word": "of",
+"start": 64.02,
+"end": 64.22
+},
+{
+"word": "chicken.",
+"start": 64.22,
+"end": 64.5
+},
+{
+"word": "A",
+"start": 64.84,
+"end": 65.02
+},
+{
+"word": "bottle",
+"start": 65.02,
+"end": 65.2
+},
+{
+"word": "of",
+"start": 65.2,
+"end": 65.42
+},
+{
+"word": "wine.",
+"start": 65.42,
+"end": 65.68
+},
+{
+"word": "And",
+"start": 66.02,
+"end": 66.14
+},
+{
+"word": "one",
+"start": 66.14,
+"end": 66.46
+},
+{
+"word": "simple",
+"start": 66.46,
+"end": 66.88
+},
+{
+"word": "line.",
+"start": 66.88,
+"end": 67.26
+},
+{
+"word": "Kurisumasu",
+"start": 67.64,
+"end": 68.06
+},
+{
+"word": "ni",
+"start": 68.06,
+"end": 68.26
+},
+{
+"word": "wa",
+"start": 68.26,
+"end": 68.42
+},
+{
+"word": "Kentakkii!",
+"start": 68.42,
+"end": 68.94
+},
+{
+"word": "Kentucky",
+"start": 69.54,
+"end": 69.84
+},
+{
+"word": "for",
+"start": 69.84,
+"end": 70.14
+},
+{
+"word": "Christmas.",
+"start": 70.14,
+"end": 70.6
+},
+{
+"word": "It",
+"start": 71.06,
+"end": 71.12
+},
+{
+"word": "filled",
+"start": 71.12,
+"end": 71.38
+},
+{
+"word": "an",
+"start": 71.38,
+"end": 71.56
+},
+{
+"word": "empty",
+"start": 71.56,
+"end": 71.88
+},
+{
+"word": "seat",
+"start": 71.88,
+"end": 72.1
+},
+{
+"word": "at",
+"start": 72.1,
+"end": 72.24
+},
+{
+"word": "the",
+"start": 72.24,
+"end": 72.38
+},
+{
+"word": "table:",
+"start": 72.38,
+"end": 72.68
+},
+{
+"word": "a",
+"start": 72.96,
+"end": 73.06
+},
+{
+"word": "feast",
+"start": 73.06,
+"end": 73.38
+},
+{
+"word": "you",
+"start": 73.38,
+"end": 73.58
+},
+{
+"word": "could",
+"start": 73.58,
+"end": 73.72
+},
+{
+"word": "carry",
+"start": 73.72,
+"end": 74.0
+},
+{
+"word": "home.",
+"start": 74.0,
+"end": 74.32
+},
+{
+"word": "And",
+"start": 74.66,
+"end": 74.7
+},
+{
+"word": "outside",
+"start": 74.7,
+"end": 75.0
+},
+{
+"word": "the",
+"start": 75.0,
+"end": 75.18
+},
+{
+"word": "stores",
+"start": 75.18,
+"end": 75.54
+},
+{
+"word": "stood",
+"start": 75.54,
+"end": 75.88
+},
+{
+"word": "a",
+"start": 75.88,
+"end": 76.02
+},
+{
+"word": "white-haired",
+"start": 76.02,
+"end": 76.44
+},
+{
+"word": "man",
+"start": 76.44,
+"end": 76.74
+},
+{
+"word": "in",
+"start": 76.74,
+"end": 76.9
+},
+{
+"word": "a",
+"start": 76.9,
+"end": 77.0
+},
+{
+"word": "white",
+"start": 77.0,
+"end": 77.2
+},
+{
+"word": "suit,",
+"start": 77.2,
+"end": 77.54
+},
+{
+"word": "soon",
+"start": 77.88,
+"end": 78.0
+},
+{
+"word": "dressed",
+"start": 78.0,
+"end": 78.3
+},
+{
+"word": "in",
+"start": 78.3,
+"end": 78.56
+},
+{
+"word": "Santa",
+"start": 78.56,
+"end": 78.82
+},
+{
+"word": "red.",
+"start": 78.82,
+"end": 79.16
+},
+{
+"word": "Children",
+"start": 79.58,
+"end": 79.68
+},
+{
+"word": "who",
+"start": 79.68,
+"end": 80.02
+},
+{
+"word": "shared",
+"start": 80.02,
+"end": 80.24
+},
+{
+"word": "that",
+"start": 80.24,
+"end": 80.46
+},
+{
+"word": "bucket",
+"start": 80.46,
+"end": 80.76
+},
+{
+"word": "grew",
+"start": 80.76,
+"end": 81.02
+},
+{
+"word": "up,",
+"start": 81.02,
+"end": 81.32
+},
+{
+"word": "and",
+"start": 81.32,
+"end": 81.68
+},
+{
+"word": "ordered",
+"start": 81.68,
+"end": 81.96
+},
+{
+"word": "it",
+"start": 81.96,
+"end": 82.1
+},
+{
+"word": "for",
+"start": 82.1,
+"end": 82.24
+},
+{
+"word": "their",
+"start": 82.24,
+"end": 82.38
+},
+{
+"word": "own",
+"start": 82.38,
+"end": 82.54
+},
+{
+"word": "kids.",
+"start": 82.54,
+"end": 82.82
+},
+{
+"word": "Today,",
+"start": 83.24,
+"end": 83.5
+},
+{
+"word": "Christmas",
+"start": 83.86,
+"end": 84.02
+},
+{
+"word": "orders",
+"start": 84.02,
+"end": 84.36
+},
+{
+"word": "open",
+"start": 84.36,
+"end": 84.68
+},
+{
+"word": "as",
+"start": 84.68,
+"end": 84.9
+},
+{
+"word": "early",
+"start": 84.9,
+"end": 85.18
+},
+{
+"word": "as",
+"start": 85.18,
+"end": 85.38
+},
+{
+"word": "late",
+"start": 85.38,
+"end": 85.6
+},
+{
+"word": "October.",
+"start": 85.6,
+"end": 86.0
+},
+{
+"word": "On",
+"start": 86.0,
+"end": 86.52
+},
+{
+"word": "Christmas",
+"start": 86.52,
+"end": 86.76
+},
+{
+"word": "Eve,",
+"start": 86.76,
+"end": 87.16
+},
+{
+"word": "KFC",
+"start": 87.48,
+"end": 87.76
+},
+{
+"word": "Japan",
+"start": 87.76,
+"end": 88.14
+},
+{
+"word": "is",
+"start": 88.14,
+"end": 88.36
+},
+{
+"word": "about",
+"start": 88.36,
+"end": 88.56
+},
+{
+"word": "ten",
+"start": 88.56,
+"end": 88.94
+},
+{
+"word": "times",
+"start": 88.94,
+"end": 89.26
+},
+{
+"word": "busier",
+"start": 89.26,
+"end": 89.68
+},
+{
+"word": "than",
+"start": 89.68,
+"end": 89.84
+},
+{
+"word": "an",
+"start": 89.84,
+"end": 89.98
+},
+{
+"word": "average",
+"start": 89.98,
+"end": 90.24
+},
+{
+"word": "day.",
+"start": 90.24,
+"end": 90.56
+},
+{
+"word": "So",
+"start": 90.92,
+"end": 91.04
+},
+{
+"word": "that",
+"start": 91.04,
+"end": 91.2
+},
+{
+"word": "little",
+"start": 91.2,
+"end": 91.42
+},
+{
+"word": "paper",
+"start": 91.42,
+"end": 91.66
+},
+{
+"word": "slip?",
+"start": 91.66,
+"end": 92.02
+},
+{
+"word": "Millions",
+"start": 92.5,
+"end": 92.7
+},
+{
+"word": "of",
+"start": 92.7,
+"end": 92.94
+},
+{
+"word": "families",
+"start": 92.94,
+"end": 93.28
+},
+{
+"word": "reserved",
+"start": 93.28,
+"end": 93.68
+},
+{
+"word": "theirs",
+"start": 93.68,
+"end": 93.96
+},
+{
+"word": "weeks",
+"start": 93.96,
+"end": 94.3
+},
+{
+"word": "ago.",
+"start": 94.3,
+"end": 94.7
+},
+{
+"word": "Half",
+"start": 95.18,
+"end": 95.28
+},
+{
+"word": "a",
+"start": 95.28,
+"end": 95.44
+},
+{
+"word": "century",
+"start": 95.44,
+"end": 95.64
+},
+{
+"word": "ago,",
+"start": 95.64,
+"end": 96.04
+},
+{
+"word": "it",
+"start": 96.28,
+"end": 96.4
+},
+{
+"word": "was",
+"start": 96.4,
+"end": 96.52
+},
+{
+"word": "an",
+"start": 96.52,
+"end": 96.64
+},
+{
+"word": "ad.",
+"start": 96.64,
+"end": 96.86
+},
+{
+"word": "Now,",
+"start": 97.3,
+"end": 97.46
+},
+{
+"word": "it's",
+"start": 97.84,
+"end": 97.98
+},
+{
+"word": "just",
+"start": 97.98,
+"end": 98.14
+},
+{
+"word": "Christmas.",
+"start": 98.14,
+"end": 98.42
+}
+]
