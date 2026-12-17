@@ -49,6 +49,30 @@ export function checkWorld(plan) {
   if (w.environment !== undefined) ok(num(w.environment, 0, 100), 'environment must be zero or more')
   if (w.hdriRotation !== undefined) ok(num(w.hdriRotation, -360, 360), 'hdriRotation is in degrees')
   if (w.toneMapping !== undefined) ok(TONES.includes(w.toneMapping), 'toneMapping is neutral, agx or aces')
+  if (w.hdriSun !== undefined) ok(['clamp', 'keep'].includes(w.hdriSun), 'hdriSun is clamp or keep')
+  if (w.shadow !== undefined) {
+    const sh = w.shadow
+    ok(sh && typeof sh === 'object' && !Array.isArray(sh), 'shadow is an object')
+    if (sh.area !== undefined) ok(num(sh.area, 1, 2000), 'shadow.area is metres across')
+    if (sh.center !== undefined)
+      ok(
+        Array.isArray(sh.center) && sh.center.length === 3 && sh.center.every((v) => num(v, -1e5, 1e5)),
+        'shadow.center is [x, y, z]',
+      )
+    if (sh.map !== undefined)
+      ok([512, 1024, 2048, 4096].includes(sh.map), 'shadow.map is 512, 1024, 2048 or 4096')
+    if (sh.cascades !== undefined)
+      ok(Number.isInteger(sh.cascades) && num(sh.cascades, 1, 4), 'shadow.cascades is 1 to 4')
+    if (sh.far !== undefined) ok(num(sh.far, 10, 5000), 'shadow.far is the cascade reach in metres (10–5000)')
+  }
+  if (w.post !== undefined && w.post !== false) {
+    const p = w.post
+    ok(p && typeof p === 'object' && !Array.isArray(p), 'post is an object or false')
+    if (p.supersample !== undefined)
+      ok([1, 1.5, 2, 3].includes(p.supersample), 'post.supersample is 1, 1.5, 2 or 3')
+    if (p.ao !== undefined) ok(num(p.ao, 0, 2), 'post.ao is 0 to 2')
+    if (p.bloom !== undefined) ok(num(p.bloom, 0, 3), 'post.bloom is 0 to 3')
+  }
   ok(Array.isArray(w.assets), 'list assets, or [] for a procedural world')
   const ids = new Set(),
     paths = new Set()

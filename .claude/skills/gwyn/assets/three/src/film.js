@@ -4,20 +4,27 @@ import { gestureSamples } from './gestures.js'
 import { T, I, posedHands, canvas, scene, cam, fx, frame, release, world, s, clamp } from './world.js'
 import { shots } from './shots.js'
 import { frameWarnings } from './rules.js'
-import { bindRenderer, preloadWorld, present } from './photoreal.js'
+import { bindRenderer, preloadWorld, present, supersampling } from './photoreal.js'
 const query = new URLSearchParams(location.search),
   preflight = query.has('offline') && query.has('preflight'),
   w = +(query.get('w') || 540),
   h = (w * 16) / 9,
-  film = window.filmFile || (await (await fetch('./assets/timing.json')).json())
+  film = window.filmFile || (await (await fetch('./assets/timing.json')).json()),
+  quality = query.get('quality') || 'final',
+  // The interactive viewer stays at 1× so playback is light on a tablet. Exported frames are supersampled.
+  ss = preflight || !query.has('offline') ? 1 : supersampling(film, quality)
 const renderer = new T.WebGLRenderer({
   antialias: query.get('aa') !== '0',
   preserveDrawingBuffer: true,
   alpha: false,
 })
-renderer.setSize(w, h, false)
+renderer.setSize(w * ss, h * ss, false)
 renderer.setClearColor(0x6fb3ef)
-bindRenderer(renderer, w, h, query.get('quality') || 'final')
+bindRenderer(renderer, w * ss, h * ss, quality, {
+  samples: +(query.get('samples') || 128),
+  bounces: +(query.get('bounces') || 6),
+  supersample: ss,
+})
 await preloadWorld(film)
 const movie = document.querySelector('canvas'),
   c = movie.getContext('2d', { alpha: false }),
@@ -40,7 +47,7 @@ function draw(f, blend = true) {
   let i = film.scenes.findLastIndex((v) => v.cut <= f),
     sc = film.scenes[i],
     delta = f - sc.cut
-  const needBlend = !preflight && blend && sc.transitionIn === 'dissolve' && delta < 6
+  const needBlend = !preflight && quality !== 'still' && blend && sc.transitionIn === 'dissolve' && delta < 6
   if (prevScene !== i || (needBlend && fadeFrame !== sc.cut)) {
     if (needBlend) {
       draw(sc.cut - 1, false)
@@ -66,6 +73,9 @@ function draw(f, blend = true) {
   if (preflight) return
   active = f
   present(scene, cam, f)
+  // A supersampled frame is filtered down here: at 2× each output pixel averages a 2×2 block.
+  c.imageSmoothingEnabled = true
+  c.imageSmoothingQuality = 'high'
   c.drawImage(renderer.domElement, 0, 0, w, h)
   c.save()
   c.scale(w / 540, w / 540)
@@ -95,5 +105,15 @@ function paint(f) {
   }
   if (query.has('offline')) return movie.toDataURL('image/jpeg', 0.96).split(',')[1]
 }
-window.paint = paint
+// A path traced still paints twice: the first call starts the trace, the second composites the result.
+window.paint =
+  quality === 'still'
+    ? async (f) => {
+        Object.assign(window, { stillFresh: true, stillJob: null, stillStats: null })
+        paint(f)
+        if (!window.stillJob) return paint(f)
+        await window.stillJob
+        return paint(f)
+      }
+    : paint
 if (!query.has('offline')) viewer(movie, film, paint, query)

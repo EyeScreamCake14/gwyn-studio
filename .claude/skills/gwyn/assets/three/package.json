@@ -5,6 +5,7 @@
   "scripts": {
     "render": "node render.mjs",
     "preflight": "node render.mjs --preflight",
+    "still": "node render.mjs --still",
     "viewer": "node pack.mjs",
     "check": "node check.mjs && node --test *.test.mjs",
     "demo": "node demo.mjs",
@@ -12,7 +13,9 @@
   },
   "dependencies": {
     "puppeteer-core": "^24.24.1",
-    "three": "^0.180.0"
+    "three": "^0.180.0",
+    "three-gpu-pathtracer": "0.0.24",
+    "three-mesh-bvh": "^0.9.18"
   },
   "devDependencies": {
     "esbuild": "^0.28.1",

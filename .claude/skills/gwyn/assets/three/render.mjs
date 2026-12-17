@@ -5,18 +5,23 @@ import puppeteer from 'puppeteer-core'
 import { writeFileSync, mkdirSync, existsSync, readFileSync } from 'node:fs'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 process.chdir(fileURLToPath(new URL('.', import.meta.url)))
-const preflight = process.argv[2] === '--preflight'
+const preflight = process.argv[2] === '--preflight',
+  still = process.argv[2] === '--still'
+// --still traces chosen frames as hero stills (photoreal worlds only): SAMPLES per pixel, BOUNCES per path.
 const opts = process.env,
   w = +(opts.W || 720),
-  dir = preflight ? 'review/preflight' : opts.DIR || 'out',
-  args = process.argv.slice(preflight ? 3 : 2)
+  dir = preflight ? 'review/preflight' : opts.DIR || (still ? 'stills' : 'out'),
+  args = process.argv.slice(preflight || still ? 3 : 2)
 const fps = 30,
   plan = JSON.parse(readFileSync('assets/timing.json')),
   n = plan.durationInFrames
+// A list (12,40,80) or a range (START END). For stills one number is one frame.
 const frames =
-  args.length === 1 && args[0].includes(',')
-    ? args[0].split(',').map(Number)
-    : Array.from({ length: +(args[1] ?? n - 1) - (+args[0] || 0) + 1 }, (_, i) => i + (+args[0] || 0))
+  still && args.length === 1 && !args[0].includes(',')
+    ? [+args[0]]
+    : args.length === 1 && args[0].includes(',')
+      ? args[0].split(',').map(Number)
+      : Array.from({ length: +(args[1] ?? n - 1) - (+args[0] || 0) + 1 }, (_, i) => i + (+args[0] || 0))
 if (
   !Number.isInteger(w) ||
   w <= 0 ||
@@ -35,7 +40,9 @@ const srv = createServer((req, res) => {
   let rel = decodeURIComponent(req.url.slice(1).split('?')[0])
   if (
     rel.includes('..') ||
-    !/^(index.html|node_modules\/three\/(build|examples\/jsm)\/|src\/|assets\/)/.test(rel) ||
+    !/^(index.html|node_modules\/three\/(build|examples\/jsm)\/|node_modules\/three-(gpu-pathtracer|mesh-bvh)\/src\/|src\/|assets\/)/.test(
+      rel,
+    ) ||
     !existsSync(rel) ||
     !/\.(html|js|json|woff2|hdr|exr|jpe?g|png|webp|ktx2|gltf|glb|bin)$/i.test(rel)
   ) {
@@ -63,6 +70,8 @@ await new Promise((r) => srv.listen(0, '127.0.0.1', r))
 const browser = await puppeteer.launch({
   executablePath: opts.CHROME || '/usr/bin/chromium',
   headless: true,
+  // A traced still can take many minutes inside one call.
+  protocolTimeout: still ? 0 : 180000,
   args: [
     '--disable-dev-shm-usage',
     '--use-gl=angle',
@@ -89,7 +98,11 @@ try {
       '&sub=' +
       (opts.SUB || 1) +
       '&quality=' +
-      (opts.QUALITY === 'draft' ? 'draft' : 'final'),
+      (still
+        ? 'still&samples=' + (+opts.SAMPLES || 128) + '&bounces=' + (+opts.BOUNCES || 6)
+        : opts.QUALITY === 'draft'
+          ? 'draft'
+          : 'final'),
   )
   await p.waitForFunction('window.paint', { timeout: 90000 })
   const issues = [],
@@ -100,10 +113,15 @@ try {
     const dest = dir + '/' + String(f).padStart(4, '0') + '.jpg'
     const tracked = inspect && gestureZones(plan).some((z) => z.start <= f && f < z.end)
     if (!preflight && opts.SKIP && existsSync(dest) && (!tracked || validImage(dest, sign, w))) continue
-    let [data, warnings, hands] = await p.evaluate(
-      (f) => [window.paint(f), window.warnings, window.handSamples],
+    let [data, warnings, hands, traced] = await p.evaluate(
+      async (f) => [await window.paint(f), window.warnings, window.handSamples, window.stillStats],
       f,
     )
+    if (still) {
+      if (!traced)
+        throw Error('Frame ' + f + ' is not in a photoreal world. Path traced stills need realWorld().')
+      console.log('still', f, traced.samples, 'samples in', traced.seconds.toFixed(0), 's')
+    }
     samples.push(...(hands || []))
     for (const item of warnings) issues.push({ frame: f, ...item })
     if (!preflight) {

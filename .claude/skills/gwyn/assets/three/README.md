@@ -41,9 +41,14 @@ npm run viewer
 New films build a photoreal world in GWYN Step 4. Read the skill's references/world.md for the full procedure. In this starter:
 
 - `assets/timing.json` holds the `world` record: look, place, period, sun, scale in metres, reference, reconstruction and the recorded assets. `npm run check` validates it and the md5 of every file in assets/world.
-- `src/photoreal.js` provides `realWorld()`, `terrain()`, `surface()`, `scatter()`, `model()`, `water()` and `inked()`. A shot calls `realWorld()` in place of `world()`. Guards, sightlines, `camera()`, `screen()` and `player()` work unchanged.
+- `src/photoreal.js` provides `realWorld()`, `terrain()`, `surface()`, `physical()`, `scatter()`, `model()`, `water()` and `inked()`. A shot calls `realWorld()` in place of `world()`. Guards, sightlines, `camera()`, `screen()` and `player()` work unchanged.
+- A photographed sky lights the set without its sun, and the shadowed key light carries exactly that energy (`world.hdriSun`, default `clamp`). Shadows keep the contrast of the photograph instead of filling with a second sun.
+- `shadow: { cascades: 3, far: 250 }` gives cascaded shadows for wide views. Terrain then casts shadows too. The default single box suits tight shots.
+- `terrain()` hides texture repetition with anti-tiling. `surface(id, { noTile: true })` does the same for other large surfaces.
+- Final frames render at 2× and are filtered down (`world.post.supersample`), which removes texture and highlight shimmer. The interactive viewer plays at 1×.
+- `npm run still -- FRAME` path traces a hero still into stills/ (`SAMPLES`, `BOUNCES`, `W`). It uses three-gpu-pathtracer and is for look development and still images, not film frames.
 - Fetch CC0 skies, surfaces and models with the skill's `scripts/world.mjs fetch`, or record your own licensed files with `world.mjs add`. Never place unrecorded files in assets/world.
-- `QUALITY=draft` skips ambient occlusion and multisampling for faster motion checks. Deliver only final quality. Frames are identical whether rendered in sequence or by seeking.
+- `QUALITY=draft` skips supersampling, ambient occlusion and multisampling for faster motion checks. Deliver only final quality. Frames are identical whether rendered in sequence or by seeking.
 - The renderer warns when a photographed sky's sun sits more than 12° from `world.sun`. The warning stops preflight and rendering like a framing warning. Choose a better-matched sky, or set `world.hdriRotation` explicitly after checking the light by eye.
 - The packed viewer embeds every recorded world file. Keep skies at 2k and textures at 1k–2k.
 
