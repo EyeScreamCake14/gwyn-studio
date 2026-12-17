@@ -1,4 +1,6 @@
 import * as T from '../node_modules/three/build/three.module.js'
+import { handGuard } from './gestures.js'
+export const posedHands = []
 import * as I from './ink.js'
 export { T, I }
 export const { sin, cos, abs, pow, PI, max, min, sqrt, exp, floor } = Math,
@@ -25,6 +27,7 @@ export function frame(f) {
   F = f
   t = f / 30
   fx = []
+  posedHands.length = 0
 }
 const shared = new Set()
 export function canvas(w, h = w) {
@@ -234,9 +237,11 @@ export function mat(co, opt = {}) {
   }
   return m
 }
-export const steel = (color = '#8299b3') => new T.MeshPhongMaterial({ color, specular: 0xffe7bf, shininess: 24 })
+export const steel = (color = '#8299b3') =>
+  new T.MeshPhongMaterial({ color, specular: 0xffe7bf, shininess: 24 })
 export const basic = (color, map = null, opt = {}) => new T.MeshBasicMaterial({ color, map, ...opt })
-export const timber = (color = '#fff4d5') => mat(color, { map: cached('wood', () => texture(512, 256, wood)) })
+export const timber = (color = '#fff4d5') =>
+  mat(color, { map: cached('wood', () => texture(512, 256, wood)) })
 export const stone = (color = '#fff4ff', u = 1, v = 1) =>
   mat(color, { map: cached('mesa' + u + 'x' + v, () => texture(1024, 1024, strata, u, v)) })
 function geometry(key, fn) {
@@ -389,7 +394,9 @@ export function halo(p, x, y, z, size, tint = '#ff9b40', power = 0.77, overlay =
       map: cached('flare', () =>
         texture(128, 128, (d) => {
           let g = d.createRadialGradient(64, 64, 1, 64, 64, 64)
-          ;[1, 0.65, 0.31, 0.15, 0.055, 0].forEach((k, i) => g.addColorStop(i / 5, 'rgba(255,255,255,' + k + ')'))
+          ;[1, 0.65, 0.31, 0.15, 0.055, 0].forEach((k, i) =>
+            g.addColorStop(i / 5, 'rgba(255,255,255,' + k + ')'),
+          )
           d.fillStyle = g
           d.fillRect(0, 0, 128, 128)
         }),
@@ -463,7 +470,39 @@ export function player(id, scale = 1, ground = true, res = 640) {
     q.save()
     q.scale(res / 512, res / 512)
     I.ink(q, F)
-    I.actor(id, 256, 448, 1, { shadow: false, ...opt })
+    if (opt.pose === 'point') {
+      const target = opt.pointAt
+      if (!target || !Number.isFinite(target.x) || !Number.isFinite(target.y))
+        throw Error('Pointing requires pointAt from a live projected target')
+      const [px, py, depth] = screen(x, y, z)
+      const step = V(k, 0, 0).applyQuaternion(cam.quaternion).add(spr.position)
+      const unit = screen(...step.toArray())[0] - px
+      if (!(unit > 0)) throw Error('Pointing actor behind camera')
+      const local = [(target.x - px) / unit, (target.y - py) / unit]
+      const { p, anchor, toFoot, scale, palette } = I.actor(id, 256, 448, 1, {
+        shadow: false,
+        ...opt,
+        pointLocal: local,
+        clearance: opt.clearance ?? (target.r + 12) / unit,
+      })
+      const project = (v) => {
+        const [a, b] = toFoot(v)
+        return [px + unit * a, py + unit * b]
+      }
+      const guard = handGuard(opt.handId ?? id, p, {
+        project,
+        anchor,
+        palette,
+        arm: [73 * scale, 71 * scale],
+        digits: [13.3 * scale, 9.4 * scale, 7.5 * scale],
+        face: [0, -152, 73],
+        sleeve: 15 * scale,
+        radius: 5 * scale * unit,
+        z: depth,
+      })
+      guard.hand.aimedAt = target.name
+      posedHands.push(guard)
+    } else I.actor(id, 256, 448, 1, { shadow: false, ...opt })
     if (extra) {
       q.translate(256, 448)
       extra(q)

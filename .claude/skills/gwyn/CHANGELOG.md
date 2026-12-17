@@ -1,5 +1,32 @@
 # GWYN release history
 
+## 3.1 · 16 December 2026 · Consistent hands and pointing
+
+- A separate shaded glove could make a close-up look like a different character. Inked actors now use one jointed drawing, palette, silhouette and cuff across full shots and inserts. Choose palm or back to match the camera. Both arms can keep their wardrobe through ordinary poses.
+- The portrait starter replaces the old fixed point with a live projected target, articulated shoulder, elbow and wrist, and a curling index with fixed bone lengths. A second reusable mesh rig supports consistent sculpted characters and moving or tilted contact surfaces.
+- A hand ID persists across cuts. The plan checks gesture intervals. Per-frame checks cover socket drift, changing segment lengths, wrist angle, sleeve clearance, clipped joints, hidden cues, misdirected or covered targets and broken contact. Adjacent samples detect jumps. Cross-shot comparisons flag changes in renderer or palette.
+- Full preflight and per-image evidence protect registered gesture frames at export. Decoded master and mobile review sheets show the entry, active midpoint and final state with enlarged hand and target crops. Step 8 requires visual review and records what was checked.
+- New point poses require pointAt and a gesture review. Existing projects retain their files and workflow. For custom and legacy animation follow the manual checks or instrument the actual rig. The checkers cannot judge every drawing, silhouette, gaze or occlusion.
+- Tested the conductor pose regression, a deliberately mismatched insert, a moving camera and close-up in two encodes, independent gesture tests and the unchanged harbor and classic examples. Existing story selection, facts, narration, delivery and learning steps are preserved.
+
+## 3.0 · 15 December 2026
+
+### From a reference study to a factual production
+
+- New unqualified requests open a 65-second factual Short. Respect custom lengths, current episodes, requested fiction, classic 2D, narration-only and explicit v3 prompts. Keep the eight-step review and earlier lessons. Existing episodes keep their cast and clock.
+- The new reference guide maps the supplied 65-second example across 16 time windows, with observations on staging, character acting, camera travel, delivery, comparison, music, lettering and the final physical reveal. The directing guide turns those decisions into an adjustable plan.
+- The offline facts.mjs helper prepares exactly ten slots, validates three contiguous beats, selection and ranking, generates linked choices, and transfers the selected evidence and provisional plan to the new project. Documented incidents and their explanations need separate support. Source reading and editorial sign-off stay with the agent.
+- The Three.js initializer now accepts --factual and an optional selection file. It carries the factual record, original choice, limits and voice plan forward. The production check rejects unchecked references, stale shot IDs, missing captions, altered clean text and unsafe test windows. The ordinary initializer remains available for the three-second test and for original fiction.
+- Added a shared camera preset, a time conversion for slow motion and a quadratic-drag example. Factual plans require the setup, change, result and reaction to be in order. An uninterrupted visible interval protects the decisive change.
+- Joel remains the default third-person narrator. Reuse approved casting for dialogue and keep the actual take as the timing authority. The factual renderer measures short phrases, reserves the right and bottom margins, and checks the outlined text against projected subjects. Older approved projects keep their original layout.
+- The 80–120% viewing objective is explicitly a test target. Any comparison to channel performance requires actual analytics from the correct cut.
+
+### Checks and migration
+
+48 skill tests, 14 portrait tests and 27 classic tests passed, together with the Python motion suite. Both the original harbor demonstration and the new 17-second feather experiment completed preflight, rendering, two encodes and decode checks. Phone and tablet browser emulation passed on the feather test. Physical iPad playback remains unconfirmed. See the release report for details.
+
+For new factual requests use the workflow in references/factual-shorts.md. Reopen established projects using their original files. Keep the GWYN 2.8 snapshot for rollback.
+
 ## 2.8 · 14 December 2026
 
 ### Show resource use and repair outcomes

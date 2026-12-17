@@ -1,3 +1,5 @@
+import { solvePoint, drawHand, handPose } from './hand2d.js'
+import { captionBounds } from './proof.js'
 const { PI, sin, cos, abs, sqrt, pow, min, max, round, floor } = Math,
   T = 2 * PI,
   D = PI / 180
@@ -46,7 +48,12 @@ const lin = (x, y, X, Y, ...cols) => grad(c.createLinearGradient(x, y, X, Y), co
   h = (x, X, ...cols) => lin(x, 0, X, 0, ...cols)
 function glow(x, y, R, col = '#ffe489', a = 1) {
   fade(a)
-  circle(x, y, R, grad(c.createRadialGradient(x, y, 0, x, y, R), [col + 'ff', col + '75', col + '21', col + '00']))
+  circle(
+    x,
+    y,
+    R,
+    grad(c.createRadialGradient(x, y, 0, x, y, R), [col + 'ff', col + '75', col + '21', col + '00']),
+  )
   end()
 }
 function paint(fill, lw = 0, stroke = K) {
@@ -321,10 +328,9 @@ function head(id, em, opt) {
     end()
   }
 }
-function arm(x, y, X, Y, ex, ey, point = false) {
+function arm(x, y, X, Y, ex, ey) {
   poly([x, y, ex, ey, X, Y], K, 9)
   circle(X, Y, 7.4, K)
-  if (point) line(X, Y, X + 17, Y - 5, K, 6)
 }
 function actor(id, x, y, s, opt = {}) {
   const {
@@ -341,7 +347,7 @@ function actor(id, x, y, s, opt = {}) {
     bob = 1,
     left,
     right,
-    tip = 0,
+    lift = 1,
   } = opt
   group(x, y, s * dir, 0, s)
   if (shadow && !sit) oval(2, 1, 58, 8, '#20152f58')
@@ -407,10 +413,7 @@ function actor(id, x, y, s, opt = {}) {
     R = [-29, -50, 50, -38]
     L = [36, -42, -48, -33]
   }
-  if (pose === 'point') {
-    L = [-36, -27, -58, -37]
-    R = [112, -68 + tip, 76, -64]
-  }
+
   if (pose === 'cheer') {
     L = [-89, -130, -68, -83]
     R = [88, -130, 67, -86]
@@ -429,13 +432,60 @@ function actor(id, x, y, s, opt = {}) {
     circle(63, -40, 10, gold, 3)
     L = [-36, -29, -60, -43]
   }
-  arm(-32, -76, ...L)
-  arm(33, -76, ...R, pose === 'point')
+  // One wardrobe for both arms and matching non-pointing poses. Legacy
+  // shots keep their original silhouette until a hand palette is selected.
+  function glovedRest(side, v) {
+    const scale = opt.handScale ?? 0.55,
+      anchor = [side < 0 ? -32 : 33, -76]
+    const [x, y, ex, ey] = v
+    const hand = handPose({
+      wrist: [x, y],
+      angle: Math.atan2(y - ey, x - ex),
+      scale,
+      relaxed: true,
+      mirror: side < 0,
+    })
+    drawHand(c, { ...hand, shoulder: anchor, elbow: [ex, ey] }, opt.handPalette)
+  }
+  let pointing = null
+  if (pose === 'point') {
+    if (!opt.pointLocal) throw Error('Pass the visible pointAt guard to player after setting the camera')
+    const a = bend * D,
+      dir = opt.dir ?? 1,
+      scale = opt.handScale ?? 0.55
+    const [tx, ty] = opt.pointLocal,
+      dx = tx * dir,
+      dy = ty - cy
+    const target = [dx * cos(a) + dy * sin(a), -dx * sin(a) + dy * cos(a)]
+    const palette = opt.handPalette ?? {}
+    const anchor = [33, -76]
+    const p = solvePoint({
+      shoulder: anchor,
+      target,
+      scale,
+      lift,
+      guide: opt.guide,
+      clearance: opt.clearance ?? 0,
+      open: opt.open ?? lift,
+    })
+    const toFoot = ([x, y]) => [dir * (x * cos(a) - y * sin(a)), cy + x * sin(a) + y * cos(a)]
+    // Carry the exact drawing transform back into preflight, including mirror and bob.
+    pointing = { p, anchor, toFoot, scale, palette }
+    glovedRest(-1, L)
+    drawHand(c, p, palette)
+  } else if (opt.handPalette) {
+    glovedRest(-1, L)
+    glovedRest(1, R)
+  } else {
+    arm(-32, -76, ...L)
+    arm(33, -76, ...R)
+  }
   group(0, -152, 1, tilt)
   head(id, em, opt)
   end()
   end()
   end()
+  return pointing
 }
 export function stride(distance, side, running) {
   const cycle = running ? 198 : 136,
@@ -450,6 +500,14 @@ function subtitle(f) {
   let q = film.phrases.find((p) => f >= p.start && f < p.end)
   if (!q) return
   let s = 1 - 0.063 * (1 - r(q.start, q.start + 2, f))
+  if (film.proof) {
+    const { x, y } = captionBounds(q, 370)
+    group(x, y, s)
+    label(q.text, 0, 3, 370, 38, K, 10, K)
+    label(q.text, 0, 0, 370, 38, q.accent ? '#ffdf69' : white, 8, K)
+    end()
+    return
+  }
   const scene = film.scenes.findLast((x) => x.cut <= f)
   group(270, q.y ?? scene.captionY ?? 695, s)
   label(q.text, 0, 4, 479, 41, K, 10, K)

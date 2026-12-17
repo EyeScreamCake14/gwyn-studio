@@ -1,4 +1,6 @@
 import './check.mjs'
+import { stepWarnings, gestureZones } from './src/gestures.js'
+import { signature, validImage, evidence } from './hand-pass.mjs'
 import puppeteer from 'puppeteer-core'
 import { writeFileSync, mkdirSync, existsSync, readFileSync } from 'node:fs'
 import { fileURLToPath, pathToFileURL } from 'node:url'
@@ -9,7 +11,8 @@ const opts = process.env,
   dir = preflight ? 'review/preflight' : opts.DIR || 'out',
   args = process.argv.slice(preflight ? 3 : 2)
 const fps = 30,
-  n = JSON.parse(readFileSync('assets/timing.json')).durationInFrames
+  plan = JSON.parse(readFileSync('assets/timing.json')),
+  n = plan.durationInFrames
 const frames =
   args.length === 1 && args[0].includes(',')
     ? args[0].split(',').map(Number)
@@ -23,6 +26,10 @@ if (
 )
   throw Error('Invalid render dimensions or frame range')
 mkdirSync(dir, { recursive: true })
+const complete = preflight && frames.length === n && frames.every((v, i) => v === i)
+const inspect = gestureZones(plan).length > 0
+const sign = inspect ? signature() : null
+if (complete && inspect) writeFileSync(dir + '/hands.json', JSON.stringify({ failures: 1 }))
 import { createServer } from 'node:http'
 const srv = createServer((req, res) => {
   let rel = req.url.slice(1).split('?')[0]
@@ -74,15 +81,25 @@ try {
       (opts.SUB || 1),
   )
   await p.waitForFunction('window.paint', { timeout: 90000 })
-  const issues = []
+  const issues = [],
+    samples = []
   let stamp = Date.now(),
     i = 0
   for (let f of frames) {
     const dest = dir + '/' + String(f).padStart(4, '0') + '.jpg'
-    if (!preflight && opts.SKIP && existsSync(dest)) continue
-    let [data, warnings] = await p.evaluate((f) => [window.paint(f), window.warnings], f)
+    const tracked = inspect && gestureZones(plan).some((z) => z.start <= f && f < z.end)
+    if (!preflight && opts.SKIP && existsSync(dest) && (!tracked || validImage(dest, sign, w))) continue
+    let [data, warnings, hands] = await p.evaluate(
+      (f) => [window.paint(f), window.warnings, window.handSamples],
+      f,
+    )
+    samples.push(...(hands || []))
     for (const item of warnings) issues.push({ frame: f, ...item })
-    if (!preflight) writeFileSync(dest, Buffer.from(data, 'base64'))
+    if (!preflight) {
+      const image = Buffer.from(data, 'base64')
+      writeFileSync(dest, image)
+      if (tracked) writeFileSync(dest + '.hand.json', JSON.stringify(evidence(sign, w, image)))
+    }
     if (++i % 50 === 0 || i == frames.length || i === 1)
       console.log(
         'frame',
@@ -92,6 +109,15 @@ try {
         preflight ? 'checked at' : 'rendered at',
         ((1000 * i) / (Date.now() - stamp)).toFixed(2),
         'fps',
+      )
+  }
+  if (inspect) {
+    issues.push(...stepWarnings(samples))
+    if (sign !== signature()) issues.push({ name: 'Source changed while checking hands' })
+    if (complete)
+      writeFileSync(
+        dir + '/hands.json',
+        JSON.stringify({ signature: sign, frames: n, failures: issues.length, samples }),
       )
   }
   writeFileSync(

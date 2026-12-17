@@ -16,6 +16,22 @@ writeFileSync(
     '# ' + plan.title,
     plan.throughline,
     plan.continuity,
+    ...(plan.proof
+      ? [
+          '## Factual review',
+          plan.proof.kind + ' · ' + plan.proof.question,
+          'Take · ' + plan.proof.take,
+          'Hold constant · ' + plan.proof.heldConstant,
+          'Change · ' + plan.proof.change,
+          'Result · ' + plan.proof.result,
+          'Return to · ' + plan.proof.callback,
+          'Limits · ' + plan.proof.limits,
+          ['before', 'test', 'after', 'reaction'].map((k) => k + ' · ' + time(plan.proof[k])).join(' → '),
+          ...plan.proof.sources.map(
+            (a) => '- [' + a.publisher + '](<' + a.url + '>) · ' + a.role + ' · ' + a.claim,
+          ),
+        ]
+      : []),
     ...plan.scenes.map(
       (s) =>
         '## ' + time(s.cut) + ' · ' + s.shot + '\n\n' + [s.action, s.camera, s.sound, s.verify].join(' '),
@@ -28,6 +44,18 @@ writeFileSync(
         time(r.end) +
         ' (exclusive)\n\n' +
         [
+          r.gesture
+            ? 'Hand ' +
+              r.gesture.id +
+              ' · ' +
+              r.gesture.kind +
+              ' ' +
+              (r.gesture.target || '') +
+              (r.gesture.active
+                ? ' · active from ' + time(r.gesture.active[0]) + ' to ' + time(r.gesture.active[1])
+                : '') +
+              '. Check approach, hold, release and matching appearance.'
+            : '',
           r.reason ? r.reason.trim().replace(/([^.!?])$/, '$1.') : 'Inspect this interval.',
           r.sightlines?.length ? 'Check visibility of ' + r.sightlines.join(', ') + '.' : '',
           r.continuous ? 'Keep this action continuous.' : '',

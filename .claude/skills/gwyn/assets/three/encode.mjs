@@ -1,8 +1,10 @@
 import './check.mjs'
+import { verifyPass } from './hand-pass.mjs'
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs'
 import { execFileSync } from 'node:child_process'
 const cfg = JSON.parse(readFileSync('assets/timing.json')),
   dir = process.env.DIR || 'out'
+verifyPass(cfg, dir)
 const [name = 'film.mp4', mode = 'master'] = process.argv.slice(2)
 if (!['master', 'mobile'].includes(mode)) throw Error('Choose master or mobile')
 for (let i = 0; i < cfg.durationInFrames; i++) {
@@ -17,7 +19,11 @@ const sound = 'assets/sound.m4a'
 const info = JSON.parse(
   execFileSync('ffprobe', ['-v', 'error', '-show_streams', '-of', 'json', sound]),
 ).streams.find((s) => s.codec_type === 'audio')
-if (!info || info.codec_name !== 'aac' || !(Math.abs(+info.duration - cfg.durationInFrames / 30) < 1 / 30 + 0.002))
+if (
+  !info ||
+  info.codec_name !== 'aac' ||
+  !(Math.abs(+info.duration - cfg.durationInFrames / 30) < 1 / 30 + 0.002)
+)
   throw Error('Keep the whole mix. Match the plan and the AAC audio length to within one frame.')
 const rate = mode === 'mobile' ? ['-b:v', '1600k', '-maxrate', '2300k', '-bufsize', '3200k'] : ['-crf', '16']
 execFileSync(

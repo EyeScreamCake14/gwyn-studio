@@ -6,7 +6,7 @@
     "render": "node render.mjs",
     "preflight": "node render.mjs --preflight",
     "viewer": "node pack.mjs",
-    "check": "node check.mjs && node --test checks.test.mjs",
+    "check": "node check.mjs && node --test *.test.mjs",
     "demo": "node demo.mjs",
     "encode": "node encode.mjs"
   },

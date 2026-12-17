@@ -1,5 +1,7 @@
 # Step 8 · Post-production analysis, continuous learning and self-improvement
 
+For a visible gesture, log its hand and target, risky frame ranges, joint or contact warnings and the decoded wide-to-close comparison for each delivered encode. Inspect approach through release, including the thumb side, silhouette, outline, cuff, gaze and actual target. Record tested fixes and limits per [Hands, props and pointing](../assets/three/HANDS.md). The image sheets remain manual evidence. Automated results alone do not resolve visual feedback.
+
 Run this step automatically after the final verification of every film or revision, before the delivery reply. The agent owns the review, corrections, learning, release and report. Both starter workflows identify evidence for Step 8. A local script cannot observe later chat, establish a root cause, judge creative intent or grant itself permission to install. Resume on relevant feedback at the next interaction, even for the same file. Do not wait for a separate learning request.
 
 ### Capture usage during production

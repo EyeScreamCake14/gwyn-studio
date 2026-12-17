@@ -1,0 +1,55 @@
+# A GWYN factual Short, from a clue to an explanation
+
+The default new production is a 65-second vertical film. Allow 60–70 seconds for a natural read. A different requested length, selected format, existing edit or locked take takes precedence. Adapt the [reference film analysis](railroad-analysis.md) to the subject. All scripts, scenes, models, camera paths, characters and sounds should be original or cleared for use.
+
+## 1 · Give the viewer a reason to look again
+
+Research first. Look for ordinary design features that appear wrong, natural processes that seem to run backwards, well documented rescues and discoveries, and puzzling evidence from real events. Mix disciplines, protagonists, locations and outcomes. A complaint about a design, a loss, a mistaken belief or a rival needs support before the narrator attributes it to a real person.
+
+For each candidate, locate the specific observation or event in a primary record or reliable institutional account. Check the underlying explanation against an independent technical or scientific source. Inspect the pages, record the relevant passage and its limits, check quantities in their original units, and trace reports back to their origin. Correct contradictions or choose a better supported candidate. Claims of first, only, fastest or impossible require particular scrutiny. An appealing animation never establishes causation.
+
+Use [the board commands](facts-cli.md) and keep the validated board with the episode. Give the audience exactly ten numbered choices. Make every title a useful link to the source or the detailed entry. Include the opening visual, mystery, three timed actions with durations, explanation, animation idea, clue to revisit and direct source links. Label each documented event or illustrated explanation and flag any staged depiction inside an event. Rank three IDs by the clarity of the first image, the visible stakes, strength of evidence and whether the reveal changes the meaning of a detail. Give a reason for each. Wait for selection. A direct, already selected premise needs the same research and no invented alternatives.
+
+## 2 · Turn the selected evidence into a scene
+
+Run the selection command only on the chosen idea. Fill the source review in the plan before sign-off. If the user chose a premise directly, build the same records from scratch. Preserve the original verified observation, the alternative explanation, and the thing the viewer can see that distinguishes them. Write the final answer to the mystery in one plain sentence first. Then decide what the viewer needs to notice to get there.
+
+| Illustrative time | Direct the eye | Direct the words |
+|---|---|---|
+| 0–3 s | Open on the odd action and a hint of the stakes. | Use a specific verb. Skip greetings and the title. |
+| 3–11 s | Follow a moving object to show scale and a human consequence. | Establish what is at risk in one breath. |
+| 11–22 s | Show an obstacle. Let a plausible alternative earn the viewer’s trust. | Frame predictions as questions when intent is unknown. |
+| 22–34 s | Show the apparent winner using a fair comparison. | Make the immediate advantage audible. Allow a beat to notice it. |
+| 34–46 s | Change one condition and revisit the opening detail. | A short change of pace can announce the turn. |
+| 46–56 s | Keep a reference edge in view. Let the viewer see the first change. | Name the cause in everyday language and connect it to the result. |
+| 56–65 s | Finish the motion, then cut to a witness or the consequence. Return to the clue. | Answer the original question. Leave space to hear and see it land. |
+
+Collapse or move these boundaries as needed. A real event may need a timeline, a rescue may need a map, and a discovery may need a control experiment. If there is no failure, show the observation that rules out the obvious guess. For documented events, mark reconstructions and distinguish observation from inference on screen or in the spoken copy. A diagram can illustrate what would happen under different conditions. Never present the counterfactual as footage of the event. For a factual film, literal action, color overlays and time compression should be distinguishable.
+
+## 3 · Record a clear point of view
+
+Joel speaks as an off-camera, third-person narrator. Keep the main track conversational. Start curious, become matter-of-fact with the comparison, pause for the clue and let the last sentence resolve the question. Roughly 145–170 spoken words is a starting range for a 65-second read with room for pauses. Read aloud and shorten before increasing pace. Keep figures speakable. Save the clean and [performance](tagged-narration.md) texts separately. Never put tags in captions or mouth the narrator's words on a silent witness.
+
+Use separate named ElevenLabs takes for necessary dialogue. Preserve approved casting, including Joel for Ren and Bella for his sister in that series. Attribute supported quotes accurately. Avoid invented dialogue in documentary scenes. For an illustration, make any imagined speech and speaker clear. Do not borrow lines or voices from unrelated recordings. A local test read is only for an identified technical demo or requested audition. Production uses the approved recording and word or phrase onsets. Voice branding is a preference, never permission to clone a voice.
+
+## 4–7 · One timecoded, testable production plan
+
+From the episode directory, set S to the skill directory. The following uses the selected draft. Omit the last argument for a directly requested factual premise.
+
+```sh
+node "$S/scripts/three.mjs" init film --factual selection.json
+cd film
+npm ci
+```
+
+The initializer imports fields into assets/timing.json and saves direction.json for the writer. The draft is intentionally incomplete. Finish the scenes, replace src/shots.js, and set integer frame boundaries from the actual recording. Keep all factual work on this path. The plain initializer retains the familiar harbor smoke test and supports fiction. Existing projects stay in their own format.
+
+- **Picture.** Set the proof fields in the [renderer guide](../assets/three/README.md#factual-films). Map each claim to a shot. Show [real maps and models](real-world.md) where applicable. Build volume, parallax and contact shadows. Maintain the cast’s silhouette, props and costume. Use a glance, a lean, a hand or a change of grip to motivate camera travel. End each move on a piece of evidence. Settle the camera before the change. A geometry, pose or material change must carry the explanation even with effects disabled. Diagram arrows and a repeating color may explain an invisible force. Keep reaction motion local to the actor.
+- **Continuity.** Establish a landmark and scale, reuse the lens, change one condition and update both views from a shared clock. For a mechanism, choose units, equations or measured paths and describe assumptions. State which quantities are illustrative. Validate first motion, contact, result and settling independently. Protect the decisive interval with sightlines and an uninterrupted view. Cut on the resulting state. Apply [continuity checks](motion-review.md) to every new angle.
+- **Voice and captions.** Preserve the approved take. Align each clean phrase to audible speech, including first and last consonants. In a 540 × 960 logical view the factual dock defaults to x 239, y 636. The width leaves room for the Shorts action rail. Choose a higher y position on screen by decreasing its value. Split phrases that would compress too far. Check badges and outline against faces, hands, signs and the moving proof. Honor text-free requests.
+- **Music and effects.** Score the prediction with space, thin the music before the change, accent actual contact and resolve after the result. Use sound perspective. Distinguish a musical accent from a physical sound that would be impossible in the scene. Duck music under syllables. Verify effects against frames, then listen to the encoded mix through the tail.
+- **Verification.** Check the timing schema, subject guards and complete renders. Inspect the decisive action muted at phone scale. Then listen without picture. Both should communicate the same result. Compare first and final sightings of the clue, shot transitions and nearby frames. Reopen sources if the final words or images add a factual claim. Test both actual exports for decode, playback and seeking, and report the device or emulator used. Report unverified physical-device playback explicitly.
+
+## 8 · Learn from evidence
+
+Use the [production review](step8.md) for every final and revision. Record any simulated conditions, unresolved factual uncertainties, correction and recheck. Keep the learning report separate from public-facing captions. Track [average percentage viewed](https://support.google.com/youtube/answer/12220281?hl=en) as a test objective of 80–120%. For 65 seconds, this corresponds to 52–78 seconds of average viewing among those who stayed. Track “Stayed to watch” separately. Only use actual channel data for outcomes. With user-provided analytics, record the exact cut and reporting window, inspect drop-offs at specific frames, and try one measured change per revision. A spike can also indicate confusion. Never claim guaranteed performance.

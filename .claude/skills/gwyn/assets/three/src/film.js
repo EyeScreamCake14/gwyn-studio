@@ -1,5 +1,7 @@
+import { proofWarnings } from './proof.js'
 import { viewer } from './viewer.js'
-import { T, I, canvas, scene, cam, fx, frame, release, world, s, clamp } from './world.js'
+import { gestureSamples } from './gestures.js'
+import { T, I, posedHands, canvas, scene, cam, fx, frame, release, world, s, clamp } from './world.js'
 import { shots } from './shots.js'
 import { frameWarnings } from './rules.js'
 const query = new URLSearchParams(location.search),
@@ -49,8 +51,14 @@ function draw(f, blend = true) {
   }
   frame(f)
   u = clamp(delta / ((film.scenes[i + 1]?.cut ?? film.durationInFrames) - sc.cut - 1))
-  const guards = update(u, delta, sc, f) || []
+  const guards = [...(update(u, delta, sc, f) || []), ...posedHands]
+  window.handSamples = gestureSamples(guards, film, f)
   window.warnings = frameWarnings(guards, film, f)
+  if (film.proof) {
+    const q = film.phrases.find((v) => f >= v.start && f < v.end)
+    c.font = '900 38px "Nunito Sans"'
+    window.warnings.push(...proofWarnings(film, f, guards, q ? c.measureText(q.text).width : 0))
+  }
   if (preflight) return
   active = f
   renderer.render(scene, cam)
@@ -58,7 +66,7 @@ function draw(f, blend = true) {
   c.save()
   c.scale(w / 540, w / 540)
   I.ink(c, f, film)
-  fx.forEach((a) => a())
+  fx.forEach((a) => a(c))
   let edge = c.createRadialGradient(270, 466, 177, 270, 467, 599)
   edge.addColorStop(0, '#3e104400')
   edge.addColorStop(1, '#250d433d')

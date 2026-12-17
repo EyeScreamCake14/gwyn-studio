@@ -1,5 +1,7 @@
 # GWYN portrait studio
 
+Use [Hands, props and pointing](HANDS.md) before animating a hand action. The point pose needs a live pointAt target, registered review ranges and a complete preflight. Inspect the decoded gesture sheets from each encode. Use a shared handPalette for all appearances, including ordinary poses.
+
 Use a new directory for each production. This starter tests a portrait pipeline with a three-second original harbor scene. The only sample audio is a locally synthesized click and chime made by the demo command. Keep it out of production.
 
 ## Test a new installation
@@ -90,3 +92,21 @@ Run `npm run preflight` before the first expensive render or `npm run preflight 
 For a subject that must stay visible, add e.g. `"sightlines":["tip","left corner","right corner"]` to the relevant review interval. Start is inclusive and end is exclusive. Return a separate `sightline` per named point using posed world coordinates and the visible solid blockers, including foreground terrain. The sweep and final render flag missing tests, empty blocker sets, occlusions and crop failures. Exclude deliberate disappearances from those windows. Visibility rays cannot certify every intersection or the entire silhouette.
 
 After both files pass verification, use both report.json files for the GWYN Step 8 retrospective. Keep their hashes and each alert's decision with the episode. Reopen on later feedback. An export report alone leaves the retrospective pending.
+
+## Factual films
+
+Use the factual initializer for a new explainer. The project starts with the selected board entry or a 65-second blank clock. Set the following on the timing plan’s `proof` object before check and preflight. The default two-shot demo remains separate.
+
+| Field | Required decision |
+|---|---|
+| kind, question, change, heldConstant | Choose event or explanation. Name the question, condition that changes and frame of reference. |
+| result, callback, limits | Describe what the image demonstrates, the clue and any simplification or uncertainty. |
+| take, words | Identify the actual recording and paste the verbatim clean transcript. Caption phrases must match after normalizing whitespace. Use captions false for text-free delivery or proof.silent true for an explicitly silent demonstration. |
+| before, test, after, reaction | Four strictly increasing frame numbers in the movie. The comparison may start in the earlier trial. Protect test through after in a continuous review window with sightlines. End is exclusive. |
+| sources | Include publisher, url, role (mechanism or event) and claim per source. Documented events require independent evidence of the event and mechanism. Keep status, passage, checkedOn (YYYY-MM-DD), limits and shots from selection. Set status to verified only after reading the passage and mapping it to real shot IDs. For new sources include the same review fields. These are editorial attestations, never automatic truth checks. |
+
+Use the exports from src/proof.js in original shot code. Give matchedView the world camera function and one shared object with eye and aim vectors and fov in degrees. Use trialTime(frame,release,slowdown,fps) to convert footage frames into elapsed simulation seconds, including slow motion. The fall(height,seconds,terminal,gravity) example returns downward displacement from rest, capped at the floor. Omit terminal for constant acceleration or set a positive terminal speed for vertical quadratic drag. It assumes constant gravity, static air and no rebound. Choose a model appropriate to the actual subject.
+
+Return a projected guard for each face, hand or proof that must remain clear. Use sightline with actual opaque foreground objects for named review intervals. The renderer measures the phrase in the bundled font, checks the outlined dock including its shadow, and flags caption/guard overlap. Default center is (239,636) on the 540 × 960 stage. Each phrase can specify y from 128 to 650 and accent true for a gold emphasis. Split longer phrases naturally. A passing projection is only as complete as its guards. Watch both compressed results on a phone-size display.
+
+Run npm run check to write plan.md and captions.srt. Run the complete preflight before rendering. A preflight with warnings needs a fresh check after correction. Use the usual render, encode and verification steps above. Inspect factual and historical evidence manually.
