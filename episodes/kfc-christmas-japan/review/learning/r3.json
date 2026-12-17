@@ -1,0 +1,212 @@
+{
+ "episode": "Kentucky for Christmas",
+ "revision": 3,
+ "previous": {
+  "file": "r2.json",
+  "hash": "a40eed4b0c93befa348eb24065030de5b643e5db54436c2fd9413a155a01ccfb"
+ },
+ "feedback": "User asked to fix the hidden pen in the October shot (A13)",
+ "outputs": [
+  {
+   "movie": "../../film-r4.mp4",
+   "report": "../film-r4/report.json",
+   "digest": "49f52508a396797e488a4a7032b634b996d44539dd91ced20f76cee7c3d021fa",
+   "reportDigest": "081bddc49e55086599415b867ddf234d8836c5ab85069053eb9e010f0ed781ff",
+   "frames": 2971,
+   "fps": 30,
+   "format": "portrait",
+   "audio": "SHA256=670dea2b078dc1f5223ebdd516f36b505e7a69420df0439b20b3f1cb545df7a9",
+   "flags": [
+    {
+     "frame": 2415,
+     "warning": "possible abrupt motion"
+    },
+    {
+     "frame": 2421,
+     "warning": "possible abrupt motion"
+    },
+    {
+     "frame": 2451,
+     "warning": "possible abrupt motion"
+    },
+    {
+     "frame": 2457,
+     "warning": "possible abrupt motion"
+    }
+   ]
+  },
+  {
+   "movie": "../../mobile-r4.mp4",
+   "report": "../mobile-r4/report.json",
+   "digest": "356e00df03fd6847556e48dbb857fb19d65010cd3cc0b5bea616dafeece4664f",
+   "reportDigest": "6b9d91c463c58c1adc36783385eb603e83830880c478abcd6cbf99984d8637c7",
+   "frames": 2971,
+   "fps": 30,
+   "format": "portrait",
+   "audio": "SHA256=670dea2b078dc1f5223ebdd516f36b505e7a69420df0439b20b3f1cb545df7a9",
+   "flags": [
+    {
+     "frame": 2415,
+     "warning": "possible abrupt motion"
+    },
+    {
+     "frame": 2421,
+     "warning": "possible abrupt motion"
+    },
+    {
+     "frame": 2451,
+     "warning": "possible abrupt motion"
+    },
+    {
+     "frame": 2457,
+     "warning": "possible abrupt motion"
+    }
+   ]
+  }
+ ],
+ "decisions": [
+  [
+   {
+    "status": "intentional",
+    "evidence": "Frames 2413–2422 inspected: the planned 6-frame warm-white era flash centred on 2417. Flags 2415 and 2421 are its ramp in and out. Framing and cast are identical either side."
+   },
+   {
+    "status": "intentional",
+    "evidence": "Frames 2413–2422 inspected: the planned 6-frame warm-white era flash centred on 2417. Flags 2415 and 2421 are its ramp in and out. Framing and cast are identical either side."
+   },
+   {
+    "status": "intentional",
+    "evidence": "Frames 2449–2458 inspected: the planned 6-frame era flash centred on 2453. Flags 2451 and 2457 are its ramp in and out. The era swap happens under the white."
+   },
+   {
+    "status": "intentional",
+    "evidence": "Frames 2449–2458 inspected: the planned 6-frame era flash centred on 2453. Flags 2451 and 2457 are its ramp in and out. The era swap happens under the white."
+   }
+  ],
+  [
+   {
+    "status": "intentional",
+    "evidence": "Frames 2413–2422 inspected: the planned 6-frame warm-white era flash centred on 2417. Flags 2415 and 2421 are its ramp in and out. Framing and cast are identical either side."
+   },
+   {
+    "status": "intentional",
+    "evidence": "Frames 2413–2422 inspected: the planned 6-frame warm-white era flash centred on 2417. Flags 2415 and 2421 are its ramp in and out. Framing and cast are identical either side."
+   },
+   {
+    "status": "intentional",
+    "evidence": "Frames 2449–2458 inspected: the planned 6-frame era flash centred on 2453. Flags 2451 and 2457 are its ramp in and out. The era swap happens under the white."
+   },
+   {
+    "status": "intentional",
+    "evidence": "Frames 2449–2458 inspected: the planned 6-frame era flash centred on 2453. Flags 2451 and 2457 are its ramp in and out. The era swap happens under the white."
+   }
+  ]
+ ],
+ "strengths": "The October booking shot now reads as writing: the pen is gripped in the fist with its barrel above the knuckles, the nib touches the slip ahead of the fingertips, and blue ink grows across the top line as the caption runs. The sleeve enters from the lower right and the whole hand stays in frame. All other shots, the audio, captions and timing are unchanged.",
+ "efficiency": "Revision clock 00:04:38 from the user's request to the end of Step 7. Only the October shot (frames 2490–2579, 90 frames) was re-rendered; three single-frame tests settled the pose. Token usage counters are not available in this session.",
+ "baselines": [],
+ "comparisons": [
+  {
+   "baseline": "revision",
+   "area": "October writing shot",
+   "before": "Pen hidden behind the fist; the hand rested beside the slip",
+   "now": "Pen, nib contact and growing ink visible through the shot",
+   "result": "improved",
+   "reason": "Inspected frame by frame and in the mobile copy",
+   "from": "checks",
+   "to": "A13"
+  }
+ ],
+ "usage": {
+  "time": {
+   "value": 278,
+   "scope": "Revision work through Step 7",
+   "method": "Elapsed wall clock (HH:MM:SS)",
+   "source": "review/clock-r4-elapsed.json: 2026-12-17T10:31:44.857Z to 2026-12-17T10:36:22.846Z"
+  },
+  "tokens": null
+ },
+ "bugReview": {
+  "scope": "Confirmed production defects in the film, its source and its tooling",
+  "basis": "Reviewed the open issue carried from r2 and every finding from the test renders, verify.py and the cut checks in this revision",
+  "ids": [
+   "A13"
+  ]
+ },
+ "issues": [
+  {
+   "id": "A13",
+   "where": "october 2514–2572",
+   "observation": "The pen is hidden behind the fist, so the shot reads as a hand on the slip rather than clearly writing.",
+   "origin": "observed",
+   "cause": "The pen was parented behind the palm and the hand sat beside the slip, so the fist covered the pen and nothing touched the paper.",
+   "causeStatus": "verified",
+   "missed": "Found during caption review.",
+   "correction": "The pen is placed in world space with its nib on the slip and angled more steeply than the forearm. The hand is aimed down the barrel with its fingertips 0.16 m behind the nib, and 46 ink segments appear behind the nib along a handwriting path. The slip moved from x 0.25 to 0.12 so the hand stays in frame.",
+   "verification": "Frames 2490–2579 sheeted every 4 frames, plus 2505, 2528 and 2560 at full size: the pen, nib contact and growing ink are visible, and the motion is continuous. Mobile-r4 frames at 83.0 s and 84.27 s match. Cuts 2489/2490 and 2579/2580 are clean.",
+   "prevention": "When a held tool matters, check from the camera that the tool and its contact point are visible, and add a visible result (ink).",
+   "source": "out/2528.jpg",
+   "status": "verified"
+  }
+ ],
+ "lessons": [
+  {
+   "category": "animation",
+   "scope": "reusable",
+   "lesson": "A held tool should be posed from its contact point: place the tip on the surface, aim the tool, then fit the hand to it, and show a result such as ink.",
+   "evidence": "A13",
+   "action": "Applied in the October shot.",
+   "issue": "A13",
+   "test": "Render the contact frame from the shot camera and confirm the tool tip, the surface and the result are all visible."
+  }
+ ],
+ "checks": "npm run check (0 failures); test renders of 2505, 2528 and 2560 at each pose step; October shot 2490–2579 re-rendered and sheeted every 4 frames; cuts 2489/2490 and 2579/2580; verify.py on master and mobile (4 intentional era-flash flags each, unchanged); approved audio digest unchanged; mobile frames at 83.0 s and 84.27 s; viewer rebuilt and loads with no errors.",
+ "limits": "I can't listen, and audio was not changed. Not played on an iPad. A/V sync was not re-measured because the audio and timing are byte-identical to r3.",
+ "followUp": "None open.",
+ "release": {
+  "from": "2.8",
+  "to": "2.8",
+  "change": "No skill change.",
+  "tests": "None run against the skill; episode checks are listed above.",
+  "installation": "Unchanged: Gwyn 2.8 remains installed.",
+  "package": "None"
+ },
+ "rechecks": [
+  {
+   "id": "Issue B1",
+   "result": "Still verified: the October re-render and the full encode completed."
+  },
+  {
+   "id": "Issue B2",
+   "result": "Still verified: photo.js loads in every rendered frame."
+  },
+  {
+   "id": "Issue B3",
+   "result": "Still verified: photo textures appear in the new October frames (wood desk, wall)."
+  },
+  {
+   "id": "Issue B4",
+   "result": "Still verified: interiors are unchanged in this revision."
+  },
+  {
+   "id": "Issue B5",
+   "result": "Superseded by B7; the fork is unchanged."
+  },
+  {
+   "id": "Issue B6",
+   "result": "Still verified: map frames are unchanged."
+  },
+  {
+   "id": "Issue B7",
+   "result": "Still verified: fork frames 975–1036 are untouched in this revision."
+  },
+  {
+   "id": "Issue B8",
+   "result": "Still verified: r4 encodes used .mp4 names and the logs show no errors; new digests recorded."
+  },
+  {
+   "id": "Issue A13",
+   "result": "Fixed and verified in this revision (see A13)."
+  }
+ ]
+}

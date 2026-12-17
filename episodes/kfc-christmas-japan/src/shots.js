@@ -764,23 +764,66 @@ function october() {
   const back = plate(calG, basic('#ffffff', oct.tex), 0, 0, 0, 0.9, 0.98)
   const hinge = group(calG, 0, 0.49, 0.01)
   const flip = plate(hinge, basic('#ffffff', sep.tex, { side: T.DoubleSide }), 0, -0.49, 0, 0.9, 0.98)
-  const sl = slip3D(scene, 0.25, 0.012, 0.42, 1.6) // near the lens, low in frame, so the caption sits between it and the calendar
+  const sl = slip3D(scene, 0.12, 0.012, 0.42, 1.6) // near the lens, low in frame, so the caption sits between it and the calendar
   sl.rotation.x = -PI / 2
   sl.rotation.z = 0.15
   const yh = hand3D(scene)
-  const pen = cyl(yh.socket, '#2f63b8', 0, -0.06, -0.117, 0.018, 0.26)
-  pen.rotation.x = -2.03
-  outline(pen, 0.2)
+  // A04 fix (A13): the pen is held at the fingertips with its nib on the slip, ahead of the hand,
+  // and blue ink appears behind the nib, so the shot reads as writing.
+  const penG = group(scene)
+  const body = cyl(penG, '#2f63b8', 0, 0.2, 0, 0.016, 0.3)
+  outline(body, 0.2)
+  const grip = cyl(penG, '#1d2a44', 0, 0.075, 0, 0.0175, 0.06)
+  const nib = mesh(new T.ConeGeometry(0.016, 0.05, 16), '#d8dde6', penG, 0, 0.025, 0)
+  nib.rotation.x = PI
+  outline(nib, 0.2)
+  const cap = cyl(penG, '#f1f3f7', 0, 0.355, 0, 0.0165, 0.02)
+  const clip = box(penG, '#c9ced8', 0.018, 0.3, 0, 0.006, 0.08, 0.012)
+  const ink = []
+  const N = 46
+  const path = (t) => [-0.125 + 0.15 * t + 0.005 * sin(t * 31), 0.075 + 0.01 * sin(t * 47) * sin(t * 9 + 1) - 0.002 * t]
+  for (let i = 0; i < N; i++) {
+    const [ax, ay] = path(i / N),
+      [bx, by] = path((i + 1) / N)
+    const seg = plate(sl, basic('#1f3f8f'), (ax + bx) / 2, (ay + by) / 2, 0.002, Math.hypot(bx - ax, by - ay) + 0.003, 0.0055)
+    seg.rotation.z = Math.atan2(by - ay, bx - ax)
+    seg.visible = false
+    ink.push(seg)
+  }
+  const tipW = new T.Vector3(),
+    up = new T.Vector3(0, 1, 0),
+    dir = new T.Vector3(),
+    pinch = new T.Vector3(),
+    hx = new T.Vector3(),
+    hy = new T.Vector3(),
+    hz = new T.Vector3(),
+    basisM = new T.Matrix4(),
+    hdir = new T.Vector3()
   return () => {
     hinge.rotation.x = -PI * 0.95 * s(2493, 2510)
     flip.visible = hinge.rotation.x > -PI * 0.9
     const w = s(2514, 2572)
-    const px = 0.18 + 0.16 * w + 0.03 * sin(F * 0.9) * (w > 0 && w < 1),
-      pz = 0.18 + 0.03 * sin(F * 0.45) * (w > 0 && w < 1)
-    yh.g.position.set(px, 0.2 + 0.03 * (1 - w) * (F < 2514), pz + 0.29)
-    yh.g.rotation.set(-1.1, 0.5, 0)
+    const lift = (1 - s(2508, 2516)) * 0.05 + s(2572, 2580) * 0.03
+    const [lx, ly] = path(w)
+    tipW.set(lx, ly, 0.003)
+    sl.localToWorld(tipW)
+    tipW.y += lift
+    ink.forEach((g, i) => (g.visible = i < w * N - 0.5))
+    // pen leans back toward the camera and to the right, as a right hand holds it
+    dir.set(0.42, 0.72, 0.55).normalize()
+    penG.position.copy(tipW)
+    penG.quaternion.setFromUnitVectors(up, dir)
+    hdir.set(0.6, 0.22, 0.77).normalize()
+    // fingers point down the barrel at the nib; palm and sleeve run back along the pen toward the lens
+    hy.copy(hdir).negate()
+    hz.copy(up).addScaledVector(hy, -up.dot(hy)).normalize()
+    hx.crossVectors(hy, hz)
+    yh.g.quaternion.setFromRotationMatrix(basisM.makeBasis(hx, hy, hz))
+    pinch.copy(hdir).multiplyScalar(0.16).add(tipW)
+    const off = new T.Vector3(0, 0.12, 0.0).applyQuaternion(yh.g.quaternion)
+    yh.g.position.copy(pinch).sub(off)
     camera([0.08, mix(1.2, 1.05, s(2490, 2580)), mix(1.9, 1.65, s(2490, 2580))], [0.0, 0.3, -0.2], 48)
-    return [g2d(0.25, 0.02, 0.42, 26, 'slip'), g2d(-0.3, 0.52, -0.75, 24, 'calendar')]
+    return [g2d(0.12, 0.02, 0.42, 26, 'slip'), g2d(-0.3, 0.52, -0.75, 24, 'calendar')]
   }
 }
 // ---------- 20 · rush ----------
