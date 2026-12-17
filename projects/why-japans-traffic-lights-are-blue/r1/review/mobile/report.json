@@ -1,0 +1,178 @@
+{
+  "step8": {
+    "state": "pending",
+    "fps": 30,
+    "movie": "mobile.mp4"
+  },
+  "windows": [
+    {
+      "start": 150,
+      "end": 175,
+      "reason": "Cut from the wide to the look-up",
+      "continuous": false,
+      "cutsInside": [
+        160
+      ],
+      "peakFrame": 160,
+      "peakDelta": 40.82582473754883
+    },
+    {
+      "start": 280,
+      "end": 305,
+      "reason": "Go lamp switch-on",
+      "continuous": false,
+      "cutsInside": [],
+      "peakFrame": 291,
+      "peakDelta": 1.1126954555511475
+    },
+    {
+      "start": 560,
+      "end": 670,
+      "reason": "Crane up over the street grid, keep it smooth",
+      "continuous": true,
+      "cutsInside": [],
+      "peakFrame": 575,
+      "peakDelta": 22.679126739501953
+    },
+    {
+      "start": 1370,
+      "end": 1400,
+      "reason": "Dissolve into 1930",
+      "continuous": false,
+      "cutsInside": [
+        1384
+      ],
+      "peakFrame": 1387,
+      "peakDelta": 10.999022483825684
+    },
+    {
+      "start": 1480,
+      "end": 1520,
+      "reason": "1930 switch-on and locator",
+      "continuous": false,
+      "cutsInside": [],
+      "peakFrame": 1518,
+      "peakDelta": 4.884608745574951
+    },
+    {
+      "start": 2600,
+      "end": 2670,
+      "reason": "Slider settles at the bluest allowed green",
+      "continuous": true,
+      "cutsInside": [],
+      "peakFrame": 2609,
+      "peakDelta": 2.831429958343506
+    },
+    {
+      "start": 2900,
+      "end": 2960,
+      "reason": "Return switch-on matches opening",
+      "continuous": false,
+      "cutsInside": [],
+      "peakFrame": 2905,
+      "peakDelta": 1.9549689292907715
+    },
+    {
+      "start": 3100,
+      "end": 3210,
+      "reason": "Final reaction and tail",
+      "continuous": false,
+      "cutsInside": [],
+      "peakFrame": 3105,
+      "peakDelta": 2.4366977214813232
+    }
+  ],
+  "cuts": [
+    {
+      "frame": 160,
+      "seconds": 5.3333,
+      "delta": 40.82582473754883
+    },
+    {
+      "frame": 362,
+      "seconds": 12.0667,
+      "delta": 67.71976470947266
+    },
+    {
+      "frame": 392,
+      "seconds": 13.0667,
+      "delta": 68.27916717529297
+    },
+    {
+      "frame": 670,
+      "seconds": 22.3333,
+      "delta": 54.96879577636719
+    },
+    {
+      "frame": 1008,
+      "seconds": 33.6,
+      "delta": 50.1666374206543
+    },
+    {
+      "frame": 1384,
+      "seconds": 46.1333,
+      "delta": 2.88653302192688
+    },
+    {
+      "frame": 1672,
+      "seconds": 55.7333,
+      "delta": 77.81165313720703
+    },
+    {
+      "frame": 1964,
+      "seconds": 65.4667,
+      "delta": 67.92241668701172
+    },
+    {
+      "frame": 2168,
+      "seconds": 72.2667,
+      "delta": 83.77046966552734
+    },
+    {
+      "frame": 2326,
+      "seconds": 77.5333,
+      "delta": 54.29910659790039
+    },
+    {
+      "frame": 2450,
+      "seconds": 81.6667,
+      "delta": 67.81836700439453
+    },
+    {
+      "frame": 2758,
+      "seconds": 91.9333,
+      "delta": 44.39002990722656
+    },
+    {
+      "frame": 2872,
+      "seconds": 95.7333,
+      "delta": 53.43688201904297
+    }
+  ],
+  "handleFrames": 8,
+  "sheets": 20,
+  "sha256": "3ec445513fe1106d232e6577a9681a2b340799779cda02f7c12f4c00be8d65d8",
+  "frames": 3210,
+  "seconds": 107.0,
+  "approvedAudio": "SHA256=4f6aecd418e90693bccedf1e6902adf829107bad69b5e3813e8db63382482f38",
+  "reviewFrames": 770,
+  "flags": [
+    [
+      575,
+      "possible abrupt motion"
+    ],
+    [
+      2170,
+      "possible hold"
+    ],
+    [
+      2171,
+      "possible hold"
+    ],
+    [
+      2451,
+      "possible hold"
+    ]
+  ],
+  "manual": "Pending visual and listening review. Inspect flagged frames with handles and document decisions separately."
+}

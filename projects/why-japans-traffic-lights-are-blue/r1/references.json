@@ -1,0 +1,32 @@
+{
+ "maps": [
+  {"id": "map-japan-tokyo", "subject": "Japan locator with Tokyo pin", "period": "present day",
+   "asset": "src/japan.js (Natural Earth 1:10m admin-0, simplified)", "rights": "Natural Earth, public domain",
+   "details": "Main islands inside lon 128.6-146.2, lat 30.9-45.7; Okinawa and small islands omitted at this scale. Pin at Tokyo 35.6895N 139.6917E.",
+   "verification": "Outline drawn from the dataset through one equirectangular transform; pin projected with the same transform.",
+   "sources": ["https://www.naturalearthdata.com/", "https://github.com/nvkelso/natural-earth-vector"],
+   "shots": ["curb"], "intro": "curb", "anchors": [[139.6917, 35.6895]]},
+  {"id": "map-japan-hibiya", "subject": "Japan locator with Hibiya pin", "period": "present-day outline used for 1930 context",
+   "asset": "src/japan.js", "rights": "Natural Earth, public domain",
+   "details": "Same outline; pin at Hibiya, Chiyoda, Tokyo 35.6745N 139.7590E. Coastline is modern (Tokyo Bay reclamation differs from 1930; not visible at this scale).",
+   "verification": "Pin projected through the same transform as the outline.",
+   "sources": ["https://www.naturalearthdata.com/", "https://en.wikipedia.org/wiki/Hibiya"],
+   "shots": ["hibiya"], "intro": "hibiya", "anchors": [[139.759, 35.6745]]}
+ ],
+ "models": [
+  {"id": "signal-modern-jp", "subject": "Modern Japanese horizontal vehicle signal", "period": "present day",
+   "asset": "src/sets.js signal()", "rights": "original geometry",
+   "details": "Horizontal housing, go lamp on the left, yellow centre, red right, hooded lenses; go colour a single blue-green (#14d8c0) throughout.",
+   "verification": "Lamp order and blue-green go colour match common Japanese signals; housing simplified.",
+   "method": "reconstructed",
+   "sources": ["https://www.jalopnik.com/1979625/why-japan-has-blue-traffic-lights-instead-of-green/", "https://kuruma-news.jp/post/516219"],
+   "shots": ["curb", "look", "word", "problem", "dial", "glow", "return"]},
+  {"id": "signal-1930-hibiya", "subject": "Japan's first electric traffic signal, Hibiya", "period": "1930",
+   "asset": "src/sets.js signal1930()", "rights": "original geometry",
+   "details": "Sources describe an American-made three-colour signal on a centre pole at the Hibiya intersection. Exact housing design not verified, so the model is a schematic vertical three-lamp head with a pure green lamp.",
+   "verification": "Only sourced facts are shown: 1930, Hibiya, imported from the US, red/yellow/green. Shape is schematic.",
+   "method": "schematic",
+   "sources": ["https://en.wikipedia.org/wiki/Hibiya", "https://trafficnews.jp/post/129844"],
+   "shots": ["hibiya"]}
+ ]
+}

@@ -1,0 +1,265 @@
+{
+ "episode": "Why Japan's Traffic Lights Are Blue",
+ "revision": 1,
+ "previous": null,
+ "feedback": "No user feedback yet on this cut. User asked for a video on \"Why Japan's Traffic Lights Are Blue\" and supplied an ElevenLabs v4 take (Joel voice, 104.83 s).",
+ "outputs": [
+  {
+   "movie": "../../film.mp4",
+   "report": "../film/report.json",
+   "digest": "9e1c8b74d66538338f94b2b13e2521e140128b4624c58d2251572f1dae71d72b",
+   "reportDigest": "e6ce53766232be1a8720c405cb03d5b466148a9252ddfa47f1a0ae260b8347e1",
+   "frames": 3210,
+   "fps": 30,
+   "format": "portrait",
+   "audio": "SHA256=4f6aecd418e90693bccedf1e6902adf829107bad69b5e3813e8db63382482f38",
+   "flags": [
+    {
+     "frame": 575,
+     "warning": "possible abrupt motion"
+    },
+    {
+     "frame": 2170,
+     "warning": "possible hold"
+    },
+    {
+     "frame": 2171,
+     "warning": "possible hold"
+    },
+    {
+     "frame": 2451,
+     "warning": "possible hold"
+    }
+   ]
+  },
+  {
+   "movie": "../../mobile.mp4",
+   "report": "../mobile/report.json",
+   "digest": "3ec445513fe1106d232e6577a9681a2b340799779cda02f7c12f4c00be8d65d8",
+   "reportDigest": "acefb8a732734f7ff0a7d7ae63ba7580bd72effad9006ef2804a33fc40df3d13",
+   "frames": 3210,
+   "fps": 30,
+   "format": "portrait",
+   "audio": "SHA256=4f6aecd418e90693bccedf1e6902adf829107bad69b5e3813e8db63382482f38",
+   "flags": [
+    {
+     "frame": 575,
+     "warning": "possible abrupt motion"
+    },
+    {
+     "frame": 2170,
+     "warning": "possible hold"
+    },
+    {
+     "frame": 2171,
+     "warning": "possible hold"
+    },
+    {
+     "frame": 2451,
+     "warning": "possible hold"
+    }
+   ]
+  }
+ ],
+ "decisions": [
+  [
+   {
+    "status": "intentional",
+    "evidence": "Crane start under the fading 青信号 tag; frames 569-580 inspected, smooth ease-in, no jump."
+   },
+   {
+    "status": "intentional",
+    "evidence": "First frames after the cut into the problem shot while the slow drift eases in; frames 2169 and 2172 inspected, intended near-hold."
+   },
+   {
+    "status": "intentional",
+    "evidence": "Same ease-in after the 2168 cut; inspected with 2169/2172."
+   },
+   {
+    "status": "intentional",
+    "evidence": "First frame after the cut into the 1973 dial shot while the drift eases in; frames 2450/2453 inspected."
+   }
+  ],
+  [
+   {
+    "status": "intentional",
+    "evidence": "Crane start under the fading 青信号 tag; frames 569-580 inspected, smooth ease-in, no jump."
+   },
+   {
+    "status": "intentional",
+    "evidence": "First frames after the cut into the problem shot while the slow drift eases in; frames 2169 and 2172 inspected, intended near-hold."
+   },
+   {
+    "status": "intentional",
+    "evidence": "Same ease-in after the 2168 cut; inspected with 2169/2172."
+   },
+   {
+    "status": "intentional",
+    "evidence": "First frame after the cut into the 1973 dial shot while the drift eases in; frames 2450/2453 inspected."
+   }
+  ]
+ ],
+ "strengths": "Story callback works: the same crossing opens and closes the film, and the go lamp keeps one blue-green colour (#14d8c0) everywhere except the pure-green 1930 lamp. Every claim on screen is tied to the checked sources. Captions come from local word alignment of the actual take.",
+ "efficiency": "Elapsed time and tokens were not measured (no Step 8 clock was started at kickoff). Full render ran at about 12-16 fps; targeted range re-renders (232, 183 and 590 frames) avoided full re-renders after each fix. Preflight sweeps (no rasterising) caught framing before rendering.",
+ "baselines": [],
+ "comparisons": [],
+ "usage": {
+  "time": null,
+  "tokens": null
+ },
+ "bugReview": {
+  "scope": "Confirmed production defects found before delivery",
+  "basis": "All contact sheets, preflight sweeps and verifier reports for this cut",
+  "ids": [
+   "A1",
+   "A2",
+   "A3",
+   "A4",
+   "A5",
+   "A6",
+   "A7"
+  ]
+ },
+ "issues": [
+  {
+   "id": "A1",
+   "where": "curb, look, word, colors, market, problem, glow",
+   "observation": "18 framing-guard failures on the first contact render (faces and lamps out of frame)",
+   "origin": "observed",
+   "cause": "First-pass camera positions too close or off-axis",
+   "causeStatus": "verified",
+   "missed": "Nothing earlier; caught at the first contact render",
+   "correction": "Reframed cameras and actor marks",
+   "verification": "npm run preflight over all 3210 frames returned no warnings; full render framing JSON empty",
+   "prevention": "Run preflight before the first contact render",
+   "source": "review/contact framing JSON, review/preflight",
+   "status": "verified"
+  },
+  {
+   "id": "A2",
+   "where": "law, frames 2090-2120",
+   "observation": "Law page sank into the lectern, hiding the 緑 to 青 change",
+   "origin": "observed",
+   "cause": "Page plate below the lectern top surface",
+   "causeStatus": "verified",
+   "missed": "Guard only tested the page centre",
+   "correction": "Raised the page, remapped strike and stamp to the page transform",
+   "verification": "Frames 2100 and 2125 inspected",
+   "prevention": "Guard several page corners",
+   "source": "review/c4, review/c5",
+   "status": "verified"
+  },
+  {
+   "id": "A3",
+   "where": "paper, frames 1890-1966",
+   "observation": "青 circle on the newspaper off-frame when \"ao\" is spoken; rings offset from printed circles",
+   "origin": "observed",
+   "cause": "Newspaper placed too far right; rings used hand-estimated coordinates",
+   "causeStatus": "verified",
+   "missed": "No guard on the newspaper circles",
+   "correction": "Moved the newspaper in; rings now use news.localToWorld",
+   "verification": "Frames 1780, 1900 and 1950 inspected",
+   "prevention": "Derive overlay anchors from the object transform",
+   "source": "review/c6",
+   "status": "verified"
+  },
+  {
+   "id": "A4",
+   "where": "word 393-567, problem 2169-2320, dial 2451-2753",
+   "observation": "432 possible-hold flags on static lamp shots",
+   "origin": "observed",
+   "cause": "Locked-off cameras with only 2D labels changing",
+   "causeStatus": "verified",
+   "missed": "Hold risk not marked in the plan",
+   "correction": "Added slow camera drift to the three shots",
+   "verification": "Re-render and verify: 4 remaining flags, all inspected and intentional",
+   "prevention": "Avoid fully locked cameras on long explanation beats",
+   "source": "review/film/report.json",
+   "status": "verified"
+  },
+  {
+   "id": "A5",
+   "where": "look, frames 290-360",
+   "observation": "Go lamp sat directly behind Leo's head when it switched on; highlight ring drawn over his face",
+   "origin": "observed",
+   "cause": "Low camera aligned head and lamp; sightline ignores inked sprites as blockers",
+   "causeStatus": "verified",
+   "missed": "The sightline guard passed because sprites are not meshes",
+   "correction": "Moved Leo left and fixed the camera so the lamp sits clear to his right",
+   "verification": "Frames 170-361 inspected; preflight clean",
+   "prevention": "Check screen distance between a key prop and actor faces",
+   "source": "full.png contact sheet, review/c7",
+   "status": "verified"
+  },
+  {
+   "id": "A6",
+   "where": "locator map data",
+   "observation": "Simplified Japan outline came out empty",
+   "origin": "observed",
+   "cause": "Douglas-Peucker on closed rings with identical endpoints collapsed each ring",
+   "causeStatus": "verified",
+   "missed": "No point-count check",
+   "correction": "Split rings in half before simplifying",
+   "verification": "12 islands, 667 points drawn in both locators",
+   "prevention": "Assert non-empty geometry after simplification",
+   "source": "src/japan.js build log",
+   "status": "verified"
+  },
+  {
+   "id": "A7",
+   "where": "mobile.mp4",
+   "observation": "The mobile copy (24.0 MB) is larger than the master (23.1 MB)",
+   "origin": "observed",
+   "cause": "encode.mjs mobile mode uses a fixed 1600k video bitrate, above what CRF 16 needs for this flat-shaded film",
+   "causeStatus": "verified",
+   "missed": "Size not compared between copies",
+   "correction": "None yet; the master is delivered as the phone copy",
+   "verification": "ffprobe sizes",
+   "prevention": "Cap the mobile bitrate to the master size or use CRF for the mobile copy",
+   "source": "ffprobe film.mp4 mobile.mp4",
+   "status": "open"
+  }
+ ],
+ "lessons": [
+  {
+   "category": "camera",
+   "scope": "candidate",
+   "lesson": "Sightlines do not treat inked actor sprites as blockers, so a key prop can hide behind a face and still pass",
+   "evidence": "A5",
+   "action": "Add a screen-space separation check between key props and actor faces",
+   "issue": "A5",
+   "test": "Project the prop and face each frame and require separation of more than both radii",
+   "integrated": false
+  },
+  {
+   "category": "render",
+   "scope": "candidate",
+   "lesson": "The fixed mobile bitrate can exceed the CRF master on flat-shaded films",
+   "evidence": "A7",
+   "action": "Make the mobile encode take the smaller of the bitrate cap and the master size",
+   "issue": "A7",
+   "test": "Encode both copies and assert mobile size is below master size",
+   "integrated": false
+  },
+  {
+   "category": "animation",
+   "scope": "episode",
+   "lesson": "Explanation beats over a locked camera read as frozen; a slow drift keeps them alive",
+   "evidence": "A4",
+   "action": "Applied drift in word, problem and dial",
+   "issue": "A4",
+   "integrated": false
+  }
+ ],
+ "checks": "Verifier: both files 3210 frames, 30 fps, 720x1280 H.264 + AAC, 107.0 s, every timestamp and decoded audio equal to the mix. Loudness -16.7 LUFS integrated, -1.4 dBTP. Narration checker: tagged script matches clean text. Reference checker: 4 records. Visual: contact sheets every 3 s across the whole film plus targeted strips around every fix and flag.",
+ "limits": "No real-time playback and no listening review: the agent cannot hear the mix, so music balance, effect timing and narration clarity are unverified by ear. Visual review was sampled, not every frame. Word timings are local CTC estimates; the Japanese words had low alignment confidence, though phrase timing matched the pauses. The 1930 signal is a schematic, not a verified model. Elapsed time and tokens were not measured.",
+ "followUp": "User should watch with sound and report any timing, balance or visual issue. Candidate fixes A5 and A7 belong in a future skill release after testing.",
+ "release": {
+  "from": "2.8",
+  "to": "2.8",
+  "change": "None. Candidate lessons recorded but not integrated or tested.",
+  "tests": "Not run for a release.",
+  "installation": "Unchanged: GWYN 2.8 in the gwyn-studio repo.",
+  "package": ""
+ }
+}

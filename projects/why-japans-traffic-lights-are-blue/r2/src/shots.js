@@ -1,0 +1,639 @@
+// "Why Japan's Traffic Lights Are Blue": one factory per shot. Frames are absolute (30 fps) unless noted.
+import { sightline, visibleTarget } from './continuity.js'
+
+// GWYN 3.1 hands: one palette per character, kept on every pose in the shots where they point.
+const HANDS = {
+  old: { sleeve: '#c0462f', fold: '#7e2a1e', trim: null },
+  kid: { sleeve: '#2f9a86', fold: '#1d6458', trim: null },
+  host: { sleeve: '#c0462f', fold: '#7e2a1e', trim: null },
+  chief: { sleeve: '#2c4f86', fold: '#1b3157', trim: '#e9b14e' },
+}
+// Resting wrist beside the hip, in the actor's own drawing units.
+const REST = [46, -14]
+// Blend two live targets while the arm swings between them (no visible cue during the swing).
+const between = (a, b, k) => ({ name: 'swing', x: mix(a.x, b.x, k), y: mix(a.y, b.y, k), z: mix(a.z, b.z, k), r: mix(a.r, b.r, k), visible: true })
+import {
+  T,
+  I,
+  cam,
+  F,
+  t,
+  PI,
+  world,
+  scene,
+  camera,
+  player,
+  group,
+  box,
+  cyl,
+  ball,
+  beam,
+  plate,
+  halo,
+  shadow,
+  mat,
+  steel,
+  timber,
+  basic,
+  batch,
+  texture,
+  clamp,
+  s,
+  sin,
+  cos,
+  rand,
+  lerp,
+  mix,
+  abs,
+  fx,
+  V,
+} from './world.js'
+import {
+  GO,
+  GREEN,
+  DEEPBLUE,
+  YELLOW,
+  RED,
+  signal,
+  signal1930,
+  street,
+  card,
+  tag,
+  ring,
+  badge,
+  locator,
+  tint,
+  grainLines,
+  project,
+  guardAt,
+  ctx,
+} from './sets.js'
+
+const talk = (a, b, f = F) => (f >= a && f < b ? 0.45 + 0.4 * abs(sin(f * 0.9)) : 0)
+const pop = (a, b, d = 6) => s(a, a + d) * (1 - s(b - d, b))
+const LEO = [-0.55, 0.16, 4.25],
+  HOST = [0.62, 0.16, 4.5]
+
+// ---------- Opening and closing crossing ----------
+function crossing(closing) {
+  world(false, 0.012)
+  const { set, sig } = street(false)
+  const leo = player('kid', 0.9),
+    host = player('host', 0.98)
+  const a0 = closing ? 2872 : 0
+  return (u, f) => {
+    const on = closing ? s(2923, 2927) : 0
+    sig.set({ red: 1 - on, go: on })
+    const push = closing ? s(2990, 3200) : s(0, 160)
+    const p0 = [-1.2, 1.7, 12.2],
+      p1 = closing ? [-0.5, 1.65, 10.9] : [-0.9, 1.65, 11.2]
+    camera(lerp(p0, p1, push), lerp([0.4, 2.7, 0], [0.1, 2.45, 1.2], push), 50)
+    let leoOpt = { pose: 'rest', em: 'calm', look: 0.4, down: 0 }
+    let hostOpt = { j: 0, pose: 'rest', em: 'calm', look: -0.5, talk: 0, dir: -1 }
+    if (!closing) {
+      hostOpt.talk = talk(3, 24)
+      hostOpt.em = F < 40 ? 'smile' : 'calm'
+      leoOpt = { pose: 'pockets', em: F < 30 ? 'calm' : 'smile', look: 0.6, down: F > 120 ? -0.4 : 0 }
+    } else {
+      hostOpt.em = F >= 2970 ? 'joy' : 'smile'
+      hostOpt.talk = talk(3004, 3020)
+      hostOpt.look = F >= 2960 ? -0.7 : 0.2
+      hostOpt.down = F < 2960 ? -0.6 : 0
+      const up = s(3045, 3060)
+      leoOpt = {
+        pose: F >= 3078 ? 'cheer' : 'pockets',
+        em: F >= 3078 ? 'joy' : F >= 3045 ? 'smile' : 'calm',
+        look: 0.3,
+        down: -1.1 * up,
+        tilt: F >= 3100 ? 5 * sin((F - 3100) * 0.18) * (1 - s(3130, 3170)) : 0,
+        hop: F >= 3078 ? 10 * abs(sin((F - 3078) * 0.2)) * (1 - s(3090, 3120)) : 0,
+      }
+    }
+    leo(...LEO, leoOpt)
+    host(...HOST, hostOpt)
+    const k = closing ? 0 : pop(76, 150, 8)
+    if (k) fx.push(() => locator('tokyo', 'TOKYO, JAPAN', k))
+    if (closing) fx.push(() => ring(...project(sig.lamp('go')).slice(0, 2), 30, GO, pop(2925, 2975, 5)))
+    return [
+      guardAt('leo face', [LEO[0], 1.62, LEO[2]], 60),
+      guardAt('host face', [HOST[0], 1.75, HOST[2]], 60),
+      sightline(cam, 'go lamp', sig.front('go'), 20, [set]),
+    ]
+  }
+}
+
+// ---------- Look up: red, yellow, then the go lamp ----------
+function look() {
+  world(false, 0.012)
+  const { set, sig } = street(false)
+  const leo = player('kid', 0.9)
+  return (u, f) => {
+    const on = s(290, 294)
+    sig.set({ red: 1 - on, go: on })
+    const rev = F >= 362
+    if (!rev) camera(lerp([-1.6, 0.55, 8.9], [-1.6, 0.6, 8.5], s(160, 362)), [-1.05, 3.6, -3.0], 60)
+    else camera([-0.2, 1.55, 6.6], [-0.45, 1.55, 4.2], 44)
+    const scan = F < 229 ? 0.45 : F < 257 ? 0.1 : -0.25
+    const at = rev ? LEO : [-2.15, LEO[1], LEO[2]] // shifted left so the signal stays clear of his head
+    leo(...at, {
+      pose: rev ? 'hips' : 'pockets',
+      em: rev ? 'worry' : F > 300 ? 'smug' : 'calm',
+      look: rev ? 0 : scan,
+      down: rev ? 0 : -1.2,
+      tilt: rev ? -6 : -4,
+      sweat: rev ? s(372, 388) * 0.6 : 0,
+    })
+    const P = (k) => project(sig.lamp(k)).slice(0, 2)
+    if (!rev) {
+      fx.push(() => ring(...P('red'), 30, RED, pop(203, 229, 4)))
+      fx.push(() => ring(...P('yellow'), 30, YELLOW, pop(229, 257, 4)))
+      fx.push(() => ring(...P('go'), 30, GO, pop(291, 360, 5)))
+      if (F >= 319 && F < 360) {
+        const [x, y] = P('go')
+        fx.push(() => I.label('?', x + 46, y - 34, 60, 54, '#fffef5', 8, '#20192a'))
+      }
+    }
+    return rev
+      ? [guardAt('leo face', [LEO[0], 1.62, LEO[2]], 90)]
+      : [guardAt('leo face', [at[0], 1.62, at[2]], 50), sightline(cam, 'go lamp', sig.front('go'), 20, [set])]
+  }
+}
+
+// ---------- The word: 青信号, then crane over the street grid ----------
+function word() {
+  world(false, 0.009)
+  const { set, sig, more } = street(false, true)
+  for (const g of [sig, ...more]) g.set({ go: 1 })
+  return (u, f) => {
+    const a = s(575, 668)
+    const close = [0.95, 4.5, 0.4],
+      wide = [2, 26, 22]
+    const drift = lerp(close, [0.85, 4.56, -0.25], s(392, 575))
+    camera(lerp(drift, wide, a), lerp([0.95, 4.62, -3.55], [0, 0, -6], a), mix(40, 58, a) - 3 * s(392, 575) * (1 - a))
+    const k = s(430, 440) * (1 - s(568, 578))
+    fx.push(() => {
+      tag(270, 225, '青信号', s(497, 504) ? 'ao shingō' : '', k, { w: 300, h: 150 })
+      const b = pop(530, 572, 5)
+      if (b > 0) {
+        I.group(270, 380, 0.9 + 0.1 * b)
+        const c = ctx()
+        c.save()
+        c.globalAlpha *= b
+        I.label('青', -95, 0, 80, 74, '#fffef5', 9, '#20192a', 'IPAGothic', '700')
+        I.label('ao', -95, 52, 80, 26, '#fffef5', 6, '#20192a')
+        I.label('=', -18, 0, 40, 54, '#fffef5', 8, '#20192a')
+        I.box(30, -32, 64, 64, '#2f62ff', 5, '#20192a', 14)
+        I.label('blue', 62, 52, 90, 28, '#fffef5', 6, '#20192a')
+        c.restore()
+        I.end()
+      }
+      if (a > 0.6) for (const g of more) ring(...project(g.lamp('go')).slice(0, 2), 16, GO, s(612, 640))
+    })
+    return [a < 0.5 ? guardAt('go lamp', sig.lamp('go'), 40) : guardAt('crossing', [0, 0, 0], 40)]
+  }
+}
+
+// ---------- Old colour words: sky, sea, fresh leaves ----------
+function colors() {
+  world(false, 0.004)
+  const land = group()
+  const seaMesh = box(land, '#2f7fc4', 0, -0.2, -60, 400, 0.2, 120)
+  box(land, '#e9d3a2', 0, -0.1, 4, 400, 0.2, 10)
+  box(land, '#7cae5a', 7, 0.2, 5, 12, 0.6, 8)
+  for (let i = 0; i < 40; i++)
+    box(land, '#cfe9f5', (rand(i) - 0.5) * 60, -0.09, -4 - rand(i * 7) * 50, 1 + rand(i * 3) * 2, 0.02, 0.08)
+  batch(land)
+  const tree = group(scene, 2.7, 0.4, 2.6)
+  cyl(tree, timber('#8a5a3a'), 0, 1.3, 0, 0.16, 2.6)
+  const leaves = []
+  for (let i = 0; i < 9; i++) {
+    const L = ball(tree, '#5fbf4a', (rand(i) - 0.5) * 2.2, 2.6 + rand(i * 3) * 1.2, (rand(i * 5) - 0.5) * 1.2, 0.75, 0.55, 0.75, 14)
+    leaves.push(L)
+  }
+  ball(tree, '#9be06a', 0.2, 3.5, 0.5, 0.6, 0.45, 0.6, 14)
+  const elder = player('old', 0.95)
+  return (u, f) => {
+    const a = s(670, 1006)
+    camera(lerp([0.2, 1.9, 11.2], [0.5, 2.0, 10.0], a), lerp([0.3, 3.4, 0], [0.6, 3.1, 0], a), 54)
+    // Sky: he looks up. Sea: he points at the water. Leaves: he lowers the arm and looks up at the tree
+    // (pointing that high would carry his sleeve across his own face).
+    const seaT = visibleTarget(cam, 'sea', seaMesh, 22, [], [3 / 400, 0.5, 52 / 120])
+    const down = F < 880 ? 0.2 : F < 902 ? -0.8 : mix(mix(-0.8, 0.35, s(902, 912)), -0.55, s(950, 962))
+    elder(-0.15, 0.0, 6.6, { pose: 'point', pointAt: seaT, handId: 'elder-right', handPalette: HANDS.old, guide: [40, -44], lift: s(908, 920) * (1 - s(952, 966)), em: 'smile', look: 0.4, down, beard: true })
+    const sky = project([-2.5, 9, -10]),
+      sea = project([3, 0, -8]),
+      leaf = project([2.7, 3.7, 2.6])
+    fx.push(() => {
+      // Ribbon: one word covering blue through green.
+      const r = pop(805, 880, 8)
+      if (r > 0) {
+        const c = ctx()
+        c.save()
+        c.globalAlpha *= r
+        const g = c.createLinearGradient(70, 0, 470, 0)
+        g.addColorStop(0, '#1f4fd8')
+        g.addColorStop(0.5, '#14b8c0')
+        g.addColorStop(1, '#3fbf3a')
+        const w = 400 * s(810, 860)
+        I.box(70, 150, w, 54, g, 5, '#20192a', 14)
+        I.label('BLUE', 115, 230, 90, 22, '#fffef5', 6, '#20192a')
+        I.label('GREEN', 425, 230, 100, 22, '#fffef5', 6, '#20192a')
+        I.label('青  ao', 270, 120, 200, 40, '#fffef5', 8, '#20192a', 'IPAGothic', '700')
+        c.restore()
+      }
+      tag(sky[0], sky[1], '青', 'ao', pop(882, 1006, 6) * s(0, 1), { w: 96, h: 112, accent: '#3a7be0', eng: 'sky' })
+      tag(sea[0], Math.min(sea[1], 560), '青', 'ao', pop(921, 1006, 6), { w: 96, h: 112, accent: '#2f7fc4', eng: 'sea' })
+      tag(Math.min(leaf[0], 455), leaf[1] - 110, '青', 'ao', pop(958, 1006, 6), { w: 96, h: 112, accent: '#5fbf4a', eng: 'fresh leaves' })
+    })
+    return [guardAt('elder face', [-0.15, 1.7, 6.6], 50), seaT]
+  }
+}
+
+// ---------- Midori card, then the greengrocer ----------
+function market() {
+  world(false, 0.01)
+  const shop = group()
+  box(shop, '#b9b2ab', 0, -0.05, 0, 60, 0.1, 30)
+  box(shop, '#f0e4cf', 0, 3, -2.4, 12, 6, 0.3)
+  box(shop, timber('#e7b98a'), 0, 0.5, 0, 5.4, 1.0, 1.6)
+  for (let i = 0; i < 9; i++) box(shop, i % 2 ? '#fffaf0' : '#2a8a5a', -2.4 + i * 0.6, 3.05, 0.5, 0.6, 0.08, 2.4)
+  for (const x of [-2.6, 2.6]) cyl(shop, timber('#a4744e'), x, 1.6, 1.5, 0.07, 3.2)
+  // Crates sit at x -1.2 / 0 / 1.2 so the apples and greens stay clear of Leo and the host (r2: B1, B2).
+  const crate = (x) => box(shop, timber('#c98b55'), x, 1.12, 0.2, 1.1, 0.25, 1.1)
+  ;[-1.2, 0, 1.2].forEach(crate)
+  const applePile = group(scene)
+  for (let i = 0; i < 7; i++) ball(applePile, '#9ed34a', -1.2 + ((i % 4) - 1.5) * 0.26, 1.38 + (i > 3) * 0.12, 0.2 + ((i % 2) - 0.5) * 0.35, 0.17, 0.16, 0.17, 14)
+  const twig = group(shop, 0, 1.3, 0.2)
+  for (let i = 0; i < 6; i++) {
+    const L = ball(twig, '#b6e86a', (i - 2.5) * 0.18, 0.2 + rand(i) * 0.25, (rand(i * 3) - 0.5) * 0.4, 0.2, 0.06, 0.11, 10)
+    L.rotation.z = (rand(i * 7) - 0.5) * 1.2
+  }
+  const greenPile = group(scene)
+  for (let i = 0; i < 9; i++) ball(greenPile, i % 2 ? '#2f8f3a' : '#3fa94a', 1.2 + ((i % 3) - 1) * 0.3, 1.45 + rand(i) * 0.15, 0.2 + (rand(i * 2) - 0.5) * 0.5, 0.2, 0.3, 0.13, 12)
+  batch(shop)
+  const leo = player('kid', 0.9),
+    host = player('host', 0.98)
+  return (u, f) => {
+    const a = s(1130, 1370)
+    camera(lerp([0, 2.3, 10.8], [0, 2.2, 10.0], a), lerp([0, 1.7, 0], [0, 1.6, 0], a), 50)
+    // Host points at the apples (ao-ringo); Leo points at the spring leaves (aoba), then the greens (aona).
+    const appleT = visibleTarget(cam, 'apples', applePile.children[3], 18)
+    const twigT = visibleTarget(cam, 'twig', twig.children[2], 18)
+    const greenT = visibleTarget(cam, 'greens', greenPile.children[4], 18)
+    const k = s(1322, 1334)
+    const leoAim = F < 1322 ? twigT : F < 1334 ? between(twigT, greenT, k) : greenT
+    leo(-1.45, 0, 3.1, { pose: 'point', pointAt: leoAim, handId: 'leo-right', handPalette: HANDS.kid, guide: REST, lift: s(1262, 1274), em: F > 1240 ? 'joy' : 'smile', look: 1, down: F < 1262 ? 0.5 : mix(0.2, 0.35, k) })
+    host(1.6, 0, 3.1, { j: 0, pose: 'point', pointAt: appleT, handId: 'host-right', handPalette: HANDS.host, guide: REST, lift: s(1196, 1208) * (1 - s(1256, 1268)), em: 'smile', look: -1, down: F >= 1196 && F < 1268 ? 0.45 : 0.2, dir: -1 })
+    const apple = project([-1.2, 1.5, 0.2]),
+      twigp = project([0, 1.6, 0.2]),
+      greens = project([1.2, 1.6, 0.2])
+    fx.push(() => {
+      const m = pop(1013, 1134, 8)
+      tag(270, 250, '緑', 'midori', m, { w: 200, h: 150, accent: GREEN, eng: 'green, the later everyday word' })
+      tag(apple[0], apple[1] - 190, '青りんご', 'ao-ringo', pop(1238, 1378, 6), { w: 150, h: 120, accent: '#9ed34a', eng: 'green apple' })
+      tag(twigp[0], twigp[1] - 300, '青葉', 'aoba', pop(1296, 1378, 6), { w: 130, h: 120, accent: '#b6e86a', eng: 'fresh leaves' })
+      tag(greens[0], greens[1] - 190, '青菜', 'aona', pop(1360, 1384, 4), { w: 130, h: 120, accent: '#2f8f3a', eng: 'leafy greens' })
+    })
+    return [guardAt('leo face', [-1.45, 1.55, 3.1], 40), appleT, twigT, greenT]
+  }
+}
+
+// ---------- 1930, Hibiya ----------
+function hibiya() {
+  world(true, 0.016)
+  const city = group()
+  box(city, '#6f6a62', 0, -0.05, 0, 200, 0.1, 200)
+  box(city, '#9c958a', 0, 0.06, 9, 200, 0.12, 4)
+  box(city, '#9c958a', 0, 0.06, -9, 200, 0.12, 4)
+  for (let i = -6; i <= 6; i++) {
+    if (abs(i) < 1) continue
+    const h = 6 + rand(i * 2.3) * 5
+    box(city, i % 2 ? '#b98f6a' : '#d8c3a0', i * 7, h / 2, -15, 6.4, h, 7)
+    for (let y = 1.6; y < h - 1; y += 1.8) for (let x = -2.4; x <= 2.4; x += 1.2) box(city, '#4a3a2c', i * 7 + x, y, -11.45, 0.5, 0.9, 0.05)
+  }
+  batch(city)
+  const sig = signal1930(scene, 0, 0)
+  const crate = box(scene, mat('#ffffff', { map: card(256, 160, (d, w, h) => {
+    d.fillStyle = '#c69a62'
+    d.fillRect(0, 0, w, h)
+    d.strokeStyle = '#7a5a34'
+    d.lineWidth = 8
+    d.strokeRect(6, 6, w - 12, h - 12)
+    d.fillStyle = '#3a2614'
+    d.font = '900 64px "Nunito Sans"'
+    d.fillText('U.S.A.', w / 2, h / 2 + 4)
+  }) }), 1.2, 0.35, 0.8, 0.9, 0.6, 0.7)
+  const car = (x, z, dir) => {
+    const g = group(scene, x, 0, z)
+    g.rotation.y = dir
+    box(g, steel('#1d1d22'), 0, 0.55, 0, 2.4, 0.55, 1.1)
+    box(g, steel('#1d1d22'), -0.2, 1.05, 0, 1.2, 0.55, 1.0)
+    box(g, '#a9c3cf', 0.42, 1.05, 0, 0.04, 0.4, 0.85)
+    for (const [wx, wz] of [[-0.8, 0.55], [0.8, 0.55], [-0.8, -0.55], [0.8, -0.55]]) cyl(g, '#121214', wx, 0.32, wz, 0.32, 0.18, 'z', 16)
+    return g
+  }
+  car(-6, 3.2, 0)
+  car(7, -3.5, PI)
+  const walker = player('man', 0.92),
+    walker2 = player('lady', 0.92)
+  return (u, f) => {
+    const on = s(1494, 1500)
+    const r = F < 1616 ? on : 1,
+      y = F >= 1628 ? 1 : 0,
+      g = F >= 1646 ? 1 : 0
+    sig.set({ red: F < 1616 ? on : F < 1646 ? 1 : 0.35, yellow: y && F < 1646 ? 1 : y * 0.35, go: g })
+    const a = s(1384, 1600)
+    camera(lerp([5.5, 2.6, 13], [2.1, 2.9, 6.6], a), lerp([0, 2.4, 0], [0, 3.4, 0], a), 50)
+    walker(-3.2, 0.12, 8.3, { j: 2, walk: F * 0.09, em: 'calm', look: 1 })
+    walker2(-4.6 + (F - 1384) * 0.012, 0.12, 8.8, { j: 3, walk: F * 0.09, em: F > 1500 ? 'shock' : 'calm', look: 1, down: F > 1500 ? -0.8 : 0 })
+    fx.push(() => {
+      tint('#a77b4a', 0.78)
+      tint('#ffe2b8', 0.12, 'multiply')
+      grainLines(F)
+      badge('1930', pop(1395, 1500, 8), 270, 140)
+      locator('hibiya', 'HIBIYA, TOKYO', pop(1514, 1600, 8), 395, 190)
+      const P = (k) => project(sig.lamp(k)).slice(0, 2)
+      ring(...P('red'), 26, RED, pop(1614, 1630, 3))
+      ring(...P('yellow'), 26, YELLOW, pop(1627, 1648, 3))
+      ring(...P('go'), 26, GREEN, pop(1645, 1672, 3))
+      const cp = project([1.2, 0.9, 0.8])
+      ring(cp[0], cp[1], 54, '#ffd27a', pop(1585, 1616, 5))
+    })
+    return [guardAt('signal', [0, 3.75, 0.3], 40)]
+  }
+}
+
+// ---------- On paper vs the newspapers ----------
+function paper() {
+  world(true, 0.01)
+  const room = group()
+  box(room, '#5a4636', 0, 2.5, -3, 20, 8, 0.2)
+  box(room, '#6b4f3a', 0, -0.05, 0, 20, 0.1, 20)
+  box(room, timber('#a8724a'), 0, 0.9, 0, 4.6, 0.12, 2.6)
+  for (const x of [-2.1, 2.1]) box(room, timber('#7c5133'), x, 0.42, 0, 0.12, 0.84, 2.4)
+  batch(room)
+  const doc = plate(scene, basic('#ffffff', card(512, 680, (d, w, h) => {
+    d.fillStyle = '#f6ecd5'
+    d.fillRect(0, 0, w, h)
+    d.fillStyle = '#3a2a20'
+    d.font = '700 54px IPAGothic'
+    d.fillText('信号', w / 2, 80)
+    d.fillRect(60, 120, w - 120, 4)
+    d.font = '700 120px IPAGothic'
+    d.fillText('緑信号', w / 2, 270)
+    d.font = '900 44px "Nunito Sans"'
+    d.fillText('midori shingō', w / 2, 380)
+    d.fillText('GREEN SIGNAL', w / 2, 440)
+    d.fillStyle = '#8a7a6a'
+    for (let i = 0; i < 5; i++) d.fillRect(70, 510 + i * 30, w - 140 - (i % 2) * 90, 10)
+  })), -0.65, 0.97, 0.15, 1.45, 1.93, true)
+  doc.rotation.z = 0.06
+  const stamp = plate(scene, basic('#ffffff', card(256, 256, (d, w, h) => {
+    d.clearRect(0, 0, w, h)
+    d.strokeStyle = '#d8342a'
+    d.lineWidth = 14
+    d.beginPath()
+    d.arc(w / 2, h / 2, 104, 0, PI * 2)
+    d.stroke()
+    d.fillStyle = '#d8342a'
+    d.font = '700 120px IPAGothic'
+    d.fillText('緑', w / 2, h / 2 + 6)
+  }), { transparent: true }), -0.2, 0.985, 0.55, 0.7, 0.7, true)
+  const news = plate(scene, basic('#ffffff', card(560, 720, (d, w, h) => {
+    d.fillStyle = '#eee7d6'
+    d.fillRect(0, 0, w, h)
+    d.fillStyle = '#1e1a18'
+    d.font = '700 70px IPAGothic'
+    d.fillText('新聞', w / 2, 70)
+    d.fillRect(30, 120, w - 60, 6)
+    d.font = '700 64px IPAGothic'
+    d.fillText('信号機', w / 2, 190)
+    ;[
+      ['赤', '#d8342a'],
+      ['黄', '#e0a420'],
+      ['青', '#159f96'],
+    ].forEach(([k, col], i) => {
+      d.fillStyle = col
+      d.beginPath()
+      d.arc(130 + i * 150, 330, 58, 0, PI * 2)
+      d.fill()
+      d.fillStyle = '#fffaf0'
+      d.font = '700 66px IPAGothic'
+      d.fillText(k, 130 + i * 150, 334)
+    })
+    d.fillStyle = '#6a625a'
+    for (let i = 0; i < 8; i++) d.fillRect(40 + (i % 2) * 250, 450 + Math.floor(i / 2) * 50, 220, 12)
+  })), 0.3, 1.0, 0.15, 1.35, 1.75, true)
+  const chief = player('chief', 0.95)
+  return (u, f) => {
+    camera(lerp([-0.15, 3.7, 3.8], [-0.1, 3.45, 3.45], s(1672, 1960)), [-0.12, 0.95, 0.1], 52)
+    const st = F < 1772 ? 0 : 1
+    const drop = 1 - s(1766, 1774)
+    stamp.visible = F >= 1760
+    stamp.position.y = 0.985 + drop * 0.9
+    stamp.material.opacity = st ? 1 : 0.7
+    const n = s(1810, 1822)
+    news.position.x = mix(4.2, 0.3, n)
+    news.rotation.z = mix(-0.6, -0.08, n)
+    // r2 (B3): he stands behind the desk, so any hand reaching toward the paper would be hidden by the desktop.
+    // He keeps his arms at rest and the stamp carries the beat.
+    chief(-1.0, 0.0, -1.6, { pose: 'rest', handPalette: HANDS.chief, em: F < 1815 ? 'stern' : 'shock', look: 0.6, down: 0.6 })
+    fx.push(() => {
+      // Circle centres on the newspaper texture (560 x 720 px) mapped through the plate's own transform.
+      const P = (px) => project(news.localToWorld(V(px / 560 - 0.5, 0.5 - 330 / 720, 0.01))).slice(0, 2)
+      ring(...P(130), 30, RED, pop(1893, 1916, 3))
+      ring(...P(280), 30, YELLOW, pop(1915, 1940, 3))
+      ring(...P(430), 30, GO, pop(1940, 1966, 3))
+    })
+    return [guardAt('document', [-0.65, 0.97, 0.15], 60)]
+  }
+}
+
+// ---------- 1947: the people win ----------
+function law() {
+  world(true, 0.012)
+  const plaza = group()
+  box(plaza, '#a89a86', 0, -0.05, 0, 100, 0.1, 100)
+  box(plaza, '#d9c6a4', 0, 4, -9, 40, 8, 1)
+  box(plaza, timber('#8a5a3a'), 0, 0.6, 2.6, 1.4, 1.2, 0.9)
+  batch(plaza)
+  const page = plate(scene, basic('#ffffff', card(512, 400, (d, w, h) => {
+    d.fillStyle = '#f6ecd5'
+    d.fillRect(0, 0, w, h)
+    d.fillStyle = '#2a201a'
+    d.font = '700 46px IPAGothic'
+    d.fillText('道路交通取締法', w / 2, 60)
+    d.font = '900 40px "Nunito Sans"'
+    d.fillText('1947', w / 2, 116)
+    d.fillRect(40, 146, w - 80, 4)
+    d.font = '700 110px IPAGothic'
+    d.fillText('緑', 150, 270)
+    d.fillText('→', 300, 270)
+  })), 0, 1.62, 2.75, 1.3, 1.02, true)
+  page.rotation.x = -PI / 2 + 0.35
+  const crowd = Array.from({ length: 6 }, (_, i) => player(i % 2 ? 'man' : 'lady', 0.9))
+  return (u, f) => {
+    const down = s(2036, 2070)
+    camera(lerp([0, 1.9, 6.6], [0, 2.75, 4.35], down), lerp([0, 1.6, -1.2], [0, 1.55, 2.75], down), 48)
+    crowd.forEach((p, i) => {
+      const x = -3.75 + i * 1.5,
+        z = -1.2 - (i % 2) * 0.8
+      p(x, 0, z, { j: i, pose: F < 2040 ? 'cheer' : 'rest', em: 'joy', hop: F < 2040 ? 16 * abs(sin(F * 0.22 + i)) : 0, look: rand(i) - 0.5 })
+    })
+    const pt = (x, y) => project([x, 1.62 + y * 0.343, 2.75 - y * 0.94])
+    fx.push(() => {
+      badge('1947', pop(2008, 2090, 8), 270, 140)
+      const a = pt(-0.4, -0.18),
+        b = pt(-0.14, -0.18)
+      const k = s(2092, 2108)
+      if (k > 0) {
+        const c = ctx()
+        c.save()
+        c.lineWidth = 9
+        c.strokeStyle = '#d8342a'
+        c.beginPath()
+        c.moveTo(a[0], a[1])
+        c.lineTo(mix(a[0], b[0], k), mix(a[1], b[1], k))
+        c.stroke()
+        c.restore()
+      }
+      const st = s(2113, 2118)
+      if (st > 0) {
+        const q = pt(0.36, -0.18)
+        I.group(q[0], q[1], 1.6 - 0.6 * st)
+        const c = ctx()
+        c.save()
+        c.globalAlpha *= st
+        I.circle(0, 0, 56, '#fffaf0', 8, '#159f96')
+        I.label('青', 0, 4, 90, 76, '#159f96', 0, '#159f96', 'IPAGothic', '700')
+        c.restore()
+        I.end()
+      }
+    })
+    return down < 0.5 ? [guardAt('crowd', [0, 1.6, -1.4], 60)] : [guardAt('page', [0, 1.62, 2.75], 60)]
+  }
+}
+
+// ---------- A strange problem, and a hypothetical ----------
+function problem() {
+  world(false, 0.012)
+  const yard = group()
+  box(yard, '#4a4d57', 0, -0.05, 0, 200, 0.1, 8)
+  box(yard, '#b9b2ab', 0, 0.08, -6, 200, 0.16, 4)
+  for (let i = -5; i <= 5; i++) box(yard, '#e8e2cf', i * 2.6, 0.004, 0, 1.3, 0.02, 0.12)
+  batch(yard)
+  cyl(scene, steel('#a7a49c'), 2.2, 2.6, -4.2, 0.14, 5.2)
+  beam(scene, steel('#a7a49c'), [2.2, 4.9, -4.2], [0, 4.9, -4.2], 0.1)
+  const sig = signal(scene, 0, 4.62, -4.1)
+  const car = group(scene, -0.7, 0, 1.0)
+  box(car, steel('#e8eef2'), 0, 0.6, 0, 2.6, 0.6, 1.3)
+  box(car, steel('#e8eef2'), -0.1, 1.12, 0, 1.4, 0.5, 1.2)
+  box(car, '#a9c3cf', 0.62, 1.12, 0, 0.05, 0.42, 1.05)
+  for (const [wx, wz] of [[-0.85, 0.62], [0.85, 0.62], [-0.85, -0.62], [0.85, -0.62]]) cyl(car, '#1a1a1e', wx, 0.32, wz, 0.32, 0.2, 'z', 16)
+  const driver = player('man', 0.7, false)
+  return (u, f) => {
+    sig.set({ go: 1 }, { go: F >= 2390 ? DEEPBLUE : GREEN })
+    const back = F >= 2326 ? 1 : 0 // planned internal cut to the car
+    camera(lerp(lerp([-0.3, 4.5, -0.2], [-0.15, 4.55, -0.75], s(2168, 2326)), [0.9, 2.3, 5.8], back), lerp([-0.3, 4.6, -4.1], [-0.2, 2.2, -1.2], back), mix(42, 50, back))
+    driver(-0.8, 0.95, 1.05, { j: 3, em: F > 2392 ? 'shock' : 'calm', look: 0.8, down: F > 2392 ? -0.9 : 0, sweat: F > 2400 ? 0.7 : 0, sit: true })
+    const L = project(sig.lamp('go')).slice(0, 2)
+    fx.push(() => {
+      tag(L[0] + 40, L[1] - 150, '青?', 'ao?', pop(2240, 2326, 6), { w: 130, h: 116, accent: GREEN })
+      ring(...L, 40, GREEN, pop(2290, 2326, 5))
+      const w = pop(2330, 2450, 8)
+      if (w > 0) badge('WHAT IF…', w, 270, 140)
+      if (F > 2400) {
+        const d = project([-0.8, 2.2, 1.05])
+        I.label('?', d[0] + 40, d[1] - 30 + 4 * sin(F * 0.3), 60, 56, '#fffef5', 8, '#20192a')
+        I.label('?', d[0] - 30, d[1] - 50 + 4 * cos(F * 0.3), 50, 44, '#fffef5', 7, '#20192a')
+      }
+    })
+    return back < 0.55 ? [guardAt('go lamp', sig.lamp('go'), 45)] : [guardAt('driver', [-0.8, 1.95, 1.05], 40)]
+  }
+}
+
+// ---------- 1973: the bluest green allowed ----------
+function dial() {
+  world(false, 0.01)
+  const lab = group()
+  box(lab, '#d9d2c4', 0, 2.5, -2.5, 20, 7, 0.2)
+  box(lab, timber('#b88458'), 0, 0.9, 0, 4, 0.14, 1.8)
+  for (const x of [-1.8, 1.8]) box(lab, timber('#7c5133'), x, 0.42, 0, 0.12, 0.84, 1.6)
+  batch(lab)
+  const sig = signal(scene, 0, 1.55, 0.2, 1.1)
+  const g1 = new T.Color(GREEN),
+    g2 = new T.Color(DEEPBLUE),
+    edge = 0.42
+  return (u, f) => {
+    camera(lerp([-0.25, 2.1, 4.5], [0.2, 1.95, 3.75], s(2450, 2758)), [0, 1.55, 0], 46)
+    const p = F < 2609 ? 0 : edge * s(2612, 2650)
+    const col = '#' + g1.clone().lerp(g2, p).getHexString()
+    sig.set({ go: 1 }, { go: col })
+    fx.push(() => {
+      badge('1973', pop(2458, 2560, 8), 270, 130)
+      const k = s(2565, 2580)
+      if (k <= 0) return
+      const c = ctx()
+      c.save()
+      c.globalAlpha *= k
+      const x0 = 70,
+        x1 = 470,
+        y = 610
+      const g = c.createLinearGradient(x0, 0, x1, 0)
+      g.addColorStop(0, GREEN)
+      g.addColorStop(1, DEEPBLUE)
+      I.box(x0, y - 26, x1 - x0, 52, g, 5, '#20192a', 12)
+      const band = s(2645, 2660)
+      if (band > 0) {
+        c.globalAlpha = k * band
+        I.box(x0 - 6, y - 36, (x1 - x0) * edge + 6, 72, null, 6, '#fffef5', 14)
+        I.label('ALLOWED GREEN', x0 + ((x1 - x0) * edge) / 2, y - 56, 200, 22, '#fffef5', 6, '#20192a')
+        c.globalAlpha = k
+      }
+      const kx = x0 + (x1 - x0) * p
+      I.path([kx, y + 32, kx - 16, y + 58, kx + 16, y + 58], '#fffef5', 4)
+      I.label('GREEN', x0 + 40, y + 84, 100, 22, '#fffef5', 6, '#20192a')
+      I.label('BLUE', x1 - 36, y + 84, 90, 22, '#fffef5', 6, '#20192a')
+      const ok1 = pop(2676, 2758, 5),
+        ok2 = pop(2719, 2758, 5)
+      if (ok1 > 0) {
+        c.globalAlpha = k * ok1
+        I.label('✓ green enough', 170, 735, 220, 26, '#9df0a8', 7, '#20192a')
+      }
+      if (ok2 > 0) {
+        c.globalAlpha = k * ok2
+        I.label('✓ blue enough: 青', 375, 770, 230, 26, '#9fe9ff', 7, '#20192a', 'IPAGothic', '700')
+      }
+      c.restore()
+    })
+    return [guardAt('lamp', sig.lamp('go'), 50)]
+  }
+}
+
+// ---------- Dusk: crossings glowing blue-green ----------
+function glow() {
+  world(true, 0.012)
+  const { set, sig, more } = street(true, true)
+  for (const g of [sig, ...more]) g.set({ go: 1 })
+  return (u, f) => {
+    const a = s(2758, 2872)
+    camera(lerp([-14, 6.5, 11], [-5, 5.8, 9.5], a), lerp([3, 3.6, -4], [2.5, 3.8, -4], a), 54)
+    fx.push(() => tint('#1a1f4a', 0.22, 'multiply'))
+    return [guardAt('lamp', sig.lamp('go'), 20)]
+  }
+}
+
+export const shots = {
+  curb: () => crossing(false),
+  look,
+  word,
+  colors,
+  market,
+  hibiya,
+  paper,
+  law,
+  problem,
+  dial,
+  glow,
+  return: () => crossing(true),
+}

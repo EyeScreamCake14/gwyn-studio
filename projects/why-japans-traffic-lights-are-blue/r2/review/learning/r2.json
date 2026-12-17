@@ -1,0 +1,418 @@
+{
+ "episode": "Why Japan's Traffic Lights Are Blue",
+ "revision": 2,
+ "previous": {
+  "file": "../../../blue-light/review/learning/r1.json",
+  "hash": "23210253946d9a11d0aaeb071cca9d566cf4d1a9daacb321fbc70076e736abdb"
+ },
+ "feedback": "No user feedback on r1. The user installed GWYN 3.1 and asked to reread the skill and update the video to it.",
+ "outputs": [
+  {
+   "movie": "../../film-r2.mp4",
+   "report": "../film-r2/report.json",
+   "digest": "145ade9503944191822030b3c1b3a2ab74717fa622190b0baf909984a1800d62",
+   "reportDigest": "fa6309b631ada89fcaeb28a83654a4ceb88ddc75c8e7c93b0381a1a123e58aaa",
+   "frames": 3210,
+   "fps": 30,
+   "format": "portrait",
+   "audio": "SHA256=4f6aecd418e90693bccedf1e6902adf829107bad69b5e3813e8db63382482f38",
+   "flags": [
+    {
+     "frame": 669,
+     "warning": "possible hold"
+    },
+    {
+     "frame": 2170,
+     "warning": "possible hold"
+    },
+    {
+     "frame": 2171,
+     "warning": "possible hold"
+    },
+    {
+     "frame": 2452,
+     "warning": "possible hold"
+    },
+    {
+     "frame": 2453,
+     "warning": "possible hold"
+    }
+   ]
+  },
+  {
+   "movie": "../../mobile-r2.mp4",
+   "report": "../mobile-r2/report.json",
+   "digest": "c7bd0630b91bb3aaec7693b856999e682e03aaf97e8fc01b62361d9581c1e88f",
+   "reportDigest": "bac46bda954941b699e4f44b4414c1117b3e5518f39a942db6b222ad8a727ace",
+   "frames": 3210,
+   "fps": 30,
+   "format": "portrait",
+   "audio": "SHA256=4f6aecd418e90693bccedf1e6902adf829107bad69b5e3813e8db63382482f38",
+   "flags": [
+    {
+     "frame": 394,
+     "warning": "possible hold"
+    },
+    {
+     "frame": 395,
+     "warning": "possible hold"
+    },
+    {
+     "frame": 669,
+     "warning": "possible hold"
+    },
+    {
+     "frame": 2169,
+     "warning": "possible hold"
+    },
+    {
+     "frame": 2170,
+     "warning": "possible hold"
+    },
+    {
+     "frame": 2171,
+     "warning": "possible hold"
+    },
+    {
+     "frame": 2174,
+     "warning": "possible hold"
+    },
+    {
+     "frame": 2451,
+     "warning": "possible hold"
+    },
+    {
+     "frame": 2452,
+     "warning": "possible hold"
+    },
+    {
+     "frame": 2453,
+     "warning": "possible hold"
+    },
+    {
+     "frame": 2454,
+     "warning": "possible hold"
+    }
+   ]
+  }
+ ],
+ "decisions": [
+  [
+   {
+    "status": "intentional",
+    "evidence": "Possible hold at frame 669: end of the crane settling into its final framing before the cut at 670; frames 665-672 inspected, smooth ease-out. Same kind of eased hold accepted in r1 (A4)."
+   },
+   {
+    "status": "intentional",
+    "evidence": "Possible hold at frame 2170: first frames of the problem shot while its slow drift eases in; frames 2167-2176 inspected. Same kind of eased hold accepted in r1 (A4)."
+   },
+   {
+    "status": "intentional",
+    "evidence": "Possible hold at frame 2171: same ease-in as 2170. Same kind of eased hold accepted in r1 (A4)."
+   },
+   {
+    "status": "intentional",
+    "evidence": "Possible hold at frame 2452: first frames of the dial shot while its slow drift eases in; frames 2449-2456 inspected. Same kind of eased hold accepted in r1 (A4)."
+   },
+   {
+    "status": "intentional",
+    "evidence": "Possible hold at frame 2453: same ease-in as 2452. Same kind of eased hold accepted in r1 (A4)."
+   }
+  ],
+  [
+   {
+    "status": "intentional",
+    "evidence": "Possible hold at frame 394: first frames of the word close-up easing in after the cut at 392; frames 391-397 inspected. Same kind of eased hold accepted in r1 (A4)."
+   },
+   {
+    "status": "intentional",
+    "evidence": "Possible hold at frame 395: same ease-in as 394. Same kind of eased hold accepted in r1 (A4)."
+   },
+   {
+    "status": "intentional",
+    "evidence": "Possible hold at frame 669: end of the crane settling into its final framing before the cut at 670; frames 665-672 inspected, smooth ease-out. Same kind of eased hold accepted in r1 (A4)."
+   },
+   {
+    "status": "intentional",
+    "evidence": "Possible hold at frame 2169: first frames of the problem shot while its slow drift eases in; frames 2167-2176 inspected. Same kind of eased hold accepted in r1 (A4)."
+   },
+   {
+    "status": "intentional",
+    "evidence": "Possible hold at frame 2170: first frames of the problem shot while its slow drift eases in; frames 2167-2176 inspected. Same kind of eased hold accepted in r1 (A4)."
+   },
+   {
+    "status": "intentional",
+    "evidence": "Possible hold at frame 2171: first frames of the problem shot while its slow drift eases in; frames 2167-2176 inspected. Same kind of eased hold accepted in r1 (A4)."
+   },
+   {
+    "status": "intentional",
+    "evidence": "Possible hold at frame 2174: first frames of the problem shot while its slow drift eases in; frames 2167-2176 inspected. Same kind of eased hold accepted in r1 (A4)."
+   },
+   {
+    "status": "intentional",
+    "evidence": "Possible hold at frame 2451: first frames of the dial shot while its slow drift eases in; frames 2449-2456 inspected. Same kind of eased hold accepted in r1 (A4)."
+   },
+   {
+    "status": "intentional",
+    "evidence": "Possible hold at frame 2452: first frames of the dial shot while its slow drift eases in; frames 2449-2456 inspected. Same kind of eased hold accepted in r1 (A4)."
+   },
+   {
+    "status": "intentional",
+    "evidence": "Possible hold at frame 2453: first frames of the dial shot while its slow drift eases in; frames 2449-2456 inspected. Same kind of eased hold accepted in r1 (A4)."
+   },
+   {
+    "status": "intentional",
+    "evidence": "Possible hold at frame 2454: first frames of the dial shot while its slow drift eases in; frames 2449-2456 inspected. Same kind of eased hold accepted in r1 (A4)."
+   }
+  ]
+ ],
+ "strengths": "Same recording, timing and story as r1. The 3.1 hand rig and caption dock fitted the existing project without changing any other shot. Restaging the market stall fixed two hidden targets with one change.",
+ "efficiency": "Revision elapsed 00:29:52 wall clock (08:09:27 to 08:39:19 UTC), including renders and waits. Three full renders at about 14.7 fps (3:39 each); preflight sweeps took about 4 s each, so most fixes were checked without rendering. Tokens were not measured.",
+ "baselines": [],
+ "comparisons": [
+  {
+   "baseline": "revision",
+   "area": "Pointing gestures",
+   "before": "Fixed legacy arms that pointed in a general direction, with no hand review",
+   "now": "Jointed 3.1 hands aimed at live targets (sea, apples, spring leaves, greens); 10 hand sheets per export inspected",
+   "result": "improved",
+   "reason": "Every point now lands on the object named in the narration",
+   "to": "B1",
+   "from": "checks"
+  },
+  {
+   "baseline": "revision",
+   "area": "Captions and Shorts controls",
+   "before": "Captions at 760-850 of 960, under the YouTube Shorts buttons and title",
+   "now": "Captions in the Shorts dock (centre 239, y 150-620, max 370 px) and clear of faces, targets and labels",
+   "result": "improved",
+   "reason": "Checked by the 3.1 caption clearance on every frame plus a visual pass",
+   "to": "B5",
+   "from": "checks"
+  },
+  {
+   "baseline": "revision",
+   "area": "Mobile copy size",
+   "before": "Mobile 24.0 MB, larger than the 23.1 MB master",
+   "now": "Mobile 9.7 MB, master 23.3 MB",
+   "result": "improved",
+   "reason": "Constrained-quality mobile encode",
+   "to": "A7",
+   "from": "checks"
+  },
+  {
+   "baseline": "revision",
+   "area": "Targets hidden behind characters",
+   "before": "Go lamp hidden behind Leo's head, caught before delivery",
+   "now": "Apples and greens hidden behind characters, caught before delivery",
+   "result": "maintained",
+   "reason": "Same blind spot recurred; caught both times, but the automated checks still cannot see it",
+   "to": "B1",
+   "from": "A5"
+  }
+ ],
+ "usage": {
+  "time": {
+   "value": 1792,
+   "scope": "Production through Step 7",
+   "method": "Elapsed wall clock (HH:MM:SS)",
+   "source": "2026-12-17T08:09:26.929Z to 2026-12-17T08:39:19.287Z"
+  },
+  "tokens": null
+ },
+ "bugReview": {
+  "scope": "Confirmed production defects found in this revision before delivery",
+  "basis": "Preflight sweeps, hand sheets of both exports, sample and final contact sheets",
+  "ids": [
+   "B1",
+   "B2",
+   "B3",
+   "B4",
+   "B5",
+   "B6"
+  ]
+ },
+ "issues": [
+  {
+   "id": "B1",
+   "where": "market, frames 1196-1268 (host points at the apples)",
+   "observation": "Hand sheet target crop showed Leo's face: the apples sat behind Leo, so the host was pointing at his head",
+   "origin": "observed",
+   "cause": "Inked actor sprites are not sightline blockers, so visibleTarget passed a target hidden behind a character",
+   "causeStatus": "verified",
+   "missed": "Preflight passed; only the decoded hand sheet showed it",
+   "correction": "Moved the crates and produce from x ±1.7 to ±1.2 and aimed at the most central apple",
+   "verification": "Frame 1230 crop and the final hand sheet show the apples clear of Leo with the fingertip aimed at them",
+   "prevention": "Check each pointing target against actor sprite bounds in screen space",
+   "source": "review/film-r2/gesture sheets; scratchpad crop of frame 1230",
+   "status": "verified"
+  },
+  {
+   "id": "B2",
+   "where": "market, frames 1334-1384 (Leo points at the leafy greens)",
+   "observation": "Hand sheet target crop showed the host's face: the greens sat behind the host",
+   "origin": "observed",
+   "cause": "Same as B1: sprites are not sightline blockers",
+   "causeStatus": "verified",
+   "missed": "Preflight passed; only the decoded hand sheet showed it",
+   "correction": "Same stall change as B1; greens now sit between Leo and the host",
+   "verification": "Final hand sheet target crop at 1334, 1359 and 1383 shows the greens clear of the host",
+   "prevention": "As B1",
+   "source": "review/film-r2/gesture sheets",
+   "status": "verified"
+  },
+  {
+   "id": "B3",
+   "where": "paper, frames 1680-1776 (officer points at the document)",
+   "observation": "The officer's pointing hand disappeared behind the desk in every active frame",
+   "origin": "observed",
+   "cause": "He stands behind the desk; any hand drawn over the desktop in screen space is behind it in depth",
+   "causeStatus": "verified",
+   "missed": "Hand checks test the drawing, not 3D occlusion by set pieces",
+   "correction": "Restaged: arms at rest for the shot, the stamp carries the beat; his hand review removed",
+   "verification": "Full preflight clean; frames 1700, 1760, 1800 and 1900 inspected",
+   "prevention": "Before staging a point, confirm the hand path stays in front of solid set pieces",
+   "source": "review/film-r2 hand sheets (first render), final contact sheet",
+   "status": "verified"
+  },
+  {
+   "id": "B4",
+   "where": "word 431-577, law 2040-2164, problem 2175-2323, dial 2455-2758, market 1268-1378",
+   "observation": "After moving captions into the Shorts dock, some covered on-screen labels: the 青信号 card, the law page heading, the 青? tag, the colour slider and the green-apple label",
+   "origin": "observed",
+   "cause": "Overlays drawn in fx are not guards, so the caption clearance check cannot see them",
+   "causeStatus": "verified",
+   "missed": "Preflight passed; sample frames showed it",
+   "correction": "Per-range caption heights inside the dock, and the apple and greens tags raised 40 px",
+   "verification": "Final contact sheet of the decoded mobile copy at 28 points",
+   "prevention": "Register key overlays as guards, or sample a frame per caption dock change",
+   "source": "scratchpad sample sheets t4, t5 and final",
+   "status": "verified"
+  },
+  {
+   "id": "B5",
+   "where": "4 captions",
+   "observation": "Four caption lines were too wide for the 370 px Shorts dock",
+   "origin": "observed",
+   "cause": "The r1 line breaker allowed 25-27 characters; wide letters overflowed at 38 px",
+   "causeStatus": "verified",
+   "missed": "Nothing; the 3.1 caption check caught it at the first preflight",
+   "correction": "Re-broke only those four lines at natural pauses",
+   "verification": "Complete preflight has no Shorts clearance warning",
+   "prevention": "Measure caption width in the renderer font when splitting",
+   "source": "review/preflight framing JSON",
+   "status": "verified"
+  },
+  {
+   "id": "B6",
+   "where": "colors, frames 951-1007 (old man points at the leaves)",
+   "observation": "Pointing up at the tree carried his sleeve across his own face, and the first leaf target was off-screen",
+   "origin": "observed",
+   "cause": "The tree is high above a large close-framed actor",
+   "causeStatus": "verified",
+   "missed": "Nothing; preflight caught both",
+   "correction": "He points at the sea only, lowers the arm, then looks up at the tree",
+   "verification": "Complete preflight clean; hand sheets for 908-966 and 966-1008 inspected",
+   "prevention": "Keep targets within a comfortable arc of the shoulder",
+   "source": "review/preflight framing JSON, review/film-r2 gesture sheets",
+   "status": "verified"
+  },
+  {
+   "id": "A7",
+   "where": "mobile copy",
+   "observation": "r1 mobile copy (24.0 MB) was larger than the master (23.1 MB)",
+   "origin": "observed",
+   "cause": "The mobile encode used a fixed 1.6 Mbit/s target, above what CRF 16 needed for this flat-shaded film",
+   "causeStatus": "verified",
+   "missed": "No size comparison between the two copies",
+   "correction": "Project encoder: mobile uses CRF 23 capped at 1.6 Mbit/s",
+   "verification": "mobile-r2.mp4 is 9.7 MB against the 23.3 MB master; both verified at 3210 frames with the approved audio",
+   "prevention": "Assert the mobile copy is smaller than the master after encoding",
+   "source": "encode.mjs, ls of both files",
+   "status": "verified"
+  }
+ ],
+ "lessons": [
+  {
+   "category": "camera",
+   "scope": "reusable",
+   "lesson": "Inked actor sprites are not sightline blockers, so a target hidden behind a character still passes the 3D checks",
+   "evidence": "A5 in r1; B1 and B2 in r2",
+   "action": "Recorded for a future skill release; caught here on the decoded hand sheets",
+   "issue": "B1",
+   "test": "Project each target and each actor sprite box per frame and flag overlap",
+   "integrated": false
+  },
+  {
+   "category": "render",
+   "scope": "reusable",
+   "lesson": "A fixed mobile bitrate can exceed a CRF master on flat-shaded films",
+   "evidence": "A7",
+   "action": "Fixed in this project's encoder; candidate for the skill",
+   "issue": "A7",
+   "test": "Assert mobile size is below master size after encoding",
+   "integrated": false
+  },
+  {
+   "category": "animation",
+   "scope": "candidate",
+   "lesson": "A character behind a desk cannot visibly point at something lying on it",
+   "evidence": "B3",
+   "action": "Restaged with arms at rest",
+   "issue": "B3",
+   "test": "Check the hand stays in front of solid set pieces in depth",
+   "integrated": false
+  },
+  {
+   "category": "delivery",
+   "scope": "candidate",
+   "lesson": "Moving captions into the Shorts dock needs a check against labels drawn as overlays",
+   "evidence": "B4",
+   "action": "Per-range caption heights and raised tags",
+   "issue": "B4",
+   "test": "Treat key overlay labels as caption guards",
+   "integrated": false
+  }
+ ],
+ "checks": "Plan checks 33/33. Complete preflight: 3210 frames, 0 framing warnings, 0 hand failures. Both exports: 3210 frames, 30 fps, 107.0 s, H.264/AAC, decoded audio equal to the approved r1 mix (same SHA-256). Hand sheets: 10 per export, inspected for the master; the mobile sheets cover the same frames. All flags inspected with neighbouring frames. Contact sheet of the decoded mobile copy at 28 points.",
+ "limits": "No listening review: the audio is unchanged from r1 but was never checked by ear. Visual review was sampled, not every frame. The mobile hand sheets were generated but only the master sheets were viewed in full. Tokens not measured. The 1930 signal remains a schematic.",
+ "followUp": "User should watch with sound on a phone. Candidate skill improvements (sprite occlusion check, mobile size assertion, overlay caption guards) wait for a tested release.",
+ "release": {
+  "from": "3.1",
+  "to": "3.1",
+  "change": "None. Lessons recorded as candidates; the skill was not changed without a tested release.",
+  "tests": "Not run for a release.",
+  "installation": "Unchanged: GWYN 3.1 in the gwyn-studio repo.",
+  "package": ""
+ },
+ "rechecks": [
+  {
+   "id": "Issue A1",
+   "result": "Complete preflight over all 3210 frames with no framing warnings; final render framing JSON empty."
+  },
+  {
+   "id": "Issue A2",
+   "result": "Frame 2110 inspected: the law page sits above the lectern and the 緑 to 青 change is visible."
+  },
+  {
+   "id": "Issue A3",
+   "result": "Frame 1900 inspected: rings sit on the printed newspaper circles."
+  },
+  {
+   "id": "Issue A4",
+   "result": "Drift kept; remaining hold flags are eased starts and ends of shots, inspected with neighbours."
+  },
+  {
+   "id": "Issue A5",
+   "result": "Frame 300 inspected: the go lamp and its ring sit clear of Leo's head."
+  },
+  {
+   "id": "Issue A6",
+   "result": "Frame 140 inspected: the Japan outline and Tokyo pin render."
+  },
+  {
+   "id": "Issue A7",
+   "result": "Fixed in this revision; see A7."
+  }
+ ]
+}
