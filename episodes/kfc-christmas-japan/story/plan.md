@@ -82,3 +82,21 @@ See `story/references.json` and `story/research.md`. The maps use Natural Earth 
 - **The 1974 ad.** It has the red logo square, the slogan and the family in party hats (image 2).
 
 The nationwide sweep is illustrative. The TV studio is an illustrative reconstruction. Okawara is a GWYN stick figure; no likeness is claimed. The slogan's wording varies between sources, and the film follows the user's ad.
+
+## Revision 3 · photographic world
+
+The user asked for photorealistic textures, and for a world with no visible edge: buildings in city scenes and mountains in nature. Picture timing, cuts, captions, voice and mix are unchanged from r2.
+
+| Set | Change |
+|---|---|
+| Street (street-queue, statue, rush) | Photo asphalt, paving, kerbs and lane paint running 200 m. Both sides are lined with buildings that have photographic facades and lit windows. Buildings stand beside and behind the camera, there is a closing block at 215 m, and a far city ring sits at 150–260 m. Fog is thinned so the city reads. |
+| Interiors (shop, home, kindergarten, TV studio, generations) | Photo floors (tiles, old or laminate wood, hinoki, concrete) and plaster walls. A ceiling with downlights, and floor, walls and ceiling that run past the camera. Windows show a soft night city. A warm bounce light lifts the ceilings. |
+| Desk shots (calendar, october) | Photo wood desk and plaster wall, sized past the frame. |
+| Plaza (hundred) | Photo paving to 200 m, ringed by two rows of city. |
+| Fork | Photo snowfield to 300 m, a snow-capped mountain ring at 160 m, a pine forest and photo snowy paths. |
+| Carry-home | Photo snow and road, plaster houses with tiled roofs and lit windows, apartment blocks behind, and a far city. |
+| Stage (campaign-1974, slogan) | Theatre: photo plank floor, velvet curtains on three sides, a fly tower above and stage lights on a pipe. |
+| Inserts (slip-insert, slip-return) | Photo counter top and a shallow-focus night street behind. |
+| Map | Natural Earth geometry unchanged. The land has a subtle paper-grain photo texture. |
+
+Textures: 20 CC0 Poly Haven sets (`assets/tex/CREDITS.md`). UVs are in metres so every surface tiles at true scale, and anisotropic filtering with mipmaps keeps distant ground stable.

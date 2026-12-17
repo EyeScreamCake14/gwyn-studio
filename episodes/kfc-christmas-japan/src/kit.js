@@ -1,15 +1,17 @@
-// Sets, props and helpers for "Kentucky for Christmas". All shapes are original;
-// the bucket is a generic red-and-white striped design with no logo.
+// Sets, props and helpers for "Kentucky for Christmas". Surfaces use CC0 photo textures
+// (photo.js); the bucket, statue and 1974 ad are stylized reconstructions of the user's references.
 import {
   T, I, scene, cam, F, t, PI, TAU, V, C, sin, cos, abs, min, max, floor,
   world, group, box, cyl, ball, plate, mesh, mat, basic, texture, cached, halo, shadow, batch, rand, clamp, s, fx, screen,
 } from './world.js'
+import { pmat, tbox, tplane, building, cityRing, windowView, tex } from './photo.js'
 
 import japanData from './japan-data.js'
 // a plain module works in the renderer, in Node checks and in the bundled viewer
 export const japan = japanData
 
 const K = '#20192a'
+export const soft = (col, k = 0.45) => '#' + C(col).lerp(C('#ffffff'), k).getHexString()
 export const RED = '#d8262d', CREAM = '#fff6e4', TEAL = ['#139c93', '#3fd8c1']
 export const FONT = '"Nunito Sans", "WenQuanYi Zen Hei", sans-serif'
 
@@ -35,6 +37,10 @@ export function room(fog = 0.0) {
   scene.fog = null
   scene.getObjectByName('sky').visible = false
   scene.background = C('#2a1d2b')
+  // warm bounce from the floor lights ceilings and walls like a lit room
+  scene.children.forEach((o) => {
+    if (o.isHemisphereLight) { o.intensity = 2.3; o.color = C('#fff4e6'); o.groundColor = C('#d2bca4') }
+  })
   const warm = new T.PointLight('#ffd7a0', 26, 20, 1.4)
   warm.position.set(-2, 3.5, 3)
   scene.add(warm)
@@ -355,9 +361,10 @@ export function tree(p, x, y, z, k = 1, lit = 1) {
 }
 export function table(p, x, y, z, w = 2.2, d = 1.3, cloth = '#f3e7d2') {
   const g = group(p, x, y, z)
-  const top = box(g, cloth, 0, 0.76, 0, w, 0.06, d)
+  const top = tbox(g, pmat('grey_plaster', { tint: soft(cloth, 0.25), bump: 0.35 }), 0, 0.76, 0, w, 0.06, d, 1.2)
   outline(top, 0.02)
-  for (let a of [-1, 1]) for (let b of [-1, 1]) cyl(g, '#7a4a33', a * (w / 2 - 0.12), 0.38, b * (d / 2 - 0.12), 0.04, 0.76)
+  const leg = pmat('fine_grained_wood', { tint: '#c08a6a' })
+  for (let a of [-1, 1]) for (let b of [-1, 1]) cyl(g, leg, a * (w / 2 - 0.12), 0.38, b * (d / 2 - 0.12), 0.04, 0.76)
   return g
 }
 export function plateAt(p, x, y, z, r = 0.16) {
@@ -374,16 +381,26 @@ export function cake(p, x, y, z, k = 1) {
   for (let i = 0; i < 6; i++) ball(g, '#e0283a', cos(i) * 0.12, 0.2, sin(i) * 0.12, 0.035)
   return g
 }
-// Street with a striped-awning chicken shop at the end of the sidewalk.
+// Street with a striped-awning chicken shop on the right-hand sidewalk. Photo asphalt and
+// paving run 200 m ahead, both sides are lined with lit buildings, and a far city closes the view.
 export function street(era = 'now') {
   const root = group()
   const solid = group(root)
-  box(solid, '#3b3f5e', 0, -0.05, -10, 40, 0.1, 60)
-  box(solid, '#8b8fae', 2.2, 0.02, -6, 3.2, 0.1, 40)
-  for (let i = 0; i < 30; i++) box(solid, '#e9eefc', 1.2 + rand(i) * 2.4, 0.075, 8 - rand(i + 40) * 30, 0.3 + rand(i * 3) * 0.6, 0.01, 0.2)
+  tbox(solid, pmat('asphalt_02', { tint: '#9aa0b0', rough: 0.55 }), 0, -0.05, -90, 60, 0.1, 220, 3)
+  tbox(solid, pmat('concrete_pavement', { tint: '#c9cbd6' }), 2.5, 0.02, -90, 3.8, 0.1, 220, 2)
+  tbox(solid, pmat('concrete_pavement', { tint: '#c9cbd6' }), -4.4, 0.02, -90, 2.8, 0.1, 220, 2)
+  // kerbs
+  tbox(solid, pmat('grey_plaster', { tint: '#b9bcc8' }), 0.55, 0.06, -90, 0.12, 0.12, 220, 1)
+  tbox(solid, pmat('grey_plaster', { tint: '#b9bcc8' }), -2.95, 0.06, -90, 0.12, 0.12, 220, 1)
+  // lane markings
+  const paint = pmat('painted_plaster_wall', { tint: '#e8e8ee', bump: 0.3 })
+  for (let i = 0; i < 24; i++) tbox(solid, paint, -1.2, 0.002, 6 - i * 9, 0.12, 0.006, 3, 1)
+  // drifted snow at the kerbs
+  const snowM = pmat('snow_02', { tint: '#e9eefc' })
+  for (let i = 0; i < 30; i++) tbox(solid, snowM, 1.2 + rand(i) * 2.4, 0.075, 8 - rand(i + 40) * 30, 0.3 + rand(i * 3) * 0.6, 0.012, 0.2, 1)
   // shop
   const shop = group(root, 2.4, 0, -6)
-  const front = box(shop, '#efd9b5', 0, 2.5, 0, 6, 5, 3)
+  const front = tbox(shop, pmat('painted_plaster_wall', { tint: '#f3dcb6' }), 0, 2.5, 0, 6, 5, 3, 2)
   outline(front, 0.008)
   plate(shop, basic('#ffcf7a'), -0.6, 1.25, 1.51, 3.2, 1.9)
   plate(shop, basic('#7a3d28'), 2.0, 1.15, 1.51, 1.1, 2.3)
@@ -393,15 +410,22 @@ export function street(era = 'now') {
   outline(aw, 0.02)
   const sign = plate(shop, basic('#ffffff', signTex()), 0, 3.85, 1.52, 1.2, 1.2)
   const glow = halo(shop, -0.6, 1.4, 1.9, 4.2, '#ffb75a', 0.55)
-  // Colonel statue beside the door (dressed per shot via the statue actor in close-ups)
-  // neighbours and distance
-  for (let i = 0; i < 10; i++) {
-    const side = i % 2 ? 1 : -1,
-      hgt = 6 + rand(i * 5) * 9
-    const b = box(root, mat('#ffffff', { map: windowsTex(i % 4, 0.55) }), side < 0 ? -5 - rand(i) * 2 : 8.2 + rand(i) * 2, hgt / 2, -12 - i * 4.5, 4, hgt, 4)
+  // neighbours beside the shop, then both sides of the street into the distance
+  building(root, 7.6, -6.5, 4, 4, 9, 0, 1, 0.5)
+  building(root, -2.9 + 0.6, -6.5, 2.8, 4, 7.5, 1, 2, 0.5)
+  for (let i = 0; i < 26; i++) {
+    const z = -12 - i * 8,
+      w = 7 + rand(i * 3) * 2
+    building(root, 9.8 + rand(i) * 1.5, z, 7, w - 0.6, 8 + rand(i * 5) * 22, (i + 1) % 5, i, 0.4 + rand(i + 2) * 0.25)
+    building(root, -10.2 - rand(i + 9) * 1.5, z + 3, 8, w - 0.6, 8 + rand(i * 7) * 26, (i + 3) % 5, i + 30, 0.4 + rand(i + 5) * 0.25)
   }
-  box(root, mat('#ffffff', { map: windowsTex(9, 0.5) }), 7.6, 4, -6, 4, 8, 4)
-  box(root, mat('#ffffff', { map: windowsTex(8, 0.5) }), -2.9, 3.5, -6, 4, 7, 4)
+  // buildings beside the camera and behind it, so a reverse or wide view never finds an edge
+  for (let i = 0; i < 4; i++) {
+    building(root, 9.6, 2 + i * 8, 7, 7.4, 9 + rand(i) * 9, i % 5, 60 + i)
+    building(root, -10.2, 2 + i * 8, 8, 7.4, 9 + rand(i + 3) * 12, (i + 2) % 5, 70 + i)
+  }
+  building(root, -1, -215, 40, 10, 34, 1, 80, 0.5)
+  cityRing(root, 0, -60, 150, 260, 46, 11, 18, 70)
   // lamp posts (solid foreground blockers) with warm heads
   const lamps = group(root)
   for (let i = 0; i < 4; i++) {
@@ -409,6 +433,13 @@ export function street(era = 'now') {
     const pole = cyl(lamps, '#2a2b3d', 3.95, 1.6, z, 0.06, 3.2)
     ball(lamps, mat('#ffe6a8', { emissive: '#ffc060', emissiveIntensity: 1 }), 3.95, 3.25, z, 0.16)
     halo(root, 3.95, 3.25, z, 1.6, '#ffc060', 0.5)
+  }
+  for (let i = 4; i < 30; i++) {
+    const z = 6 - i * 6
+    cyl(root, '#2a2b3d', 3.95, 1.6, z, 0.06, 3.2)
+    ball(root, mat('#ffe6a8', { emissive: '#ffc060', emissiveIntensity: 1 }), 3.95, 3.25, z, 0.16)
+    cyl(root, '#2a2b3d', -3.9, 1.6, z - 3, 0.06, 3.2)
+    ball(root, mat('#ffe6a8', { emissive: '#ffc060', emissiveIntensity: 1 }), -3.9, 3.25, z - 3, 0.16)
   }
   // string lights across the street
   for (let j = 0; j < 3; j++)
@@ -419,19 +450,36 @@ export function street(era = 'now') {
   batch(solid)
   return { root, solid, shop, lamps, door: V(4.4, 1.3, -4.4), sign }
 }
-// Interior room box; walls face the camera at -z, left and right.
-export function interior(wall = '#f1d8b8', floorCol = '#9b6b4b', w = 8, d = 7, hgt = 3.2) {
+// Interior room: photo floor and walls, a ceiling with downlights, and side walls, floor and
+// ceiling that run forward past the camera, so no edge of the set is ever in view.
+export function interior(wall = '#f1d8b8', floorCol = '#9b6b4b', w = 8, d = 7, hgt = 3.2, o = {}) {
   const g = group()
-  box(g, floorCol, 0, -0.05, 0, w, 0.1, d)
-  const back = box(g, wall, 0, hgt / 2, -d / 2, w, hgt, 0.1)
-  box(g, wall, -w / 2, hgt / 2, 0, 0.1, hgt, d)
-  box(g, wall, w / 2, hgt / 2, 0, 0.1, hgt, d)
-  box(g, '#ffffff', 0, hgt - 0.05, -d / 2 + 0.06, w, 0.1, 0.02)
+  const front = 14,
+    len = d / 2 + front,
+    mid = (front - d / 2) / 2
+  const fm = pmat(o.floor ?? 'laminate_floor', { tint: soft(floorCol, o.floorSoft ?? 0.35), rough: 0.7 })
+  tbox(g, fm, 0, -0.05, mid, w, 0.1, len, o.floorTile ?? 2)
+  const wm = pmat(o.wall ?? 'painted_plaster_wall', { tint: wall, bump: 0.5 })
+  const back = tbox(g, wm, 0, hgt / 2, -d / 2, w, hgt, 0.1, 2.5)
+  const left = tbox(g, wm, -w / 2, hgt / 2, mid, 0.1, hgt, len, 2.5)
+  const right = tbox(g, wm, w / 2, hgt / 2, mid, 0.1, hgt, len, 2.5)
+  // skirting and cornice
+  const trim = pmat('painted_plaster_wall', { tint: '#f4f1ea', bump: 0.2 })
+  tbox(g, trim, 0, 0.06, -d / 2 + 0.06, w, 0.12, 0.03, 1)
+  tbox(g, trim, 0, hgt - 0.05, -d / 2 + 0.06, w, 0.1, 0.02, 1)
+  // ceiling with recessed lights
+  tbox(g, pmat('painted_plaster_wall', { tint: o.ceiling ?? '#efece6', bump: 0.3 }), 0, hgt + 0.05, mid, w, 0.1, len, 3)
+  const lamp = mat('#fff6dc', { emissive: '#ffe9b8', emissiveIntensity: 1 })
+  for (let x = -w / 2 + 1.5; x < w / 2 - 1; x += 2.5)
+    for (let z = -d / 2 + 1.2; z < front; z += 2.5) {
+      cyl(g, lamp, x, hgt - 0.005, z, 0.09, 0.01, 'y', 16)
+    }
+  g.userData = { walls: [back, left, right], floor: g.children[0] }
   return g
 }
 export function snowWindow(p, x, y, z, w = 1.4, h = 1.1) {
   const g = group(p, x, y, z)
-  plate(g, basic('#2b3a78'), 0, 0, 0.006, w, h) // glass sits in front of the frame's face: no z-fighting
+  plate(g, basic('#ffffff', windowView(1 + floor(x * 3 + z))), 0, 0, 0.006, w, h) // glass in front of the frame: no z-fighting
   const frame = box(g, '#ffffff', 0, 0, -0.02, w + 0.12, h + 0.12, 0.04)
   box(g, '#ffffff', 0, 0, 0.02, 0.05, h, 0.03)
   box(g, '#ffffff', 0, 0, 0.02, w, 0.05, 0.03)
@@ -485,7 +533,7 @@ export const proj = (lon, lat) => [(lon - lon0) * kx, -(lat - lat0)]
 export function relief(p) {
   const g = group(p)
   const sea = plate(g, basic('#2c6fb3'), 0, -0.02, 0, 60, 60, true)
-  const land = mat('#f1dfb4')
+  const land = pmat('painted_plaster_wall', { tint: '#ffe7b0', bump: 0.6 })
   for (const ring of japan.rings) {
     const shape = new T.Shape(ring.map(([lo, la]) => new T.Vector2((lo - lon0) * kx, (la - lat0))))
     const geo = new T.ExtrudeGeometry(shape, { depth: 0.12, bevelEnabled: false })

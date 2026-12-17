@@ -30,6 +30,8 @@ export function frame(f) {
   actors.forEach((hide) => hide())
 }
 const shared = new Set()
+// keep a resource alive across shots (release() skips it)
+export const keep = (o) => (shared.add(o), o)
 export function canvas(w, h = w) {
   let c = document.createElement('canvas')
   c.width = w
@@ -343,7 +345,8 @@ export function release() {
   let garbage = new Set()
   scene.traverse((o) => {
     if (o.isInstancedMesh) garbage.add(o)
-    for (let obj of [o.geometry, o.material, o.material?.map]) if (obj && !shared.has(obj)) garbage.add(obj)
+    const ms = [o.material].flat()
+    for (let obj of [o.geometry, ...ms, ...ms.map((m) => m?.map)]) if (obj && !shared.has(obj)) garbage.add(obj)
   })
   garbage.forEach((o) => o.dispose())
 }

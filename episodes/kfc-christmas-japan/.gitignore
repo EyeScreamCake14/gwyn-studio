@@ -13,3 +13,4 @@ viewer.html
 __pycache__/
 *.pyc
 input/
+!assets/tex/*.jpg

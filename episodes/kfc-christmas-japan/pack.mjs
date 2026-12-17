@@ -11,6 +11,8 @@ const bundle = await build({
 })
 const data = (f, type) => 'data:' + type + ';base64,' + readFileSync(f).toString('base64')
 let js = bundle.outputFiles[0].text
+// inline the photo textures so the viewer is one self-contained file
+js = js.replace(/\.\/assets\/tex\/[a-z0-9_]+\.jpg/g, (f) => data(f, 'image/jpeg'))
 let assets =
   'window.filmFile=' +
   JSON.stringify(JSON.parse(readFileSync('assets/timing.json', 'utf8'))).replaceAll('<', '\\u003c') +

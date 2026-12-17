@@ -1,0 +1,394 @@
+{
+ "episode": "Kentucky for Christmas",
+ "revision": 2,
+ "previous": {
+  "file": "r1.json",
+  "hash": "0c4610319c5d69225c209901ced518d319a3003cb1862512abe7fe907a19a5a9"
+ },
+ "feedback": "User asked for photorealistic textures and no visible world edges",
+ "outputs": [
+  {
+   "movie": "../../film-r3.mp4",
+   "report": "../film-r3/report.json",
+   "digest": "035cc170046e152f66e4e962db1847a1c3cb4434b92a4c46a8557930f525c3ff",
+   "reportDigest": "92e831e242045b3fe764a69df7af9343be310c6e5875a783ba7a4511db6fdf2f",
+   "frames": 2971,
+   "fps": 30,
+   "format": "portrait",
+   "audio": "SHA256=670dea2b078dc1f5223ebdd516f36b505e7a69420df0439b20b3f1cb545df7a9",
+   "flags": [
+    {
+     "frame": 2415,
+     "warning": "possible abrupt motion"
+    },
+    {
+     "frame": 2421,
+     "warning": "possible abrupt motion"
+    },
+    {
+     "frame": 2451,
+     "warning": "possible abrupt motion"
+    },
+    {
+     "frame": 2457,
+     "warning": "possible abrupt motion"
+    }
+   ]
+  },
+  {
+   "movie": "../../mobile-r3.mp4",
+   "report": "../mobile-r3/report.json",
+   "digest": "4d6c5f9327a8f714ef93adb6b653ecee83fbf9075689b8e7cdfe333984896e08",
+   "reportDigest": "00b4436b25f0b018844d7ac03eaa1bfb25d801abcffe0f1dd0ee4320f3cb6045",
+   "frames": 2971,
+   "fps": 30,
+   "format": "portrait",
+   "audio": "SHA256=670dea2b078dc1f5223ebdd516f36b505e7a69420df0439b20b3f1cb545df7a9",
+   "flags": [
+    {
+     "frame": 2415,
+     "warning": "possible abrupt motion"
+    },
+    {
+     "frame": 2421,
+     "warning": "possible abrupt motion"
+    },
+    {
+     "frame": 2451,
+     "warning": "possible abrupt motion"
+    },
+    {
+     "frame": 2457,
+     "warning": "possible abrupt motion"
+    }
+   ]
+  }
+ ],
+ "decisions": [
+  [
+   {
+    "status": "intentional",
+    "evidence": "Frames 2413–2422 inspected: the planned 6-frame warm-white era flash centred on 2417. Flags 2415 and 2421 are its ramp in and out. Framing and cast are identical either side."
+   },
+   {
+    "status": "intentional",
+    "evidence": "Frames 2413–2422 inspected: the planned 6-frame warm-white era flash centred on 2417. Flags 2415 and 2421 are its ramp in and out. Framing and cast are identical either side."
+   },
+   {
+    "status": "intentional",
+    "evidence": "Frames 2449–2458 inspected: the planned 6-frame era flash centred on 2453. Flags 2451 and 2457 are its ramp in and out. The era swap happens under the white."
+   },
+   {
+    "status": "intentional",
+    "evidence": "Frames 2449–2458 inspected: the planned 6-frame era flash centred on 2453. Flags 2451 and 2457 are its ramp in and out. The era swap happens under the white."
+   }
+  ],
+  [
+   {
+    "status": "intentional",
+    "evidence": "Frames 2413–2422 inspected: the planned 6-frame warm-white era flash centred on 2417. Flags 2415 and 2421 are its ramp in and out. Framing and cast are identical either side."
+   },
+   {
+    "status": "intentional",
+    "evidence": "Frames 2413–2422 inspected: the planned 6-frame warm-white era flash centred on 2417. Flags 2415 and 2421 are its ramp in and out. Framing and cast are identical either side."
+   },
+   {
+    "status": "intentional",
+    "evidence": "Frames 2449–2458 inspected: the planned 6-frame era flash centred on 2453. Flags 2451 and 2457 are its ramp in and out. The era swap happens under the white."
+   },
+   {
+    "status": "intentional",
+    "evidence": "Frames 2449–2458 inspected: the planned 6-frame era flash centred on 2453. Flags 2451 and 2457 are its ramp in and out. The era swap happens under the white."
+   }
+  ]
+ ],
+ "strengths": "The photo textures (CC0 Poly Haven: asphalt, paving, plaster, brick, tile facades, wood floors, snow, rock, velvet) give every set real material grain while the inked cast still reads cleanly against them. City shots now end in skylines of lit buildings in every direction, the fork shows two layered snowy ranges with aerial haze, and interiors have ceilings, cornices and window views, so no frame shows the edge of the world. Approved audio, captions, timing and the 2,971-frame runtime are unchanged.",
+ "efficiency": "Revision clock 00:27:12 from the first texture-library query to the end of Step 7. That is a lower bound: the skill reread before that query is not included. The mountain fix re-rendered only frames 975–1036 instead of the whole film. Full renders are slower with photo materials (about 2.3–4.8 fps, against a faster r2 render). Token usage counters are not available in this session.",
+ "baselines": [],
+ "comparisons": [
+  {
+   "baseline": "revision",
+   "area": "World edges",
+   "before": "Sets ended in flat colour or open sky; the fork had no horizon features",
+   "now": "Every city shot ends in a lit skyline and the fork ends in two layered mountain ranges",
+   "result": "improved",
+   "reason": "Inspected on cut sheets and full frames",
+   "from": "strengths",
+   "to": "strengths"
+  },
+  {
+   "baseline": "revision",
+   "area": "Surface material",
+   "before": "Flat colour materials",
+   "now": "CC0 photo textures on ground, walls, floors, roofs and rock",
+   "result": "improved",
+   "reason": "The user asked for photorealistic textures; verified on all 22 shots",
+   "from": "strengths",
+   "to": "strengths"
+  },
+  {
+   "baseline": "revision",
+   "area": "Render speed",
+   "before": "Faster flat-material render",
+   "now": "About 2.3–4.8 fps with photo materials",
+   "result": "regressed",
+   "reason": "Photo maps and denser geometry cost render time; quality kept",
+   "from": "efficiency",
+   "to": "efficiency"
+  }
+ ],
+ "usage": {
+  "time": {
+   "value": 1632,
+   "scope": "Revision work through Step 7 (lower bound; skill reread not timed)",
+   "method": "Elapsed wall clock (HH:MM:SS)",
+   "source": "review/clock-r3-elapsed.json: 2026-12-17T08:49:30.447Z to 2026-12-17T09:16:42.804Z"
+  },
+  "tokens": null
+ },
+ "bugReview": {
+  "scope": "Confirmed production defects in the film, its source and its tooling",
+  "basis": "Reviewed every finding from the texture contact sheets, the full-resolution review, verify.py and the encode logs in this revision",
+  "ids": [
+   "B1",
+   "B2",
+   "B3",
+   "B4",
+   "B5",
+   "B6",
+   "B7",
+   "B8",
+   "A13"
+  ]
+ },
+ "issues": [
+  {
+   "id": "B1",
+   "where": "Render of every shot",
+   "observation": "The first photo render crashed in release() when a mesh had a material array (building facades).",
+   "origin": "observed",
+   "cause": "release() assumed one material per mesh.",
+   "causeStatus": "verified",
+   "missed": "New multi-material buildings were the first in this project.",
+   "correction": "release() flattens material arrays before disposing; shared photo materials are marked with keep().",
+   "verification": "The full 2,971-frame render completed, exit 0.",
+   "prevention": "Flatten materials wherever resources are disposed.",
+   "source": "src/world.js",
+   "status": "verified"
+  },
+  {
+   "id": "B2",
+   "where": "fork and other sets using photo.js",
+   "observation": "Render stopped with \"abs is not defined\" in photo.js.",
+   "origin": "observed",
+   "cause": "abs was used without being imported from world.js.",
+   "causeStatus": "verified",
+   "missed": "Not caught by npm run check, which does not build sets.",
+   "correction": "Added abs to the import.",
+   "verification": "Test frames and the full render complete.",
+   "prevention": "Run a short preview render after adding a module.",
+   "source": "src/photo.js",
+   "status": "verified"
+  },
+  {
+   "id": "B3",
+   "where": "Render server",
+   "observation": "Photo textures failed to load because the local render server refused .jpg.",
+   "origin": "observed",
+   "cause": "The server whitelist had no jpg type.",
+   "causeStatus": "verified",
+   "missed": "First use of image files in this starter.",
+   "correction": "Added .jpg with image/jpeg.",
+   "verification": "Textures appear in all rendered frames.",
+   "prevention": "Match the server whitelist to every asset type used.",
+   "source": "render.mjs",
+   "status": "verified"
+  },
+  {
+   "id": "B4",
+   "where": "Interiors (shop, home, studio, generations)",
+   "observation": "The first photo interiors were muddy and dark, with purple-grey ceilings.",
+   "origin": "observed",
+   "cause": "The night hemisphere and colour-multiplied photo maps darkened the rooms.",
+   "causeStatus": "verified",
+   "missed": "Seen on the first contact sheet.",
+   "correction": "Warm hemisphere bounce in room(); walls tinted with the full set colour; ceilings with downlights.",
+   "verification": "Contact sheets tex3/tex4 and frames 839–843, 957–961 and 2860–2970 show warm, readable rooms.",
+   "prevention": "Check an interior frame after changing the material model.",
+   "source": "review/tex1, review/tex3",
+   "status": "verified"
+  },
+  {
+   "id": "B5",
+   "where": "fork 975–1036",
+   "observation": "The first mountain band rendered almost black.",
+   "origin": "observed",
+   "cause": "The snow photo was multiplied by the dark-rock map and the night light.",
+   "causeStatus": "verified",
+   "missed": "Seen on the first contact sheet.",
+   "correction": "Replaced by the B7 rebuild.",
+   "verification": "Superseded by B7, which is verified.",
+   "prevention": "Preview nature sets at night before the full render.",
+   "source": "review/tex2",
+   "status": "verified"
+  },
+  {
+   "id": "B6",
+   "where": "Map shots",
+   "observation": "The Natural Earth land took on an orange, then a grey cast with the photo material.",
+   "origin": "observed",
+   "cause": "The tint multiplied a coloured photo.",
+   "causeStatus": "verified",
+   "missed": "Seen on contact sheets.",
+   "correction": "painted_plaster_wall tinted #ffe7b0 keeps the map colours with subtle grain.",
+   "verification": "Frames 0060 and 0700 show the correct land colour, pins and credit.",
+   "prevention": "Tint neutral photos only.",
+   "source": "src/kit.js",
+   "status": "verified"
+  },
+  {
+   "id": "B7",
+   "where": "fork 975–1036",
+   "observation": "In the first full r3 render the mountains looked like tall crystal spikes with vertical streaks, not real ranges.",
+   "origin": "observed",
+   "cause": "UVs were 25 m wide by 4 m tall, and the faces leaned toward the camera (radius shrank with height).",
+   "causeStatus": "verified",
+   "missed": "The tex2 sheet was small, so the stretch was missed until the full-resolution review.",
+   "correction": "Rebuilt mountains() as a polar heightfield with ridged noise, two layered ranges (near 200 m, far 430 m), slope-length UVs, rock on steep faces, snow on gentle high ground and distance haze.",
+   "verification": "Frames 0975, 1000 and 1030 rendered and inspected; mobile-r3 frame at 33.4 s shows the same ranges after compression.",
+   "prevention": "Inspect nature sets at full resolution, and keep UVs metric along the slope.",
+   "source": "scratchpad mt.jpg, out/1000.jpg",
+   "status": "verified"
+  },
+  {
+   "id": "B8",
+   "where": "Encoding",
+   "observation": "The first r3 re-encode failed because the output names lacked .mp4, so verify.py ran on the older r3 files.",
+   "origin": "observed",
+   "cause": "encode.mjs passes the name straight to ffmpeg with -n (no overwrite).",
+   "causeStatus": "verified",
+   "missed": "The verify output looked normal; the encode log showed the error.",
+   "correction": "Removed the undelivered r3 files and encoded film-r3.mp4 and mobile-r3.mp4 again.",
+   "verification": "New digests recorded in this review; files timestamped after the fork re-render; mobile frame shows the new mountains.",
+   "prevention": "Always pass the .mp4 name, and check the encode log, not only verify.",
+   "source": "encode log",
+   "status": "verified"
+  },
+  {
+   "id": "A13",
+   "where": "october 2514–2572",
+   "observation": "The pen is hidden behind the fist, so the shot reads as a hand on the slip rather than clearly writing.",
+   "origin": "observed",
+   "cause": "The hand's orientation hides the pen, which is held in the socket.",
+   "causeStatus": "verified",
+   "missed": "Found during caption review.",
+   "correction": "Not corrected in this cut.",
+   "verification": "Rechecked in r3: frames 2505, 2528 and 2560 still show the pen hidden behind the fist.",
+   "prevention": "Check that a held tool is visible in a writing pose.",
+   "source": "out/2528.jpg",
+   "status": "open"
+  }
+ ],
+ "lessons": [
+  {
+   "category": "models",
+   "scope": "reusable",
+   "lesson": "Give photo textures metric UVs measured along the surface, including slopes, so they never stretch.",
+   "evidence": "B7",
+   "action": "Applied in mountains() and the metric box and plane helpers.",
+   "issue": "B7",
+   "test": "Render a frame at full resolution and confirm a 1 m texture feature is about square on the slope."
+  },
+  {
+   "category": "models",
+   "scope": "reusable",
+   "lesson": "Close every horizon: skylines for city shots, layered ranges with haze for nature shots, and ceilings plus extended floors for interiors.",
+   "evidence": "B7",
+   "action": "Applied across all 22 shots; candidate for the starter.",
+   "issue": "B7",
+   "test": "Sample the first, middle and last frame of every shot and confirm the background ends in buildings, terrain or a ceiling, never flat colour or a mesh edge."
+  },
+  {
+   "category": "render",
+   "scope": "reusable",
+   "lesson": "Judge photoreal sets at full resolution; small contact sheets hide stretch and shape errors.",
+   "evidence": "B7",
+   "action": "Applied in this review.",
+   "issue": "B7",
+   "test": "Inspect at least one 720 × 1280 frame per changed set before the full render."
+  },
+  {
+   "category": "delivery",
+   "scope": "episode",
+   "lesson": "Read the encode log; verify.py will pass on a stale file.",
+   "evidence": "B8",
+   "action": "Applied here.",
+   "issue": "B8"
+  }
+ ],
+ "checks": "npm run check (0 failures); full preflight (2,971 frames) before the full render; fork re-render 975–1036; every cut (c−1, c) on a sheet; full-resolution crops in moving shots for texture shimmer; era-flash frames 2413–2458; earlier fix ranges 839–843, 957–961, 2750–2784, 2860–2970 and 2505–2560; verify.py on master and mobile (4 intentional flags each); approved audio digest unchanged; A/V sync by cross-correlation (0 ms); mobile frame at 33.4 s; viewer loads with no errors.",
+ "limits": "I can't listen, so audio is judged from its unchanged digest and the sync measurement. Not played on an iPad. Shimmer was checked on sampled consecutive frames, not on every moving frame. The revision clock starts at the first texture query, so it under-counts the skill reread. Token counts are unavailable.",
+ "followUp": "A13: re-pose the October writing hand so the pen shows, if the user wants it.",
+ "release": {
+  "from": "2.8",
+  "to": "2.8",
+  "change": "No skill change. Photo materials, horizon closing and slope UVs are candidates for the starter once tested on a second film.",
+  "tests": "None run against the skill; episode checks are listed above.",
+  "installation": "Unchanged: Gwyn 2.8 remains installed.",
+  "package": "None"
+ },
+ "rechecks": [
+  {
+   "id": "Issue A1",
+   "result": "Still verified: both r3 files are 2,971 frames and 99.033 s; the reconstructed bucket, statue and ad are unchanged (frames 0060, 2700)."
+  },
+  {
+   "id": "Issue A2",
+   "result": "Still verified: snow and the map credit are visible in frames 0060 and 0700."
+  },
+  {
+   "id": "Issue A3",
+   "result": "Still verified: generations frames 2413–2458 show only the intended cast for each era."
+  },
+  {
+   "id": "Issue A4",
+   "result": "Still verified: frames 2750–2784 show a continuous slip handoff in front of the new bokeh plate; no flag at 2766."
+  },
+  {
+   "id": "Issue A5",
+   "result": "Still verified: verify.py reports no hold flags on either r3 file."
+  },
+  {
+   "id": "Issue A6",
+   "result": "Still verified: the new photo window view is stable in frames 839–843 and 957–961; no reversal flags."
+  },
+  {
+   "id": "Issue A7",
+   "result": "Still verified: caption positions are unchanged and the cut sheet shows them clear of hands and faces."
+  },
+  {
+   "id": "Issue A8",
+   "result": "Still verified: frames 2860–2970 keep the slip and the kid visible."
+  },
+  {
+   "id": "Issue A9",
+   "result": "Still verified: the rebuilt viewer (textures inlined) loads headlessly with no console errors."
+  },
+  {
+   "id": "Issue A10",
+   "result": "Still verified: the cut sheet shows readable inserts and full figures."
+  },
+  {
+   "id": "Issue A11",
+   "result": "Unchanged: the same 305-word alignment is used."
+  },
+  {
+   "id": "Issue A12",
+   "result": "Still verified: approved audio digest matches (SHA256=670dea2b…); A/V offset 0 ms against the take."
+  },
+  {
+   "id": "Issue A13",
+   "result": "Still open: frames 2505, 2528 and 2560 still hide the pen. Carried forward."
+  }
+ ]
+}

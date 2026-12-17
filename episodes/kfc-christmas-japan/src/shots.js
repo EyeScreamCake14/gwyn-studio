@@ -9,6 +9,8 @@ import {
   night, room, street, interior, bucket3D, slip3D, hand3D, tree, table, plateAt, cake, snow, snowWindow, bubble, turkey, cross, g2d,
   heldBucket, raisedBucket, heldSlip, heldMic, relief, locator, proj, outline, stripes, RED, CREAM, TEAL, FONT, japan, iconTex, resetHooks, runHooks, japanSweep, roundel, wordmark, mapCredit, drawBucket,
 } from './kit.js'
+import { pmat, tbox, tplane, building, cityRing, mountains, pine, bokehStreet, curtain } from './photo.js'
+import { soft } from './kit.js'
 
 const K = '#20192a'
 const HAIR = '#1b1722'
@@ -41,10 +43,10 @@ const pop = (a, b = a + 8) => {
 // ---------- 1 · street queue ----------
 const STATUE = [0.3, 0.3, -4.3]
 function streetSet(era, withStatue = true) {
-  night(0.028)
+  night(0.011)
   const st = street(era)
   snow(80, 0.85)
-  const plinth = box(scene, '#8b8fae', STATUE[0], 0.15, STATUE[2], 0.9, 0.3, 0.9)
+  const plinth = tbox(scene, pmat('concrete_floor', { tint: '#b9bccb' }), STATUE[0], 0.15, STATUE[2], 0.9, 0.3, 0.9, 1)
   outline(plinth, 0.02)
   if (withStatue) {
     const fig = actor('statueSanta', 0.78)
@@ -85,9 +87,11 @@ function insertSet() {
   scene.fog = null
   scene.getObjectByName('sky').visible = false
   scene.background = C('#1a1d3e')
-  for (let i = 0; i < 16; i++)
-    halo(scene, (rand(i) - 0.5) * 7, (rand(i + 5) - 0.3) * 6, -5 - rand(i + 9) * 3, 1.2 + rand(i * 2) * 1.6, ['#ffc060', '#ff6a5a', '#7ad0ff', '#ffe6a0'][i % 4], 0.45)
-  const counter = box(scene, '#f6efe2', 0, -0.95, -0.2, 6, 0.1, 2)
+  // out-of-focus street behind the counter, larger than any view of it
+  plate(scene, basic('#ffffff', bokehStreet(3), { fog: false }), 0, 0.6, -9, 16, 16)
+  for (let i = 0; i < 10; i++)
+    halo(scene, (rand(i) - 0.5) * 7, (rand(i + 5) - 0.3) * 6, -5 - rand(i + 9) * 3, 1.2 + rand(i * 2) * 1.6, ['#ffc060', '#ff6a5a', '#7ad0ff', '#ffe6a0'][i % 4], 0.3)
+  const counter = tbox(scene, pmat('painted_plaster_wall', { tint: '#f6efe2', rough: 0.45, bump: 0.4 }), 0, -0.95, -0.2, 6, 0.1, 2, 0.8)
   box(scene, mat('#ffffff', { map: stripes(12) }), 0, -1.5, 0.79, 6, 1.0, 0.02)
 }
 function slipInsert() {
@@ -108,7 +112,7 @@ function slipInsert() {
 function shopInterior(era = 'now') {
   room()
   const old = era === '1970'
-  const g = interior(old ? '#e9a65a' : '#f3e1c6', old ? '#7a5034' : '#c9b8a6', 9, 7, 3.4)
+  const g = interior(old ? '#e9a65a' : '#f3e1c6', old ? '#7a5034' : '#c9b8a6', 9, 7, 3.4, { floor: old ? 'old_wooden_floor_01' : 'floor_tiles_02', floorTile: old ? 2 : 1.6, ceiling: old ? '#efe2c8' : '#f1efea' })
   // menu panels with simple food icons, no text
   for (let i = 0; i < 3; i++) {
     const pnl = box(g, old ? '#5b3424' : '#2d2a3d', -1.6 + i * 1.6, 2.5, -3.42, 1.4, 0.8, 0.04)
@@ -121,10 +125,10 @@ function shopInterior(era = 'now') {
     }))), -1.6 + i * 1.6, 2.5, -3.39, 1.3, 0.72)
   }
   const counter = group(g, 0, 0, -1.4)
-  const top = box(counter, '#f6efe2', 0, 0.88, 0, 5, 0.08, 0.9)
+  const top = tbox(counter, pmat('painted_plaster_wall', { tint: '#f6efe2', rough: 0.45, bump: 0.4 }), 0, 0.88, 0, 5, 0.08, 0.9, 0.8)
   outline(top, 0.01)
   box(counter, mat('#ffffff', { map: stripes(16) }), 0, 0.42, 0.45, 5, 0.84, 0.02)
-  box(counter, old ? '#c0612b' : '#b8322c', 0, 0.42, 0, 5, 0.84, 0.88)
+  tbox(counter, pmat('fine_grained_wood', { tint: old ? '#e08a5a' : '#d8504a' }), 0, 0.42, 0, 5, 0.84, 0.88, 1)
   const register = box(counter, '#4a4f6b', 1.6, 1.1, 0, 0.5, 0.36, 0.4)
   outline(register, 0.04)
   return { g, counter }
@@ -197,8 +201,8 @@ const floor = Math.floor
 function calendar() {
   room()
   scene.background = C('#f2d9b8')
-  const desk = box(scene, '#9b6b4b', 0, -0.05, 0, 6, 0.1, 4)
-  box(scene, '#f2d9b8', 0, 1.5, -1.6, 8, 4, 0.1)
+  const desk = tbox(scene, pmat('fine_grained_wood', { tint: '#d9a27a', rough: 0.6 }), 0, -0.05, 0, 12, 0.1, 8, 1.2)
+  tbox(scene, pmat('beige_wall_001', { tint: '#fff0dc' }), 0, 3, -1.6, 14, 8, 0.1, 2)
   const cal = calendarTex(12, 2, 31, 0, 25, '12月  DECEMBER')
   const stand = group(scene, 0, 0, 0)
   const easel = box(stand, '#3a3550', 0, 0.55, -0.12, 1.25, 1.2, 0.08)
@@ -221,8 +225,10 @@ function calendar() {
 }
 // ---------- 5 · one in a hundred ----------
 function hundred() {
-  night(0.012)
-  box(scene, '#8b8fae', 0, -0.05, 0, 40, 0.1, 40)
+  night(0.006)
+  tbox(scene, pmat('concrete_pavement', { tint: '#b4b8c8' }), 0, -0.05, 0, 400, 0.1, 400, 2.5)
+  cityRing(scene, 0, 0, 30, 70, 40, 5, 12, 45)
+  cityRing(scene, 0, 0, 90, 180, 50, 9, 20, 80)
   const crowd = group()
   const cols = ['#7f86a8', '#6f7a99', '#8d8aa6', '#68708f', '#7b84a0', '#8a8fb0']
   let lit
@@ -254,7 +260,7 @@ function home(era = 'now') {
   room()
   const old = era === '1970'
   const wall = old ? '#e8b57a' : era === '1995' ? '#cfe0d6' : '#f1e2cf'
-  interior(wall, old ? '#7a5034' : '#a9805e', 8, 7, 3.2)
+  interior(wall, old ? '#7a5034' : '#a9805e', 8, 7, 3.2, { floor: old ? 'old_wooden_floor_01' : 'laminate_floor', wall: 'beige_wall_001' })
   snowWindow(scene, -1.6, 1.9, -3.43, 1.5, 1.0)
   return { wall }
 }
@@ -359,7 +365,7 @@ function slowStore() {
 function xmas1970() {
   home('1970')
   const low = group(scene, 0, 0, -0.8)
-  const top = box(low, '#a8673c', 0, 0.42, 0, 2.2, 0.08, 1.3)
+  const top = tbox(low, pmat('fine_grained_wood', { tint: '#e0a070' }), 0, 0.42, 0, 2.2, 0.08, 1.3, 1)
   outline(top, 0.02)
   for (let a of [-1, 1]) for (let b of [-1, 1]) cyl(low, '#6b3f26', a * 0.95, 0.2, b * 0.5, 0.05, 0.4)
   const bulbs = []
@@ -388,13 +394,23 @@ function xmas1970() {
 }
 // ---------- 10 · fork ----------
 function fork() {
-  night(0.03)
+  night(0.004)
   snow(60, 0.8)
-  box(scene, '#e9eefc', 0, -0.05, -10, 40, 0.1, 50)
-  const path = mat('#8b8fae')
-  const p0 = box(scene, path, 0, 0.01, 3, 1.6, 0.03, 8)
+  tbox(scene, pmat('snow_02', { tint: '#dfe6fb' }), 0, -0.05, -60, 1400, 0.1, 1400, 4)
+  mountains(scene, 0, -20, 430, 9, 120, 260, { depth: 260, haze: 0.0016, tile: 44, moon: 0.52 })
+  mountains(scene, 0, -20, 200, 4, 30, 95, { depth: 160, haze: 0.0013, moon: 0.34 })
+  for (let i = 0; i < 70; i++) {
+    const a = rand(i * 3) * PI * 2,
+      r = 9 + rand(i * 7) * 60,
+      x = Math.cos(a) * r,
+      z = -10 + Math.sin(a) * r
+    if (abs(x) < 3.5 && z > -8) continue
+    pine(scene, x, z, 0.8 + rand(i) * 0.9)
+  }
+  const path = pmat('asphalt_snow', { tint: '#c9cede' })
+  const p0 = tbox(scene, path, 0, 0.01, 3, 1.6, 0.03, 8, 2)
   for (let a of [-1, 1]) {
-    const b = box(scene, path, a * 2.2, 0.012, -4, 1.4, 0.03, 9)
+    const b = tbox(scene, path, a * 2.2, 0.012, -4, 1.4, 0.03, 9, 2)
     b.rotation.y = a * 0.55
   }
   const post = group(scene, 0, 0, -0.4)
@@ -410,9 +426,7 @@ function fork() {
     const icon = plate(g, basic('#ffffff', iconTex(i ? 'santa' : 'bucket')), a * 0.5, 0, 0.035, 0.42, 0.42)
     return g
   })
-  for (let i = 0; i < 12; i++) {
-    const tr = tree(scene, (rand(i) > 0.5 ? 1 : -1) * (4 + rand(i + 3) * 6), 0, -6 - rand(i * 5) * 12, 1 + rand(i) * 0.8, 0.3)
-  }
+  for (let i = 0; i < 6; i++) tree(scene, (rand(i) > 0.5 ? 1 : -1) * (4 + rand(i + 3) * 5), 0, -6 - rand(i * 5) * 10, 1 + rand(i) * 0.6, 0.3)
   return () => {
     const a = s(975, 1030)
     camera([0, mix(0.6, 1.7, a), mix(6.5, 4.4, a)], [0, mix(0.9, 1.45, a), -0.4], 50)
@@ -447,7 +461,7 @@ function kfcVersion() {
 // ---------- 12 · Okawara as Santa ----------
 function okawaraSanta() {
   room()
-  interior('#bfe3f0', '#d9b48a', 9, 7, 3.2)
+  interior('#bfe3f0', '#d9b48a', 9, 7, 3.2, { floor: 'hinoki_planks', floorTile: 2.5 })
   for (let i = 0; i < 26; i++) {
     const u = i / 25
     box(scene, ['#ff5a4f', '#ffd04a', '#5ac8ff', '#7ad37a'][i % 4], -4 + u * 8, 2.7 - sin(u * PI * 2) * 0.18, -3.38, 0.22, 0.12, 0.04)
@@ -473,7 +487,7 @@ function okawaraSanta() {
 function tvClaim() {
   room()
   scene.background = C('#1c2246')
-  const set = interior('#2c3f78', '#3a3550', 8, 6, 3.6)
+  const set = interior('#2c3f78', '#6a6480', 8, 6, 3.6, { floor: 'concrete_floor', wall: 'grey_plaster', ceiling: '#3a3d52' })
   for (let i = 0; i < 5; i++) box(scene, i % 2 ? '#e7b04a' : '#d8562f', -3 + i * 1.5, 1.8, -2.92, 1.1, 2.6, 0.05)
   cyl(scene, '#6b4430', -0.7, 0.3, -0.75, 0.3, 0.6)
   cyl(scene, '#6b4430', 0.7, 0.3, -0.75, 0.3, 0.6)
@@ -481,7 +495,7 @@ function tvClaim() {
     oka = actor('okaOld', 0.72)
   // foreground CRT
   const tv = group(scene, 1.35, 0, 2.2)
-  const cab = box(tv, '#7a4a2a', 0, 0.75, 0, 1.15, 0.9, 0.8)
+  const cab = tbox(tv, pmat('fine_grained_wood', { tint: '#c07a4a', rough: 0.5 }), 0, 0.75, 0, 1.15, 0.9, 0.8, 0.8)
   outline(cab, 0.02)
   cyl(tv, '#3a3550', -0.4, 0.15, 0, 0.04, 0.3)
   cyl(tv, '#3a3550', 0.4, 0.15, 0, 0.04, 0.3)
@@ -560,8 +574,20 @@ function posterTex() {
 }
 function stage() {
   room()
-  scene.background = C('#191433')
-  box(scene, '#2a2350', 0, -0.05, 0, 20, 0.1, 20)
+  scene.background = C('#120e22')
+  // a theatre stage: plank floor, velvet curtains on three sides and a dark fly tower above
+  tbox(scene, pmat('dark_wooden_planks', { tint: '#a8949c', rough: 0.55 }), 0, -0.05, 0, 40, 0.1, 40, 2)
+  curtain(scene, 0, -5, 32, 16)
+  curtain(scene, -8.5, 2, 16, 16, PI / 2)
+  curtain(scene, 8.5, 2, 16, 16, -PI / 2)
+  tbox(scene, pmat('dark_wooden_planks', { tint: '#2a2230' }), 0, 16, 0, 40, 0.2, 40, 2)
+  // stage lights on a pipe overhead
+  cyl(scene, '#2a2b3d', 0, 7.2, -1.5, 0.05, 16, 'x')
+  for (let i = 0; i < 7; i++) {
+    const can = cyl(scene, '#20202a', -6 + i * 2, 6.9, -1.5, 0.16, 0.45, 'y', 14)
+    can.rotation.x = 0.5
+    ball(scene, mat('#fff1c0', { emissive: '#ffe2a0', emissiveIntensity: 1 }), -6 + i * 2, 6.75, -1.4, 0.12)
+  }
   const ped = cyl(scene, '#f3e4c8', 0, 0.45, 0, 0.9, 0.9, 'y', 32)
   outline(ped, 0.02)
   cyl(scene, mat('#ffffff', { map: stripes(16) }), 0, 0.9, 0, 0.93, 0.06, 'y', 32)
@@ -619,21 +645,29 @@ function slogan() {
 }
 // ---------- 16 · carry home ----------
 function carryHome() {
-  night(0.03)
+  night(0.008)
   snow(80, 0.85)
-  box(scene, '#e9eefc', 0, -0.05, -6, 60, 0.1, 30)
-  box(scene, '#9aa0c0', 0, 0.0, 0, 60, 0.04, 1.4)
-  for (let i = 0; i < 9; i++) {
-    const hs = box(scene, mat('#ffffff', { map: cached('house' + (i % 3), () => texture(128, 128, (d) => {
-      d.fillStyle = ['#e6c9a8', '#c9d6e6', '#e6b8b0'][i % 3]
-      d.fillRect(0, 0, 128, 128)
-      d.fillStyle = '#ffd27a'
-      d.fillRect(20, 40, 34, 30)
-      d.fillRect(74, 40, 34, 30)
-    })) }), -8 + i * 3.2, 1.3, -3.2, 2.6, 2.6, 2.2)
-    const roof = mesh(new T.ConeGeometry(2.0, 1.0, 4), '#5a4060', scene, -8 + i * 3.2, 3.1, -3.2)
+  // a snowy residential lane: photo snow and road, plaster houses with tiled roofs,
+  // apartment blocks behind and the city beyond
+  tbox(scene, pmat('snow_02', { tint: '#dfe6fb' }), 0, -0.06, -60, 400, 0.1, 300, 4)
+  tbox(scene, pmat('asphalt_snow', { tint: '#b8bdd0' }), 0, 0.0, 0, 400, 0.04, 1.4, 2)
+  const glow = mat('#ffd9a0', { emissive: '#ffc879', emissiveIntensity: 1 })
+  const roofM = pmat('clay_roof_tiles', { tint: '#8d93a6' })
+  for (let i = 0; i < 14; i++) {
+    const x = -14 + i * 3.2,
+      hx = x
+    tbox(scene, pmat('painted_plaster_wall', { tint: ['#f0dcc2', '#d9e2ee', '#f0d0c8'][i % 3] }), hx, 1.3, -3.2, 2.6, 2.6, 2.2, 2)
+    for (let k of [-0.6, 0.6]) {
+      plate(scene, glow, hx + k, 1.55, -2.09, 0.62, 0.55)
+      tbox(scene, pmat('fine_grained_wood', { tint: '#5a3a2a' }), hx + k, 1.55, -2.085, 0.04, 0.55, 0.02, 1)
+    }
+    const roof = mesh(new T.ConeGeometry(2.0, 1.0, 4), roofM, scene, hx, 3.1, -3.2)
     roof.rotation.y = PI / 4
+    // fence and a gap between houses
+    tbox(scene, pmat('grey_plaster', { tint: '#c8ccd8' }), hx, 0.4, -1.6, 3.0, 0.8, 0.12, 1)
   }
+  for (let i = 0; i < 12; i++) building(scene, -20 + i * 7, -16 - rand(i) * 6, 6, 8, 10 + rand(i * 3) * 10, (i + 2) % 5, i + 20, 0.5)
+  cityRing(scene, 0, -10, 70, 160, 40, 21, 15, 50, (x, z) => z > -30)
   const dad = actor('partner', 0.74)
   return () => {
     const x = mix(-4, 2.4, s(2125, 2235, F) * 0 + (F - 2125) / 110)
@@ -673,26 +707,24 @@ function statue() {
 // ---------- 18 · generations ----------
 function generations() {
   room()
-  const wallC = mat('#e8b57a')
-  const floorM = mat('#7a5034')
-  box(scene, floorM, 0, -0.05, 0, 8, 0.1, 7)
-  box(scene, wallC, 0, 1.6, -3.5, 8, 3.2, 0.1)
+  const room3 = interior('#e8b57a', '#7a5034', 8, 7, 3.2, { floor: 'old_wooden_floor_01', wall: 'beige_wall_001' })
+  const { walls, floor: floorMesh } = room3.userData
   snowWindow(scene, -1.6, 1.9, -3.43, 1.5, 1.0)
   table(scene, 0, 0, -0.6)
   const b = bucket3D(scene, 0, 0.79, -0.6, 0.7)
-  const crt = box(scene, '#7a4a2a', 2.4, 0.9, -2.8, 0.8, 0.7, 0.6)
+  const crt = tbox(scene, pmat('fine_grained_wood', { tint: '#c07a4a', rough: 0.5 }), 2.4, 0.9, -2.8, 0.8, 0.7, 0.6, 0.8)
   const flat = box(scene, '#20192a', 2.4, 1.3, -3.4, 1.4, 0.8, 0.05)
   const a1 = actor('partner', 0.62), a2 = actor('gran', 0.62), kidA = actor('kid', 0.42)
   const kid2 = player('g2kid', 0.42), kid3 = player('g3kid', 0.4)
   const eras = [
-    { wall: '#e8b57a', floor: '#7a5034' },
-    { wall: '#cfe0d6', floor: '#a9805e' },
-    { wall: '#f1e2cf', floor: '#b8916c' },
+    { wall: pmat('beige_wall_001', { tint: soft('#e8b57a', 0.35) }), floor: pmat('old_wooden_floor_01', { tint: soft('#7a5034', 0.35), rough: 0.7 }) },
+    { wall: pmat('beige_wall_001', { tint: soft('#cfe0d6', 0.35) }), floor: pmat('laminate_floor', { tint: soft('#a9805e', 0.35), rough: 0.7 }) },
+    { wall: pmat('beige_wall_001', { tint: soft('#f1e2cf', 0.35) }), floor: pmat('laminate_floor', { tint: soft('#b8916c', 0.35), rough: 0.7 }) },
   ]
   return () => {
     const e = F < 2417 ? 0 : F < 2453 ? 1 : 2
-    wallC.color.set(eras[e].wall)
-    floorM.color.set(eras[e].floor)
+    walls.forEach((w) => (w.material = eras[e].wall))
+    floorMesh.material = eras[e].floor
     crt.visible = e < 2
     flat.visible = e === 2
     // same framing in every era so the change reads; a slow push keeps the shot alive
@@ -722,8 +754,8 @@ function generations() {
 function october() {
   room()
   scene.background = C('#f2d9b8')
-  box(scene, '#9b6b4b', 0, -0.05, 0, 6, 0.1, 4)
-  box(scene, '#e9d4b8', 0, 1.5, -1.4, 8, 4, 0.1)
+  tbox(scene, pmat('fine_grained_wood', { tint: '#d9a27a', rough: 0.6 }), 0, -0.05, 0, 12, 0.1, 8, 1.2)
+  tbox(scene, pmat('beige_wall_001', { tint: '#fbe8d2' }), 0, 3, -1.4, 14, 8, 0.1, 2)
   const oct = calendarTex(10, 4, 31, 0, 0, '10月  OCTOBER')
   const sep = calendarTex(9, 2, 30, 0, 0, '9月  SEPTEMBER')
   const calG = group(scene, -0.3, 0.52, -0.75)

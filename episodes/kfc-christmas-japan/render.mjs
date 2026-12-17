@@ -30,14 +30,14 @@ const srv = createServer((req, res) => {
     rel.includes('..') ||
     !/^(index.html|node_modules\/three\/build\/|src\/|assets\/)/.test(rel) ||
     !existsSync(rel) ||
-    !/\.(html|js|json|woff2)$/.test(rel)
+    !/\.(html|js|json|woff2|jpg)$/.test(rel)
   ) {
     res.writeHead(404)
     return res.end()
   }
   res.setHeader(
     'Content-Type',
-    { html: 'text/html', js: 'text/javascript', woff2: 'font/woff2', json: 'application/json' }[
+    { html: 'text/html', js: 'text/javascript', woff2: 'font/woff2', json: 'application/json', jpg: 'image/jpeg' }[
       rel.split('.').pop()
     ] || 'application/octet-stream',
   )
