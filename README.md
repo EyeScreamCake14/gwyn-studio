@@ -1,6 +1,6 @@
 # GWYN Studio
 
-Holds the GWYN 3.1 skill so it's available in Claude Code cloud sessions (including the Claude app on iPad).
+Holds the GWYN 3.2 skill so it's available in Claude Code cloud sessions (including the Claude app on iPad).
 
 Start a Claude Code session with this repository selected and type `/gwyn` followed by your request, for example:
 

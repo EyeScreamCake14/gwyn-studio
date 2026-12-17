@@ -392,6 +392,13 @@ test('Incompatible production scope or token accounting suppresses savings', (t)
   assert.equal(s.match(/Not comparable — scope or method differs/g).length, 2)
   assert.doesNotMatch(s, /saved \(/)
 })
+test('A clock from before world generation was numbered compares with a 3.2 clock', (t) => {
+  const old = { ...reading(7200), scope: 'Production through Step 7' },
+    cur = { ...reading(5400), scope: 'Production through Step 8' }
+  const { complete, out } = measured(t, { time: old, tokens: null }, { time: cur, tokens: null })
+  complete()
+  assert.match(readFileSync(out, 'utf8'), /Time saved .*00:30:00 saved \(25.0%\)/)
+})
 test('Bad totals, missing measurement sources and duplicate manual savings are rejected', (t) => {
   const { complete, d } = setup(t)
   for (const value of [-1, 1.5, '1200', Number.MAX_SAFE_INTEGER + 1]) {

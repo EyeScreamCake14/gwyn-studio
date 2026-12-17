@@ -19,8 +19,10 @@ if (mode) {
     sources:d?.evidence??[]
   }
   const timing=d?.timing??{fps:30,durationInFrames:1950,title:'',throughline:'',continuity:'',scenes:[],phrases:[],review:[]}
-  writeFileSync(join(root,'assets','timing.json'),JSON.stringify({...timing,proof:p},null,2)+'\n')
+  // Step 4 · world generation starts photoreal. Fill it from references and world.mjs before npm run check.
+  const world={look:'photoreal',place:'',period:'',date:'',time:'',sun:null,scale:'metre',reference:'',reconstruction:'',assets:[]}
+  writeFileSync(join(root,'assets','timing.json'),JSON.stringify({...timing,world:timing.world??world,proof:p},null,2)+'\n')
   if(d) writeFileSync(join(root,'direction.json'),JSON.stringify(d,null,2)+'\n')
 }
 console.log('Created Three.js project at',root)
-console.log(mode?'Complete the factual plan and replace the sample shots before running npm run check.':'Run npm ci and npm run check. Read README.md before replacing the short rig test.')
+console.log(mode?'Complete the world (Step 4) and factual plan, and replace the sample shots before running npm run check.':'Run npm ci and npm run check. Read README.md before replacing the short rig test.')

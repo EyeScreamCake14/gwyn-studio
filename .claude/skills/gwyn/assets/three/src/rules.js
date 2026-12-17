@@ -1,5 +1,6 @@
 import { checkGestures, gestureWarnings } from './gestures.js'
 import { checkProof } from './proof.js'
+import { checkWorld } from './worldplan.js'
 export function validate(plan, keys) {
   const { title, scenes, phrases, durationInFrames: n, fps } = plan
   const ok = (b, msg) => {
@@ -37,6 +38,7 @@ export function validate(plan, keys) {
     last = p.end
   }
   checkProof(plan)
+  checkWorld(plan)
   const cuts = new Set(scenes.map((sc) => sc.cut))
   for (const cut of plan.internalCuts ?? []) {
     ok(inside(cut) && cut > 0 && cut < n && !cuts.has(cut), 'Invalid or duplicate internal cut')

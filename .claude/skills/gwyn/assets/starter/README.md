@@ -6,7 +6,7 @@ Create a 150-second 2D film or revisit a one-minute episode from an iPad. The pi
 
 Attach your story and a narration-only MP3 or WAV in Codex. Use this prompt with the installed skill.
 
-> $gwyn Use this ElevenLabs recording as the master. Plan steps 4–7 together, shot by shot, with timecodes. Include the camera, action, cuts, caption timing, music, effects and checks for the final export.
+> $gwyn Use this ElevenLabs recording as the master. Plan steps 5–8 together, shot by shot, with timecodes. Include the camera, action, cuts, caption timing, music, effects and checks for the final export.
 
 The skill keeps the recording local and uses it directly. It drafts one timeline, checks each phrase against the script, and adds the visual and sound decisions before production. The plan stays under `.cache/gwyn`. A different script or take gets a separate plan. The pilot format is 60 seconds. New Gwyn films specify 150 seconds. The renderer stops if a take is longer, preserving the recording.
 
