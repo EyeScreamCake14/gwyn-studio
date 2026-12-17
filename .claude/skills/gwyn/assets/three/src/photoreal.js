@@ -9,6 +9,8 @@ import { RenderPass } from 'three/addons/postprocessing/RenderPass.js'
 import { GTAOPass } from 'three/addons/postprocessing/GTAOPass.js'
 import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js'
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js'
+import { CSM } from 'three/addons/csm/CSM.js'
+import { CSMShader } from 'three/addons/csm/CSMShader.js'
 import { T, V, adopt, cached, canvas, rand, clamp, mix, PI, TAU, floor, sin, cos, max, min } from './world.js'
 
 let renderer = null,
@@ -24,14 +26,27 @@ const tones = {
   aces: T.ACESFilmicToneMapping,
 }
 
-// Called once by film.js after the renderer exists.
-// quality 'draft' skips ambient occlusion and multisampling for fast motion checks. Deliver only 'final'.
-let draft = false
-export function bindRenderer(r, w, h, quality = 'final') {
+// Called once by film.js after the renderer exists. w and h already include supersampling.
+// quality 'draft' skips ambient occlusion, multisampling and supersampling for fast motion checks.
+// quality 'still' path traces each frame (render.mjs --still, src/pathtrace.js). Deliver films only at 'final'.
+let draft = false,
+  still = null,
+  ss = 1
+export function bindRenderer(r, w, h, quality = 'final', opt = {}) {
   renderer = r
   size = [w, h]
+  ss = opt.supersample ?? 1
   draft = quality === 'draft'
+  still = quality === 'still' ? { samples: opt.samples ?? 128, bounces: opt.bounces ?? 6 } : null
   r.shadowMap.type = T.PCFSoftShadowMap
+}
+
+// Render scale for photoreal films. Each output pixel averages a 2×2 block by default, which removes the
+// shimmer of fine texture and specular detail that multisampling alone leaves. Stylized films stay at 1.
+export function supersampling(film, quality = 'final') {
+  const w = film?.world
+  if (quality === 'draft' || w?.look !== 'photoreal') return 1
+  return w.post?.supersample ?? 2
 }
 
 // Resolve a project path to the served file or to the data URL that pack.mjs embedded in the viewer.
@@ -44,8 +59,12 @@ function locate(path) {
 }
 
 // Load every declared file before the first frame. Shot factories then read them synchronously.
+let tracer = null
 export async function preloadWorld(film) {
   plan = film
+  // A variable path keeps the path tracer out of the offline viewer bundle.
+  const lib = './pathtrace.js'
+  if (still) tracer = await import(lib)
   const assets = film.world?.assets ?? []
   if (!assets.length) return
   const manager = new T.LoadingManager()
@@ -119,12 +138,26 @@ export function realWorld(opt = {}) {
   u.mieDirectionalG.value = sky.g
   u.sunPosition.value.copy(dir)
   const warnings = []
+  let hdriInfo = null
   if (hdri) {
     const map = file(hdri, 'environment'),
       fixed = opt.hdriRotation ?? w.hdriRotation,
-      found = hdriSun(map)
+      found = hdriSun(map),
+      keep = (opt.hdriSun ?? w.hdriSun) === 'keep',
+      lit = keep ? { map, energy: 0 } : clampSun(map, found)
     scene.background = map
-    scene.environment = environment('hdri:' + hdri, () => map)
+    // The lighting copy has its sun disc and aureole taken out, so the shadowed key light is the only sun.
+    scene.environment = environment('hdri:' + hdri + (keep ? ':keep' : ':clamp'), () => lit.map)
+    hdriInfo = { map, lit: lit.map, found, energy: lit.energy, color: lit.color }
+    // A clear sun puts well over a third of the light on level ground. Less means the capture clipped it.
+    if (found && !keep && (lit.energy * sin((found.elevation * PI) / 180)) / found.sky < 0.35)
+      warnings.push({
+        name: 'world sun',
+        message:
+          'HDRI ' +
+          hdri +
+          ' has a weak or clipped sun. Set world.sunIntensity by matching shadow contrast in the reference photographs.',
+      })
     // By default turn the photographed sky so its sun stands behind the planned key light.
     let turn = fixed === undefined ? 0 : (fixed * PI) / 180
     if (fixed === undefined && found) {
@@ -166,10 +199,13 @@ export function realWorld(opt = {}) {
   scene.environmentIntensity = opt.environment ?? w.environment ?? 0.85
   // Key light from the sun, with shadows fitted to the action area.
   // Direct sun fades near the horizon as the light path through the air lengthens.
+  // With a photographed sky the default key light carries exactly the energy taken out of the HDRI, in its colour.
   const fade = clamp(1 - Math.exp(-(sunSpec.elevation + 1) / 7)),
+    given = opt.sunIntensity ?? w.sunIntensity,
+    matched = given === undefined && hdriInfo?.energy > 0,
     sun = new T.DirectionalLight(
-      sunColor(sunSpec.elevation),
-      (opt.sunIntensity ?? w.sunIntensity ?? 8) * fade,
+      matched ? hdriInfo.color : sunColor(sunSpec.elevation),
+      matched ? hdriInfo.energy * scene.environmentIntensity : (given ?? 8) * fade,
     )
   const c = V(...shadow.center)
   sun.position.copy(c).addScaledVector(dir, 300)
@@ -187,7 +223,34 @@ export function realWorld(opt = {}) {
   sun.shadow.bias = shadow.bias ?? -0.0002
   sun.shadow.normalBias = shadow.normalBias ?? 0.03
   sun.shadow.camera.updateProjectionMatrix()
-  scene.add(sun, sun.target)
+  // Cascaded shadows for wide views: several shadow maps split along the view, sharp near the camera and
+  // still present on far hills. The cascade lights replace the single key light in the scene.
+  let csm = null
+  if ((shadow.cascades ?? 1) > 1 && sun.castShadow) {
+    // CSM swaps two lighting chunks for every material. Put the stock chunks back so only cascade materials
+    // (see cascade() below) use its version and every other scene keeps its exact look.
+    const stock = ['lights_fragment_begin', 'lights_pars_begin'].map((k) => [k, T.ShaderChunk[k]])
+    csm = new CSM({
+      camera: cam,
+      parent: scene,
+      cascades: shadow.cascades,
+      maxFar: shadow.far ?? 250,
+      mode: 'practical',
+      shadowMapSize: draft ? min(1024, shadow.map) : shadow.map,
+      shadowBias: shadow.bias ?? -0.0002,
+      lightDirection: dir.clone().negate(),
+      lightIntensity: sun.intensity,
+      lightMargin: shadow.margin ?? 200,
+      lightFar: (shadow.margin ?? 200) + 2 * (shadow.far ?? 250),
+    })
+    stock.forEach(([k, v]) => (T.ShaderChunk[k] = v))
+    csm.fade = true
+    for (const l of csm.lights) {
+      l.color.copy(sun.color)
+      l.shadow.normalBias = sun.shadow.normalBias
+    }
+    csm.updateFrustums()
+  } else scene.add(sun, sun.target)
   // Aerial perspective. Match the colour to the horizon in the reference photographs.
   const fog = { density: 0.0011, color: sunSpec.elevation < 8 ? '#d9b9a0' : '#b9c8d6', ...w.fog, ...opt.fog }
   if (fog.density > 0) scene.fog = new T.FogExp2(fog.color, fog.density)
@@ -199,43 +262,118 @@ export function realWorld(opt = {}) {
     sun,
     dir,
     warnings,
+    csm,
+    hdri: hdriInfo,
+    sky: hdri ? null : dome,
+    lit: new WeakSet(),
   }
   adopt(scene, cam)
   return { scene, cam, sun, dir, tick: (fn) => scene.userData.photoreal.ticks.push(fn) }
 }
 
 // Find the sun in an equirectangular HDRI: the brightest texel, if it clearly outshines the sky.
+// sky is the irradiance the whole upper hemisphere, sun included, puts on level ground, in the HDRI's own units.
 // Overcast skies return null and keep their authored rotation.
 const suns = new WeakMap()
-export function hdriSun(tex) {
-  if (suns.has(tex)) return suns.get(tex)
+function texels(tex) {
   const { data, width: W, height: H } = tex.image,
     half = data instanceof Uint16Array,
-    lum = (i) => {
-      const f = half ? (k) => T.DataUtils.fromHalfFloat(data[k]) : (k) => data[k]
-      return 0.2126 * f(i) + 0.7152 * f(i + 1) + 0.0722 * f(i + 2)
-    }
+    get = half ? (k) => T.DataUtils.fromHalfFloat(data[k]) : (k) => data[k]
+  return { data, W, H, half, get, lum: (i) => 0.2126 * get(i) + 0.7152 * get(i + 1) + 0.0722 * get(i + 2) }
+}
+const texelDir = (r, c, W, H) => {
+  const el = (0.5 - (r + 0.5) / H) * PI,
+    phi = ((c + 0.5) / W - 0.5) * TAU
+  return [cos(el) * cos(phi), sin(el), cos(el) * sin(phi), el]
+}
+export function hdriSun(tex) {
+  if (suns.has(tex)) return suns.get(tex)
+  const { W, H, lum } = texels(tex)
   let best = 0,
     at = 0,
-    sum = 0
-  for (let i = 0, n = W * H; i < n; i++) {
-    const l = lum(i * 4)
-    sum += l
-    if (l > best) {
-      best = l
-      at = i
+    sum = 0,
+    sky = 0
+  for (let r = 0; r < H; r++) {
+    const el = (0.5 - (r + 0.5) / H) * PI,
+      w = el > 0 ? (TAU / W) * (PI / H) * cos(el) * sin(el) : 0
+    for (let c = 0; c < W; c++) {
+      const i = r * W + c,
+        l = lum(i * 4)
+      sum += l
+      sky += l * w
+      if (l > best) {
+        best = l
+        at = i
+      }
     }
   }
   let out = null
   if (best > 30 * (sum / (W * H))) {
-    const r = floor(at / W),
-      c = at % W,
-      el = (0.5 - (r + 0.5) / H) * PI,
-      phi = ((c + 0.5) / W - 0.5) * TAU
-    out = { elevation: (el * 180) / PI, dir: V(cos(el) * cos(phi), sin(el), cos(el) * sin(phi)) }
+    const [x, y, z, el] = texelDir(floor(at / W), at % W, W, H)
+    out = { elevation: (el * 180) / PI, dir: V(x, y, z), peak: best, sky }
   }
   suns.set(tex, out)
   return out
+}
+
+// A lighting copy of a photographed sky with the sun taken out. Inside `radius` degrees of the sun every texel
+// brighter than the surrounding ring is scaled down to the ring's brightness, keeping its hue.
+// energy is the removed irradiance on a surface facing the sun and color its normalised colour,
+// so a DirectionalLight of that intensity and colour puts the same light back with a proper shadow.
+const clamps = new WeakMap()
+export function clampSun(tex, found = hdriSun(tex), radius = 3) {
+  if (!found) return { map: tex, energy: 0 }
+  if (clamps.has(tex)) return clamps.get(tex)
+  const { data, W, H, half, get, lum } = texels(tex),
+    out = data.slice(),
+    put = half ? (k, v) => (out[k] = T.DataUtils.toHalfFloat(v)) : (k, v) => (out[k] = v),
+    s = found.dir,
+    inner = cos((radius * PI) / 180),
+    outer = cos((2 * radius * PI) / 180),
+    span = (2 * radius) / 180,
+    rows = [
+      max(0, floor((0.5 - found.elevation / 180 - span) * H)),
+      min(H - 1, floor((0.5 - found.elevation / 180 + span) * H) + 1),
+    ],
+    each = (fn) => {
+      for (let r = rows[0]; r <= rows[1]; r++)
+        for (let c = 0; c < W; c++) {
+          const [x, y, z, el] = texelDir(r, c, W, H)
+          fn((r * W + c) * 4, x * s.x + y * s.y + z * s.z, (TAU / W) * (PI / H) * cos(el))
+        }
+    }
+  let ring = 0,
+    n = 0
+  each((k, d) => {
+    if (d < inner && d >= outer) {
+      ring += lum(k)
+      n++
+    }
+  })
+  ring /= max(1, n)
+  const rgb = [0, 0, 0]
+  each((k, d, dw) => {
+    const l = lum(k)
+    if (d < inner || l <= ring) return
+    const keep = ring / l
+    for (let j = 0; j < 3; j++) {
+      const v = get(k + j)
+      rgb[j] += v * (1 - keep) * dw
+      put(k + j, v * keep)
+    }
+  })
+  const map = new T.DataTexture(out, W, H, T.RGBAFormat, tex.type)
+  for (const k of ['mapping', 'colorSpace', 'flipY', 'minFilter', 'magFilter', 'generateMipmaps'])
+    map[k] = tex[k]
+  map.needsUpdate = true
+  const energy = 0.2126 * rgb[0] + 0.7152 * rgb[1] + 0.0722 * rgb[2],
+    result = {
+      map,
+      energy,
+      color: energy > 0 ? new T.Color(...rgb.map((v) => v / energy)) : new T.Color(1, 1, 1),
+    }
+  clamps.set(tex, result)
+  return result
 }
 
 function environment(key, make) {
@@ -250,7 +388,11 @@ function environment(key, make) {
 
 // Ambient occlusion that ignores sprites, transparent effects and shadow proxies.
 // GTAOPass builds its denoise noise with Math.random, so seed it to keep renders repeatable.
+// Occlusion is soft, so with supersampling it is computed at the output resolution.
 class WorldAO extends GTAOPass {
+  setSize(w, h) {
+    super.setSize(Math.round(w / ss), Math.round(h / ss))
+  }
   _generateNoise(n) {
     const random = Math.random
     let k = 0x2545f491
@@ -284,6 +426,8 @@ export function present(scene, cam, f) {
   renderer.toneMappingExposure = cfg.exposure
   renderer.shadowMap.enabled = true
   for (const fn of cfg.ticks) fn(f)
+  if (still) return pathTrace(scene, cam, cfg)
+  if (cfg.csm) cascade(scene, cam, cfg)
   if (!cfg.post) return renderer.render(scene, cam)
   if (pipe?.scene !== scene) {
     if (pipe) {
@@ -291,7 +435,8 @@ export function present(scene, cam, f) {
       pipe.composer.dispose()
     }
     const [w, h] = size,
-      target = new T.WebGLRenderTarget(w, h, { type: T.HalfFloatType, samples: draft ? 0 : 4 }),
+      // Supersampling already smooths edges, so multisampling is only used at 1×.
+      target = new T.WebGLRenderTarget(w, h, { type: T.HalfFloatType, samples: draft || ss > 1 ? 0 : 4 }),
       composer = new EffectComposer(renderer, target)
     composer.setPixelRatio(1)
     composer.setSize(w, h)
@@ -312,6 +457,58 @@ export function present(scene, cam, f) {
     pipe = { scene, composer }
   }
   pipe.composer.render()
+}
+
+// The first paint of a still starts the trace (window.stillJob). Once it resolves, film.js paints the frame
+// again: the traced image is still on the canvas and only the captions and overlays are drawn over it.
+function pathTrace(scene, cam, cfg) {
+  if (!window.stillFresh) return
+  window.stillFresh = false
+  renderer.setRenderTarget(null)
+  window.stillJob = tracer.trace(renderer, scene, cam, cfg, still).then((r) => (window.stillStats = r))
+}
+
+// Keep the cascades on the current camera and give every lit material the cascade shader.
+// A lit material without it would take the full sun from every cascade light.
+function cascade(scene, cam, cfg) {
+  const { csm, sun } = cfg
+  scene.traverse((o) => {
+    if (!o.isMesh) return
+    for (const m of [o.material].flat())
+      if (m?.isMeshStandardMaterial || m?.isMeshLambertMaterial || m?.isMeshPhongMaterial)
+        if (!cfg.lit.has(m)) {
+          cfg.lit.add(m)
+          csm.setupMaterial(m)
+          const uniforms = m.onBeforeCompile
+          hook(m, 'csm', (shader, r) => {
+            uniforms(shader, r)
+            for (const k of ['lights_fragment_begin', 'lights_pars_begin'])
+              for (const stage of ['vertexShader', 'fragmentShader'])
+                shader[stage] = shader[stage].replace('#include <' + k + '>', CSMShader[k])
+          })
+        }
+  })
+  for (const l of csm.lights) {
+    l.intensity = sun.intensity
+    l.color.copy(sun.color)
+  }
+  cam.updateMatrixWorld()
+  csm.updateFrustums()
+  csm.update()
+}
+
+// Compose shader edits on one material. Three.js caches programs by customProgramCacheKey,
+// so each edit adds its own key and materials with different edits never share a program.
+const hooks = new WeakMap()
+function hook(m, key, fn) {
+  const list = hooks.get(m) ?? []
+  if (list.some((h) => h.key === key)) return m
+  list.push({ key, fn })
+  hooks.set(m, list)
+  m.onBeforeCompile = (shader, r) => list.forEach((h) => h.fn(shader, r))
+  m.customProgramCacheKey = () => list.map((h) => h.key).join('|')
+  m.needsUpdate = true
+  return m
 }
 
 // ---------- Surfaces ----------
@@ -479,6 +676,102 @@ export function surface(source, opt = {}) {
   if (opt.tint) m.color.set(opt.tint)
   if (opt.normalScale) m.normalScale.setScalar(opt.normalScale)
   if (opt.metalness !== undefined) m.metalness = opt.metalness
+  return opt.noTile ? noTile(m, opt.noTile === true ? undefined : opt.noTile) : m
+}
+
+// Anti-tiling for large repeated surfaces (Quilez, "texture repetition", technique 3).
+// A low-frequency noise picks between offset copies of the texture and blends them, so a ground texture
+// repeated hundreds of times shows no grid. Offsets only, never rotations, so tangent-space normals stay right.
+// Every map of the material uses the same offsets and blend, so colour, relief and roughness stay together.
+const NO_TILE = `
+float gwynHash( vec2 p ) { p = fract( p * vec2( 123.34, 456.21 ) ); p += dot( p, p + 45.32 ); return fract( p.x * p.y ); }
+float gwynNoise( vec2 x ) {
+  vec2 i = floor( x ), f = fract( x );
+  f = f * f * ( 3.0 - 2.0 * f );
+  return mix( mix( gwynHash( i ), gwynHash( i + vec2( 1.0, 0.0 ) ), f.x ),
+    mix( gwynHash( i + vec2( 0.0, 1.0 ) ), gwynHash( i + vec2( 1.0, 1.0 ) ), f.x ), f.y );
+}
+uniform float gwynTileScale;
+vec4 gwynNoTile( sampler2D s, vec2 uv ) {
+  float k = gwynNoise( uv * gwynTileScale ) * 8.0, i = floor( k );
+  vec2 dx = dFdx( uv ), dy = dFdy( uv ),
+    a = sin( vec2( 3.0, 7.0 ) * i ), b = sin( vec2( 3.0, 7.0 ) * ( i + 1.0 ) );
+  return mix( textureGrad( s, uv + a, dx, dy ), textureGrad( s, uv + b, dx, dy ), smoothstep( 0.2, 0.8, fract( k ) ) );
+}
+`
+const TILED = {
+  map_fragment: ['texture2D( map, vMapUv )'],
+  normal_fragment_maps: ['texture2D( normalMap, vNormalMapUv )'],
+  roughnessmap_fragment: ['texture2D( roughnessMap, vRoughnessMapUv )'],
+  metalnessmap_fragment: ['texture2D( metalnessMap, vMetalnessMapUv )'],
+  aomap_fragment: ['texture2D( aoMap, vAoMapUv )'],
+}
+export function noTile(m, scale = 0.35) {
+  return hook(m, 'notile', (shader) => {
+    if (!shader.fragmentShader.includes('void main() {'))
+      throw Error('Unexpected fragment shader. Recheck noTile.')
+    shader.uniforms.gwynTileScale = { value: scale }
+    let fs = shader.fragmentShader.replace('void main() {', NO_TILE + 'void main() {')
+    for (const [chunk, calls] of Object.entries(TILED)) {
+      let src = T.ShaderChunk[chunk]
+      for (const call of calls) {
+        if (!src.includes(call)) throw Error('Three.js changed ' + chunk + '. Recheck noTile.')
+        src = src.replaceAll(call, call.replace('texture2D(', 'gwynNoTile('))
+      }
+      fs = fs.replace('#include <' + chunk + '>', src)
+    }
+    shader.fragmentShader = fs
+  })
+}
+
+// Physically based material presets beyond MeshStandardMaterial. `from` copies the maps of a surface()
+// material, so physical('wet', { from: surface('rocky_terrain_02') }) gives the same stone after rain.
+// Glass and other transmission materials do not show the inked cast through them: the transmission pass
+// sees only opaque meshes. Stage characters in front of glass, not behind it.
+const LOOKS = {
+  glass: { transmission: 1, roughness: 0.02, ior: 1.5, thickness: 0.006, metalness: 0 },
+  frosted: { transmission: 1, roughness: 0.38, ior: 1.5, thickness: 0.01, metalness: 0 },
+  bottle: {
+    transmission: 1,
+    roughness: 0.03,
+    ior: 1.52,
+    thickness: 0.3,
+    attenuationColor: '#5f8c46',
+    attenuationDistance: 0.2,
+  },
+  water: {
+    transmission: 1,
+    roughness: 0.04,
+    ior: 1.333,
+    thickness: 0.5,
+    attenuationColor: '#4f8f86',
+    attenuationDistance: 1.5,
+  },
+  carPaint: { color: '#8c1515', metalness: 0.5, roughness: 0.4, clearcoat: 1, clearcoatRoughness: 0.035 },
+  lacquer: { roughness: 0.6, clearcoat: 0.85, clearcoatRoughness: 0.08 },
+  ceramic: { roughness: 0.25, clearcoat: 1, clearcoatRoughness: 0.03 },
+  fabric: { roughness: 0.95, sheen: 1, sheenRoughness: 0.75 },
+  velvet: { roughness: 1, sheen: 1, sheenRoughness: 0.32 },
+  brushed: { color: '#c8cbcf', metalness: 1, roughness: 0.3, anisotropy: 0.8 },
+  wet: { clearcoat: 1, clearcoatRoughness: 0.05, darken: 0.6, gloss: 0.5 },
+}
+const COLORS = ['color', 'sheenColor', 'attenuationColor', 'specularColor', 'emissive']
+export function physical(kind, opt = {}) {
+  if (!LOOKS[kind]) throw Error('Unknown physical look ' + kind + '. Use ' + Object.keys(LOOKS).join(', '))
+  const { from, darken, gloss, ...props } = { ...LOOKS[kind], ...opt },
+    m = new T.MeshPhysicalMaterial()
+  if (from) {
+    T.MeshStandardMaterial.prototype.copy.call(m, from)
+    m.defines = { STANDARD: '', PHYSICAL: '' }
+    if (hooks.has(from)) hooks.get(from).forEach((h) => hook(m, h.key, h.fn))
+  }
+  for (const [k, v] of Object.entries(props))
+    if (COLORS.includes(k)) m[k].set(v)
+    else m[k] = v
+  // Fabric sheen is a paler version of the cloth colour unless given.
+  if (props.sheen && opt.sheenColor === undefined) m.sheenColor.copy(m.color).lerp(new T.Color(1, 1, 1), 0.35)
+  if (darken) m.color.multiplyScalar(darken)
+  if (gloss) m.roughness *= gloss
   return m
 }
 
@@ -567,12 +860,15 @@ export function terrain(parent, opt = {}) {
   g.translate(opt.center?.[0] ?? 0, 0, opt.center?.[1] ?? 0)
   g.setAttribute('color', new T.BufferAttribute(colors, 3))
   g.computeVertexNormals()
-  const m = opt.material ?? surface(opt.surface ?? 'soil', { repeat: sizeM / (opt.tile ?? 4) })
+  const m =
+    opt.material ??
+    surface(opt.surface ?? 'soil', { repeat: sizeM / (opt.tile ?? 4), noTile: opt.noTile ?? true })
   m.vertexColors = true
   const mesh = new T.Mesh(g, m)
   mesh.receiveShadow = true
   // Off by default: a hill's shadow is cut off at the edge of the shadow box and leaves a straight line.
-  mesh.castShadow = opt.castShadow ?? false
+  // With cascaded shadows the hills may cast: far cascades cover them, so no edge is cut.
+  mesh.castShadow = opt.castShadow ?? !!worldOf(parent)?.csm
   mesh.name = opt.name ?? 'terrain'
   parent.add(mesh)
   const cell = sizeM / seg,
@@ -593,6 +889,11 @@ export function terrain(parent, opt = {}) {
     return u + v <= 1 ? a + (d - a) * u + (b - a) * v : c + (b - c) * (1 - u) + (d - c) * (1 - v)
   }
   return mesh
+}
+
+function worldOf(o) {
+  for (; o; o = o.parent) if (o.userData?.photoreal) return o.userData.photoreal
+  return null
 }
 
 // Water with sky reflections and a deterministic moving normal map.
@@ -720,7 +1021,11 @@ export function inked(show, opt = {}) {
     [contact, painted] = show.shadows ?? []
   if (!cfg) throw Error('Call realWorld() before inked()')
   if (painted) painted.visible = false
-  if (contact) contact.material.opacity = opt.contact ?? 0.42
+  if (contact) {
+    contact.material.opacity = opt.contact ?? 0.42
+    contact.userData.rasterOnly = true
+  }
+  spr.userData.inked = true
   if (opt.grade) spr.material.color.set(opt.grade)
   let proxy = null
   if (opt.castShadow !== false && cfg.sun.castShadow) {
@@ -740,7 +1045,7 @@ export function inked(show, opt = {}) {
       }),
     )
     proxy.castShadow = true
-    proxy.userData.noAO = proxy.userData.shadowProxy = true
+    proxy.userData.noAO = proxy.userData.shadowProxy = proxy.userData.rasterOnly = true
     proxy.rotation.y = Math.atan2(cfg.dir.x, cfg.dir.z)
     spr.parent.add(proxy)
   }

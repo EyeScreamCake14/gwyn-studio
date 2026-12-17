@@ -20,7 +20,10 @@ Fill the `world` object in assets/timing.json. The factual initializer creates a
 | reconstruction | What is invented, simplified or uncertain. Write `None` only when nothing is. |
 | assets | Every external file, recorded by the helper. Use `[]` for a fully procedural draft. |
 | hdri, hdriRotation | Optional photographed sky. Leave hdriRotation unset to turn the sky automatically so its sun stands behind the key light. |
-| exposure, toneMapping, environment, sunIntensity, fog, sky, shadow, post | Optional film-wide light settings. A shot can override any of them in `realWorld()`. |
+| hdriSun | `clamp` (default) or `keep`. See "One sun" below. |
+| shadow | `{area, center, map}` for one shadow box, or `{cascades: 2–4, far}` for cascaded shadows over wide views. |
+| post | `{ao, aoRadius, bloom, supersample}`, or `false`. `supersample` is 2 by default for final renders. |
+| exposure, toneMapping, environment, sunIntensity, fog, sky | Optional film-wide light settings. A shot can override any of them, and shadow and post, in `realWorld()`. |
 
 Use the real sun for a dated event. The time is local clock time at the site, with its UTC offset for that date:
 
@@ -55,7 +58,7 @@ Kinds are `hdri` (role environment), `surface` (color, plus normal, arm, roughne
 Import the world helpers from src/photoreal.js. A shot factory calls `realWorld()` instead of `world()`. Everything else, including `camera()`, `screen()`, `player()`, guards and sightlines, works as before.
 
 ```js
-import { realWorld, terrain, surface, scatter, model, water, inked } from './photoreal.js'
+import { realWorld, terrain, surface, physical, scatter, model, water, inked } from './photoreal.js'
 
 function valley() {
   const set = realWorld({ hdri: 'kloofendal_48d_partly_cloudy_puresky', shadow: { area: 30, center: [0, 0, -4] } })
@@ -74,7 +77,8 @@ function valley() {
 |---|---|
 | `realWorld(opt)` | New scene and camera with sky, image-based light, a shadowed sun from `world.sun`, aerial fog and the post-processing chain. Returns `{scene, cam, sun, dir, tick}`. `tick(fn)` runs `fn(frame)` before each render for frame-driven effects. |
 | `terrain(scene, opt)` | Heightfield in metres from seeded noise or a `heightmap` asset with `heightRange`. `flat` zones give level ground for the action. `heightAt(x, z)` follows the rendered triangles, so feet and props sit exactly on the surface. |
-| `surface(id, opt)` | Standard PBR material from a recorded texture set, or from a procedural preset: soil, sand, rock, grass, wood, concrete, metal, paint, snow. Set `repeat` from the real size, `tint` and `normalScale`. |
+| `surface(id, opt)` | Standard PBR material from a recorded texture set, or from a procedural preset: soil, sand, rock, grass, wood, concrete, metal, paint, snow. Set `repeat` from the real size, `tint` and `normalScale`. `noTile: true` hides the repeat grid on large surfaces. `terrain()` turns it on by default. |
+| `physical(look, opt)` | `MeshPhysicalMaterial` presets: `glass`, `frosted`, `bottle`, `water` (a glass of water, not a lake), `carPaint`, `lacquer`, `ceramic`, `fabric`, `velvet`, `brushed` and `wet`. Any material property can be overridden in `opt`. `from: surface(…)` keeps a surface's maps, so `physical('wet', { from: surface('rocky_terrain_02') })` is the same stone after rain and `physical('lacquer', { from: surface('wood') })` is varnished wood. |
 | `scatter(scene, source, opt)` | Seeded, instanced placement of a model's parts on the terrain, with `avoid`, `density(x, z)`, scale range and tilt. |
 | `model(id, opt)` | A copy of a recorded glTF model with shadows enabled. |
 | `water(scene, set, opt)` | Reflective water with deterministic waves driven by the frame. |
@@ -85,7 +89,10 @@ Rules for a believable set:
 - **Scale.** Model in metres. A performer at scale 0.96 stands about 1.7 m. Check doors, rails, steps and vehicles against confirmed dimensions.
 - **Ground contact.** Put feet, props and scattered objects on `heightAt`. Keep the action on a flat zone so contact cannot drift. Keep scatter clear of the action and the camera path with `avoid`.
 - **One light.** All shots share the sun, sky, exposure and fog unless the story changes them. Shadows must fall the same way across cuts.
-- **Shadow box.** Sun shadows cover a square of `shadow.area` metres around `shadow.center`. Size it to the ground that matters in each shot and move the centre with the action. Outside it nothing casts a shadow. Terrain casts no shadow by default, because a hill's shadow would end in a straight line at the box edge. Turn it on only when the box covers the whole shadow.
+- **One sun.** A photographed sky has the sun in it, and a shadowed key light adds the sun again. Counted twice, the sun fills every shadow. By default (`hdriSun: 'clamp'`) the sky's lighting copy has its sun and the bright ring around it taken out. The key light then gets exactly that energy, in the sun's own colour, so shadow contrast matches the photograph. The visible sky keeps its sun. Setting `sunIntensity` overrides the measured energy. If the sky's sun is weak or clipped, as in many low-cost captures, the renderer warns, and `sunIntensity` must be set by matching shadow contrast in the references. `keep` restores the old double light. Do not use it for sunny skies.
+- **Shadow box.** Sun shadows cover a square of `shadow.area` metres around `shadow.center`. Size it to the ground that matters in each shot and move the centre with the action. Outside it nothing casts a shadow. Terrain casts no shadow by default, because a hill's shadow would end in a straight line at the box edge.
+- **Cascaded shadows.** For wide views, landscapes and long camera moves, set `shadow: { cascades: 3, far: 250 }`. Several shadow maps split the view by distance: sharp near the camera, coarser far away, with no box to place or move. Everything up to `far` metres casts and receives shadows, and terrain casts by default. Keep one box for tight shots, where it gives the sharpest shadow per pixel.
+- **Materials.** Use `surface()` for ground, stone, wood and painted surfaces, and `physical()` for glass, car paint, cloth, brushed metal, glazed ceramic and wet surfaces. Glass does not show the inked cast behind it, because the transmission pass sees only solid meshes. Stage characters in front of glass, never behind it.
 - **Light sources.** Use emissive materials with bloom and real `PointLight` or `SpotLight` practicals. The painted `halo()` glows belong to the stylized look.
 - **Tone.** `neutral` tone mapping keeps the cast's costume colours and suits daylight. `agx` holds sunsets and bright skies better but mutes saturated costumes, so check the cast. Adjust `exposure` rather than individual lights.
 - **Procedural surfaces** are for drafts, distant ground and offline work. Use photographed texture sets and scanned models for anything the camera studies.
@@ -103,11 +110,21 @@ DIR=lookdev-final node render.mjs 0,480
 3. Compare the plates with the references at phone size and at full resolution. Check sun direction and softness across every shot, a sky sun that agrees with the shadows, horizon haze and fog seams, scale, texture repetition, shimmer on distant ground, floating or buried objects, straight shadow edges and the colour of the cast against the set. Fix the world first. Shots built on a wrong world inherit the error.
 4. Note the decisions and limits in `reconstruction` and in the Step 9 review.
 
-Rendering is deterministic: the same frame renders identically whether it is reached by seeking or in sequence. In software WebGL a final 720 × 1280 frame takes 1 to 2 seconds, so a 65-second film renders in 40 to 65 minutes. A GPU is much faster. Use `QUALITY=draft` for motion checks. It skips ambient occlusion and multisampling. Deliver only final quality.
+Rendering is deterministic: the same frame renders identically whether it is reached by seeking or in sequence. Final quality renders each frame at twice the width and height and averages every 2×2 block (`post.supersample`, default 2). That removes the crawling and shimmer of fine texture, distant ground, water and specular highlights that multisampling alone leaves. In software WebGL a final 720 × 1280 frame takes about 4 seconds at 2× and 2 seconds at 1×, so a 65-second film takes about 2 hours, or 1 hour at `supersample: 1`. A GPU is much faster. Use `QUALITY=draft` for motion checks. It skips supersampling, ambient occlusion and multisampling. Deliver only final quality.
+
+### Path-traced hero stills
+
+`npm run still -- FRAME` path traces one frame of a photoreal world into stills/. Give a list such as `0,480` for several frames. The light really bounces: colour bleeds between surfaces, occlusion is soft and true, glass refracts the scene and every surface shadows every other. Use it for look development against the references, thumbnails, the end card and still inserts. Films stay rasterised.
+
+```sh
+SAMPLES=256 W=720 npm run still -- 0,480
+```
+
+`SAMPLES` sets the samples per pixel (default 128) and `BOUNCES` the light bounces (default 6). More samples mean less grain. The tracer reports real progress. In software WebGL one sample takes about 8 seconds at 360 × 640 and about 35 seconds at 720 × 1280, so 64 samples at full size take about 40 minutes. A GPU takes seconds. Check framing first with `SAMPLES=8 W=360` (about a minute and a half). The traced still uses the same sun, sky, sun-clamped environment, materials and inked cast as the film frame. The drawn cast becomes flat cut-outs facing the camera, so their shadows follow the camera rather than the sun. Fog, bloom and the raster ambient occlusion are not traced. The tracer is [three-gpu-pathtracer](https://github.com/gkjohnson/three-gpu-pathtracer) 0.0.24, the last release that runs with the pinned Three.js r180.
 
 ## Limits
 
-This is real-time rasterization, not path tracing. Light bounces come from the sky only. There is no volumetric fog and no depth of field, because the depth pass cannot read the drawn cast. Direct focus with staging and lens choice instead. The drawn cast casts shadows but does not receive them, so grade a performer by hand with `inked(…, { grade })` when they step into shade. A photographed sky's own ground never matches modelled ground, so prefer puresky HDRIs. Disclose reconstructions in the film and in the review. A photoreal image of a real event is still an illustration.
+Film frames are real-time rasterization. Light bounces come from the sky only, and path tracing is for stills. There is no volumetric fog and no depth of field, because the depth pass cannot read the drawn cast. Anti-tiling breaks up repetition but does not project textures onto steep cliffs, which stretch. Build cliffs from scanned models instead. Direct focus with staging and lens choice instead. The drawn cast casts shadows but does not receive them, so grade a performer by hand with `inked(…, { grade })` when they step into shade. A photographed sky's own ground never matches modelled ground, so prefer puresky HDRIs. Disclose reconstructions in the film and in the review. A photoreal image of a real event is still an illustration.
 
 ## Classic and existing projects
 

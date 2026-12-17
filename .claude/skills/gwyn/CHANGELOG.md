@@ -1,5 +1,21 @@
 # GWYN release history
 
+## 3.3 · 17 December 2026 · Six photoreal rendering upgrades
+
+Measured against a review of current Three.js photorealism practice. Each upgrade fixes a visible failure in rendered video.
+
+- **One sun with photographed skies.** A sunny HDRI lit the set with its own sun and the shadowed key light added it again, so shadows filled in. The lighting copy of the sky now has its sun disc and aureole taken out (`world.hdriSun`, default `clamp`). The key light gets exactly the removed energy, in the sun's colour, so shadow contrast matches the photograph. The visible sky keeps its sun. A weak or clipped sun gives a warning to set `sunIntensity` by hand. Sunny HDRI scenes render darker than in 3.2, which is correct: the extra sun is gone. Adjust `exposure`, not the sun.
+- **Supersampled final frames.** Photoreal frames render at 2× width and height, and each output pixel averages a 2×2 block (`world.post.supersample`). This removes the shimmer of distant ground, water and highlights that multisampling leaves. Occlusion runs at output size. Draft and the interactive viewer stay at 1×. A final frame takes about twice as long in software WebGL.
+- **Cascaded shadows.** `shadow: { cascades: 3, far: 250 }` splits sun shadows by distance for wide views, so far rocks and hills cast shadows without a box to place. Terrain casts by default when cascades are on. The cascade shader is applied per material, so other scenes keep their exact look.
+- **Physical materials.** `physical()` adds glass, frosted glass, bottle glass, water in a glass, car paint, lacquer, ceramic, fabric, velvet, brushed metal and wet presets. `from:` keeps a surface's maps, for wet stone or varnished wood.
+- **Anti-tiling.** `terrain()` breaks up texture repetition with offset sampling driven by noise. The same offsets apply to colour, normal, roughness, metalness and occlusion maps. Use `surface(…, { noTile: true })` on other large surfaces.
+- **Path-traced hero stills.** `npm run still -- FRAME` traces a frame with real bounced light, refraction and contact occlusion, using three-gpu-pathtracer 0.0.24 (the last release that works with the pinned Three.js r180). It handles the inked cast as cut-outs, scattered instances, vertex colours and both sky types. Films stay rasterised.
+- The world record validates `hdriSun`, `shadow` and `post`. New tests cover sun detection, clamping energy and colour on float and half-float skies, and the new plan fields.
+
+### Checks
+
+Ran the skill tests, the portrait starter tests and the decoded motion tests. Rendered the harbor test at 2×, encoded both MP4s and verified them with 0 flags. Rendered a CC0 hill scene to compare each upgrade with the previous behaviour. A seeked frame with cascades, clamp, anti-tiling and physical materials matches the sequential render byte for byte. A fresh install from the lockfile traced a still. The offline viewer loads without errors and does not bundle the path tracer. Path tracing in software WebGL takes about 8 seconds per sample at 360 × 640.
+
 ## 3.2 · 17 December 2026 · Photoreal world generation
 
 ### A new Step 4 builds the world before the shots

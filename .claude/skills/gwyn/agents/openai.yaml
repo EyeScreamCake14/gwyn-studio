@@ -1,4 +1,4 @@
 interface:
-  display_name: "GWYN 3.2"
+  display_name: "GWYN 3.3"
   short_description: "Research and animate fact-based Shorts in nine steps"
   default_prompt: "Use $gwyn to create my next film as a 65-second factual Three.js Short. Offer ten researched choices, rank three, and wait for selection. Use Joel in third person. Animate a visible test and keep captions clear of Shorts controls. Build a photorealistic Three.js world for the real place, period and sun before planning shots, keeping the inked cast. Introduce real locations with sourced maps and model real subjects accurately. Keep my voiceover and sync the action, camera, sound and captions. Match the same hands across cuts and close-ups. Check joint motion, visible targets, finger aim, grip and release in both MP4 exports. Run Step 9 on every final and revision and show a comparison table against earlier videos with measured time and token savings, bugs and verified fixes."
