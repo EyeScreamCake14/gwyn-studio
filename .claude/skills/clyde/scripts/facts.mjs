@@ -1,0 +1,347 @@
+#!/usr/bin/env node
+// Local, offline Step 1 board and provisional Step 2 handoff. No network or speech generation.
+import { readFileSync, writeFileSync } from 'node:fs'
+import { resolve } from 'node:path'
+import { fileURLToPath } from 'node:url'
+
+const fps = 30
+const labels = ['Hook', 'Complication', 'Payoff']
+const beatNames = ['opening', 'test', 'result']
+const types = { event: 'Documented event', explanation: 'Illustrated explanation' }
+
+function requireThat(pass, message) {
+  if (!pass) throw new Error(message)
+}
+function durationCheck(n) {
+  requireThat(
+    Number.isSafeInteger(n) && n >= 3 && Number.isSafeInteger(n * fps),
+    'Set duration to whole seconds with at least one second per beat',
+  )
+}
+function text(s, where) {
+  const blank = /^(?:n\/a|pending|unknown|untitled|(?:idea|story|title|source)\s*#?\d+)$/iu
+  requireThat(
+    typeof s === 'string' &&
+      /[\p{L}\p{N}]/u.test(s) &&
+      !blank.test(s.trim()) &&
+      !/\b(?:todo|tbd|placeholder|lorem ipsum|fill me|insert here)\b|^\s*<[^>]+>\s*$/i.test(s),
+    where + ' needs specific text. Replace any placeholder.',
+  )
+}
+function sourceKey(raw, where) {
+  let u
+  try {
+    u = new URL(raw)
+  } catch {
+    /* Give the author the source location below. */
+  }
+  requireThat(
+    typeof raw === 'string' &&
+      /^https?:\/\//i.test(raw) &&
+      !/\s/.test(raw) &&
+      u &&
+      !u.username &&
+      !u.password &&
+      u.hostname.includes('.') &&
+      !/(?:^|\.)(?:example\.(?:org|com|net)|example|invalid|localhost|test)$/i.test(u.hostname),
+    where + ' needs a direct public HTTP(S) URL for the supporting page',
+  )
+  // A link to a different paragraph on the same page is still one source.
+  for (const key of [...u.searchParams.keys()]) {
+    if (/^(utm_.*|fbclid|gclid)$/i.test(key)) u.searchParams.delete(key)
+  }
+  u.searchParams.sort()
+  return u.host.replace(/^www\./, '') + u.pathname.replace(/\/+$/, '') + u.search
+}
+
+export function newBoard(duration = 65) {
+  durationCheck(duration)
+  const ideas = Array.from({ length: 10 }, (_, i) => {
+    const a = Math.max(1, Math.round((duration * (4 + (i % 4))) / 65))
+    const b = Math.min(duration - 1, Math.round((duration * (47 + (i % 6))) / 65))
+    return {
+      id: i + 1,
+      title: '',
+      kind: 'explanation',
+      opening: '',
+      mystery: '',
+      beats: [0, a, b].map((start, j) => ({ start, end: [a, b, duration][j], action: '' })),
+      reveal: '',
+      animation: '',
+      replay: '',
+      sources: [{ publisher: '', url: '', claim: '', role: 'mechanism' }],
+    }
+  })
+  return { duration, top: [], ideas }
+}
+
+export function checkBoard(board) {
+  const { duration, top, ideas } = board ?? {}
+  durationCheck(duration)
+  requireThat(Array.isArray(ideas) && ideas.length === 10, 'Supply exactly 10 ideas')
+  const ids = new Set(),
+    titles = new Set()
+  for (const [i, idea] of ideas.entries()) {
+    const { id, kind, beats, sources } = idea ?? {}
+    requireThat(
+      Number.isInteger(id) && id >= 1 && id <= 10 && !ids.has(id),
+      'Row ' + (i + 1) + ' needs a unique integer id 1–10',
+    )
+    ids.add(id)
+    const where = 'Idea ' + id + ' '
+    for (const key of ['title', 'opening', 'mystery', 'reveal', 'animation', 'replay']) {
+      text(idea[key], where + key)
+    }
+    const title = idea.title
+      .normalize('NFKC')
+      .toLowerCase()
+      .replace(/[^\p{L}\p{N}]+/gu, '')
+    requireThat(!titles.has(title), where + 'needs a distinct title')
+    titles.add(title)
+    requireThat(kind === 'event' || kind === 'explanation', where + 'kind must be event or explanation')
+    requireThat(Array.isArray(beats) && beats.length === 3, where + 'needs exactly 3 beats')
+    let last = 0
+    for (const [j, beat] of beats.entries()) {
+      const { start, end, action } = beat ?? {}
+      const at = where + labels[j]
+      requireThat(start === last, at + ' must start at ' + last + ' seconds')
+      requireThat(
+        Number.isSafeInteger(end) && end > start && end <= duration,
+        at + ' must end at a whole second after ' + start + ' and at or before ' + duration,
+      )
+      text(action, at + ' action')
+      last = end
+    }
+    requireThat(last === duration, where + 'payoff must end at ' + duration + ' seconds')
+    requireThat(Array.isArray(sources) && sources.length > 0, where + 'needs supporting sources')
+    const roles = new Set(),
+      seen = new Set()
+    for (const [j, source] of sources.entries()) {
+      const at = where + 'source ' + (j + 1) + ' '
+      const { publisher, url, claim, role } = source ?? {}
+      text(publisher, at + 'publisher')
+      text(claim, at + 'claim')
+      requireThat(role === 'mechanism' || role === 'event', at + 'role must be mechanism or event')
+      const key = sourceKey(url, at + 'url')
+      requireThat(
+        !seen.has(key),
+        at + 'reuses a page. Combine related claims and independently source the mechanism and event.',
+      )
+      roles.add(role)
+      seen.add(key)
+    }
+    requireThat(roles.has('mechanism'), where + 'needs a mechanism source')
+    if (kind === 'event') requireThat(roles.has('event'), where + 'needs a separate event source')
+    else
+      requireThat(
+        !roles.has('event'),
+        where + 'cites an event. Use kind event or remove the historical claim.',
+      )
+  }
+  requireThat(
+    Array.isArray(top) && top.length === 3 && new Set(top).size === 3 && top.every((id) => ids.has(id)),
+    'Rank three different idea IDs in top, strongest first',
+  )
+  return board
+}
+
+const stamp = (n) => Math.floor(n / 60) + ':' + String(n % 60).padStart(2, '0')
+const md = (s) =>
+  s
+    .trim()
+    .replace(/\s+/g, ' ')
+    .replace(/([\\*_[\]`|~])/g, '\\$1')
+    .replaceAll('&', '&amp;')
+    .replaceAll('<', '&lt;')
+    .replaceAll('>', '&gt;')
+
+export function renderBoard(input) {
+  const { duration, top, ideas } = checkBoard(input)
+  const lines = [
+    '# CLYDE · Ten factual stories',
+    '',
+    'Each outline runs ' + stamp(duration) + '.',
+    '',
+    '## Top three',
+    '',
+  ]
+  for (const [i, id] of top.entries()) {
+    const { title } = ideas.find((row) => row.id === id)
+    lines.push(i + 1 + '. [#' + id + ' · ' + md(title) + '](#story-' + id + ')')
+  }
+  for (const row of [...ideas].sort((a, b) => a.id - b.id)) {
+    lines.push(
+      '',
+      '<a id="story-' + row.id + '"></a>',
+      '',
+      '## ' + row.id + '. [' + md(row.title) + '](<' + new URL(row.sources[0].url).href + '>)',
+      '',
+      '*' + types[row.kind] + '*',
+      '',
+      '**Opening shot**  ' + md(row.opening),
+      '',
+      '**Mystery**  ' + md(row.mystery),
+      '',
+    )
+    row.beats.forEach(({ start, end, action }, j) => {
+      lines.push(
+        '- **' +
+          labels[j] +
+          ' · ' +
+          stamp(start) +
+          '–' +
+          stamp(end) +
+          ' (' +
+          (end - start) +
+          ' s)**  ' +
+          md(action),
+      )
+    })
+    lines.push(
+      '',
+      '**Reveal**  ' + md(row.reveal),
+      '',
+      '**Animation**  ' + md(row.animation),
+      '',
+      '**On replay**  ' + md(row.replay),
+      '',
+      '### Evidence',
+      '',
+    )
+    for (const src of row.sources) {
+      lines.push(
+        '- [' +
+          md(src.publisher) +
+          '](<' +
+          new URL(src.url).href +
+          '>) · ' +
+          src.role +
+          ' · ' +
+          md(src.claim),
+      )
+    }
+  }
+  lines.push('', 'Choose a story by number or title to develop the script.', '')
+  return lines.join('\n')
+}
+
+export function selectIdea(input, id) {
+  const { duration, ideas } = checkBoard(input)
+  const row = ideas.find((item) => item.id === id)
+  requireThat(row, 'Choose a listed integer ID 1–10')
+  const delivery = [
+    'Curious and direct. Start on the odd detail.',
+    'Let the audience predict the outcome. Pause for the test.',
+    'Let the result land, then return to the opening detail.',
+  ]
+  const cameras = [
+    'Frame the action and its stakes together. ' + row.opening,
+    row.animation,
+    'Match the test angle and hold on the consequence before cutting to the reaction.',
+  ]
+  const sounds = [
+    'Start on the sound of the action.',
+    'Duck the score for the first sign of change.',
+    'Align the accent with contact. Keep the last words clear.',
+  ]
+  const tests = [
+    row.mystery,
+    'Watch the comparison muted. Can you see which condition changed?',
+    'Confirm the result on screen. ' + row.reveal + ' Revisit the clue. ' + row.replay,
+  ]
+  return {
+    status:
+      'Provisional. Recheck the evidence, write the narration and retime every cue to the approved take.',
+    id,
+    kind: row.kind,
+    title: row.title,
+    mystery: row.mystery,
+    reveal: row.reveal,
+    depiction:
+      row.kind === 'event'
+        ? 'Separate documented events from reconstructions. Check every historical quote, date and person.'
+        : 'Present the test as an illustration. Do not imply that a staged incident happened.',
+    evidence: row.sources.map((source, i) => ({
+      id: 'source-' + (i + 1),
+      ...source,
+      status: 'pending review',
+      passage: '',
+      checkedOn: '',
+      limits: '',
+      shots: [],
+    })),
+    recheck: [
+      'Read each original source. Match claims to passages and shot IDs. Verify the mechanism independently of the incident.',
+      'Check quantities, units, variants and period details. Label reconstructions and remove unsupported specifics.',
+      'Link maps on first mention and verify models, geometry and usage rights against their records.',
+      'Split beats into actual shots. Check action, framing, continuity, contact, captions, sound and both mobile and master exports.',
+    ],
+    performance: {
+      narrator: 'Joel',
+      perspective: 'third person',
+      characterVoices: [],
+      beats: beatNames.map((shot, j) => ({ shot, direction: delivery[j], line: '' })),
+    },
+    timing: {
+      title: row.title,
+      fps,
+      durationInFrames: duration * fps,
+      throughline: row.mystery + ' ' + row.reveal,
+      continuity: 'Opening image — ' + row.opening + ' Returning detail — ' + row.replay,
+      scenes: row.beats.map(({ start, action }, j) => ({
+        shot: beatNames[j],
+        cut: start * fps,
+        transitionIn: 'cut',
+        action,
+        camera: cameras[j],
+        sound: sounds[j],
+        verify: tests[j],
+      })),
+      phrases: [],
+      review: row.beats.map(({ start, end }, j) => ({
+        start: start * fps,
+        end: end * fps,
+        reason: tests[j],
+      })),
+    },
+  }
+}
+
+export function runFacts([op, file, ...args], log = console.log) {
+  const usage =
+    'Use facts.mjs init FILE [SECONDS] | check FILE | board FILE OUTPUT.md | select FILE ID OUTPUT.json'
+  requireThat(
+    file &&
+      (op === 'init'
+        ? args.length <= 1
+        : (op === 'check' && !args.length) ||
+          (op === 'board' && args.length === 1) ||
+          (op === 'select' && args.length === 2 && /^(?:[1-9]|10)$/.test(args[0]))),
+    usage,
+  )
+  const save = (path, value) => {
+    writeFileSync(path, typeof value === 'string' ? value : JSON.stringify(value, null, 2) + '\n', {
+      flag: 'wx',
+    })
+    log('Created', path)
+  }
+  if (op === 'init') return save(file, newBoard(args.length ? Number(args[0]) : 65))
+  const board = JSON.parse(readFileSync(file, 'utf8'))
+  if (op === 'board') return save(args[0], renderBoard(board))
+  if (op === 'select') return save(args[1], selectIdea(board, Number(args[0])))
+  checkBoard(board)
+  log(
+    'Checked 10 ideas at',
+    board.duration,
+    'seconds and 3 ranked IDs. Structure only. Verify the sources and claims separately.',
+  )
+}
+
+if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  try {
+    runFacts(process.argv.slice(2))
+  } catch (error) {
+    console.error('facts.mjs —', error.message)
+    process.exitCode = 1
+  }
+}
