@@ -56,6 +56,84 @@ export const cached = (key, fn) => {
   }
   return maps[key]
 }
+// The film's world.look, set by preloadWorld(). Only "toon" changes what the helpers build.
+export let look = 'photoreal'
+export const useLook = (l) => (look = l ?? 'photoreal')
+// The one ramp every toon material shares: shade, half light and full light, with hard steps.
+// MeshToonMaterial reads it at N·L × 0.5 + 0.5: N·L below −1/3 gets only the fill light, like a surface in cast
+// shadow, −1/3 to 1/3 (either side of the terminator) gets 0.55 of the sun and above 1/3 gets all of it.
+export const TOON_BANDS = [0, 0.55, 1]
+export const bands = () =>
+  cached('toon-bands', () => {
+    const g = new T.DataTexture(
+      Uint8Array.from(TOON_BANDS, (v) => Math.round(v * 255)),
+      3,
+      1,
+      T.RedFormat,
+    )
+    g.minFilter = g.magFilter = T.NearestFilter
+    g.generateMipmaps = false
+    g.needsUpdate = true
+    return g
+  })
+export const toon = (color, opt = {}) => new T.MeshToonMaterial({ color, gradientMap: bands(), ...opt })
+// Seeded generator (mulberry32). Painted toon textures draw from it, so a seed always paints the same canvas.
+export function seeded(seed = 1) {
+  let a = seed >>> 0
+  return () => {
+    a = (a + 0x6d2b79f5) >>> 0
+    let k = Math.imul(a ^ (a >>> 15), 1 | a)
+    k = (k + Math.imul(k ^ (k >>> 7), 61 | k)) ^ k
+    return ((k ^ (k >>> 14)) >>> 0) / 4294967296
+  }
+}
+// A flat, hand-painted surface for the toon look: a base coat, broad soft patches and short brush strokes in
+// the palette, low in contrast so the light bands carry the form. Strokes wrap at the edges, so it tiles.
+// stretch > 1 drags the strokes along x, as for wood grain.
+export function painter(colors, seed = 1, stretch = 1) {
+  return (d, w, h) => {
+    const r = seeded(seed),
+      pick = () => colors[floor(r() * colors.length)],
+      wrap = (fn) => {
+        for (const x of [-w, 0, w]) for (const y of [-h, 0, h]) fn(x, y)
+      }
+    d.fillStyle = colors[floor(colors.length / 2)]
+    d.fillRect(0, 0, w, h)
+    for (let i = 0; i < 26; i++) {
+      const x = r() * w,
+        y = r() * h,
+        rad = (0.12 + r() * 0.2) * w,
+        c = pick()
+      wrap((ox, oy) => {
+        const g = d.createRadialGradient(x + ox, y + oy, 0, x + ox, y + oy, rad)
+        g.addColorStop(0, c + '66')
+        g.addColorStop(1, c + '00')
+        d.fillStyle = g
+        d.fillRect(x + ox - rad, y + oy - rad, rad * 2, rad * 2)
+      })
+    }
+    d.lineCap = 'round'
+    for (let i = 0; i < 520; i++) {
+      const x = r() * w,
+        y = r() * h,
+        len = (0.02 + r() * 0.05) * w * stretch,
+        a = (r() - 0.5) * (stretch > 1 ? 0.12 : PI),
+        c = pick(),
+        lw = (0.004 + r() * 0.01) * w,
+        bend = (r() - 0.5) * len * 0.4
+      d.strokeStyle = c + (i % 4 ? '55' : '99')
+      d.lineWidth = lw
+      wrap((ox, oy) => {
+        const dx = cos(a) * len,
+          dy = sin(a) * len
+        d.beginPath()
+        d.moveTo(x + ox - dx / 2, y + oy - dy / 2)
+        d.quadraticCurveTo(x + ox - dy * 0.1 + bend, y + oy + dx * 0.1, x + ox + dx / 2, y + oy + dy / 2)
+        d.stroke()
+      })
+    }
+  }
+}
 function wood(d, w, h) {
   d.fillStyle = '#d69b6a'
   d.fillRect(0, 0, w, h)
@@ -226,11 +304,12 @@ function cloud(d, w, h, dusk) {
   }
   d.putImageData(img, 0, 0)
 }
+// Shared colour materials. The toon look caches its own set beside the Lambert one.
 export function mat(co, opt = {}) {
   if (co?.isMaterial) return co
-  let key = typeof co === 'string' ? co : ''
+  let key = typeof co === 'string' ? (look === 'toon' ? 'toon:' : '') + co : ''
   if (!Object.keys(opt).length && key && mats[key]) return mats[key]
-  let m = new T.MeshLambertMaterial({ color: co, ...opt })
+  let m = look === 'toon' ? toon(co, opt) : new T.MeshLambertMaterial({ color: co, ...opt })
   if (!Object.keys(opt).length && key) {
     shared.add(m)
     mats[key] = m
@@ -238,7 +317,7 @@ export function mat(co, opt = {}) {
   return m
 }
 export const steel = (color = '#8299b3') =>
-  new T.MeshPhongMaterial({ color, specular: 0xffe7bf, shininess: 24 })
+  look === 'toon' ? toon(color) : new T.MeshPhongMaterial({ color, specular: 0xffe7bf, shininess: 24 })
 export const basic = (color, map = null, opt = {}) => new T.MeshBasicMaterial({ color, map, ...opt })
 export const timber = (color = '#fff4d5') =>
   mat(color, { map: cached('wood', () => texture(512, 256, wood)) })
@@ -521,3 +600,6 @@ export function player(id, scale = 1, ground = true, res = 640) {
   show.shadows = [sh, sh2].filter(Boolean)
   return show
 }
+// Camera presets (src/cameras.js): eased moves that give { pos, at, fov, roll }. shoot() hands one to camera().
+export { truck, crane, topDown, orbit, arc, pushThrough, reverse, chain, pace } from './cameras.js'
+export const shoot = (p) => (camera(p.pos, p.at, p.fov, p.roll), p)

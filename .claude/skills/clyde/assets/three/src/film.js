@@ -1,9 +1,9 @@
 import { proofWarnings } from './proof.js'
 import { viewer } from './viewer.js'
 import { gestureSamples } from './gestures.js'
-import { T, I, posedHands, canvas, scene, cam, fx, frame, release, world, s, clamp } from './world.js'
+import { T, I, posedHands, canvas, scene, cam, fx, frame, release, world, clamp } from './world.js'
 import { shots } from './shots.js'
-import { frameWarnings } from './rules.js'
+import { frameWarnings, dissolveLength, dissolveAlpha } from './rules.js'
 import { bindRenderer, preloadWorld, present, supersampling } from './photoreal.js'
 const query = new URLSearchParams(location.search),
   preflight = query.has('offline') && query.has('preflight'),
@@ -46,8 +46,9 @@ function build(id) {
 function draw(f, blend = true) {
   let i = film.scenes.findLastIndex((v) => v.cut <= f),
     sc = film.scenes[i],
-    delta = f - sc.cut
-  const needBlend = !preflight && quality !== 'still' && blend && sc.transitionIn === 'dissolve' && delta < 6
+    delta = f - sc.cut,
+    fade = dissolveLength(sc)
+  const needBlend = !preflight && quality !== 'still' && blend && delta < fade
   if (prevScene !== i || (needBlend && fadeFrame !== sc.cut)) {
     if (needBlend) {
       draw(sc.cut - 1, false)
@@ -86,8 +87,8 @@ function draw(f, blend = true) {
   edge.addColorStop(1, '#250d433d')
   c.fillStyle = edge
   c.fillRect(0, 0, 540, 960)
-  if (needBlend && f - fadeFrame < 6) {
-    c.globalAlpha = 1 - s(0, 6, f - fadeFrame + 0.85)
+  if (needBlend && f - fadeFrame < fade) {
+    c.globalAlpha = dissolveAlpha(f - fadeFrame, fade)
     c.drawImage(prev, 0, 0, 540, 960)
     c.globalAlpha = 1
   }

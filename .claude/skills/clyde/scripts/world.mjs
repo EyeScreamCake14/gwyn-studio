@@ -76,8 +76,9 @@ export function polyhavenFiles(kind, id, listing, res = '2k') {
 function loadPlan(project) {
   const path = join(project, 'assets', 'timing.json'),
     plan = JSON.parse(readFileSync(path, 'utf8'))
-  if (!plan.world || plan.world.look !== 'photoreal')
-    throw Error('Set world.look to "photoreal" in assets/timing.json first')
+  // A toon world is the photoreal record drawn differently, so it records the same skies, models and surfaces.
+  if (!['photoreal', 'toon'].includes(plan.world?.look))
+    throw Error('Set world.look to "photoreal" or "toon" in assets/timing.json first')
   plan.world.assets ??= []
   return { path, plan }
 }

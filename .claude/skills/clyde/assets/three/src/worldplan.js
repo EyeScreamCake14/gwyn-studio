@@ -1,5 +1,5 @@
 // Step 4 · World generation record. Pure checks shared by check.mjs, the tests and the skill helper.
-export const LOOKS = ['photoreal', 'stylized'],
+export const LOOKS = ['photoreal', 'stylized', 'toon'],
   KINDS = {
     hdri: ['environment'],
     surface: ['color'],
@@ -20,7 +20,9 @@ export const LOOKS = ['photoreal', 'stylized'],
     'texture',
     'photo',
   ],
-  TONES = ['neutral', 'agx', 'aces']
+  TONES = ['neutral', 'agx', 'aces'],
+  // Toon defaults: line width in pixels at 720 wide, the cast's ink colour and the shade fill multiplier.
+  TOON = { outline: 2, ink: '#20192a', fill: 1 }
 
 export function checkWorld(plan) {
   const w = plan.world
@@ -31,10 +33,21 @@ export function checkWorld(plan) {
     text = (x) => typeof x === 'string' && x.trim().length > 0,
     num = (x, a, b) => typeof x === 'number' && Number.isFinite(x) && x >= a && x <= b
   ok(w && typeof w === 'object' && !Array.isArray(w), 'expected an object')
-  ok(LOOKS.includes(w.look), 'look must be photoreal or stylized')
+  ok(LOOKS.includes(w.look), 'look must be photoreal, stylized or toon')
+  // Toon settings are checked before the stylized return, so no other look can carry them.
+  if (w.toon !== undefined) {
+    const k = w.toon
+    ok(w.look === 'toon', 'toon settings need look "toon"')
+    ok(k && typeof k === 'object' && !Array.isArray(k), 'toon is an object')
+    if (k.outline !== undefined)
+      ok(num(k.outline, 0, 8), 'toon.outline is the line width in pixels at 720 wide (0–8)')
+    if (k.ink !== undefined) ok(/^#[0-9a-f]{6}$/i.test(k.ink), 'toon.ink is a colour like #20192a')
+    if (k.fill !== undefined) ok(num(k.fill, 0, 4), 'toon.fill scales the shade light (0–4)')
+  }
   if (w.look === 'stylized') return w
+  // A toon world is the same record drawn in cel bands with ink lines, so it needs the same facts.
   for (const k of ['place', 'period', 'reference', 'reconstruction']) ok(text(w[k]), 'describe ' + k)
-  ok(w.scale === 'metre', 'photoreal worlds are built in metres. Set scale to "metre"')
+  ok(w.scale === 'metre', w.look + ' worlds are built in metres. Set scale to "metre"')
   ok(
     num(w.sun?.elevation, -10, 90) && num(w.sun?.azimuth, 0, 360),
     'set sun.elevation (−10 to 90°) and sun.azimuth (0–360° from north)',
@@ -112,7 +125,17 @@ export function worldSummary(w) {
   if (w.look === 'stylized') return ['## World', 'Look · stylized (classic CLYDE railroad sets)']
   return [
     '## World',
-    'Look · photoreal · ' + w.place + ' · ' + w.period,
+    'Look · ' + w.look + ' · ' + w.place + ' · ' + w.period,
+    ...(w.look === 'toon'
+      ? [
+          'Toon · 3 light bands · ink ' +
+            (w.toon?.ink ?? TOON.ink) +
+            ' · line ' +
+            (w.toon?.outline ?? TOON.outline) +
+            ' px at 720 wide · shade fill ×' +
+            (w.toon?.fill ?? TOON.fill),
+        ]
+      : []),
     'Sun · elevation ' +
       w.sun.elevation +
       '° · azimuth ' +

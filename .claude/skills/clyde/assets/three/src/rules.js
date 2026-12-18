@@ -1,6 +1,65 @@
 import { checkGestures, gestureWarnings } from './gestures.js'
 import { checkProof } from './proof.js'
 import { checkWorld } from './worldplan.js'
+// A dissolve holds the outgoing shot's last frame over the first transitionFrames frames of the new shot.
+// Six is the house length, so a plan without the field renders exactly as before.
+export const DISSOLVE_FRAMES = 6
+export const dissolveLength = (sc) =>
+  sc?.transitionIn === 'dissolve' ? (sc.transitionFrames ?? DISSOLVE_FRAMES) : 0
+// Opacity of the held frame d frames after the cut. At 6 frames this equals world.js 1 - s(0, 6, d + 0.85).
+export const dissolveAlpha = (d, n = DISSOLVE_FRAMES) => {
+  if (!(d >= 0 && d < n)) return 0
+  const x = Math.min(1, Math.max(0, (d + 0.85) / n))
+  return 1 - x * x * (3 - 2 * x)
+}
+// Opt-in ("editOnsets": true): an edit reads best when its centre lands 4–6 frames after a phrase onset.
+// A hard cut's centre is its cut frame; a dissolve's is the middle of its blended frames, cut + (n - 1) / 2.
+export const ONSET_LEAD = [4, 6]
+export function editWarnings(plan) {
+  if (plan?.editOnsets !== true) return []
+  const onsets = (plan.phrases ?? []).map((p) => p.start),
+    [lo, hi] = ONSET_LEAD,
+    edits = [
+      ...plan.scenes.slice(1).map((sc) => ({
+        shot: sc.shot,
+        kind: sc.transitionIn === 'dissolve' ? 'dissolve' : 'cut',
+        centre: sc.cut + Math.max(0, dissolveLength(sc) - 1) / 2,
+      })),
+      ...(plan.internalCuts ?? []).map((cut) => ({
+        shot: plan.scenes.findLast((sc) => sc.cut <= cut)?.shot,
+        kind: 'internal cut',
+        centre: cut,
+      })),
+    ].sort((a, b) => a.centre - b.centre)
+  if (!edits.length) return []
+  if (!onsets.length) return [{ reason: 'editOnsets is on but there are no phrases to time edits against' }]
+  return edits.flatMap((e) => {
+    if (onsets.some((p) => e.centre - p >= lo && e.centre - p <= hi)) return []
+    const before = onsets.filter((p) => p <= e.centre).at(-1),
+      lead = before === undefined ? null : e.centre - before
+    return [
+      {
+        ...e,
+        onset: before ?? null,
+        lead,
+        reason:
+          e.shot +
+          ' · ' +
+          e.kind +
+          ' centred at frame ' +
+          e.centre +
+          (lead === null
+            ? ' comes before the first phrase onset'
+            : ' is ' + lead + ' f after the phrase onset at ' + before) +
+          '; aim for ' +
+          lo +
+          '–' +
+          hi +
+          ' f after an onset',
+      },
+    ]
+  })
+}
 export function validate(plan, keys) {
   const { title, scenes, phrases, durationInFrames: n, fps } = plan
   const ok = (b, msg) => {
@@ -14,13 +73,22 @@ export function validate(plan, keys) {
   )
   ok(scenes?.[0]?.cut === 0, 'Start at zero')
   ok(Array.isArray(phrases), 'Supply phrases, or [] for silent work')
+  if (plan.editOnsets !== undefined) ok(typeof plan.editOnsets === 'boolean', 'editOnsets must be a boolean')
   const used = new Set()
   for (let [i, sc] of scenes.entries()) {
     let end = scenes[i + 1]?.cut ?? n
     ok(inside(sc.cut) && inside(end) && end - sc.cut >= 2, 'Invalid cut ' + i)
+    if (sc.transitionFrames !== undefined)
+      ok(
+        sc.transitionIn === 'dissolve' &&
+          Number.isInteger(sc.transitionFrames) &&
+          sc.transitionFrames >= 2 &&
+          sc.transitionFrames <= 15,
+        sc.shot + ': transitionFrames needs transitionIn "dissolve" and a whole number from 2 to 15',
+      )
     ok(
       ['cut', 'dissolve'].includes(sc.transitionIn) &&
-        (sc.transitionIn === 'cut' || (i > 0 && end - sc.cut >= 7)),
+        (sc.transitionIn === 'cut' || (i > 0 && end - sc.cut >= dissolveLength(sc) + 1)),
       'Invalid transition ' + i,
     )
     ok(keys.includes(sc.shot) && !used.has(sc.shot), 'Missing or duplicate shot ' + sc.shot)

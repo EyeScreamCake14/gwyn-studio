@@ -1,5 +1,24 @@
 # CLYDE release history
 
+## 3.4 · 18 December 2026 · Opt-in tools for the measured channel style
+
+These come from measuring two films from the channel the v3 prompts were written from. Every new feature is opt-in. No default changes. Photoreal stays the default look and dissolves stay 6 frames. Captions stay hand-placed or aligned. encode.mjs and the classic starter are unchanged, and existing plans render the same frames. There are no new dependencies.
+
+- **Measured channel rules.** The new references/ricksclips-measured.md lists general, measurable rules from the two films. Each rule gives its measured range and why it works, and maps to the 3.4 option that implements it or says what is still manual. The rules cover shot length, dissolves, edit timing, camera moves, the opening frame, pace, caption cards, loudness, the bed, effects, cast lighting, colour, the toon look and the ending. SKILL.md, vertical-prompts.md and explainer-direction.md link to it. The v3 prompt contract is unchanged.
+- **Opt-in toon look.** `world.look: "toon"` with `world.toon: {outline, ink, fill}`. Materials are cel-banded `MeshToonMaterial` on one shared 3-step ramp. Surfaces are seeded and painted. Ink outlines come from three's own OutlineEffect and scale with the output width. There is no new dependency and no depth of field. The cast, halos and the 2D ink layer are never outlined. `world.mjs fetch` and `add` record assets for toon worlds too. Photoreal and stylized frames are unchanged.
+- **Dissolve length per cut.** `transitionFrames` on a dissolving scene sets its length, from 2 to 15 (default 6). The minimum dissolving-shot length scales with it. An opt-in `editOnsets: true` check warns, without failing, when an edit's centre is not 4–6 frames after a phrase onset, and adds an "Edit timing" section to plan.md.
+- **Camera presets.** `truck`, `crane`, `topDown`, `orbit`, `arc` and `pushThrough`, with `chain`, `reverse`, `pace` and `shoot`, in the new src/cameras.js and re-exported from world.js. Each is a pure, smootherstep-eased function of progress or frame with exact ends, so chained moves join without a jump. Existing shots render byte for byte as before.
+- **Captions from word times.** The new captions.mjs (`npm run captions`) makes 1–3-word caption cards. It reads ElevenLabs, Whisper, classic-align or plain-list word timings. Words are grouped within a 200 ms window and each card is held to the next one. The cards join to the transcript exactly, and the factual dock limit is enforced. It only prints unless asked to write.
+- **Three.js mix step.** The new mix.mjs (`npm run mix`) builds assets/sound.m4a from the approved take. It adds a seeded static bed 19 LU under the voice (ducking optional) and cue-timed original synths or checksum-verified CC0 sounds. It checks ebur128 gates of −16 LUFS ±2 and ≤ −1 dBTP on the final AAC, and writes a report to assets/sound.mix.json. encode.mjs is unchanged.
+- **Originality and link tests.** The new scripts/originality.test.mjs keeps the measured film's subject words out of SKILL.md and every reference. It checks that the three guides link to the measured rules and that every relative link and heading anchor in SKILL.md and the references resolves.
+- Version 3.4 in the SKILL.md heading and description and in agents/openai.yaml.
+
+### Checks
+
+Ran the skill tests (61), the classic starter tests (25) and the portrait Three.js starter tests (121). All pass. The starter tests no longer read the project's own assets/timing.json, so `npm run check` passes in fresh projects with a factual plan, a factual plan with `editOnsets: true`, a toon world with an asset recorded by `world.mjs add`, a stylized world, a plan without a world and a photoreal plan with `editOnsets: true`. Rendered the harbor test at 360 wide with 3.3 and 3.4. All 90 photoreal frames and all 90 stylized frames match byte for byte. Rendered the same world as toon, and frames rendered alone match the sequential render, in toon and in photoreal. Made one-word caption cards from word timings with `node captions.mjs words.json --write`, and the factual transcript check passed. Mixed a test take with the steady bed and a synth cue to −16 LUFS and −11.2 dBTP. A rerun wrote the same bytes. Mutation runs confirmed that the toon tests catch a missing toon draw, unpainted surfaces, a dark shade fill and inked shadow proxies. A full 65-second toon production remains untested.
+
+CLYDE-3.3.skill (commit fc5b249) is the rollback point.
+
 ## 3.3 · 17 December 2026 · Six photoreal rendering upgrades
 
 Measured against a review of current Three.js photorealism practice. Each upgrade fixes a visible failure in rendered video.
