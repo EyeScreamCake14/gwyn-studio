@@ -1,4 +1,4 @@
-// Step 4 · World generation. A physically based Three.js world for the inked GWYN cast.
+// Step 4 · World generation. A physically based Three.js world for the inked CLYDE cast.
 // Everything is a function of the frame and fixed seeds, so direct seeks match sequential renders.
 // External files load only from assets/world and must be declared in the plan's world.assets.
 import { Sky } from 'three/addons/objects/Sky.js'

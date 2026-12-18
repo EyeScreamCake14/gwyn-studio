@@ -75,7 +75,7 @@ async function loadProject(episode) {
     (env.NARRATION_FILE !== undefined || env.VOICE === 'upload') &&
     !existsSync('scripts/cinema.mjs')
   )
-    fail('Merge the uploaded narration changes from the gwyn starter first.');
+    fail('Merge the uploaded narration changes from the Clyde starter first.');
   if (!env.NARRATION_FILE && env.VOICE === 'elevenlabs' && !existsSync('scripts/elevenlabs.mjs'))
     fail('This checkout needs the ElevenLabs integration from the skill starter.');
   if (env.CAPTIONS !== undefined && !['true', 'false'].includes(env.CAPTIONS))
@@ -83,7 +83,7 @@ async function loadProject(episode) {
   let story = storyFrom(env, { planning });
   let document;
   if (env.NARRATION_FILE !== undefined && story.voice !== 'upload')
-    fail('This checkout needs the gwyn upload integration.');
+    fail('This checkout needs the Clyde upload integration.');
   if (story.voice === 'upload') {
     for (const path of [
       'scripts/align.mjs',
@@ -93,7 +93,7 @@ async function loadProject(episode) {
       'src/motion.ts',
     ]) {
       if (!existsSync(path))
-        fail('This project predates Gwyn 2. Merge the upgraded starter first. Missing ' + path);
+        fail('This project predates Clyde 2. Merge the upgraded starter first. Missing ' + path);
     }
     const { cinema } = await import(pathToFileURL(resolve('scripts/cinema.mjs')).href);
     const cut = cinema(story, env, command === 'plan' || command === 'align');

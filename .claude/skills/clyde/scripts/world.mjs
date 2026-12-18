@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// GWYN Step 4 · World generation helper.
+// CLYDE Step 4 · World generation helper.
 //   sun   – real solar elevation and azimuth for a place, date and local time
 //   fetch – download a CC0 HDRI, texture set or model from Poly Haven into a project, with checksums
 //   add   – record files you made or licensed yourself

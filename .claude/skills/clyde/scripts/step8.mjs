@@ -294,7 +294,7 @@ function duration(n) {
     .map((x) => String(x).padStart(2, '0'))
     .join(':')
 }
-// GWYN 3.2 inserted world generation as Step 4, so production now ends at Step 8.
+// CLYDE 3.2 inserted world generation as Step 4, so production now ends at Step 8.
 // A clock recorded before 3.2 as 'Production through Step 7' covers the same work.
 const sameScope = (scope) => (scope === 'Production through Step 7' ? 'Production through Step 8' : scope)
 function changes(add, current, baseline, title, historical) {
@@ -553,7 +553,7 @@ export function finish(file, output) {
     ...(open.length ? open : ['None recorded.']),
     '## Next steps',
     d.followUp,
-    '## GWYN ' + r.from + ' → ' + r.to,
+    '## CLYDE ' + r.from + ' → ' + r.to,
     r.change,
     r.tests,
     r.installation,

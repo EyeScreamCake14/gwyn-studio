@@ -158,7 +158,7 @@ const md = (s) =>
 export function renderBoard(input) {
   const { duration, top, ideas } = checkBoard(input)
   const lines = [
-    '# GWYN · Ten factual stories',
+    '# CLYDE · Ten factual stories',
     '',
     'Each outline runs ' + stamp(duration) + '.',
     '',

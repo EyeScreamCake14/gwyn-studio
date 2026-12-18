@@ -177,7 +177,7 @@ export function applyPlan(story, audio, plan) {
 
 export function timeline(plan) {
   const rows = [
-    '# ' + plan.title + ' · Gwyn production plan',
+    '# ' + plan.title + ' · Clyde production plan',
     '',
     'One continuous take · ' +
       plan.seconds.toFixed(2) +
