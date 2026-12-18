@@ -1,0 +1,316 @@
+{
+  "episode": "Why Japan's Traffic Lights Are Blue",
+  "revision": 4,
+  "previous": {
+    "file": "../../../blue-light-r3/review/learning/r3.json",
+    "hash": "263345b90ddf03f90e6d9dcb0713d12f77575e699aaf6201281f0b1fd1ccba76"
+  },
+  "feedback": "User watched the r3 phone copy on iPad and asked for: (1) at 0:07-0:10 red lamp off and amber (#FFD000) lamp on during 'Yellow', a clearly green go lamp at 'Definitely green' with Leo's eyes open looking up; (2) a livelier crossing at 0:00-0:12 and 1:36-1:47: warmer brighter light, cloud drift, 1-2 cars passing on red, shop signs, vending machine, swaying power lines, idle breathing and head turns; (3) no floor shimmer in the market at 0:34-0:45: larger clean paving, no camera drift, storefront details above the awning; (4) market cards higher, clear of Leo's cap and captions; 1947 badge above the captions; wheels, windshield and headlights on the white car at 1:17; ending hold after 'Blue enough' trimmed to 0.7 s. Mid-render the user sent a photo of a neon Tokyo shopping street and asked to include it in the background. Also: reread GWYN (now 3.2) and update the video.",
+  "outputs": [
+    {
+      "movie": "../../film-r4.mp4",
+      "report": "../film-r4/report.json",
+      "digest": "7eb73025caa205ab4577da12aa2d049c98a693064349637158d1924122bb02f3",
+      "reportDigest": "0db6891a35fb599fd65154dc88fea4e0baf08a704fbb76efca9a715ceeb4f25f",
+      "frames": 3167,
+      "fps": 30,
+      "format": "portrait",
+      "audio": "SHA256=af0be4d3fb765f014cc0d501bc4a11ec32cc4445f519f4282cc1321715020859",
+      "flags": [
+        {
+          "frame": 1387,
+          "warning": "possible abrupt motion"
+        }
+      ]
+    },
+    {
+      "movie": "../../mobile-r4.mp4",
+      "report": "../mobile-r4/report.json",
+      "digest": "4026b48a0d84d6c575cdcc01c992249df9c0fd3111a3ddd2edc479dc169058f8",
+      "reportDigest": "6f49a2852e240068087d409a25b4927f4f65e6bd35c95fe49f06ae215c870182",
+      "frames": 3167,
+      "fps": 30,
+      "format": "portrait",
+      "audio": "SHA256=af0be4d3fb765f014cc0d501bc4a11ec32cc4445f519f4282cc1321715020859",
+      "flags": [
+        {
+          "frame": 1387,
+          "warning": "possible abrupt motion"
+        }
+      ]
+    }
+  ],
+  "decisions": [
+    [
+      {
+        "status": "intentional",
+        "evidence": "Possible abrupt motion at frame 1387 (46.233 s): the planned 1384 dissolve from the market into 1930 Hibiya; decoded frames 1383, 1385, 1387, 1389 and 1392 show a clean crossfade with captions and characters intact. The market camera is now locked off (D4), so the dissolve is the only motion there."
+      }
+    ],
+    [
+      {
+        "status": "intentional",
+        "evidence": "Possible abrupt motion at frame 1387 (46.233 s): the planned 1384 dissolve from the market into 1930 Hibiya; decoded frames 1383, 1385, 1387, 1389 and 1392 show a clean crossfade with captions and characters intact. The market camera is now locked off (D4), so the dissolve is the only motion there. Same frame flagged in the mobile copy."
+      }
+    ]
+  ],
+  "strengths": "Every requested fix landed in one revision without touching the recording, captions or story. GWYN 3.2's physically lit world (HDRI sky and sun shadows) carried over from r3's sets with one material change. The crossing now has traffic, wind in the wires, idle breathing, a vending machine, shop signs and a neon shopping street down the side road, all frame-driven so every render is repeatable. Test frames caught the seated-driver problem (D8) before the full render.",
+  "efficiency": "Revision elapsed 01:50:16 wall clock (12:02:31 to 13:52:47 UTC), including asset downloads and three full-render starts: the first was stopped at about frame 1630 when the user's fix list arrived, the second at about frame 460 when the neon-street request arrived, the third ran to completion (3167 frames at about 0.9 fps, roughly 58 minutes). About 25 test frames over four quick passes. Tokens were not measured.",
+  "baselines": [],
+  "comparisons": [
+    {
+      "baseline": "revision",
+      "area": "Signal at 'Yellow' and 'green'",
+      "before": "Red stayed lit at 'Yellow'; go lamp blue-green",
+      "now": "Red off, amber on, then a clearly green lamp",
+      "result": "improved",
+      "reason": "Zoomed test frames and decoded sheet",
+      "from": "checks",
+      "to": "D1"
+    },
+    {
+      "baseline": "revision",
+      "area": "Street life",
+      "before": "Static street, no traffic or signs",
+      "now": "Passing cars, swaying wires, breathing and head turns, shop signs, vending machines, neon street",
+      "result": "improved",
+      "reason": "Test frames 80, 127, 300 and 2900",
+      "from": "strengths",
+      "to": "strengths"
+    },
+    {
+      "baseline": "revision",
+      "area": "Market floor",
+      "before": "Fine cobbles under a drifting camera",
+      "now": "Large slabs, static camera",
+      "result": "unverified",
+      "reason": "Shimmer is a motion effect; not yet watched on a phone",
+      "from": "checks",
+      "to": "D4"
+    },
+    {
+      "baseline": "revision",
+      "area": "File size",
+      "before": "64.3 MB full, 14.5 MB phone",
+      "now": "83.2 MB full, 18.3 MB phone",
+      "result": "regressed",
+      "reason": "Neon detail and cars add bitrate",
+      "from": "checks",
+      "to": "checks"
+    }
+  ],
+  "usage": {
+    "time": {
+      "value": 6616,
+      "scope": "Production through Step 8",
+      "method": "Elapsed wall clock (HH:MM:SS)",
+      "source": "2026-12-17T12:02:31.090Z to 2026-12-17T13:52:47.121Z"
+    },
+    "tokens": null
+  },
+  "bugReview": {
+    "scope": "Confirmed production defects in r3 reported by the user, plus defects found in this revision before delivery; D4 (market shimmer) is kept outside the count because its cause is only suspected",
+    "basis": "User's iPad screenshots and timestamps, r3 shot code, r4 test renders, complete preflight, verifier output, hand sheets and a decoded contact sheet",
+    "ids": [
+      "D1",
+      "D2",
+      "D3",
+      "D5",
+      "D6",
+      "D8",
+      "D9"
+    ]
+  },
+  "issues": [
+    {
+      "id": "D1",
+      "where": "look, frames 229-291 (0:07-0:10)",
+      "observation": "User: on 'Yellow' the red lamp stayed lit and the middle lamp did not light; only the yellow ring was drawn",
+      "origin": "reported",
+      "cause": "The look shot set red on until the go lamp, never driving the yellow lamp; YELLOW was '#ffc23a'",
+      "causeStatus": "verified",
+      "missed": "No check ties a highlighted lamp to the lamp's own state; frames were reviewed for framing, not for signal logic",
+      "correction": "Signal now steps red, then amber from frame 227-231 (red off), then go at 290-294; YELLOW set to #FFD000",
+      "verification": "Test frames 240 and 300 zoomed: amber lit with red dark at 240, green lit at 300; decoded contact sheet",
+      "prevention": "When a caption names a lamp colour, assert that lamp is the only one lit during the phrase",
+      "source": "IMG_1470; scratchpad r4t-z.jpg; review/film-r4",
+      "status": "verified"
+    },
+    {
+      "id": "D2",
+      "where": "look and word shots, frames 291-670 (0:10-0:22)",
+      "observation": "User: at 'Definitely green' the go lamp looked cyan-blue, spoiling the 1973 reveal",
+      "origin": "reported",
+      "cause": "All modern lamps used GO '#14d8c0' (blue-green) from the start",
+      "causeStatus": "verified",
+      "missed": "Colour was checked against fact, not against the story's reveal order",
+      "correction": "Look and word shots use GREEN for the lamp and rings; blue-green GO only from the 1973 rule onward (glow and return)",
+      "verification": "Frames 300, 340 and 450 show a plainly green lamp; decoded contact sheet shows green until 1973 and blue-green after",
+      "prevention": "Tie lamp colour to the timeline beat in the plan, not to one global constant",
+      "source": "IMG_1472; review/film-r4",
+      "status": "verified"
+    },
+    {
+      "id": "D3",
+      "where": "look, frames 300-362",
+      "observation": "User: Leo's eyes were closed at 'Definitely green'",
+      "origin": "reported",
+      "cause": "Expression 'smug' draws closed eyes; it was chosen for after frame 300",
+      "causeStatus": "verified",
+      "missed": "Expression names were not reviewed for eye state",
+      "correction": "'smile' (eyes open) and a stronger upward look (down -1.6) after frame 290",
+      "verification": "Test frames 300 and 340 show eyes open, looking up at the signal",
+      "prevention": "List which expressions close the eyes in the cast notes and avoid them where the line needs attention",
+      "source": "IMG_1472; scratchpad r4t",
+      "status": "verified"
+    },
+    {
+      "id": "D4",
+      "where": "market, frames 1008-1384 (0:34-0:45)",
+      "observation": "User: the cobblestone floor shimmered",
+      "origin": "reported",
+      "cause": "Fine high-frequency brick_pavement texture under a slowly drifting camera aliases frame to frame",
+      "causeStatus": "suspected",
+      "missed": "Single frames cannot show shimmer; no motion check samples texture aliasing",
+      "correction": "Large clean concrete_pavement slabs (7 m tile, softer normals) and a locked-off camera",
+      "verification": "Decoded frames 1050-1383 show large slabs; with a static camera consecutive frames match apart from the characters. Not viewed in motion on a phone",
+      "prevention": "Avoid fine repeating ground textures under moving cameras; check a 10-frame strip at full size",
+      "source": "IMG_1473; review/film-r4 strips",
+      "status": "verified"
+    },
+    {
+      "id": "D5",
+      "where": "market, frames 1238-1384 (0:41-0:45)",
+      "observation": "User: the 青りんご, 青葉 and 青菜 cards touched Leo's hat and collided with captions",
+      "origin": "reported",
+      "cause": "Cards were placed a fixed distance above each object, which put them in the caption band and on Leo's cap",
+      "causeStatus": "verified",
+      "missed": "Framing guards do not cover 2D overlay-to-overlay overlap",
+      "correction": "Cards moved to fixed rows high in the frame (y 128 and 262), above the caption dock at y 430",
+      "verification": "Test frames 1250, 1300 and 1370 and decoded sheet: cards clear of cap and captions",
+      "prevention": "Add an overlay box check: tags, badges and captions must not intersect each other or a head",
+      "source": "IMG_1473; scratchpad r4t-sheet.jpg",
+      "status": "verified"
+    },
+    {
+      "id": "D6",
+      "where": "law, frames 2008-2090 (1:07)",
+      "observation": "User: the 1947 badge overlapped the captions",
+      "origin": "reported",
+      "cause": "Badge at y 140 sat on the caption dock, which moves to y 150 in this shot",
+      "causeStatus": "verified",
+      "missed": "Same gap as D5",
+      "correction": "Badge moved to y 78",
+      "verification": "Test frame 2080 shows the badge above the caption",
+      "prevention": "As D5",
+      "source": "r3 delivery; scratchpad r4t-sheet.jpg",
+      "status": "verified"
+    },
+    {
+      "id": "D8",
+      "where": "problem, frames 2326-2450",
+      "observation": "Test frames showed the driver standing on top of the new car",
+      "origin": "observed",
+      "cause": "The driver's feet were at y 0.95, above the new body's roof line at 0.87",
+      "causeStatus": "verified",
+      "missed": "Caught in test frames before the full render",
+      "correction": "Driver lowered into an open cabin (y 0.52) with a seat back and dark floor; guard and question marks moved with him",
+      "verification": "Frames 2340 and 2420 re-rendered; decoded contact sheet shows him seated",
+      "prevention": "When a prop is replaced, re-render every shot that uses it before the full render",
+      "source": "scratchpad r4t, r4u",
+      "status": "verified"
+    },
+    {
+      "id": "D9",
+      "where": "verify.py / hand_review.py (GWYN 3.2 starter)",
+      "observation": "verify.py rejected the hand evidence as stale right after a complete preflight",
+      "origin": "observed",
+      "cause": "hand-pass.mjs fingerprints assets/world files but hand_review.py does not, so the signatures never match in a photoreal project",
+      "causeStatus": "verified",
+      "missed": "The 3.2 tests do not run verify.py on a project with assets/world",
+      "correction": "Project copy of hand_review.py now hashes assets/world files in the same order",
+      "verification": "Python and Node signatures both af9d7cc8...; both exports verified",
+      "prevention": "Skill test: run preflight and verify.py on a demo with one world asset",
+      "source": "r4-render.log; hand_review.py",
+      "status": "verified"
+    }
+  ],
+  "lessons": [
+    {
+      "category": "continuity",
+      "scope": "reusable",
+      "lesson": "A highlighted lamp must match the lamp that is actually lit",
+      "evidence": "D1",
+      "action": "Fixed in shots.js",
+      "issue": "D1",
+      "test": "For each phrase naming a lamp colour, assert only that lamp's emissive is on",
+      "integrated": false
+    },
+    {
+      "category": "story",
+      "scope": "episode",
+      "lesson": "Colour that carries a later reveal must not appear early",
+      "evidence": "D2",
+      "action": "Green until 1973, blue-green after",
+      "issue": "D2"
+    },
+    {
+      "category": "camera",
+      "scope": "candidate",
+      "lesson": "Fine repeating ground textures shimmer under a slowly moving camera",
+      "evidence": "D4",
+      "action": "Large slabs and a locked-off camera",
+      "issue": "D4",
+      "test": "Full-size 10-frame strip of any moving shot over a textured floor",
+      "integrated": false
+    },
+    {
+      "category": "delivery",
+      "scope": "reusable",
+      "lesson": "2D overlays need their own overlap check against captions and heads",
+      "evidence": "D5, D6",
+      "action": "Fixed by hand placement",
+      "issue": "D5",
+      "test": "Box test for tags, badges and caption dock per frame",
+      "integrated": false
+    },
+    {
+      "category": "render",
+      "scope": "reusable",
+      "lesson": "GWYN 3.2's Python hand-review signature omits assets/world, so every photoreal project fails verification",
+      "evidence": "D9",
+      "action": "Fixed in the project copy only",
+      "issue": "D9",
+      "test": "Run verify.py after preflight in a project with one assets/world file",
+      "integrated": false
+    },
+    {
+      "category": "render",
+      "scope": "episode",
+      "lesson": "Feedback arriving mid-render cost two partial renders (about 38 minutes)",
+      "evidence": "efficiency",
+      "action": "Render test frames first and start the full render only after asking whether more changes are coming"
+    }
+  ],
+  "checks": "Plan checks 51/51. Complete preflight: 3167 frames, 0 hand failures. Both exports: 3167 frames, 30 fps, 105.57 s, H.264/AAC from the regenerated mix. 1 flag each (frame 1387, the planned dissolve), inspected. Ten master hand sheets inspected. Decoded contact sheet at 24 points inspected; about 25 test frames inspected across the changed shots.",
+  "limits": "No listening review: the mix was rebuilt (shorter tail, three soft car whooshes) and has not been checked by ear. Visual review was sampled, not every frame. The market shimmer fix is judged from still frames. Mobile hand sheets generated but not viewed. The neon street is built from scratch after the user's photo, not copied from it. Tokens not measured.",
+  "followUp": "User should watch on a phone with sound on, especially the market (shimmer), the car whooshes and the ending. Candidate skill fixes for a tested release: the hand_review.py signature (D9) and an overlay overlap check (D5, D6).",
+  "release": {
+    "from": "3.2",
+    "to": "3.2",
+    "change": "None. The hand_review.py fix is in this project only; it is a candidate for the skill after testing.",
+    "tests": "Not run for a release.",
+    "installation": "Unchanged: GWYN 3.2 in the gwyn-studio repo.",
+    "package": ""
+  },
+  "rechecks": [
+    {
+      "id": "Issue C1",
+      "result": "Not affected: the seaside shot was unchanged; decoded contact sheet frames show the mountains around the bay."
+    },
+    {
+      "id": "Issue C2",
+      "result": "Not affected: the lab floor is unchanged; decoded contact sheet shows clean concrete."
+    }
+  ]
+}

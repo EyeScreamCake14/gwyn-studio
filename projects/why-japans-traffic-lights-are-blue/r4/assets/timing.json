@@ -1,0 +1,1684 @@
+{
+  "title": "Why Japan's Traffic Lights Are Blue",
+  "fps": 30,
+  "durationInFrames": 3167,
+  "throughline": "A visitor is told to \"wait for blue\" at a light that looks green, and learns why both are true.",
+  "continuity": "Leo: teal jacket, striped cap (kid rig). Host: red jacket, grey-green hat. Modern go lamp is one teal (#14d8c0) everywhere; the 1930 lamp is pure green. Japanese horizontal signal order: go, yellow, red from left.",
+  "scenes": [
+    {
+      "shot": "curb",
+      "cut": 0,
+      "transitionIn": "cut",
+      "action": "Leo waits at a Tokyo crossing beside his host under a horizontal signal showing red. The host says \"wait for blue\". A Japan locator pins Tokyo on the first mention.",
+      "camera": "Low three-quarter view along the zebra crossing, slow push toward the pair.",
+      "sound": "Street ambience bed, soft music in. Locator pop at Tokyo.",
+      "verify": "Both faces readable, red lamp visible, map inset clear of faces and caption."
+    },
+    {
+      "shot": "look",
+      "cut": 160,
+      "transitionIn": "cut",
+      "action": "Leo looks up. His gaze crosses red (lit), then yellow, then the go lamp switches on: a cool blue-green. He squints: definitely green? He turns to camera.",
+      "camera": "Low angle from behind Leo up to the signal, then a reverse on his doubtful face.",
+      "sound": "Click as the go lamp switches on at frame 292.",
+      "verify": "The lamp being named is highlighted when it is spoken. Go lamp on by frame 292."
+    },
+    {
+      "shot": "word",
+      "cut": 392,
+      "transitionIn": "cut",
+      "action": "Close on the lit go lamp. The word 青信号 (ao shingō) inks on; 青 is linked to \"blue\". Then a crane up over a city block where every signal glows the same colour.",
+      "camera": "Hold on the lamp, then a rising pull-back over the street grid from frame 575.",
+      "sound": "Brush swish for the kanji, gentle rise for the crane.",
+      "verify": "Kanji legible at phone size; all signals in the wide view share one go colour."
+    },
+    {
+      "shot": "colors",
+      "cut": 670,
+      "transitionIn": "cut",
+      "action": "Old Japan by the sea. A colour ribbon shows ao covering blue through green. 青 tags land on the sky, the sea and fresh leaves as each is named.",
+      "camera": "Slow lateral drift along the shore from sky to sea to the tree.",
+      "sound": "Soft koto-like plucks on each tag.",
+      "verify": "Each tag lands on its subject within a few frames of the word."
+    },
+    {
+      "shot": "market",
+      "cut": 1008,
+      "transitionIn": "cut",
+      "action": "A green 緑 midori card arrives late. Then a greengrocer stall: tags for 青りんご ao-ringo, 青葉 aoba and 青菜 aona pop over a green apple, spring leaves and leafy greens. Leo and the host browse.",
+      "camera": "Stall-front view, gentle push from apple to greens.",
+      "sound": "Light pop for each tag.",
+      "verify": "Each tag sits on its produce when spoken."
+    },
+    {
+      "shot": "hibiya",
+      "cut": 1384,
+      "transitionIn": "dissolve",
+      "action": "1930, Hibiya: a sepia intersection. A schematic American-style signal on a centre pole switches on. Locator pins Hibiya, Tokyo. A U.S.A. crate; red, yellow and true green lamps glow as named.",
+      "camera": "Wide establishing view, then a push in to the pole signal.",
+      "sound": "Old-film crackle, a mechanical clunk at frame 1495, a tick per lamp.",
+      "verify": "The 1930 lamp is pure green, unlike the modern teal; signal labelled schematic in the plan."
+    },
+    {
+      "shot": "paper",
+      "cut": 1672,
+      "transitionIn": "cut",
+      "action": "An official stamps a document reading 緑信号 midori. A newspaper slaps down on top; its headline colours read 赤 黄 青 as spoken.",
+      "camera": "Over-the-desk view, slight tilt down to the papers.",
+      "sound": "Stamp thud at 1774, paper whoosh at 1813, ticks for each colour.",
+      "verify": "Document and newspaper text readable; stamp on the word midori."
+    },
+    {
+      "shot": "law",
+      "cut": 1964,
+      "transitionIn": "cut",
+      "action": "A crowd cheers. A 1947 law page: 緑 is struck out and a 青 stamp lands as \"officially\" is spoken.",
+      "camera": "Crowd wide, then down to the law page on a lectern.",
+      "sound": "Cheer swell, stamp thud at 2115.",
+      "verify": "Strike and stamp visible; year reads 1947."
+    },
+    {
+      "shot": "problem",
+      "cut": 2168,
+      "transitionIn": "cut",
+      "action": "A green signal with a 青? tag. A hypothetical: the lamp turns deep blue and a driver stops, confused, sweating.",
+      "camera": "Close on the lamp, pull back to reveal the car.",
+      "sound": "Uncertain horn beep at 2425.",
+      "verify": "Hypothetical clearly framed with a WHAT IF tag."
+    },
+    {
+      "shot": "dial",
+      "cut": 2450,
+      "transitionIn": "cut",
+      "action": "1973: a lamp on a workbench and a green-to-blue colour bar with the allowed green range. The slider travels to the bluest allowed green; ticks for \"green enough\" and \"blue enough\".",
+      "camera": "Front view of the bench, steady.",
+      "sound": "Slider ticks, a settle chime at 2632.",
+      "verify": "Slider stops at the edge of the allowed band at frame 2632; lamp colour follows."
+    },
+    {
+      "shot": "glow",
+      "cut": 2758,
+      "transitionIn": "cut",
+      "action": "Dusk over Tokyo crossings, each go lamp glowing a cool blue-green.",
+      "camera": "Slow crane along the street.",
+      "sound": "Music swells gently.",
+      "verify": "Lamps read blue-green against the dusk."
+    },
+    {
+      "shot": "return",
+      "cut": 2872,
+      "transitionIn": "cut",
+      "action": "Back at the first crossing. The light switches from red to the blue-green go lamp. The host smiles: \"Blue.\" Leo looks up, grins and nods.",
+      "camera": "Same framing as the opening shot, then a closer two-shot for the reaction.",
+      "sound": "Click at 2925, warm chime on the final words, music resolves through the tail.",
+      "verify": "Matches the opening framing; go lamp lit; final grin held to the end."
+    }
+  ],
+  "internalCuts": [
+    362,
+    2326
+  ],
+  "phrases": [
+    {
+      "start": 3,
+      "end": 31,
+      "text": "Wait for blue.",
+      "y": 440
+    },
+    {
+      "start": 41,
+      "end": 64,
+      "text": "Leo has just",
+      "y": 440
+    },
+    {
+      "start": 64,
+      "end": 91,
+      "text": "landed in Tokyo,",
+      "y": 440
+    },
+    {
+      "start": 97,
+      "end": 124,
+      "text": "and his host says it",
+      "y": 440
+    },
+    {
+      "start": 124,
+      "end": 160,
+      "text": "at every crossing.",
+      "y": 440
+    },
+    {
+      "start": 166,
+      "end": 193,
+      "text": "So he looks up.",
+      "y": 620
+    },
+    {
+      "start": 203,
+      "end": 220,
+      "text": "Red.",
+      "y": 620
+    },
+    {
+      "start": 229,
+      "end": 247,
+      "text": "Yellow.",
+      "y": 620
+    },
+    {
+      "start": 257,
+      "end": 271,
+      "text": "And...",
+      "y": 620
+    },
+    {
+      "start": 291,
+      "end": 313,
+      "text": "green.",
+      "y": 620
+    },
+    {
+      "start": 319,
+      "end": 355,
+      "text": "Definitely green.",
+      "y": 620
+    },
+    {
+      "start": 369,
+      "end": 388,
+      "text": "Isn't it?",
+      "y": 620
+    },
+    {
+      "start": 397,
+      "end": 426,
+      "text": "Here's the twist.",
+      "y": 620
+    },
+    {
+      "start": 431,
+      "end": 458,
+      "text": "In Japanese,",
+      "y": 620
+    },
+    {
+      "start": 458,
+      "end": 483,
+      "text": "the go light is",
+      "y": 620
+    },
+    {
+      "start": 483,
+      "end": 522,
+      "text": "called ao shingō.",
+      "y": 620
+    },
+    {
+      "start": 530,
+      "end": 577,
+      "text": "And ao means blue.",
+      "y": 620
+    },
+    {
+      "start": 580,
+      "end": 599,
+      "text": "So why would a",
+      "y": 300
+    },
+    {
+      "start": 599,
+      "end": 622,
+      "text": "whole country",
+      "y": 300
+    },
+    {
+      "start": 622,
+      "end": 670,
+      "text": "call a green light blue?",
+      "y": 300
+    },
+    {
+      "start": 676,
+      "end": 689,
+      "text": "The answer",
+      "y": 400
+    },
+    {
+      "start": 689,
+      "end": 724,
+      "text": "starts long ago,",
+      "y": 400
+    },
+    {
+      "start": 724,
+      "end": 748,
+      "text": "when Japanese had",
+      "y": 400
+    },
+    {
+      "start": 748,
+      "end": 773,
+      "text": "only a handful",
+      "y": 400
+    },
+    {
+      "start": 773,
+      "end": 804,
+      "text": "of colour words.",
+      "y": 400
+    },
+    {
+      "start": 809,
+      "end": 839,
+      "text": "Ao stretched across",
+      "y": 400
+    },
+    {
+      "start": 839,
+      "end": 877,
+      "text": "a huge range.",
+      "y": 400
+    },
+    {
+      "start": 880,
+      "end": 915,
+      "text": "The sky was ao.",
+      "y": 400
+    },
+    {
+      "start": 919,
+      "end": 953,
+      "text": "The sea was ao.",
+      "y": 400
+    },
+    {
+      "start": 959,
+      "end": 1008,
+      "text": "Fresh leaves were ao too.",
+      "y": 400
+    },
+    {
+      "start": 1013,
+      "end": 1033,
+      "text": "Midori,",
+      "y": 430
+    },
+    {
+      "start": 1033,
+      "end": 1065,
+      "text": "the word for green,",
+      "y": 430
+    },
+    {
+      "start": 1066,
+      "end": 1082,
+      "text": "only became",
+      "y": 430
+    },
+    {
+      "start": 1082,
+      "end": 1111,
+      "text": "the everyday name",
+      "y": 430
+    },
+    {
+      "start": 1111,
+      "end": 1136,
+      "text": "much later.",
+      "y": 430
+    },
+    {
+      "start": 1137,
+      "end": 1164,
+      "text": "And you can still hear",
+      "y": 430
+    },
+    {
+      "start": 1164,
+      "end": 1199,
+      "text": "the old habit today.",
+      "y": 430
+    },
+    {
+      "start": 1201,
+      "end": 1229,
+      "text": "A green apple",
+      "y": 430
+    },
+    {
+      "start": 1229,
+      "end": 1261,
+      "text": "is an ao-ringo.",
+      "y": 430
+    },
+    {
+      "start": 1268,
+      "end": 1286,
+      "text": "Fresh spring",
+      "y": 430
+    },
+    {
+      "start": 1286,
+      "end": 1321,
+      "text": "leaves are aoba.",
+      "y": 430
+    },
+    {
+      "start": 1327,
+      "end": 1378,
+      "text": "Leafy greens are aona.",
+      "y": 430
+    },
+    {
+      "start": 1388,
+      "end": 1435,
+      "text": "Now jump to 1930.",
+      "y": 600
+    },
+    {
+      "start": 1437,
+      "end": 1463,
+      "text": "Japan's first",
+      "y": 600
+    },
+    {
+      "start": 1463,
+      "end": 1486,
+      "text": "electric traffic",
+      "y": 600
+    },
+    {
+      "start": 1486,
+      "end": 1507,
+      "text": "light switches",
+      "y": 600
+    },
+    {
+      "start": 1507,
+      "end": 1532,
+      "text": "on at Hibiya,",
+      "y": 600
+    },
+    {
+      "start": 1532,
+      "end": 1569,
+      "text": "in the heart of Tokyo.",
+      "y": 600
+    },
+    {
+      "start": 1573,
+      "end": 1606,
+      "text": "It came from America,",
+      "y": 600
+    },
+    {
+      "start": 1606,
+      "end": 1628,
+      "text": "with red,",
+      "y": 600
+    },
+    {
+      "start": 1628,
+      "end": 1672,
+      "text": "yellow and green lamps.",
+      "y": 600
+    },
+    {
+      "start": 1677,
+      "end": 1700,
+      "text": "On paper,",
+      "y": 620
+    },
+    {
+      "start": 1700,
+      "end": 1722,
+      "text": "officials followed",
+      "y": 620
+    },
+    {
+      "start": 1722,
+      "end": 1745,
+      "text": "the English.",
+      "y": 620
+    },
+    {
+      "start": 1746,
+      "end": 1794,
+      "text": "The go light was midori.",
+      "y": 620
+    },
+    {
+      "start": 1795,
+      "end": 1813,
+      "text": "Green.",
+      "y": 620
+    },
+    {
+      "start": 1815,
+      "end": 1839,
+      "text": "But newspapers",
+      "y": 620
+    },
+    {
+      "start": 1839,
+      "end": 1858,
+      "text": "and drivers",
+      "y": 620
+    },
+    {
+      "start": 1858,
+      "end": 1890,
+      "text": "saw it differently.",
+      "y": 620
+    },
+    {
+      "start": 1894,
+      "end": 1936,
+      "text": "Red, yellow...",
+      "y": 620
+    },
+    {
+      "start": 1941,
+      "end": 1960,
+      "text": "and ao.",
+      "y": 620
+    },
+    {
+      "start": 1968,
+      "end": 2004,
+      "text": "And the people won.",
+      "y": 300
+    },
+    {
+      "start": 2008,
+      "end": 2042,
+      "text": "In 1947,",
+      "y": 300
+    },
+    {
+      "start": 2042,
+      "end": 2089,
+      "text": "the law itself changed.",
+      "y": 150
+    },
+    {
+      "start": 2090,
+      "end": 2113,
+      "text": "The green light",
+      "y": 150
+    },
+    {
+      "start": 2113,
+      "end": 2130,
+      "text": "officially",
+      "y": 150
+    },
+    {
+      "start": 2130,
+      "end": 2164,
+      "text": "became the blue light.",
+      "y": 150
+    },
+    {
+      "start": 2175,
+      "end": 2202,
+      "text": "That left Japan with",
+      "y": 160
+    },
+    {
+      "start": 2202,
+      "end": 2239,
+      "text": "a strange problem.",
+      "y": 160
+    },
+    {
+      "start": 2240,
+      "end": 2278,
+      "text": "A light called blue...",
+      "y": 160
+    },
+    {
+      "start": 2278,
+      "end": 2323,
+      "text": "that was clearly green.",
+      "y": 160
+    },
+    {
+      "start": 2326,
+      "end": 2362,
+      "text": "And a go signal still",
+      "y": 380
+    },
+    {
+      "start": 2362,
+      "end": 2390,
+      "text": "had to be green,",
+      "y": 380
+    },
+    {
+      "start": 2390,
+      "end": 2421,
+      "text": "or drivers everywhere",
+      "y": 380
+    },
+    {
+      "start": 2421,
+      "end": 2450,
+      "text": "could be confused.",
+      "y": 380
+    },
+    {
+      "start": 2455,
+      "end": 2499,
+      "text": "So in 1973,",
+      "y": 230
+    },
+    {
+      "start": 2499,
+      "end": 2525,
+      "text": "the government settled",
+      "y": 230
+    },
+    {
+      "start": 2525,
+      "end": 2569,
+      "text": "on a clever compromise.",
+      "y": 230
+    },
+    {
+      "start": 2572,
+      "end": 2609,
+      "text": "Keep the light green.",
+      "y": 230
+    },
+    {
+      "start": 2609,
+      "end": 2630,
+      "text": "But make it the",
+      "y": 230
+    },
+    {
+      "start": 2630,
+      "end": 2674,
+      "text": "bluest green allowed.",
+      "y": 230
+    },
+    {
+      "start": 2677,
+      "end": 2692,
+      "text": "Green enough",
+      "y": 230
+    },
+    {
+      "start": 2692,
+      "end": 2719,
+      "text": "for the rules.",
+      "y": 230
+    },
+    {
+      "start": 2720,
+      "end": 2736,
+      "text": "Blue enough",
+      "y": 230
+    },
+    {
+      "start": 2736,
+      "end": 2758,
+      "text": "for the name.",
+      "y": 230
+    },
+    {
+      "start": 2762,
+      "end": 2783,
+      "text": "That's why so",
+      "y": 600
+    },
+    {
+      "start": 2783,
+      "end": 2803,
+      "text": "many Japanese",
+      "y": 600
+    },
+    {
+      "start": 2803,
+      "end": 2832,
+      "text": "crossings glow a",
+      "y": 600
+    },
+    {
+      "start": 2832,
+      "end": 2871,
+      "text": "cool blue-green.",
+      "y": 600
+    },
+    {
+      "start": 2876,
+      "end": 2905,
+      "text": "Back at the curb,",
+      "y": 440
+    },
+    {
+      "start": 2905,
+      "end": 2923,
+      "text": "the little light",
+      "y": 440
+    },
+    {
+      "start": 2923,
+      "end": 2947,
+      "text": "switches on.",
+      "y": 440
+    },
+    {
+      "start": 2953,
+      "end": 2998,
+      "text": "Leo's host smiles.",
+      "y": 440
+    },
+    {
+      "start": 3004,
+      "end": 3019,
+      "text": "Blue.",
+      "y": 440
+    },
+    {
+      "start": 3025,
+      "end": 3047,
+      "text": "This time,",
+      "y": 440
+    },
+    {
+      "start": 3047,
+      "end": 3076,
+      "text": "Leo looks up,",
+      "y": 440
+    },
+    {
+      "start": 3077,
+      "end": 3105,
+      "text": "and grins.",
+      "y": 440
+    },
+    {
+      "start": 3109,
+      "end": 3125,
+      "text": "Blue...",
+      "y": 440
+    },
+    {
+      "start": 3125,
+      "end": 3146,
+      "text": "enough.",
+      "y": 440
+    }
+  ],
+  "proof": {
+    "kind": "event",
+    "question": "Why do people in Japan call the go light blue (ao) when it looks green?",
+    "change": "The name of the go light: midori in the first official document, ao in newspapers and in the 1947 law; from 1973 the lamp itself is the bluest allowed green.",
+    "heldConstant": "The same Tokyo crossing, signal and curb framing at the opening and the return.",
+    "result": "The return shows the same go lamp switching on: a blue-green that both names fit.",
+    "callback": "\"Wait for blue\": the host says it at the opening and again as the same lamp switches on.",
+    "limits": "The 1930 signal is a schematic reconstruction. The blue-lamp driver scene is a labelled hypothetical. Real lamps are blue-green, not true blue. Sources say the midori document is from 1933.",
+    "take": "private/take.mp3: the user's own ElevenLabs recording (Joel), used unchanged.",
+    "words": "Wait for blue. Leo has just landed in Tokyo, and his host says it at every crossing. So he looks up. Red. Yellow. And... green. Definitely green. Isn't it? Here's the twist. In Japanese, the go light is called ao shingō. And ao means blue. So why would a whole country call a green light blue? The answer starts long ago, when Japanese had only a handful of colour words. Ao stretched across a huge range. The sky was ao. The sea was ao. Fresh leaves were ao too. Midori, the word for green, only became the everyday name much later. And you can still hear the old habit today. A green apple is an ao-ringo. Fresh spring leaves are aoba. Leafy greens are aona. Now jump to 1930. Japan's first electric traffic light switches on at Hibiya, in the heart of Tokyo. It came from America, with red, yellow and green lamps. On paper, officials followed the English. The go light was midori. Green. But newspapers and drivers saw it differently. Red, yellow... and ao. And the people won. In 1947, the law itself changed. The green light officially became the blue light. That left Japan with a strange problem. A light called blue... that was clearly green. And a go signal still had to be green, or drivers everywhere could be confused. So in 1973, the government settled on a clever compromise. Keep the light green. But make it the bluest green allowed. Green enough for the rules. Blue enough for the name. That's why so many Japanese crossings glow a cool blue-green. Back at the curb, the little light switches on. Leo's host smiles. Blue. This time, Leo looks up, and grins. Blue... enough.",
+    "before": 292,
+    "test": 2905,
+    "after": 2950,
+    "reaction": 3100,
+    "sources": [
+      {
+        "publisher": "乗りものニュース (trafficnews.jp)",
+        "url": "https://trafficnews.jp/post/129844",
+        "role": "event",
+        "claim": "First automatic signal imported from America, installed at Hibiya in 1930; the 1933 official document said 緑信号; the law changed to 青信号 in 1947.",
+        "status": "verified",
+        "passage": "日本初の自動信号はアメリカから輸入されたもので、1930年に東京の日比谷交差点に設置されました。 / 1933年に制定された信号機の運用に関する公式文書には、アメリカの「green light」にならって「緑信号」と記載されていました。 / 戦後の1947年には法令上も「青信号」に改められて今に至ります。",
+        "checkedOn": "2026-12-17",
+        "limits": "Dates the midori document to 1933, after the 1930 signal. No 1973 colour rule.",
+        "shots": [
+          "hibiya",
+          "paper",
+          "law"
+        ]
+      },
+      {
+        "publisher": "くるまのニュース (kuruma-news.jp)",
+        "url": "https://kuruma-news.jp/post/516219",
+        "role": "mechanism",
+        "claim": "Green has long been called ao in Japanese (aona, aoringo); newspapers reported the signal colours as blue, yellow, red.",
+        "status": "verified",
+        "passage": "日本の文化では、昔から緑色を「あお（あを）」と表現することが多くありました。 / 現代でも青菜や青果、青りんご、青汁、青虫のように、実際は緑色でも青色で表現することは多々あります。 / 信号機の導入を報じする新聞記事では、信号機の色が「青・黄・赤」と表現されていたのです。",
+        "checkedOn": "2026-12-17",
+        "limits": "Notes that blue and green were distinguished by the Heian period, and an earlier manual signal at Ueno in 1919.",
+        "shots": [
+          "colors",
+          "market",
+          "paper"
+        ]
+      },
+      {
+        "publisher": "Mental Floss",
+        "url": "https://www.mentalfloss.com/article/515205/why-does-japan-have-blue-traffic-lights-instead-green",
+        "role": "event",
+        "claim": "Since 1973 the government has required the go light to be the bluest shade of green.",
+        "status": "verified",
+        "passage": "Since 1973, the Japanese government has decreed that traffic lights should be green ... that they be the bluest shade of green.",
+        "checkedOn": "2026-12-17",
+        "limits": "Secondary explainer; the 1973 order itself was not read.",
+        "shots": [
+          "dial",
+          "glow"
+        ]
+      }
+    ]
+  },
+  "review": [
+    {
+      "start": 670,
+      "end": 908,
+      "continuous": true,
+      "reason": "Hand elder-right at rest or swinging",
+      "gesture": {
+        "id": "elder-right",
+        "kind": "pose"
+      }
+    },
+    {
+      "start": 908,
+      "end": 966,
+      "continuous": true,
+      "reason": "Hand elder-right points at sea",
+      "gesture": {
+        "id": "elder-right",
+        "kind": "point",
+        "target": "sea",
+        "active": [
+          920,
+          952
+        ]
+      }
+    },
+    {
+      "start": 966,
+      "end": 1008,
+      "continuous": true,
+      "reason": "Hand elder-right at rest or swinging",
+      "gesture": {
+        "id": "elder-right",
+        "kind": "pose"
+      }
+    },
+    {
+      "start": 1008,
+      "end": 1196,
+      "continuous": true,
+      "reason": "Hand host-right at rest or swinging",
+      "gesture": {
+        "id": "host-right",
+        "kind": "pose"
+      }
+    },
+    {
+      "start": 1196,
+      "end": 1268,
+      "continuous": true,
+      "reason": "Hand host-right points at apples",
+      "gesture": {
+        "id": "host-right",
+        "kind": "point",
+        "target": "apples",
+        "active": [
+          1208,
+          1256
+        ]
+      }
+    },
+    {
+      "start": 1268,
+      "end": 1384,
+      "continuous": true,
+      "reason": "Hand host-right at rest or swinging",
+      "gesture": {
+        "id": "host-right",
+        "kind": "pose"
+      }
+    },
+    {
+      "start": 1008,
+      "end": 1262,
+      "continuous": true,
+      "reason": "Hand leo-right at rest or swinging",
+      "gesture": {
+        "id": "leo-right",
+        "kind": "pose"
+      }
+    },
+    {
+      "start": 1262,
+      "end": 1322,
+      "continuous": true,
+      "reason": "Hand leo-right points at twig",
+      "gesture": {
+        "id": "leo-right",
+        "kind": "point",
+        "target": "twig",
+        "active": [
+          1274,
+          1322
+        ]
+      }
+    },
+    {
+      "start": 1322,
+      "end": 1334,
+      "continuous": true,
+      "reason": "Hand leo-right at rest or swinging",
+      "gesture": {
+        "id": "leo-right",
+        "kind": "pose"
+      }
+    },
+    {
+      "start": 1334,
+      "end": 1384,
+      "continuous": true,
+      "reason": "Hand leo-right points at greens",
+      "gesture": {
+        "id": "leo-right",
+        "kind": "point",
+        "target": "greens",
+        "active": [
+          1334,
+          1384
+        ]
+      }
+    },
+    {
+      "start": 150,
+      "end": 175,
+      "reason": "Cut from the wide to the look-up"
+    },
+    {
+      "start": 280,
+      "end": 305,
+      "reason": "Go lamp switch-on",
+      "sightlines": [
+        "go lamp"
+      ]
+    },
+    {
+      "start": 560,
+      "end": 670,
+      "reason": "Crane up over the street grid, keep it smooth",
+      "continuous": true
+    },
+    {
+      "start": 1370,
+      "end": 1400,
+      "reason": "Dissolve into 1930"
+    },
+    {
+      "start": 1480,
+      "end": 1520,
+      "reason": "1930 switch-on and locator"
+    },
+    {
+      "start": 2600,
+      "end": 2670,
+      "reason": "Slider settles at the bluest allowed green",
+      "continuous": true
+    },
+    {
+      "start": 2900,
+      "end": 2960,
+      "reason": "Return switch-on matches opening",
+      "continuous": true,
+      "sightlines": [
+        "go lamp"
+      ]
+    },
+    {
+      "start": 3100,
+      "end": 3167,
+      "reason": "Final reaction and tail"
+    }
+  ],
+  "world": {
+    "look": "photoreal",
+    "place": "Tokyo, Japan: a modern crossing, a greengrocer's street, Hibiya in 1930, a 1947 plaza, a records office, a test road and a lab; plus an unnamed Japanese coast for the old colour words",
+    "period": "Present day, with scenes set in 1930, the 1930s-40s and 1973",
+    "sun": {
+      "elevation": 48,
+      "azimuth": 237
+    },
+    "scale": "metre",
+    "reference": "Afternoon Tokyo street photographs: high sun from behind the camera to the left, hard shadows, grey asphalt and concrete paving, mid-rise offices fading into blue-grey haze. Dusk scenes: low warm sun after sunset, lit office windows.",
+    "reconstruction": "An explainer illustration, not a reconstruction of any real street. The time of day is chosen for legibility (no dated event is shown). The 1930 Hibiya and 1947 scenes use generic older brick and stone facades as an impression only, and the 1930 signal is a schematic of an American-style head. City blocks, the coast and its mountains are procedural. Skies are photographed outside Japan.",
+    "hdri": "kloofendal_48d_partly_cloudy_puresky",
+    "toneMapping": "neutral",
+    "assets": [
+      {
+        "id": "kloofendal_48d_partly_cloudy_puresky",
+        "kind": "hdri",
+        "name": "Kloofendal 48d Partly Cloudy (Pure Sky)",
+        "source": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
+        "license": "CC0-1.0",
+        "author": "Greg Zaal, Jarod Guest",
+        "resolution": "2k",
+        "files": [
+          {
+            "path": "assets/world/kloofendal_48d_partly_cloudy_puresky/kloofendal_48d_partly_cloudy_puresky_2k.hdr",
+            "role": "environment",
+            "md5": "2eba3a4d7eeb23cbfbeca364c97e7980"
+          }
+        ]
+      },
+      {
+        "id": "belfast_sunset_puresky",
+        "kind": "hdri",
+        "name": "Belfast Sunset (Pure Sky)",
+        "source": "https://polyhaven.com/a/belfast_sunset_puresky",
+        "license": "CC0-1.0",
+        "author": "Greg Zaal, Dimitrios Savva, Jarod Guest",
+        "resolution": "2k",
+        "files": [
+          {
+            "path": "assets/world/belfast_sunset_puresky/belfast_sunset_puresky_2k.hdr",
+            "role": "environment",
+            "md5": "4bb56d6163ef1c7ec762e4a7ef8ede81"
+          }
+        ]
+      },
+      {
+        "id": "asphalt_02",
+        "kind": "surface",
+        "name": "Asphalt 02",
+        "source": "https://polyhaven.com/a/asphalt_02",
+        "license": "CC0-1.0",
+        "author": "Rob Tuytel",
+        "resolution": "1k",
+        "files": [
+          {
+            "path": "assets/world/asphalt_02/asphalt_02_diff_1k.jpg",
+            "role": "color",
+            "md5": "fa19772d4817754c3efab708c651f5a8"
+          },
+          {
+            "path": "assets/world/asphalt_02/asphalt_02_nor_gl_1k.jpg",
+            "role": "normal",
+            "md5": "338da8de636ea36133170578cac82e8e"
+          },
+          {
+            "path": "assets/world/asphalt_02/asphalt_02_arm_1k.jpg",
+            "role": "arm",
+            "md5": "33820445f43af5e5ee484674b6939271"
+          }
+        ]
+      },
+      {
+        "id": "concrete_pavement",
+        "kind": "surface",
+        "name": "Concrete Pavement",
+        "source": "https://polyhaven.com/a/concrete_pavement",
+        "license": "CC0-1.0",
+        "author": "Charlotte Baglioni",
+        "resolution": "1k",
+        "files": [
+          {
+            "path": "assets/world/concrete_pavement/concrete_pavement_diff_1k.jpg",
+            "role": "color",
+            "md5": "b7a0d071a3406d55a1c3e9a73a06df03"
+          },
+          {
+            "path": "assets/world/concrete_pavement/concrete_pavement_nor_gl_1k.jpg",
+            "role": "normal",
+            "md5": "025a1d4e910cf3e5b3d63ada43a791d8"
+          },
+          {
+            "path": "assets/world/concrete_pavement/concrete_pavement_arm_1k.jpg",
+            "role": "arm",
+            "md5": "92d5d1f6449deacd7dbd13d1dff26741"
+          }
+        ]
+      },
+      {
+        "id": "brushed_concrete",
+        "kind": "surface",
+        "name": "Brushed Concrete ",
+        "source": "https://polyhaven.com/a/brushed_concrete",
+        "license": "CC0-1.0",
+        "author": "Dario Barresi, Dimitrios Savva",
+        "resolution": "1k",
+        "files": [
+          {
+            "path": "assets/world/brushed_concrete/brushed_concrete_diff_1k.jpg",
+            "role": "color",
+            "md5": "731d450cd11906e926adeb2d5caa29f9"
+          },
+          {
+            "path": "assets/world/brushed_concrete/brushed_concrete_nor_gl_1k.jpg",
+            "role": "normal",
+            "md5": "fc8c03e505d0f2acb932dde6deae557a"
+          },
+          {
+            "path": "assets/world/brushed_concrete/brushed_concrete_arm_1k.jpg",
+            "role": "arm",
+            "md5": "1e7712c0e6f4094a594ac17e7b99b366"
+          }
+        ]
+      },
+      {
+        "id": "coast_sand_01",
+        "kind": "surface",
+        "name": "Coast Sand 01",
+        "source": "https://polyhaven.com/a/coast_sand_01",
+        "license": "CC0-1.0",
+        "author": "Rob Tuytel",
+        "resolution": "1k",
+        "files": [
+          {
+            "path": "assets/world/coast_sand_01/coast_sand_01_diff_1k.jpg",
+            "role": "color",
+            "md5": "a1e243fc8635806381505c7dc44b192a"
+          },
+          {
+            "path": "assets/world/coast_sand_01/coast_sand_01_nor_gl_1k.jpg",
+            "role": "normal",
+            "md5": "38bbe6863249a3d20d8417c9db207780"
+          },
+          {
+            "path": "assets/world/coast_sand_01/coast_sand_01_arm_1k.jpg",
+            "role": "arm",
+            "md5": "f044891a328d284c9e7cd46da12fa45d"
+          }
+        ]
+      },
+      {
+        "id": "leafy_grass",
+        "kind": "surface",
+        "name": "Leafy Grass",
+        "source": "https://polyhaven.com/a/leafy_grass",
+        "license": "CC0-1.0",
+        "author": "Charlotte Baglioni",
+        "resolution": "1k",
+        "files": [
+          {
+            "path": "assets/world/leafy_grass/leafy_grass_diff_1k.jpg",
+            "role": "color",
+            "md5": "0dbc071e91d6905edfcfbe8eb785a1ab"
+          },
+          {
+            "path": "assets/world/leafy_grass/leafy_grass_nor_gl_1k.jpg",
+            "role": "normal",
+            "md5": "8279e096e204ea326d57a318869f99df"
+          },
+          {
+            "path": "assets/world/leafy_grass/leafy_grass_arm_1k.jpg",
+            "role": "arm",
+            "md5": "44fb4e40ef0f3425a7d1a14bc328e4d8"
+          }
+        ]
+      },
+      {
+        "id": "aerial_grass_rock",
+        "kind": "surface",
+        "name": "Aerial Grass Rock",
+        "source": "https://polyhaven.com/a/aerial_grass_rock",
+        "license": "CC0-1.0",
+        "author": "Rob Tuytel",
+        "resolution": "1k",
+        "files": [
+          {
+            "path": "assets/world/aerial_grass_rock/aerial_grass_rock_diff_1k.jpg",
+            "role": "color",
+            "md5": "e920ce36afd0abff000b8366d3d768d3"
+          },
+          {
+            "path": "assets/world/aerial_grass_rock/aerial_grass_rock_nor_gl_1k.jpg",
+            "role": "normal",
+            "md5": "c8aa4c4f09b113cc7edef89ddeaccad9"
+          },
+          {
+            "path": "assets/world/aerial_grass_rock/aerial_grass_rock_arm_1k.jpg",
+            "role": "arm",
+            "md5": "1f37fdb9b46b7fe34932ed9aa77df0bf"
+          }
+        ]
+      },
+      {
+        "id": "bark_brown_02",
+        "kind": "surface",
+        "name": "Bark Brown 02",
+        "source": "https://polyhaven.com/a/bark_brown_02",
+        "license": "CC0-1.0",
+        "author": "Rob Tuytel",
+        "resolution": "1k",
+        "files": [
+          {
+            "path": "assets/world/bark_brown_02/bark_brown_02_diff_1k.jpg",
+            "role": "color",
+            "md5": "6669cca520594bdca19f94084984ab72"
+          },
+          {
+            "path": "assets/world/bark_brown_02/bark_brown_02_nor_gl_1k.jpg",
+            "role": "normal",
+            "md5": "1cad3fe0349a44df2d4d1c2859c79920"
+          },
+          {
+            "path": "assets/world/bark_brown_02/bark_brown_02_arm_1k.jpg",
+            "role": "arm",
+            "md5": "6a566390a8930454c9ad4056273b08fb"
+          }
+        ]
+      },
+      {
+        "id": "plywood",
+        "kind": "surface",
+        "name": "Plywood",
+        "source": "https://polyhaven.com/a/plywood",
+        "license": "CC0-1.0",
+        "author": "Rob Tuytel",
+        "resolution": "1k",
+        "files": [
+          {
+            "path": "assets/world/plywood/plywood_diff_1k.jpg",
+            "role": "color",
+            "md5": "8032b768029adffbbfb223dd890102de"
+          },
+          {
+            "path": "assets/world/plywood/plywood_nor_gl_1k.jpg",
+            "role": "normal",
+            "md5": "0203f642273e4a3697daf7a6034a4ae5"
+          },
+          {
+            "path": "assets/world/plywood/plywood_arm_1k.jpg",
+            "role": "arm",
+            "md5": "7b822ff64ec8ec78b65abaa7541b2cf0"
+          }
+        ]
+      },
+      {
+        "id": "fine_grained_wood",
+        "kind": "surface",
+        "name": "Fine Grained Wood",
+        "source": "https://polyhaven.com/a/fine_grained_wood",
+        "license": "CC0-1.0",
+        "author": "Rob Tuytel",
+        "resolution": "1k",
+        "files": [
+          {
+            "path": "assets/world/fine_grained_wood/fine_grained_wood_col_1k.jpg",
+            "role": "color",
+            "md5": "3db9decdde678e087e67ff99d30c0a73"
+          },
+          {
+            "path": "assets/world/fine_grained_wood/fine_grained_wood_nor_gl_1k.jpg",
+            "role": "normal",
+            "md5": "a9e33e87ea5c32945fc30553767b7046"
+          },
+          {
+            "path": "assets/world/fine_grained_wood/fine_grained_wood_arm_1k.jpg",
+            "role": "arm",
+            "md5": "e0d2eb48c2eb9c36af2786c8a10269ff"
+          }
+        ]
+      },
+      {
+        "id": "old_wood_floor",
+        "kind": "surface",
+        "name": "Old Wood Floor",
+        "source": "https://polyhaven.com/a/old_wood_floor",
+        "license": "CC0-1.0",
+        "author": "Guillaume Monsergent",
+        "resolution": "1k",
+        "files": [
+          {
+            "path": "assets/world/old_wood_floor/old_wood_floor_diff_1k.jpg",
+            "role": "color",
+            "md5": "ffaa68add0544811b30459e58cc9b4fd"
+          },
+          {
+            "path": "assets/world/old_wood_floor/old_wood_floor_nor_gl_1k.jpg",
+            "role": "normal",
+            "md5": "2ec0f5e82232d1e9348fc48923f427a4"
+          },
+          {
+            "path": "assets/world/old_wood_floor/old_wood_floor_arm_1k.jpg",
+            "role": "arm",
+            "md5": "353f4a16bcb77a77c7513e6404816619"
+          }
+        ]
+      },
+      {
+        "id": "beige_wall_001",
+        "kind": "surface",
+        "name": "Beige Wall 001",
+        "source": "https://polyhaven.com/a/beige_wall_001",
+        "license": "CC0-1.0",
+        "author": "Dimitrios Savva, Rico Cilliers",
+        "resolution": "1k",
+        "files": [
+          {
+            "path": "assets/world/beige_wall_001/beige_wall_001_diff_1k.jpg",
+            "role": "color",
+            "md5": "a99610d7d72ec6fb20ae991ad69b3eb7"
+          },
+          {
+            "path": "assets/world/beige_wall_001/beige_wall_001_nor_gl_1k.jpg",
+            "role": "normal",
+            "md5": "2f5fc5b63c425b359089468f4d719ef5"
+          },
+          {
+            "path": "assets/world/beige_wall_001/beige_wall_001_arm_1k.jpg",
+            "role": "arm",
+            "md5": "665a2f0a2669e423ecdab3719a396739"
+          }
+        ]
+      },
+      {
+        "id": "dark_paneled_wood",
+        "kind": "surface",
+        "name": "Dark Paneled Wood",
+        "source": "https://polyhaven.com/a/dark_paneled_wood",
+        "license": "CC0-1.0",
+        "author": "Dimitrios Savva",
+        "resolution": "1k",
+        "files": [
+          {
+            "path": "assets/world/dark_paneled_wood/dark_paneled_wood_diff_1k.jpg",
+            "role": "color",
+            "md5": "a98bd0eafffbbb37439609b8f5bb0c65"
+          },
+          {
+            "path": "assets/world/dark_paneled_wood/dark_paneled_wood_nor_gl_1k.jpg",
+            "role": "normal",
+            "md5": "197a6d12bcb5bfb974409487f66cc54a"
+          },
+          {
+            "path": "assets/world/dark_paneled_wood/dark_paneled_wood_arm_1k.jpg",
+            "role": "arm",
+            "md5": "d3bf4df1ded37642fc22f7ad0aebd7b0"
+          }
+        ]
+      },
+      {
+        "id": "brick_pavement_02",
+        "kind": "surface",
+        "name": "Brick Pavement 02",
+        "source": "https://polyhaven.com/a/brick_pavement_02",
+        "license": "CC0-1.0",
+        "author": "Charlotte Baglioni",
+        "resolution": "1k",
+        "files": [
+          {
+            "path": "assets/world/brick_pavement_02/brick_pavement_02_diff_1k.jpg",
+            "role": "color",
+            "md5": "9fa4072c602f2092eaf5a750f65658b5"
+          },
+          {
+            "path": "assets/world/brick_pavement_02/brick_pavement_02_nor_gl_1k.jpg",
+            "role": "normal",
+            "md5": "60bc2108e8191c55cb940953ae0d3beb"
+          },
+          {
+            "path": "assets/world/brick_pavement_02/brick_pavement_02_arm_1k.jpg",
+            "role": "arm",
+            "md5": "b028ce92e2d658dd59f401e0e9d221a1"
+          }
+        ]
+      },
+      {
+        "id": "metal_plate",
+        "kind": "surface",
+        "name": "Metal Plate",
+        "source": "https://polyhaven.com/a/metal_plate",
+        "license": "CC0-1.0",
+        "author": "Rob Tuytel",
+        "resolution": "1k",
+        "files": [
+          {
+            "path": "assets/world/metal_plate/metal_plate_diff_1k.jpg",
+            "role": "color",
+            "md5": "bd9daf4c04046ca392a38b8df955ed26"
+          },
+          {
+            "path": "assets/world/metal_plate/metal_plate_nor_gl_1k.jpg",
+            "role": "normal",
+            "md5": "d379e66130ad6ccff217ac9b13de935d"
+          },
+          {
+            "path": "assets/world/metal_plate/metal_plate_arm_1k.jpg",
+            "role": "arm",
+            "md5": "13f064ffa4863a4170d902f675eb022e"
+          }
+        ]
+      },
+      {
+        "id": "facade001",
+        "kind": "surface",
+        "source": "https://ambientcg.com/view?id=Facade001",
+        "license": "CC0-1.0",
+        "author": "ambientCG (Lennart Demes)",
+        "files": [
+          {
+            "path": "assets/world/facade001/Facade001_1K-JPG_Color.jpg",
+            "role": "color",
+            "md5": "46a8e3d0b8db6b67cc9e1320ef549cfd"
+          },
+          {
+            "path": "assets/world/facade001/Facade001_1K-JPG_NormalGL.jpg",
+            "role": "normal",
+            "md5": "b0eb413fc41337a83137894641ac50cf"
+          },
+          {
+            "path": "assets/world/facade001/Facade001_1K-JPG_Roughness.jpg",
+            "role": "roughness",
+            "md5": "379bcf99d19c4a52760ba7eaaaee8907"
+          }
+        ]
+      },
+      {
+        "id": "facade006",
+        "kind": "surface",
+        "source": "https://ambientcg.com/view?id=Facade006",
+        "license": "CC0-1.0",
+        "author": "ambientCG (Lennart Demes)",
+        "files": [
+          {
+            "path": "assets/world/facade006/Facade006_1K-JPG_Color.jpg",
+            "role": "color",
+            "md5": "48d957b5b24904dfbbd6419656b242ab"
+          },
+          {
+            "path": "assets/world/facade006/Facade006_1K-JPG_NormalGL.jpg",
+            "role": "normal",
+            "md5": "c3a1d032a185db78c5791d2a2c26442a"
+          },
+          {
+            "path": "assets/world/facade006/Facade006_1K-JPG_Roughness.jpg",
+            "role": "roughness",
+            "md5": "dd2c5b9b8967974cd00f3e79b0e79bb8"
+          }
+        ]
+      },
+      {
+        "id": "facade007",
+        "kind": "surface",
+        "source": "https://ambientcg.com/view?id=Facade007",
+        "license": "CC0-1.0",
+        "author": "ambientCG (Lennart Demes)",
+        "files": [
+          {
+            "path": "assets/world/facade007/Facade007_1K-JPG_Color.jpg",
+            "role": "color",
+            "md5": "94415afc5fe80da4c9c45b0032cdae07"
+          },
+          {
+            "path": "assets/world/facade007/Facade007_1K-JPG_NormalGL.jpg",
+            "role": "normal",
+            "md5": "5456b774c99a3c673dbe4ea07985a0f1"
+          },
+          {
+            "path": "assets/world/facade007/Facade007_1K-JPG_Roughness.jpg",
+            "role": "roughness",
+            "md5": "fcdfeb65c0f5dd43d23262bbd6fa8433"
+          }
+        ]
+      },
+      {
+        "id": "facade009",
+        "kind": "surface",
+        "source": "https://ambientcg.com/view?id=Facade009",
+        "license": "CC0-1.0",
+        "author": "ambientCG (Lennart Demes)",
+        "files": [
+          {
+            "path": "assets/world/facade009/Facade009_1K-JPG_Color.jpg",
+            "role": "color",
+            "md5": "b4904cae9a6f32ef2a1d897564ead251"
+          },
+          {
+            "path": "assets/world/facade009/Facade009_1K-JPG_NormalGL.jpg",
+            "role": "normal",
+            "md5": "0962c7a85f6c78f8b0b8c9eba6585236"
+          },
+          {
+            "path": "assets/world/facade009/Facade009_1K-JPG_Roughness.jpg",
+            "role": "roughness",
+            "md5": "f7179200f21066af8efe1233788e038e"
+          }
+        ]
+      },
+      {
+        "id": "facade017",
+        "kind": "surface",
+        "source": "https://ambientcg.com/view?id=Facade017",
+        "license": "CC0-1.0",
+        "author": "ambientCG (Lennart Demes)",
+        "files": [
+          {
+            "path": "assets/world/facade017/Facade017_1K-JPG_Color.jpg",
+            "role": "color",
+            "md5": "d0db3226202d76714970eae8d4af4d41"
+          },
+          {
+            "path": "assets/world/facade017/Facade017_1K-JPG_NormalGL.jpg",
+            "role": "normal",
+            "md5": "eb1e9038491c6cc878d580a8f1a748fe"
+          },
+          {
+            "path": "assets/world/facade017/Facade017_1K-JPG_Roughness.jpg",
+            "role": "roughness",
+            "md5": "9462552090d283fdb3194c98ab23140b"
+          }
+        ]
+      },
+      {
+        "id": "facade018a",
+        "kind": "surface",
+        "source": "https://ambientcg.com/view?id=Facade018A",
+        "license": "CC0-1.0",
+        "author": "ambientCG (Lennart Demes)",
+        "files": [
+          {
+            "path": "assets/world/facade018a/Facade018A_1K-JPG_Color.jpg",
+            "role": "color",
+            "md5": "61eb4cbfad07ee9d54f2335a3617b512"
+          },
+          {
+            "path": "assets/world/facade018a/Facade018A_1K-JPG_NormalGL.jpg",
+            "role": "normal",
+            "md5": "ad9531d4697a16c0c91b629c1ccdb596"
+          },
+          {
+            "path": "assets/world/facade018a/Facade018A_1K-JPG_Roughness.jpg",
+            "role": "roughness",
+            "md5": "8dfd7ffeae682324c462ad9a508586ae"
+          },
+          {
+            "path": "assets/world/facade018a/Facade018A_1K-JPG_AmbientOcclusion.jpg",
+            "role": "ao",
+            "md5": "7318b32a57fd0f381a6b68f3d143ec3f"
+          }
+        ]
+      },
+      {
+        "id": "facade019a",
+        "kind": "surface",
+        "source": "https://ambientcg.com/view?id=Facade019A",
+        "license": "CC0-1.0",
+        "author": "ambientCG (Lennart Demes)",
+        "files": [
+          {
+            "path": "assets/world/facade019a/Facade019A_1K-JPG_Color.jpg",
+            "role": "color",
+            "md5": "92a42759b8d1f3941ba2004629856318"
+          },
+          {
+            "path": "assets/world/facade019a/Facade019A_1K-JPG_NormalGL.jpg",
+            "role": "normal",
+            "md5": "f5676cd44e40016fe11de42e1a9161e2"
+          },
+          {
+            "path": "assets/world/facade019a/Facade019A_1K-JPG_Roughness.jpg",
+            "role": "roughness",
+            "md5": "b8e151618cab258538fd8605536e407e"
+          },
+          {
+            "path": "assets/world/facade019a/Facade019A_1K-JPG_AmbientOcclusion.jpg",
+            "role": "ao",
+            "md5": "829bd4314ef9f98a01f515bf659a6171"
+          }
+        ]
+      },
+      {
+        "id": "facade020a",
+        "kind": "surface",
+        "source": "https://ambientcg.com/view?id=Facade020A",
+        "license": "CC0-1.0",
+        "author": "ambientCG (Lennart Demes)",
+        "files": [
+          {
+            "path": "assets/world/facade020a/Facade020A_1K-JPG_Color.jpg",
+            "role": "color",
+            "md5": "f25ad840db9bb38065cb0cf512608b83"
+          },
+          {
+            "path": "assets/world/facade020a/Facade020A_1K-JPG_NormalGL.jpg",
+            "role": "normal",
+            "md5": "60a114fd19afbcb06736993a8a01fa46"
+          },
+          {
+            "path": "assets/world/facade020a/Facade020A_1K-JPG_Roughness.jpg",
+            "role": "roughness",
+            "md5": "1fa5ace2a661405c66e5857efc4114c5"
+          },
+          {
+            "path": "assets/world/facade020a/Facade020A_1K-JPG_AmbientOcclusion.jpg",
+            "role": "ao",
+            "md5": "d649bad8b8dc0e1d6ada88985445e091"
+          }
+        ]
+      },
+      {
+        "id": "facade021a",
+        "kind": "surface",
+        "source": "https://ambientcg.com/view?id=Facade021A",
+        "license": "CC0-1.0",
+        "author": "ambientCG (Lennart Demes)",
+        "files": [
+          {
+            "path": "assets/world/facade021a/Facade021A_1K-JPG_Color.jpg",
+            "role": "color",
+            "md5": "2274182bc38f9817b80e074b192d09d5"
+          },
+          {
+            "path": "assets/world/facade021a/Facade021A_1K-JPG_NormalGL.jpg",
+            "role": "normal",
+            "md5": "6c2a959fcc2be55b994017d4e9e6a021"
+          },
+          {
+            "path": "assets/world/facade021a/Facade021A_1K-JPG_Roughness.jpg",
+            "role": "roughness",
+            "md5": "e6cbd9430911cc2abcb3b40c976917c2"
+          },
+          {
+            "path": "assets/world/facade021a/Facade021A_1K-JPG_AmbientOcclusion.jpg",
+            "role": "ao",
+            "md5": "9e4e739aeff9f43318f6552b917eafd3"
+          }
+        ]
+      },
+      {
+        "id": "facade022a",
+        "kind": "surface",
+        "source": "https://ambientcg.com/view?id=Facade022A",
+        "license": "CC0-1.0",
+        "author": "ambientCG (Lennart Demes)",
+        "files": [
+          {
+            "path": "assets/world/facade022a/Facade022A_1K-JPG_Color.jpg",
+            "role": "color",
+            "md5": "d85e39051ed223ff9493fb4fc6869290"
+          },
+          {
+            "path": "assets/world/facade022a/Facade022A_1K-JPG_NormalGL.jpg",
+            "role": "normal",
+            "md5": "a0df2bc2607d33d5e9534d7139c72db4"
+          },
+          {
+            "path": "assets/world/facade022a/Facade022A_1K-JPG_Roughness.jpg",
+            "role": "roughness",
+            "md5": "98919295cfe7fd409a313971d1704e9f"
+          },
+          {
+            "path": "assets/world/facade022a/Facade022A_1K-JPG_AmbientOcclusion.jpg",
+            "role": "ao",
+            "md5": "05422ab7c6ed9a9578052c0aaa299688"
+          }
+        ]
+      },
+      {
+        "id": "facade024a",
+        "kind": "surface",
+        "source": "https://ambientcg.com/view?id=Facade024A",
+        "license": "CC0-1.0",
+        "author": "ambientCG (Lennart Demes)",
+        "files": [
+          {
+            "path": "assets/world/facade024a/Facade024A_1K-JPG_Color.jpg",
+            "role": "color",
+            "md5": "9710276250218c83fbb2da0e343d5600"
+          },
+          {
+            "path": "assets/world/facade024a/Facade024A_1K-JPG_NormalGL.jpg",
+            "role": "normal",
+            "md5": "30e444ce20a64ecfbbe8555019e9f259"
+          },
+          {
+            "path": "assets/world/facade024a/Facade024A_1K-JPG_Roughness.jpg",
+            "role": "roughness",
+            "md5": "6672b7fc9abf49503255f4d8af6a2c4d"
+          },
+          {
+            "path": "assets/world/facade024a/Facade024A_1K-JPG_AmbientOcclusion.jpg",
+            "role": "ao",
+            "md5": "53eecf7354bca5130f4b746a6ba4c7f5"
+          }
+        ]
+      },
+      {
+        "id": "facade025a",
+        "kind": "surface",
+        "source": "https://ambientcg.com/view?id=Facade025A",
+        "license": "CC0-1.0",
+        "author": "ambientCG (Lennart Demes)",
+        "files": [
+          {
+            "path": "assets/world/facade025a/Facade025A_1K-JPG_Color.jpg",
+            "role": "color",
+            "md5": "c70fa49759ed383cbeaf9ac1500da3a7"
+          },
+          {
+            "path": "assets/world/facade025a/Facade025A_1K-JPG_NormalGL.jpg",
+            "role": "normal",
+            "md5": "d4043d65f3a8393f29cc1de5c5f640bb"
+          },
+          {
+            "path": "assets/world/facade025a/Facade025A_1K-JPG_Roughness.jpg",
+            "role": "roughness",
+            "md5": "3bbaa2e4e977b5dc3037f92d48f96690"
+          },
+          {
+            "path": "assets/world/facade025a/Facade025A_1K-JPG_AmbientOcclusion.jpg",
+            "role": "ao",
+            "md5": "6c674eb64d7cca7e1371b89cb7253db1"
+          }
+        ]
+      }
+    ]
+  }
+}

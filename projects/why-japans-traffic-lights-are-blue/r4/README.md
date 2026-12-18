@@ -1,0 +1,92 @@
+# GWYN portrait studio
+
+Use a new directory for each production. This starter tests a portrait pipeline with a three-second original harbor scene. The only sample audio is a locally synthesized click and chime made by the demo command. Keep it out of production.
+
+## Test a new installation
+
+Use Node.js 22 or newer, npm, Chromium with WebGL 2, FFmpeg, ffprobe, Python 3, Pillow and NumPy. CHROME can point to the Chromium executable.
+
+```sh
+npm ci
+npm run check
+npm run demo
+npm run render
+node encode.mjs test.mp4
+python3 verify.py test.mp4
+npm run viewer
+```
+
+The local viewer is viewer.html. The two camera views use the same actor and props. The ball hits the switch at frame 32 and the light comes on. Watch for both the initial click and the short ringing tone. The viewer follows its audio clock. Inspect the exported MP4 for actual delivery quality.
+
+## Create an episode
+
+1. Make a fresh project with three.mjs init. Install dependencies. Replace assets/timing.json and src/shots.js. Remove the demo flag. Replace the performer details in src/ink.js as needed. Keep assets/sound.m4a outside version control. Use a working AAC mix, preserving the approved take at its original speed. Copy AAC losslessly when possible. Supply the whole mix with intentional silence and decay up to the chosen length. Use one 30 fps timeline.
+2. Use unique shot IDs. Each factory builds one scene and returns a function receiving the normalized shot time, local frame, shot plan and absolute frame. Set the camera, poses, all state and effects directly from frame time. At each frame return one or more objects with name, x, y, z, r and optional margin for important subjects. Use screen() for virtual 540 × 960 coordinates and projected depth. Set r to a conservative projected face or prop radius in virtual pixels. A guard checks framing when the subject should be seen. Inspect actual occlusion, grip and acting visually. List intended cuts inside a factory under internalCuts in the plan. Check changes across cuts. Use review ranges in frames to mark moves that need extra scrutiny.
+3. Run npm run check to validate the plan, create plan.md and captions.srt, and test the rules. Use W=360 DIR=draft npm run render for motion checks. Render the frames needed to review a range with DIR=detail node render.mjs 10 47, or selected frames with DIR=contact node render.mjs 0,14,46. Use fresh outputs after changes. An export with guard errors needs a correction. For text-free delivery set captions to false and remove any printed signs from the art.
+4. For the full 720 × 1280 export and compact version, run the following commands. The encoder refuses to overwrite an existing MP4. Use a separate output name for each revision. The width must be a multiple of 9, with an even value for H.264 delivery.
+```sh
+npm run render
+node encode.mjs film.mp4
+node encode.mjs mobile.mp4 mobile
+python3 verify.py film.mp4
+python3 verify.py mobile.mp4
+npm run viewer
+```
+5. Read review/<movie name>/report.json and the numbered strips of consecutive frames. They cover cut boundaries, the tail and marked ranges. The verifier checks decoding, dimensions, H.264/AAC, every presentation timestamp and decoded audio equality to the mix. Flags are leads to review, including low variation, short flashes, reversals or an abrupt speed change. A missed flag is possible. Resolve visual issues on real playback and listen to both versions. Verify changed ranges again. The source, viewer and raw audio stay local unless authorized for delivery.
+
+## Motion and contact
+
+Mark risks in the `review` array of assets/timing.json. Each window has an inclusive start and exclusive end. Use only the settings that match the scene. Overlaps are valid. For example, the harbor demo tracks a complete approach, then holds the camera still during contact.
+
+```json
+[
+  {"start":0,"end":46,"continuous":true,"reason":"Keep the approach in one view"},
+  {"start":26,"end":45,"still":{"box":[0.01,0.03,0.22,0.18],"maxDelta":3},"reason":"Check the fixed skyline"}
+]
+```
+
+- `continuous` rejects a scene boundary or an `internalCuts` entry strictly inside the range. A cut exactly at either end is allowed. This is a planning check. Watch for hidden jumps inside a shot as well.
+- `still.box` gives left, top, right and bottom edges as fractions of the image from the top left. Choose a visible, detailed background patch. Keep moving actors, changing captions, lit effects and deliberate pans outside the patch. The verifier compares adjacent decoded frames within the interval. It records the peak mean absolute change in channel-averaged brightness at 135 × 240 and flags values above `maxDelta` (default 3 on a scale of 0–255). Compression and lighting can cause false positives. Check the pictures before changing a threshold.
+- `npm run check` writes the review intervals to plan.md and tests the JS rules. Run `python3 motion_test.py` for the decoded motion checks. The verifier includes every cut and a quarter second of context on each side, along with the tail and marked ranges. Look at `windows`, `cuts` and `flags` in the report. The deltas identify moments worth inspecting. Each warning needs a decision. A warning does not automatically invalidate an intentional edit.
+
+In a shot factory, after posing and setting the camera, use the following pattern. Import `cam` and `V` from world.js. Attach a socket to the actual prop and a grip to the actual hand. Both points and the tolerance use world units. Return guards only for the times those contacts or sightlines are required.
+
+```js
+import { sightline, contact } from './continuity.js'
+
+function heldPropGuards(cam, grip, socket, tip, foreground, V) {
+  const hand = grip.getWorldPosition(V())
+  const handle = socket.getWorldPosition(V())
+  const edge = tip.getWorldPosition(V())
+  const center = sightline(cam, 'grip', hand, 12, [foreground])
+  return [contact(center, hand, handle, 0.015), sightline(cam, 'tip', edge, 8, [foreground])]
+}
+```
+
+Use a tolerance appropriate to the model. Stop checking contact at the planned release. For inked sprites, convert the actual drawn grip to a world point with the sprite's transform and scale. Test independently transformed socket and grip positions. Passing one identical coordinate twice cannot catch a disconnected prop.
+
+The last argument shown for `sightline` is an array of solid foreground meshes or groups. Use the final groups after batching. A ray tests the selected point. Radius and margin govern screen bounds in 540 × 960 coordinates. Use multiple points on a large subject, including corners. Exclude the subject itself, halo sprites and deliberately transparent elements. Check silhouettes, partial occlusions, alpha cutouts, flashes and captions visually.
+
+## Checking a revision
+
+For an older Three.js project, run this starter's verify.py from that project directory with the delivered MP4 and the matching plan as arguments. Keep motion.py alongside verify.py. The project must have its approved mix at assets/sound.m4a and the matching portrait H.264/AAC timing. The optional review fields can go into a separate copy of the plan. Keep the old cut list accurate when checking a previous export. Use distinct filenames for each version to keep reports separate. Use the classic tools for classic landscape films.
+
+```sh
+python3 /path/to/gwyn/assets/three/verify.py earlier.mp4 earlier-review.json
+python3 /path/to/gwyn/assets/three/verify.py revised.mp4 revised-review.json
+```
+
+For a quick excerpt, adapt the seek position and length to the actual interval, with enough time on either side. Re-encode the excerpt for an accurate start, keep both original exports intact and verify the excerpt separately.
+
+```sh
+ffmpeg -v error -xerror -n -ss 59 -i revised.mp4 -t 5 -map 0:v:0 -map 0:a:0 -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a aac -movflags +faststart excerpt.mp4
+ffmpeg -v error -xerror -i excerpt.mp4 -f null -
+```
+
+## Preflight and Step 8
+
+Run `npm run preflight` before the first expensive render or `npm run preflight -- 20 46` for an inclusive range. The sweep evaluates each pose, camera and returned guard without rasterizing the film or exporting JPEGs. Results go to review/preflight. Inspect any flagged frames at full size. This pass skips overlays and dissolves. Always keep the visual and decoded checks above.
+
+For a subject that must stay visible, add e.g. `"sightlines":["tip","left corner","right corner"]` to the relevant review interval. Start is inclusive and end is exclusive. Return a separate `sightline` per named point using posed world coordinates and the visible solid blockers, including foreground terrain. The sweep and final render flag missing tests, empty blocker sets, occlusions and crop failures. Exclude deliberate disappearances from those windows. Visibility rays cannot certify every intersection or the entire silhouette.
+
+After both files pass verification, use both report.json files for the GWYN Step 8 retrospective. Keep their hashes and each alert's decision with the episode. Reopen on later feedback. An export report alone leaves the retrospective pending.
