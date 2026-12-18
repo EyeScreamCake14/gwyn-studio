@@ -1,0 +1,19 @@
+{
+  "title": "One Tiny Bark",
+  "scenes": [
+    {"at": 0, "shot": "eraser-crosses-town", "line": "A giant eraser was wiping out my town."},
+    {"at": 4.5, "shot": "foot-across-the-fold", "line": "I had one foot on the next page when I heard a tiny bark."},
+    {"at": 11, "shot": "puppy-at-last-tree", "line": "A puppy was tied to the last tree."},
+    {"at": 15.5, "shot": "pencil-behind-ear", "line": "I tucked my pencil behind my ear and ran back."},
+    {"at": 20.5, "shot": "tangled-knot", "line": "The knot wouldn’t budge."},
+    {"at": 23.5, "shot": "lift-the-leash", "line": "So I held the leash right in the eraser’s path."},
+    {"at": 29, "shot": "pink-swipe", "line": "One swipe... and he was free."},
+    {"at": 33, "shot": "leap-across-the-fold", "line": "We jumped."},
+    {"at": 35.5, "shot": "pencil-rolls-loose", "line": "I landed on my belly."},
+    {"at": 38.5, "shot": "missing-legs", "line": "Both my legs were gone."},
+    {"at": 42, "shot": "puppy-picks-up-pencil", "line": "The puppy picked up my pencil in his teeth"},
+    {"at": 46, "shot": "two-pencil-strokes", "line": "and drew me two new legs."},
+    {"at": 49.5, "shot": "two-extra-strokes", "line": "Then he drew two more."},
+    {"at": 53, "shot": "chase-the-ball", "line": "Now, whenever somebody throws a ball... we both chase it."}
+  ]
+}

@@ -1,0 +1,1007 @@
+[
+  {
+    "shot": "shadow-quit",
+    "transitionIn": "cut",
+    "view": [],
+    "state": {
+      "shadow": "attached",
+      "partner": "missing"
+    },
+    "events": [
+      {
+        "type": "music",
+        "value": 1,
+        "frame": 0
+      },
+      {
+        "type": "sound",
+        "value": "pop",
+        "frame": 34
+      }
+    ],
+    "cue": 34
+  },
+  {
+    "shot": "shadow-loose",
+    "transitionIn": "cut",
+    "view": [],
+    "state": {
+      "shadow": "attached",
+      "partner": "missing"
+    },
+    "events": [
+      {
+        "type": "sound",
+        "value": "rub",
+        "frame": 122
+      },
+      {
+        "type": "state",
+        "value": "free",
+        "frame": 122,
+        "id": "shadow",
+        "from": "attached"
+      }
+    ],
+    "cue": 122
+  },
+  {
+    "shot": "shadow-bow",
+    "transitionIn": "cut",
+    "view": [],
+    "state": {
+      "shadow": "free",
+      "partner": "missing"
+    },
+    "events": [
+      {
+        "type": "sound",
+        "value": "bell",
+        "frame": 194
+      }
+    ],
+    "cue": 194
+  },
+  {
+    "shot": "shadow-lone",
+    "transitionIn": "cut",
+    "view": [
+      {
+        "frame": 288,
+        "x": 640,
+        "y": 360,
+        "zoom": 1
+      },
+      {
+        "frame": 371,
+        "x": 640,
+        "y": 360,
+        "zoom": 1.08
+      }
+    ],
+    "state": {
+      "shadow": "free",
+      "partner": "missing"
+    },
+    "events": [
+      {
+        "type": "sound",
+        "value": "pop",
+        "frame": 317
+      }
+    ],
+    "cue": 317
+  },
+  {
+    "shot": "shadow-sun",
+    "transitionIn": "cut",
+    "view": [
+      {
+        "frame": 372,
+        "x": 640,
+        "y": 360,
+        "zoom": 1
+      },
+      {
+        "frame": 479,
+        "x": 640,
+        "y": 360,
+        "zoom": 1.08
+      }
+    ],
+    "state": {
+      "shadow": "free",
+      "partner": "missing"
+    },
+    "events": [
+      {
+        "type": "sound",
+        "value": "bell",
+        "frame": 430
+      }
+    ],
+    "cue": 430
+  },
+  {
+    "shot": "shadow-jump",
+    "transitionIn": "cut",
+    "view": [],
+    "state": {
+      "shadow": "free",
+      "partner": "missing"
+    },
+    "events": [
+      {
+        "type": "sound",
+        "value": "step",
+        "frame": 508
+      }
+    ],
+    "cue": 508
+  },
+  {
+    "shot": "shadow-chase",
+    "transitionIn": "cut",
+    "view": [],
+    "state": {
+      "shadow": "free",
+      "partner": "missing"
+    },
+    "events": [
+      {
+        "type": "music",
+        "value": 1.15,
+        "frame": 576
+      },
+      {
+        "type": "sound",
+        "value": "step",
+        "frame": 592
+      }
+    ],
+    "cue": 592
+  },
+  {
+    "shot": "shadow-street",
+    "transitionIn": "cut",
+    "view": [
+      {
+        "frame": 660,
+        "x": 640,
+        "y": 360,
+        "zoom": 1
+      },
+      {
+        "frame": 767,
+        "x": 640,
+        "y": 360,
+        "zoom": 1.08
+      }
+    ],
+    "state": {
+      "shadow": "free",
+      "partner": "missing"
+    },
+    "events": [
+      {
+        "type": "sound",
+        "value": "wind",
+        "frame": 698
+      }
+    ],
+    "cue": 698
+  },
+  {
+    "shot": "shadow-taps",
+    "transitionIn": "cut",
+    "view": [],
+    "state": {
+      "shadow": "free",
+      "partner": "missing"
+    },
+    "events": [
+      {
+        "type": "sound",
+        "value": "step",
+        "frame": 792
+      },
+      {
+        "type": "sound",
+        "value": "step",
+        "frame": 804
+      },
+      {
+        "type": "sound",
+        "value": "squeak",
+        "frame": 816
+      }
+    ],
+    "cue": 792
+  },
+  {
+    "shot": "shadow-memory",
+    "transitionIn": "light",
+    "view": [],
+    "state": {
+      "shadow": "free",
+      "partner": "missing"
+    },
+    "events": [
+      {
+        "type": "sound",
+        "value": "step",
+        "frame": 894
+      },
+      {
+        "type": "sound",
+        "value": "step",
+        "frame": 906
+      },
+      {
+        "type": "sound",
+        "value": "squeak",
+        "frame": 918
+      }
+    ],
+    "cue": 894
+  },
+  {
+    "shot": "shadow-haste",
+    "transitionIn": "cut",
+    "view": [],
+    "state": {
+      "shadow": "free",
+      "partner": "missing"
+    },
+    "events": [
+      {
+        "type": "sound",
+        "value": "rub",
+        "frame": 998
+      }
+    ],
+    "cue": 998
+  },
+  {
+    "shot": "shadow-marquee",
+    "transitionIn": "cut",
+    "view": [
+      {
+        "frame": 1080,
+        "x": 640,
+        "y": 360,
+        "zoom": 1.08
+      },
+      {
+        "frame": 1187,
+        "x": 640,
+        "y": 360,
+        "zoom": 1
+      }
+    ],
+    "state": {
+      "shadow": "free",
+      "partner": "missing"
+    },
+    "events": [
+      {
+        "type": "music",
+        "value": 0.85,
+        "frame": 1080
+      },
+      {
+        "type": "sound",
+        "value": "bell",
+        "frame": 1126
+      }
+    ],
+    "cue": 1126
+  },
+  {
+    "shot": "shadow-poster",
+    "transitionIn": "cut",
+    "view": [
+      {
+        "frame": 1188,
+        "x": 640,
+        "y": 360,
+        "zoom": 1
+      },
+      {
+        "frame": 1283,
+        "x": 640,
+        "y": 360,
+        "zoom": 1.08
+      }
+    ],
+    "state": {
+      "shadow": "free",
+      "partner": "missing"
+    },
+    "events": [
+      {
+        "type": "sound",
+        "value": "pop",
+        "frame": 1223
+      }
+    ],
+    "cue": 1223
+  },
+  {
+    "shot": "shadow-name",
+    "transitionIn": "cut",
+    "view": [],
+    "state": {
+      "shadow": "free",
+      "partner": "missing"
+    },
+    "events": [
+      {
+        "type": "sound",
+        "value": "bell",
+        "frame": 1337
+      }
+    ],
+    "cue": 1337
+  },
+  {
+    "shot": "shadow-door",
+    "transitionIn": "cut",
+    "view": [
+      {
+        "frame": 1392,
+        "x": 640,
+        "y": 360,
+        "zoom": 1.08
+      },
+      {
+        "frame": 1499,
+        "x": 640,
+        "y": 360,
+        "zoom": 1
+      }
+    ],
+    "state": {
+      "shadow": "free",
+      "partner": "missing"
+    },
+    "events": [
+      {
+        "type": "sound",
+        "value": "wind",
+        "frame": 1418
+      }
+    ],
+    "cue": 1418
+  },
+  {
+    "shot": "shadow-solo",
+    "transitionIn": "cut",
+    "view": [],
+    "state": {
+      "shadow": "free",
+      "partner": "missing"
+    },
+    "events": [
+      {
+        "type": "music",
+        "value": 1.05,
+        "frame": 1500
+      },
+      {
+        "type": "sound",
+        "value": "step",
+        "frame": 1524
+      },
+      {
+        "type": "sound",
+        "value": "step",
+        "frame": 1536
+      },
+      {
+        "type": "sound",
+        "value": "squeak",
+        "frame": 1548
+      }
+    ],
+    "cue": 1524
+  },
+  {
+    "shot": "shadow-hand",
+    "transitionIn": "cut",
+    "view": [
+      {
+        "frame": 1620,
+        "x": 640,
+        "y": 360,
+        "zoom": 1
+      },
+      {
+        "frame": 1703,
+        "x": 640,
+        "y": 360,
+        "zoom": 1.17
+      }
+    ],
+    "state": {
+      "shadow": "free",
+      "partner": "missing"
+    },
+    "events": [
+      {
+        "type": "music",
+        "value": 0.48,
+        "frame": 1620
+      }
+    ],
+    "cue": 1654
+  },
+  {
+    "shot": "shadow-space",
+    "transitionIn": "cut",
+    "view": [
+      {
+        "frame": 1704,
+        "x": 640,
+        "y": 360,
+        "zoom": 1.08
+      },
+      {
+        "frame": 1799,
+        "x": 640,
+        "y": 360,
+        "zoom": 1
+      }
+    ],
+    "state": {
+      "shadow": "free",
+      "partner": "missing"
+    },
+    "events": [
+      {
+        "type": "music",
+        "value": 0.15,
+        "frame": 1704
+      },
+      {
+        "type": "sound",
+        "value": "pop",
+        "frame": 1729
+      }
+    ],
+    "cue": 1729
+  },
+  {
+    "shot": "shadow-seats",
+    "transitionIn": "cut",
+    "view": [
+      {
+        "frame": 1800,
+        "x": 640,
+        "y": 360,
+        "zoom": 1
+      },
+      {
+        "frame": 1883,
+        "x": 640,
+        "y": 360,
+        "zoom": 1.08
+      }
+    ],
+    "state": {
+      "shadow": "free",
+      "partner": "missing"
+    },
+    "events": [
+      {
+        "type": "music",
+        "value": 0,
+        "frame": 1800
+      },
+      {
+        "type": "sound",
+        "value": "cough",
+        "frame": 1852
+      }
+    ],
+    "cue": 1852
+  },
+  {
+    "shot": "shadow-again",
+    "transitionIn": "cut",
+    "view": [],
+    "state": {
+      "shadow": "free",
+      "partner": "missing"
+    },
+    "events": [
+      {
+        "type": "music",
+        "value": 0.56,
+        "frame": 1884
+      },
+      {
+        "type": "sound",
+        "value": "step",
+        "frame": 1912
+      },
+      {
+        "type": "sound",
+        "value": "step",
+        "frame": 1932
+      },
+      {
+        "type": "sound",
+        "value": "squeak",
+        "frame": 1952
+      }
+    ],
+    "cue": 1912
+  },
+  {
+    "shot": "shadow-shake",
+    "transitionIn": "cut",
+    "view": [
+      {
+        "frame": 2016,
+        "x": 640,
+        "y": 360,
+        "zoom": 1
+      },
+      {
+        "frame": 2111,
+        "x": 640,
+        "y": 360,
+        "zoom": 1.17
+      }
+    ],
+    "state": {
+      "shadow": "free",
+      "partner": "missing"
+    },
+    "events": [],
+    "cue": 2060
+  },
+  {
+    "shot": "shadow-partner",
+    "transitionIn": "cut",
+    "view": [
+      {
+        "frame": 2112,
+        "x": 640,
+        "y": 360,
+        "zoom": 1.08
+      },
+      {
+        "frame": 2219,
+        "x": 640,
+        "y": 360,
+        "zoom": 1
+      }
+    ],
+    "state": {
+      "shadow": "free",
+      "partner": "missing"
+    },
+    "events": [
+      {
+        "type": "music",
+        "value": 0.95,
+        "frame": 2112
+      },
+      {
+        "type": "sound",
+        "value": "bell",
+        "frame": 2148
+      }
+    ],
+    "cue": 2148
+  },
+  {
+    "shot": "shadow-lesson",
+    "transitionIn": "light",
+    "view": [
+      {
+        "frame": 2220,
+        "x": 640,
+        "y": 360,
+        "zoom": 1
+      },
+      {
+        "frame": 2351,
+        "x": 640,
+        "y": 360,
+        "zoom": 1.08
+      }
+    ],
+    "state": {
+      "shadow": "free",
+      "partner": "missing"
+    },
+    "events": [
+      {
+        "type": "sound",
+        "value": "rub",
+        "frame": 2272
+      }
+    ],
+    "cue": 2272
+  },
+  {
+    "shot": "shadow-aisle",
+    "transitionIn": "cut",
+    "view": [],
+    "state": {
+      "shadow": "free",
+      "partner": "missing"
+    },
+    "events": [
+      {
+        "type": "music",
+        "value": 1.08,
+        "frame": 2352
+      },
+      {
+        "type": "sound",
+        "value": "pop",
+        "frame": 2393
+      }
+    ],
+    "cue": 2393
+  },
+  {
+    "shot": "shadow-stage",
+    "transitionIn": "cut",
+    "view": [],
+    "state": {
+      "shadow": "free",
+      "partner": "missing"
+    },
+    "events": [
+      {
+        "type": "sound",
+        "value": "squeak",
+        "frame": 2491
+      },
+      {
+        "type": "sound",
+        "value": "squeak",
+        "frame": 2515
+      },
+      {
+        "type": "sound",
+        "value": "squeak",
+        "frame": 2539
+      }
+    ],
+    "cue": 2491
+  },
+  {
+    "shot": "shadow-meet",
+    "transitionIn": "cut",
+    "view": [
+      {
+        "frame": 2592,
+        "x": 640,
+        "y": 360,
+        "zoom": 1
+      },
+      {
+        "frame": 2699,
+        "x": 640,
+        "y": 360,
+        "zoom": 1.17
+      }
+    ],
+    "state": {
+      "shadow": "free",
+      "partner": "missing"
+    },
+    "events": [
+      {
+        "type": "sound",
+        "value": "bell",
+        "frame": 2642
+      },
+      {
+        "type": "state",
+        "value": "found",
+        "frame": 2642,
+        "id": "partner",
+        "from": "missing"
+      }
+    ],
+    "cue": 2642
+  },
+  {
+    "shot": "shadow-misstep",
+    "transitionIn": "cut",
+    "view": [],
+    "state": {
+      "shadow": "free",
+      "partner": "found"
+    },
+    "events": [
+      {
+        "type": "music",
+        "value": 0.72,
+        "frame": 2700
+      },
+      {
+        "type": "sound",
+        "value": "step",
+        "frame": 2724
+      },
+      {
+        "type": "sound",
+        "value": "step",
+        "frame": 2736
+      },
+      {
+        "type": "sound",
+        "value": "squeak",
+        "frame": 2748
+      }
+    ],
+    "cue": 2724
+  },
+  {
+    "shot": "shadow-laugh",
+    "transitionIn": "cut",
+    "view": [
+      {
+        "frame": 2832,
+        "x": 640,
+        "y": 360,
+        "zoom": 1
+      },
+      {
+        "frame": 2939,
+        "x": 640,
+        "y": 360,
+        "zoom": 1.08
+      }
+    ],
+    "state": {
+      "shadow": "free",
+      "partner": "found"
+    },
+    "events": [
+      {
+        "type": "sound",
+        "value": "pop",
+        "frame": 2867
+      }
+    ],
+    "cue": 2867
+  },
+  {
+    "shot": "shadow-retry",
+    "transitionIn": "cut",
+    "view": [],
+    "state": {
+      "shadow": "free",
+      "partner": "found"
+    },
+    "events": [
+      {
+        "type": "music",
+        "value": 1,
+        "frame": 2940
+      },
+      {
+        "type": "sound",
+        "value": "step",
+        "frame": 2960
+      },
+      {
+        "type": "sound",
+        "value": "step",
+        "frame": 2972
+      },
+      {
+        "type": "sound",
+        "value": "squeak",
+        "frame": 2984
+      }
+    ],
+    "cue": 2960
+  },
+  {
+    "shot": "shadow-duet",
+    "transitionIn": "cut",
+    "view": [
+      {
+        "frame": 3036,
+        "x": 640,
+        "y": 360,
+        "zoom": 1.08
+      },
+      {
+        "frame": 3191,
+        "x": 640,
+        "y": 360,
+        "zoom": 1
+      }
+    ],
+    "state": {
+      "shadow": "free",
+      "partner": "found"
+    },
+    "events": [
+      {
+        "type": "music",
+        "value": 1.36,
+        "frame": 3036
+      },
+      {
+        "type": "sound",
+        "value": "step",
+        "frame": 3060
+      },
+      {
+        "type": "sound",
+        "value": "step",
+        "frame": 3072
+      },
+      {
+        "type": "sound",
+        "value": "squeak",
+        "frame": 3084
+      },
+      {
+        "type": "sound",
+        "value": "bell",
+        "frame": 3130
+      }
+    ],
+    "cue": 3060
+  },
+  {
+    "shot": "shadow-ovation",
+    "transitionIn": "cut",
+    "view": [
+      {
+        "frame": 3192,
+        "x": 640,
+        "y": 360,
+        "zoom": 1.08
+      },
+      {
+        "frame": 3275,
+        "x": 640,
+        "y": 360,
+        "zoom": 1
+      }
+    ],
+    "state": {
+      "shadow": "free",
+      "partner": "found"
+    },
+    "events": [
+      {
+        "type": "sound",
+        "value": "clap",
+        "frame": 3197
+      }
+    ],
+    "cue": 3197
+  },
+  {
+    "shot": "shadow-dawn",
+    "transitionIn": "light",
+    "view": [
+      {
+        "frame": 3276,
+        "x": 640,
+        "y": 360,
+        "zoom": 1
+      },
+      {
+        "frame": 3383,
+        "x": 640,
+        "y": 360,
+        "zoom": 1.08
+      }
+    ],
+    "state": {
+      "shadow": "free",
+      "partner": "found"
+    },
+    "events": [
+      {
+        "type": "state",
+        "value": "home",
+        "frame": 3276,
+        "id": "shadow",
+        "from": "free"
+      },
+      {
+        "type": "music",
+        "value": 0.83,
+        "frame": 3276
+      },
+      {
+        "type": "sound",
+        "value": "bell",
+        "frame": 3316
+      }
+    ],
+    "cue": 3316
+  },
+  {
+    "shot": "shadow-stop",
+    "transitionIn": "cut",
+    "view": [
+      {
+        "frame": 3384,
+        "x": 640,
+        "y": 360,
+        "zoom": 1
+      },
+      {
+        "frame": 3479,
+        "x": 640,
+        "y": 360,
+        "zoom": 1.08
+      }
+    ],
+    "state": {
+      "shadow": "home",
+      "partner": "found"
+    },
+    "events": [
+      {
+        "type": "music",
+        "value": 0.41,
+        "frame": 3384
+      }
+    ],
+    "cue": 3404
+  },
+  {
+    "shot": "shadow-follow",
+    "transitionIn": "cut",
+    "view": [
+      {
+        "frame": 3480,
+        "x": 640,
+        "y": 360,
+        "zoom": 1.08
+      },
+      {
+        "frame": 3599,
+        "x": 640,
+        "y": 360,
+        "zoom": 1
+      }
+    ],
+    "state": {
+      "shadow": "home",
+      "partner": "found"
+    },
+    "events": [
+      {
+        "type": "music",
+        "value": 0.97,
+        "frame": 3480
+      },
+      {
+        "type": "sound",
+        "value": "step",
+        "frame": 3508
+      },
+      {
+        "type": "sound",
+        "value": "step",
+        "frame": 3520
+      },
+      {
+        "type": "sound",
+        "value": "squeak",
+        "frame": 3532
+      }
+    ],
+    "cue": 3508
+  }
+]

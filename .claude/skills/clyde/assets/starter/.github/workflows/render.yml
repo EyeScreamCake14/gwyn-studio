@@ -1,0 +1,78 @@
+name: Render story
+run-name: Render ${{ inputs.episode }} • ${{ inputs.quality }}
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: Story file name without .json
+        type: string
+        default: episode-001
+        required: true
+      title:
+        description: Optional opening title (32 characters max)
+        type: string
+        required: false
+      quality:
+        description: Output quality
+        type: choice
+        default: preview
+        options:
+          - preview
+          - 1080p
+      voice:
+        description: Narrator (ElevenLabs sends lines to the API and uses credits)
+        type: choice
+        default: af_heart
+        options:
+          - af_heart
+          - am_michael
+          - elevenlabs
+          - "off"
+      captions:
+        description: Include captions
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      ONNXRUNTIME_NODE_INSTALL_CUDA: skip
+      EPISODE: ${{ inputs.episode }}
+      TITLE: ${{ inputs.title }}
+      QUALITY: ${{ inputs.quality }}
+      VOICE: ${{ inputs.voice }}
+      CAPTIONS: ${{ inputs.captions }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          cache: npm
+      - name: Install FFmpeg
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg
+      - run: npm ci --no-audit --no-fund
+      - run: npm run check
+      - name: Generate narration and mix music
+        env:
+          ELEVENLABS_API_KEY: ${{ inputs.voice == 'elevenlabs' && secrets.ELEVENLABS_API_KEY || '' }}
+          ELEVENLABS_VOICE_ID: ${{ inputs.voice == 'elevenlabs' && secrets.ELEVENLABS_VOICE_ID || '' }}
+        run: node scripts/prepare.mjs
+      - name: Render the movie
+        run: node scripts/render.mjs
+      - name: Verify duration, format, frame count and audio
+        run: npm run verify
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          path: out/story.mp4
+          if-no-files-found: error
+          archive: false
+          retention-days: 14
