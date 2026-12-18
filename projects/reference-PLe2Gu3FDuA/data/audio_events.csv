@@ -1,0 +1,16 @@
+time_s,frame,source,level_or_strength,visible_event_at_frame,probable_sound,tag,confidence,evidence
+0.09-0.67,15,accomp transient 0.09 (15.9); drums stem -20.6 dBFS peak at 0.46-0.67,15.9 / -20.6 dBFS,wide tableau of maker and two rulers; camera pushing in; no contact,opening stinger or whoosh,I,Low,E111 E118
+1.76-1.95,55,drums stem segment,-21.8 dBFS,weapon tip strikes the anvil with white spark burst and ring,metal clang / impact,I,Med,E111 E118
+2.55-3.41,76;90,drums stem segments (4 short hits),-29 to -34 dBFS,glint on anvil; maker lifts money bags,small sparkle or coin sounds,I,Low,E111 E118
+4.18-4.32,126,drums stem segment; accomp transient 4.23 (14.1); cut candidate 126,-25.8 dBFS,weapon tip hits the round shield; ring ripple on shield,impact clang on a transition,I,Med,E111 E112 E118
+5.06-5.55,158,drums stem segment,-21.4 dBFS,wide shot of trio; ruler points weapon,whoosh into next move (unclear),I,Low,E111 E118
+12.28-12.86,374;383,drums stem segments (3 hits),-24.9 to -29.1 dBFS,two armies marching (overhead then low wide),marching drum or footstep hits,I,Low-Med,E111 E118
+18.69,560,drums + accomp transient,15.0 / 12.0,two rulers face off on the field; time-skip sentence starts,accent or whoosh on time skip,I,Low,E111 E118
+22.85,685,drums + accomp transient,13.8 / 11.1,overhead of both armies as arrow-shaped formations,whoosh on camera move,I,Low,E111 E118
+25.70,770,drums + accomp transient; cut candidate 769,13.4 / 11.1,cloaked messenger at the maker's door,knock / door or transition accent,I,Low,E111 E112 E118
+28.05,840,drums + accomp onset within 1 frame of the only detector-certain hard cut,14.9,hard cut to workshop interior with two hooded messengers,cut accent,I,Med,E111 E112 E118
+34.16,1024,drums + accomp transient,14.8 / 11.6,plan sheet on a table by candlelight,whoosh / paper,I,Low,E111 E118
+37.04-37.83,1130,accomp transient 37.04; drums stem -33.1 dBFS at 37.64-37.78,11.3 / -33.1 dBFS,bright flash; plan sheet splits apart,whoosh / flash transition,I,Low,E111 E118
+39.06,1171,drums stem; cut candidates 1169-1177,-34.8 dBFS,hammer on anvil with spark burst at the forge,hammer clang,I,Med,E111 E112 E118
+40.57,1216,accomp transient,11.5,price tags pop up beside the maker,pop / ding,I,Low,E111 E118
+44.33-44.35,1330,drums transient (2nd strongest of film) + accomp,18.4 / 10.3,sign header and flip counter change,flip clack or ding on the payoff,I,Med,E111 E117

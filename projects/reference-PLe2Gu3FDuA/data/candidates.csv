@@ -1,0 +1,70 @@
+K,candidate_id,name,bucket,gaps,W,Fit,Health,Effort,score,licence_flag,verifier,evidence
+K1,three-look-1,MeshToonMaterial + gradientMap (three r180 core),install/use,G8,3,3,2,1,18,MIT,confirmed,E300 E302 E305 E323 E506 E507
+K2,cap-1,Word-timing caption chunker (@remotion/captions 4.0.549 createTikTokStyleCaptions; port in-house),install/use,G11,3,3,2,1,18,"package.json MIT, Remotion says all Remotion is source-available [I]; a port avoids it",confirmed (licence wording),E355 E356 E357 E358 E373 E374 E502 E512 E513
+K3,three-look-4,clyde film.js crossfade with a per-cut dissolve length,install/use,G3,3,3,2,1,18,project code,confirmed,E28 E302 E507
+K4,lip-2,RMS 3-state mouth gate (doorlessai/stickman-video-director technique),learn technique,G6,2,3,2,1,12,MIT; read only; copy nothing,corrected (script path),E360 E509 E38
+K5,snd-builtin-mix,"clyde seeded bed and Foley synth ported into a Three.js mix step (ffmpeg adelay/amix, ebur128 gate)",install/use,G24 G16 G17,3,3,2,2,9,clyde code; FFmpeg not bundled,confirmed,E450 E465 E507
+K6,three-look-5,CatmullRomCurve3 + MathUtils.smootherstep camera presets (three r180 core),install/use,G4,3,3,2,2,9,MIT,confirmed,E300 E302 E305 E323 E506 E507
+K7,three-look-3,"pmndrs postprocessing 6.39.6 (DOF, bloom, shock wave, god rays, LUT)",install/use,G8 G10 G9,3,3,2,2,9,Zlib,confirmed,E306 E322 E323 E500 E502 E512
+K8,three-look-2,"mromidev/claude-animated-shorts: depth/normal ink pass, lens blur, painted textures, camera grammar",learn technique,G8 G4 G7 G10,3,3,2,2,9,MIT code; bundled third-party frames and sheets excluded,confirmed,E304 E316 E508
+K9,tts-kokoro-speed,kokoro-js 1.2.1 + Kokoro-82M at a configurable speed (already pinned in the starter),install/use,G13 G14,3,3,1,1,9,Apache-2.0,confirmed,E402 E408 E416 E418 E420 E421 E422 E502 E507 E527
+K10,tts-elevenlabs-v4,ElevenLabs eleven_v4 with voice_settings.speed and convert-with-timestamps,external service,G13 G14 G11 G15,3,3,2,2,9,commercial from Starter ($6/mo),"corrected (request size: 10,000 vs 100,000 characters on two official pages)",E407 E408 E418 E507 E515
+K11,snd-sfx-kit,wyzowl/sfx-kit v1.0.0: 320 CC0 SFX with sync.at and loudness metadata,install/use,G17 G24,2,3,2,2,6,CC0-1.0,confirmed,E461 E462 E464 E465 E500 E510
+K12,three-look-6,"OutlineEffect (three r180 examples, inverted hull)",install/use,G8,3,2,2,2,6,MIT,confirmed,E300 E301 E323 E506
+K13,text-1,"CanvasTexture set text and props (signs, stamp, tags, counter); InstancedMesh crowds",install/use,G10 G7 G11,2,3,2,2,6,MIT,corrected (scatter() is photoreal.js:970),E350 E363 E506 E507
+K14,three-look-7,InstancedMesh camera-facing inked crowd cards (three r180 core),install/use,G7,2,3,2,2,6,MIT,confirmed,E300 E302 E506 E507
+K15,three-look-9,GodRaysShader (three r180 examples),install/use,G9,2,3,2,2,6,MIT,confirmed,E300 E302 E506 E507
+K16,three-look-8,UnrealBloomPass on the stylized path,install/use,"G8 (bloom sub-item, L)",1,3,2,1,6,MIT,confirmed,E300 E302 E506 E507
+K17,three-look-15,Kenney CC0 3D asset kits,install/use (asset),G8 (props),2,3,2,2,6,CC0,corrected (host not blocked; Health 1 to 2),E321 E514
+K18,vid-runway-dev-router,"Runway Developer API (Gen-4.5, Kling 4, Seedance 2.5, Omni, HappyWan)",external service,G24 G4 G8 G9 G10,3,2,2,2,6,no ownership claim; ToU 4.4 allows training on inputs and outputs,confirmed,E402 E409 E517
+K19,vid-gemini-omni,Google Gemini Omni 1.2 Flash reference-to-video,external service,G24 G4 G8 G9 G10 G7,3,2,2,2,6,no ownership claim; SynthID,confirmed,E403 E404 E423 E516
+K20,img-nano-banana-2.1,Google Nano Banana 2.1 images as frozen textures,external service,G8 G12 G9 G24,3,2,2,2,6,no ownership claim,confirmed,E404 E516
+K21,tts-gemini-3.8-flash,Google Gemini 3.8 Flash TTS,external service,G13 G14 G15,3,2,2,2,6,no ownership claim,confirmed,E404 E405 E516
+K22,tts-cartesia-sonic-3.6,Cartesia Sonic 3.6 TTS,external service,G13 G14 G11,3,2,2,2,6,commercial from Pro ($5/mo),confirmed,E415 E518
+K23,cap-3 + skl-remotion-skills,"remotion-dev/skills (captions, multimedia); superseded by K2",learn technique,G11,3,1,2,1,6,no licence file: read only,confirmed,E351 E359 E452 E475 E500 E504 E511
+K24,three-look-13,WinkLore/cartoon-shorts-kit (cards in a painted 3D world; technique),learn technique,G7 G4,2,2,2,2,4,MIT,confirmed,E304 E312 E317 E509
+K25,skl-video-shotcraft,video-shotcraft licence gate and SFX credits manifest (technique),learn technique,G17,2,1,2,1,4,Apache-2.0; do not copy its Freesound preview fetching,confirmed,E452 E460 E475 E511
+K26,snd-kenney-audio,Kenney CC0 audio packs,install/use (asset),G17,2,2,2,2,4,CC0,corrected (host not blocked; Health 1 to 2),E472 E514
+K27,snd-earshot,Leonxlnx/earshot v1.0.0 CPU SFX renderer,install/use,G17 G16,2,2,2,2,4,MIT; outputs free for any use; pin by git tag (PyPI name is another project),confirmed (spike blocked),E461 E462 E463 E466 E467 E503 E511
+K28,three-look-12 + rig-2,@lottiefiles/dotlottie-web 0.84.0,install/use,G10 G6,2,2,2,2,4,MIT; each animation file has its own licence,confirmed,E310 E324 E356 E364 E375 E502 E512
+K29,text-2,troika-three-text 0.54.0,install/use,G10 G11,2,2,2,2,4,MIT,confirmed,E356 E369 E502 E512
+K30,three-look-10,@three.ez/instanced-mesh 0.3.16,install/use,G7,2,2,2,2,4,MIT,confirmed,E307 E324 E502 E512
+K31,three-look-11,roughjs 4.6.6,install/use,G10,2,2,1,1,4,MIT,confirmed,E311 E324 E502 E512
+K32,lip-1,Rhubarb Lip Sync 1.14.0,install/use,G6,2,2,2,2,4,MIT,confirmed,E368 E505 E529
+K33,tts-voxcpm2,OpenBMB VoxCPM2 local TTS,install/use,G13 G14,3,2,2,3,4,Apache-2.0,confirmed,E402 E416 E417 E503 E527 E528
+K34,three-look-14,@remotion/three 4.0.549,install/use,G8 G4,3,2,2,3,4,Remotion License (company licence above 3 employees),confirmed,E312 E502 E513
+K35,lip-3,@remotion/media-utils 4.0.549 visualizeAudio (classic path),install/use,G6,2,1,2,1,4,Remotion License,confirmed,E355 E375 E502 E512 E513
+K36,snd-elevenlabs-sfx,ElevenLabs Sound Effects API,external service,G17,2,2,2,2,4,royalty-free; check ToS for monetized use,corrected (default model retires 1 Mar 2027; pin eleven_text_to_sound_v3),E471 E515
+K37,cap-2,libass via ffmpeg ass filter + pysubs2 1.9.1,install/use,G11,3,1,2,2,3,"ISC / MIT; this ffmpeg is a GPL build (tool, not bundled)",confirmed,E370 E503 E529
+K38,vid-fal-router,fal.ai model router,external service,G24 G4 G8,3,2,1,2,3,output ownership not stated,confirmed,E402 E410 E520
+K39,vid-kling-4,Kling 4.0 / O3 reference-to-video (via Runway or fal),external service,G24 G4 G8,3,2,1,2,3,official price page JS-only,confirmed,E409 E410 E412 E517 E520
+K40,vid-seedance-2.5,ByteDance Seedance 2.5 (BytePlus),external service,G24 G4 G8 G7,3,2,1,2,3,official price page JS-only,confirmed,E409 E410 E412 E517 E520 E523
+K41,vid-minimax-h3-api,MiniMax H3 hosted video API,external service,G24 G4 G8,3,2,1,2,3,terms not read,confirmed (reference limits not re-found),E411 E519
+K42,img-gpt-image-2.6,OpenAI GPT Image 2.6,external service,G8 G12 G24,3,2,1,2,3,terms not read,confirmed,E406 E409 E517 E521
+K43,img-flux-3.1-api,Black Forest Labs FLUX 3.1 Image API,external service,G8 G12,3,2,1,2,3,terms not read,confirmed,E413 E522
+K44,tts-minimax-speech-2.8,MiniMax speech-2.8 TTS,external service,G13 G14,3,2,1,2,3,terms not read,confirmed,E411 E519
+K45,cap-4,Submagic API (hosted captions),external service,G11,3,1,2,2,3,terms not read; uploads the render,confirmed,E372 E523
+K46,snd-sfx-skill,owoevan-dev/sfx-skill v0.5.0,install/use,G17,2,2,2,3,2.67,MIT; CC0 recordings,confirmed,E460 E461 E462 E468 E511
+K47,skl-video-creation-skills,video-creation-skills make_music.py (seeded bed technique),learn technique,G16 G24,1,2,1,1,2,MIT; espeak-ng GPL installed separately,"corrected (bed is about -20 LUFS absolute, mix to -16)",E452 E475 E511
+K48,three-look-16,gkjohnson/three-jumpflood-demo (outline technique),learn technique,G8,3,2,1,3,2,MIT; demo models third-party,confirmed,E314 E500 E504
+K49,three-look-17,BokehPass (three r180 DOF),install/use,"G8 (DOF sub-item, L)",1,2,2,2,2,MIT,confirmed,E300 E302 E506 E507
+K50,vid-wan2.2,Wan2.2 open weights (GPU),install/use,G24 G8,3,1,2,3,2,Apache-2.0,corrected (Health 1 to 2),E401 E402 E416 E417 E500 E527 E528
+K51,vid-ltx-2.5,Lightricks LTX-2.5 open weights (GPU),install/use,G24 G8 G7,3,1,2,3,2,"FLAG: community licence, paid above $10M revenue",confirmed,E401 E402 E416 E417 E527
+K52,tts-indextts-2.5,IndexTTS-2.5,install/use,G13 G14,3,1,2,3,2,"FLAG: bilibili licence, MAU cap, no training other models",confirmed,E402 E416 E417 E527
+K53,rig-3,lottie-web 5.13.0,install/use,G10,2,2,1,2,2,MIT,confirmed,E355 E356 E363 E502 E506
+K54,snd-lumina-sfx,LuminaBench/lumina-sfx v1.5.0,install/use,G17,2,1,2,2,2,FLAG: sound bank may not be redistributed as an Agent Skill,confirmed,E469 E505 E531
+K55,snd-elevenlabs-music,ElevenLabs Music API,external service,G16,1,2,2,2,2,commercial from Starter,confirmed,E471 E515
+K56,three-look-18,Kuwahara painterly filter (articles),learn technique,G8,3,1,1,2,1.5,no code licence,confirmed (Codrops page 403),E320 E526
+K57,mcp-canva-create-video,Canva create-video connector,external service,G24,3,1,1,2,1.5,FLAG: AI terms not read; price unverified (canva.com 403),confirmed,E456 E457 E458 E459 E530
+K58,vid-flux-3.1-video,BFL FLUX 3.1 Video,external service,G24 G8,3,1,1,2,1.5,terms not read,confirmed,E413 E522
+K59,rig-1,Rive runtime + editor/CLI,install/use,G6 G7,2,1,2,3,1.33,runtime MIT; editor paid tiers,corrected (a Rive CLI exists; Effort may drop to 2),E364 E365 E375 E502 E512 E524
+K60,rig-5,Rigby2D 0.6.2,install/use,G6 G7,2,1,2,3,1.33,MIT or Apache-2.0,confirmed,E361 E505
+K61,rig-4,Spine runtime + editor,install/use,G6 G7,2,1,2,3,1.33,FLAG: each user needs a Spine Editor licence,confirmed,E366 E502 E505 E525
+K62,img-flux2-klein-4b,FLUX.2 [klein] 4B open weights,install/use,G8 G12,3,1,1,3,1,Apache-2.0 (klein-4B only),confirmed,E401 E402 E416 E527
+K63,snd-music-skill,owoevan-dev/music-skill v0.16.1,install/use,G16,1,1,2,3,0.67,FLAG: Surge XT is GPL (separate program),confirmed,E468 E511
+KA1,ana-ffmpeg-filters,"FFmpeg scdet, signalstats, ebur128, silencedetect, ssim",analysis-only,G3 G18 G13,3,3,2,1,18,system binary,confirmed,E450 E476 E529
+KA2,ana-faster-whisper,faster-whisper 1.2.1,analysis-only,G13 G3 G11,3,2,2,2,6,MIT; weights MIT,confirmed,E461 E463 E474 E476 E527
+KA3,ana-pyscenedetect,PySceneDetect 0.7.4,analysis-only,G3,3,2,2,2,6,BSD-3-Clause,confirmed,E461 E462 E463 E476
+KA4,ana-librosa,librosa 1.1.0,analysis-only,G17 G16 G14,2,3,2,2,6,ISC,confirmed,E461 E463 E476
+KA5,ana-whisperx,whisperX 3.8.6,analysis-only,G13,3,1,2,3,2,BSD-2-Clause; diarization needs a gated HF model,confirmed,E461 E463 E476 E528
+KA6,ana-demucs,Demucs 4.1.0 (adefossez fork),analysis-only,G16 G17,2,2,1,2,2,MIT code; FLAG: weights licence unclear (private analysis only),confirmed,E461 E462 E476 E528

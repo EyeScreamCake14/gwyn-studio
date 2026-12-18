@@ -1,0 +1,23 @@
+time_s,frames,shot,effect,evidence
+1.7-2.0,50-60,1,spear thrust: white burst icon + spark lines on anvil,E21
+4.0-4.4,120-132,1,shield glint / flash ring,"E19,E21"
+7.9-8.1,236-242,1,mechanical flip of counter digits,E21
+10.7-11.2,322-336,1,star glint on bridge,E21
+12.0-12.6,360-378,2,sparkles on formations,E22
+14.1-16.4,424-492,2,glowing spear tip sparkle; radiant shield glow,E22
+19.0-20.3,570-610,2,"time-lapse: dusk, night (moon), dawn; cast and world recoloured","E20,E23"
+18.7-21.0,560-630,2,"growth time-lapse: nest + bird on crown, spider web, flowers","E20,E23"
+21.7-23.8,650-713,2,god rays; twin glints where formations meet; sunset colour shift,E23
+25.6-26.0,766-779,3,blocky rectangular reveal as camera passes through tent,E24
+25.9-28.0,777-839,3,"ground fog, lantern glow, chimney smoke, glowing windows, moon","E20,E24"
+32.6-33.0,978-990,4,scene light dims to blue,E25
+33.4-36.7,1010-1100,5,light-pen spark draws outlines; label cards pop in,E26
+36.7,1100,5,red stamp slams in,E26
+37.0-37.9,1112-1140,5,paper crack runs down blueprint; halves peel apart,E26
+38.2-38.9,1144-1166,6,emissive hot metal bar,E26
+39.0-39.4,1166-1182,6,"impact: white flash ring, radial spark burst, flying sparks; shield appears glowing","E19,E26"
+39.4-39.7,1182-1190,6,shield texture swaps to rusty plain metal,E20
+40.2,1206-1210,6,two price tags drop in on springs,E27
+41.0-43.4,1225-1302,7,sweat drops on two leads; web on spear,"E27,E36"
+44.2-44.5,1325-1338,8,"final payoff: sign board + counter flip, sparkle glint",E27
+all,-,-,"screen shake: none (max 5-frame residual 0.42 px/frame at 270 px width, during crane)",E30

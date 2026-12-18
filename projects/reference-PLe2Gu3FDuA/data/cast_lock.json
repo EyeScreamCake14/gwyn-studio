@@ -1,0 +1,117 @@
+{
+ "note": "Sampled hex = 7x7 median at full res in daylight frames; ink = median of pixels with Y<50 in the crop. Times m:ss.s.",
+ "characters": [
+  {
+   "name": "king",
+   "role": "lead A (red side)",
+   "frames_cropped": [
+    "n30 0:01.0",
+    "n60 0:02.0",
+    "n420 0:14.0",
+    "n735 0:24.5",
+    "n1235 0:41.2"
+   ],
+   "head": "huge round white head (#fff8f1), no ears",
+   "eyes": "small dot or half-lidded line eyes",
+   "eyebrows": "short thick dark arched strokes, very mobile",
+   "mouth": "swappable: toothy grin, small line, wavy",
+   "limbs": "thin dark-brown stick arms with dot hands; thin stick legs",
+   "signature_costume_item": "gold 5-point crown, pearl tips, jewel band (#e7b232); small brown goatee",
+   "costume_color": "red robe #ec4c3a, darker cape #ae5352",
+   "outline": "dark-brown ink (#3e2213 daylight; #372025 close-up) plus thin light rim",
+   "drift": "robe/cape lines simpler at 0:14.0 long shot; crown spikes thinner; otherwise stable. Story props added: nest and bird on crown from ~0:19",
+   "evidence": "E36,E37"
+  },
+  {
+   "name": "blacksmith",
+   "role": "lead C (seller)",
+   "frames_cropped": [
+    "n30 0:01.0",
+    "n880 0:29.4",
+    "n1150 0:38.4",
+    "n1200 0:40.0",
+    "n1320 0:44.0"
+   ],
+   "head": "huge round white head (#fff6f2)",
+   "eyes": "dot eyes; wide ring eyes when surprised (0:28.2-0:28.6)",
+   "eyebrows": "thick dark strokes",
+   "mouth": "swappable: closed under mustache, toothy grin, open smile",
+   "limbs": "thin stick arms/legs",
+   "signature_costume_item": "thick dark handlebar mustache; orange-brown apron with patch pockets and dashed stitching",
+   "costume_color": "apron #d08439; mustache ~#725c4c (anti-aliased)",
+   "outline": "dark-brown ink #2d1f05 (day), #271623 (night)",
+   "drift": "story costume change: striped nightcap at 0:28-0:33; money bags at 0:00-0:06 and 0:43-0:45; stable otherwise",
+   "evidence": "E36,E37"
+  },
+  {
+   "name": "shield-bearer",
+   "role": "lead B (teal side)",
+   "frames_cropped": [
+    "n110 0:03.7",
+    "n470 0:15.7",
+    "n1290 0:43.0"
+   ],
+   "head": "huge round white head (#faf3ec)",
+   "eyes": "dot / closed-arc eyes",
+   "eyebrows": "thick dark strokes",
+   "mouth": "small; hidden by beard",
+   "limbs": "thin stick arms/legs",
+   "signature_costume_item": "large flat white beard (#ede8e3); silver crown-helmet with three domes and teal gems (#b5bac5); round gold-rimmed shield",
+   "costume_color": "teal robe/cape #199b9d",
+   "outline": "#2d2930 day, #25272f close-up",
+   "drift": "none seen; sweat drops added at 0:42",
+   "evidence": "E36,E37"
+  },
+  {
+   "name": "elder",
+   "role": "bystander at sign",
+   "frames_cropped": [
+    "n230 0:07.7"
+   ],
+   "head": "round white head",
+   "eyes": "half-lidded",
+   "eyebrows": "thin",
+   "mouth": "small",
+   "limbs": "stick limbs, walking staff",
+   "signature_costume_item": "long white beard (#f8f3f2)",
+   "costume_color": "brown robe #97724a",
+   "outline": "#392116",
+   "drift": "one shot only",
+   "evidence": "E36,E37"
+  },
+  {
+   "name": "two hooded messengers",
+   "role": "one per side",
+   "frames_cropped": [
+    "n735 0:24.5",
+    "n880 0:29.4",
+    "n945 0:31.5"
+   ],
+   "head": "round white head inside pointed hood",
+   "eyes": "dot or ring eyes",
+   "eyebrows": "thin",
+   "mouth": "held toothy grimace, wavy frown",
+   "limbs": "stick arms, lantern",
+   "signature_costume_item": "pointed hood + lantern",
+   "costume_color": "red-orange hood / teal hood (not sampled)",
+   "outline": "dark ink + light rim",
+   "drift": "none seen",
+   "evidence": "E36,E38"
+  },
+  {
+   "name": "soldiers",
+   "role": "crowd",
+   "frames_cropped": [
+    "n365 0:12.2",
+    "n378 0:12.6"
+   ],
+   "head": "tiny round heads",
+   "signature_costume_item": "red or teal flags/shields",
+   "costume_color": "red vs teal",
+   "outline": "-",
+   "drift": "identical repeated units in a regular lattice",
+   "evidence": "E43"
+  }
+ ],
+ "cast_in_world": "Cast takes the scene light colour (purple at night, orange by candle/forge, pink at dusk) [V E20,E23,E25,E36]; cast stay upright and camera-facing when the camera looks steeply down (0:12.6) or arcs around them (0:38.3-0:38.9) while 3D props rotate in perspective [V E26,E43]; cast-shadow contact is unclear [V E44]."
+}
