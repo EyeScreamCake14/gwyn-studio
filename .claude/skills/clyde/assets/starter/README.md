@@ -2,17 +2,17 @@
 
 Create a 150-second 2D film or revisit a one-minute episode from an iPad. The pilot, **Three Flashes**, follows a young lighthouse keeper trying to guide a boat home during a storm.
 
-## Plan a film with Gwyn 2.1
+## Plan a film with Clyde 2.1
 
 Attach your story and a narration-only MP3 or WAV in Codex. Use this prompt with the installed skill.
 
-> $gwyn Use this ElevenLabs recording as the master. Plan steps 5–8 together, shot by shot, with timecodes. Include the camera, action, cuts, caption timing, music, effects and checks for the final export.
+> $clyde Use this ElevenLabs recording as the master. Plan steps 5–8 together, shot by shot, with timecodes. Include the camera, action, cuts, caption timing, music, effects and checks for the final export.
 
-The skill keeps the recording local and uses it directly. It drafts one timeline, checks each phrase against the script, and adds the visual and sound decisions before production. The plan stays under `.cache/gwyn`. A different script or take gets a separate plan. The pilot format is 60 seconds. New Gwyn films specify 150 seconds. The renderer stops if a take is longer, preserving the recording.
+The skill keeps the recording local and uses it directly. It drafts one timeline, checks each phrase against the script, and adds the visual and sound decisions before production. The plan stays under `.cache/gwyn`. A different script or take gets a separate plan. The pilot format is 60 seconds. New Clyde films specify 150 seconds. The renderer stops if a take is longer, preserving the recording.
 
-For uploaded audio, Gwyn can use an accompanying ElevenLabs timing file or estimate the English words locally. First use of local alignment downloads a checksum-verified [English model](https://huggingface.co/Xenova/wav2vec2-base-960h) of about 91 MiB. Check uncertain words before timing anything to them. A new alignment pass preserves an existing word plan as the working copy and proposes changes separately.
+For uploaded audio, Clyde can use an accompanying ElevenLabs timing file or estimate the English words locally. First use of local alignment downloads a checksum-verified [English model](https://huggingface.co/Xenova/wav2vec2-base-960h) of about 91 MiB. Check uncertain words before timing anything to them. A new alignment pass preserves an existing word plan as the working copy and proposes changes separately.
 
-The same line can trigger a camera move, a gesture, a prop handoff and several sounds. The plan checks for contradictory prop changes and unreadably fast captions. New stories still need their own 2D artwork and motion. The Gwyn helper exports a cut sheet and before, during and after frames for the planned cues. Its review includes decoded frame counts, loudness and true peak. Check the actual movie for visual clarity and intelligible speech.
+The same line can trigger a camera move, a gesture, a prop handoff and several sounds. The plan checks for contradictory prop changes and unreadably fast captions. New stories still need their own 2D artwork and motion. The Clyde helper exports a cut sheet and before, during and after frames for the planned cues. Its review includes decoded frame counts, loudness and true peak. Check the actual movie for visual clarity and intelligible speech.
 
 When you request a movie, the reviewed plan drives the local preview and export. The GitHub workflow below has no access to attachments in your chat. Selecting ElevenLabs there generates new speech and can use credits.
 

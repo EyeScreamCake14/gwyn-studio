@@ -1,6 +1,6 @@
 # Step 4 · World generation
 
-Build one photorealistic Three.js world for the film before planning shots. Physically based materials, a real sky and sun, scanned surfaces and models, real shadows and lens-like post-processing make the setting read as a photograph. The inked GWYN cast stays drawn and is lit, shadowed and graded into that world. This is the default for every new Three.js film. Use the stylized railroad look only on request. Existing episodes keep their own look and renderer.
+Build one photorealistic Three.js world for the film before planning shots. Physically based materials, a real sky and sun, scanned surfaces and models, real shadows and lens-like post-processing make the setting read as a photograph. The inked CLYDE cast stays drawn and is lit, shadowed and graded into that world. This is the default for every new Three.js film. Use the stylized railroad look only on request. Existing episodes keep their own look and renderer.
 
 Read [real maps and models](real-world.md) first when the story has a real place or subject. The world must agree with the map, the period and the confirmed subjects.
 

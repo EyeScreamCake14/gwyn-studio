@@ -1,4 +1,4 @@
-# Directing GWYN in Three.js
+# Directing CLYDE in Three.js
 
 For gestures, read [Hands, props and pointing](../assets/three/HANDS.md) before shot design. Register the complete move per hand. Reuse the actor’s artwork and palette at every scale. Include the projected target in the returned guards. Inspect decoded hand crops and playback in both exports.
 

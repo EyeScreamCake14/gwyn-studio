@@ -1,4 +1,4 @@
-# A GWYN factual Short, from a clue to an explanation
+# A CLYDE factual Short, from a clue to an explanation
 
 The default new production is a 65-second vertical film. Allow 60–70 seconds for a natural read. A different requested length, selected format, existing edit or locked take takes precedence. Adapt the [reference film analysis](railroad-analysis.md) to the subject. All scripts, scenes, models, camera paths, characters and sounds should be original or cleared for use.
 

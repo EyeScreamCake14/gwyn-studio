@@ -1,4 +1,4 @@
-# Motion and revision guide for GWYN
+# Motion and revision guide for CLYDE
 
 For hand feedback or a change of angle, compare the same character at body scale and close range using [the hand review](../assets/three/HANDS.md). Distinguish an aiming error, a disconnected joint, loss of contact and a change in drawing or material. Check all occurrences. Compare frames before and after each cut and at each hold. Preserve the approved recording and surrounding timing.
 

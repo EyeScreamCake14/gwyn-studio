@@ -1,4 +1,4 @@
-# Directing a visual explanation in Gwyn
+# Directing a visual explanation in Clyde
 
 Use the techniques that fit the story. Keep the cast, runtime, production format and narration the user already approved. Fiction can turn on emotion, discovery or a joke. A factual explainer needs a verified mechanism and independently supported claims. Treat the railroad film as an example of direction. Its plot, dialogue and engineering details are not historical evidence.
 
@@ -23,7 +23,7 @@ The example totals 20 + 95 + 35 seconds. Vary the split. Do not pad a short or s
 
 ## Lessons from the reviewed reference
 
-The reference ran approximately 65.2 seconds at 30 fps in a vertical frame. Its roughly 217 spoken words and changing caption fragments produce a brisk pace. Use its changes of emphasis and visual timing. The recording sets Gwyn's pace. Keep the following observations distinct from the production choices in the right column.
+The reference ran approximately 65.2 seconds at 30 fps in a vertical frame. Its roughly 217 spoken words and changing caption fragments produce a brisk pace. Use its changes of emphasis and visual timing. The recording sets Clyde's pace. Keep the following observations distinct from the production choices in the right column.
 
 | Reference time | What happened | Reusable direction |
 |---|---|---|
@@ -51,4 +51,4 @@ Short blends are visible around 11.7, 26.3, 36.2, 48 and 59.5 seconds. A changin
 
 Imagine a paper bridge that sags under a marble. Show the straight baseline, the sag under load and the same span after the character folds the paper. Keep camera and load constant. Mark all three with the same comparison name. Can the viewer see the fold, judge the sag against the same support and understand why the second attempt succeeds? If the camera, scale and weight all change, simplify the staging.
 
-Use [the studio controls](direction.md#gwyn-21-controls) for a Remotion film. For a [vertical prompt request](vertical-prompts.md), express the same decisions in the original shot fields. Never paste studio events or ElevenLabs tags into a v3 prompt.
+Use [the studio controls](direction.md#clyde-21-controls) for a Remotion film. For a [vertical prompt request](vertical-prompts.md), express the same decisions in the original shot fields. Never paste studio events or ElevenLabs tags into a v3 prompt.

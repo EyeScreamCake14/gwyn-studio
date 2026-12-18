@@ -1,5 +1,5 @@
 # Why Perfect Railroads Don’t Work
-## A directing guide for GWYN 3.0
+## A directing guide for CLYDE 3.0
 
 **The gap does three jobs.** It looks like vandalism, becomes the source of an annoying noise, then turns out to be useful space. By the time the rail changes shape, the audience knows exactly where to look. For a new subject, find a detail that can carry that much of the explanation.
 
@@ -33,8 +33,8 @@ Times are approximate seconds from the start of playback. Each row covers an act
 - **Source measurements.** The supplied H.264/AAC file has 1,955 decoded picture frames at 720 × 1280, 30 fps. Picture duration is 65.17 seconds. The container runs 65.26 seconds including audio. The first picture timestamp is about 33 ms. Beat boundaries are rounded for direction.
 - **Delivery.** About 217 words in 65 seconds is roughly 200 words per minute, depending on how compounds and numbers are counted. The voice hurries through the race, gets louder on the boss’s objection, bounces through the clacking rhythm, then leaves more space around the seasonal change and final contact. Read a new script aloud and trim exposition before asking for a faster take. Keep Joel outside the action. Give any necessary character lines their own approved voices.
 - **Music and effects.** A low musical bed continues under much of the speech. A bright accent near 21.5 seconds carries the turn to the rival line. Listen for a lower strained layer around 51–54 seconds, a sharp accent around the buckle and a heavier sound near the final burst. The click rhythm at about 29–30 seconds is clearly spoken. The mixed track alone cannot identify every effect, instrument or automation setting. Leave space for the narrator and check a phone speaker mix in mono.
-- **Measured mix.** FFmpeg’s EBU R128 scan of the complete reference yields −14.2 LUFS integrated, 1.5 LU loudness range and approximately −2.1 dBTP true peak. These measurements describe the complete mix. Use GWYN’s own mix and peak checks for new work.
-- **Captions.** The first bold white phrase with dark edging is centered around y = 900 of 1,280 pixels, approximately 70% down the frame. Many fragments span one to three words. Some cross the headline or sit close to the test. Keep GWYN’s higher, interface-safe placement and inspect each caption’s full rectangle against the moving hands, gauge, faces and platform controls. Break on meaning and let longer words breathe.
+- **Measured mix.** FFmpeg’s EBU R128 scan of the complete reference yields −14.2 LUFS integrated, 1.5 LU loudness range and approximately −2.1 dBTP true peak. These measurements describe the complete mix. Use CLYDE’s own mix and peak checks for new work.
+- **Captions.** The first bold white phrase with dark edging is centered around y = 900 of 1,280 pixels, approximately 70% down the frame. Many fragments span one to three words. Some cross the headline or sit close to the test. Keep CLYDE’s higher, interface-safe placement and inspect each caption’s full rectangle against the moving hands, gauge, faces and platform controls. Break on meaning and let longer words breathe.
 
 ## Visual continuity
 

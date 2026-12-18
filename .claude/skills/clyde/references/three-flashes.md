@@ -1,4 +1,4 @@
-# Three Flashes · Gwyn production plan
+# Three Flashes · Clyde production plan
 
 One continuous take · 60.00 s of audio · 24 fps · 1920 × 1080 · 60 s
 

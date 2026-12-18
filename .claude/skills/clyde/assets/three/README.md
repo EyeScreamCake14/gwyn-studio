@@ -1,4 +1,4 @@
-# GWYN portrait studio
+# CLYDE portrait studio
 
 Use [Hands, props and pointing](HANDS.md) before animating a hand action. The point pose needs a live pointAt target, registered review ranges and a complete preflight. Inspect the decoded gesture sheets from each encode. Use a shared handPalette for all appearances, including ordinary poses.
 
@@ -38,7 +38,7 @@ npm run viewer
 
 ## World generation
 
-New films build a photoreal world in GWYN Step 4. Read the skill's references/world.md for the full procedure. In this starter:
+New films build a photoreal world in CLYDE Step 4. Read the skill's references/world.md for the full procedure. In this starter:
 
 - `assets/timing.json` holds the `world` record: look, place, period, sun, scale in metres, reference, reconstruction and the recorded assets. `npm run check` validates it and the md5 of every file in assets/world.
 - `src/photoreal.js` provides `realWorld()`, `terrain()`, `surface()`, `physical()`, `scatter()`, `model()`, `water()` and `inked()`. A shot calls `realWorld()` in place of `world()`. Guards, sightlines, `camera()`, `screen()` and `player()` work unchanged.
@@ -90,8 +90,8 @@ The last argument shown for `sightline` is an array of solid foreground meshes o
 For an older Three.js project, run this starter's verify.py from that project directory with the delivered MP4 and the matching plan as arguments. Keep motion.py alongside verify.py. The project must have its approved mix at assets/sound.m4a and the matching portrait H.264/AAC timing. The optional review fields can go into a separate copy of the plan. Keep the old cut list accurate when checking a previous export. Use distinct filenames for each version to keep reports separate. Use the classic tools for classic landscape films.
 
 ```sh
-python3 /path/to/gwyn/assets/three/verify.py earlier.mp4 earlier-review.json
-python3 /path/to/gwyn/assets/three/verify.py revised.mp4 revised-review.json
+python3 /path/to/clyde/assets/three/verify.py earlier.mp4 earlier-review.json
+python3 /path/to/clyde/assets/three/verify.py revised.mp4 revised-review.json
 ```
 
 For a quick excerpt, adapt the seek position and length to the actual interval, with enough time on either side. Re-encode the excerpt for an accurate start, keep both original exports intact and verify the excerpt separately.
@@ -107,7 +107,7 @@ Run `npm run preflight` before the first expensive render or `npm run preflight 
 
 For a subject that must stay visible, add e.g. `"sightlines":["tip","left corner","right corner"]` to the relevant review interval. Start is inclusive and end is exclusive. Return a separate `sightline` per named point using posed world coordinates and the visible solid blockers, including foreground terrain. The sweep and final render flag missing tests, empty blocker sets, occlusions and crop failures. Exclude deliberate disappearances from those windows. Visibility rays cannot certify every intersection or the entire silhouette.
 
-After both files pass verification, use both report.json files for the GWYN Step 9 retrospective. Keep their hashes and each alert's decision with the episode. Reopen on later feedback. An export report alone leaves the retrospective pending.
+After both files pass verification, use both report.json files for the CLYDE Step 9 retrospective. Keep their hashes and each alert's decision with the episode. Reopen on later feedback. An export report alone leaves the retrospective pending.
 
 ## Factual films
 

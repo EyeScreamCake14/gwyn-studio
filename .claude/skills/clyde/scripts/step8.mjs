@@ -9,7 +9,7 @@ import assert from 'node:assert/strict'
 
 const load = (p) => JSON.parse(readFileSync(p, 'utf8'))
 const skill = readFileSync(new URL('../SKILL.md', import.meta.url), 'utf8').match(
-  /^# Gwyn (\d+\.\d+(?:\.\d+)?)$/m,
+  /^# Clyde (\d+\.\d+(?:\.\d+)?)$/m,
 )[1]
 const present = (s, label) =>
   assert(

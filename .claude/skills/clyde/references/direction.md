@@ -50,9 +50,9 @@ Make the first free position match the last held position. Continue the roll fro
 
 These beats need their own stage and character drawings. The starter's controllable Keeper appears in `wave`, `run`, `bike` and `dawn`. Build the appropriate cast for each new film, pass the resolved performance and state to the new stage, and test that every new action or state changes the intended pixels. Inspect contact and release on adjacent frames if the six-frame review spacing is too coarse.
 
-## Gwyn 2.1 controls
+## Clyde 2.1 controls
 
-These are optional additions to a Gwyn studio plan. Existing plans work without them. All times below are absolute frames at 24 fps or one-based word references within a shot. Check the working project's renderer and validator before using the controls. For older projects see [the update notes](timeline.md#existing-checkouts).
+These are optional additions to a Clyde studio plan. Existing plans work without them. All times below are absolute frames at 24 fps or one-based word references within a shot. Check the working project's renderer and validator before using the controls. For older projects see [the update notes](timeline.md#existing-checkouts).
 
 - **Camera.** A view key's optional `ease` sets how the camera leaves that key. `smooth` keeps the original eased motion. Use `linear` on consecutive keys for uninterrupted travel. Match speed as well as direction at the join. Stage depth layers with `cameraAt` once per layer. Do not transform those layers again through the same camera.
 - **Transition.** `transitionIn: "dissolve"` blends the last valid outgoing picture over the first six frames of the incoming shot. The incoming picture continues to move. The previous audio, captions and events never repeat. Use only after the first shot. Keep the original `cut`, `dip` and `light` choices. Match action with a cut when the audience needs an exact instant.

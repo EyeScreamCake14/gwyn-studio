@@ -1,6 +1,6 @@
 # Optional voice generation
 
-For the usual iPad handoff, follow Step 3 in [Gwyn](../SKILL.md) and give the user the tagged script to paste into ElevenLabs. Preparing a script makes no API call. Keep the tagged copy separate from the clean lines used by Kokoro and the built-in ElevenLabs Multilingual v2 integration, including GitHub Actions.
+For the usual iPad handoff, follow Step 3 in [Clyde](../SKILL.md) and give the user the tagged script to paste into ElevenLabs. Preparing a script makes no API call. Keep the tagged copy separate from the clean lines used by Kokoro and the built-in ElevenLabs Multilingual v2 integration, including GitHub Actions.
 
 Only use this route when the user wants new speech generated here or requests an instrumental cut. Unset `NARRATION_FILE` for a separate synthesis job. Preserve the user’s original recording and settings.
 

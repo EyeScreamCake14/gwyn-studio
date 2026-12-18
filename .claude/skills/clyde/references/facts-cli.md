@@ -7,7 +7,7 @@ Use the [offline helper](../scripts/facts.mjs) for a new factual story board. Ke
 Set `F` to the path of the installed helper. Start in the episode directory.
 
 ```sh
-F=/path/to/gwyn/scripts/facts.mjs
+F=/path/to/clyde/scripts/facts.mjs
 node "$F" init pitches.json
 ```
 
@@ -39,4 +39,4 @@ After the user chooses, run `node "$F" select pitches.json 6 draft.json`, replac
 1. Check `depiction` and `recheck`. The `evidence` entries start as pending for production. Confirm every final claim against the original, adding `passage` or page reference, `checkedOn`, material `limits`, dependent `shots` and review `status`. Add records for new claims, changes of scale and any dated quotation. Remove unsupported assertions from picture and voice. Keep [geographic and model evidence](real-world.md) with the production records.
 2. Use `performance` to plan the third-person read and any clearly separated dialogue. Write the clean narration only now, then prepare the [performance copy](tagged-narration.md). Keep an approved take intact.
 3. Develop `timing` into the [Three.js plan](three.md). This nested object starts with three provisional scenes and exclusive review ranges at 30 fps. At 65 seconds the final boundary is frame 1950 and the last displayed frame is 1949. Split the beats where the story requires actual cuts. Replace the generic instructions with specific cameras, movement, sound cues, tests and the shot IDs implemented in the scene code. Retain a comparison landmark and lock the scale for the decisive change.
-4. Retime all cues, shot boundaries, review ranges and captions to the actual take. Use `node /path/to/gwyn/scripts/three.mjs init film --factual selection.json` to import the selection, then complete the generated timing and proof fields per [factual Shorts](factual-shorts.md). Recheck each evidence link after shot IDs change. Watch the comparison muted, then listen for sync. Review both exports before [Step 9](step8.md).
+4. Retime all cues, shot boundaries, review ranges and captions to the actual take. Use `node /path/to/clyde/scripts/three.mjs init film --factual selection.json` to import the selection, then complete the generated timing and proof fields per [factual Shorts](factual-shorts.md). Recheck each evidence link after shot IDs change. Watch the comparison muted, then listen for sync. Review both exports before [Step 9](step8.md).

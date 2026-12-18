@@ -38,7 +38,7 @@ Convert the user's timestamp using the current cut's clock. Inspect consecutive 
 Use [step8.mjs](../scripts/step8.mjs) with Node 22+ from the project. Keep a private review directory per episode outside the distributable skill. Set S to the installed helper. Use unique revision names. In a portrait project pass both movie/report pairs. In a classic project pass the single full-resolution MP4 and its review.json instead. For older or custom pipelines lacking compatible reports, run available verification and apply the same fields manually. Do not invent a report or force a format conversion.
 
 ```sh
-S="$HOME/.agents/skills/gwyn/scripts/step8.mjs"
+S="$HOME/.agents/skills/clyde/scripts/step8.mjs"
 mkdir -p review/learning
 node "$S" begin review/learning/r1.json "Episode name" film.mp4 review/film/report.json mobile.mp4 review/mobile/report.json
 # The agent fills the episode record after inspection, then validates it.
@@ -91,10 +91,10 @@ Prefer early checks, short diagnostic previews, tested components and selective 
 
 Apply meaningful improvements automatically within the user's authorization and environment permissions. Use a separate staging copy of the active skill and a recoverable verified snapshot. Add a test reproducing the cause or a repeatable visual check, then compare the fix with the old behavior. Run the full available suite and relevant end-to-end checks. Inspect outputs at the previous problem times.
 
-- Run `node --test /path/to/gwyn/scripts/*.test.mjs`. Initialize a fresh portrait project and classic `init-examples` project using the staged helpers. Run npm ci and npm run check in each. Include the examples so the transferred tests run.
+- Run `node --test /path/to/clyde/scripts/*.test.mjs`. Initialize a fresh portrait project and classic `init-examples` project using the staged helpers. Run npm ci and npm run check in each. Include the examples so the transferred tests run.
 - In the portrait starter run `python3 motion_test.py`, the demo, preflight, render, master and mobile encodes, verification of each, and viewer build. Compare matching frames, timings, audio and quality against the baseline. Check classic rendering and review output when affected. Retest original assets, narration and any new validation fixtures.
 - If a change fails, isolate or revert it in staging, preserve the last working installation, log the failure and retest. Keep verified, independent fixes. A review or failed experiment alone never bumps the version.
-- For a meaningful release update SKILL.md, agent metadata and [changelog](../CHANGELOG.md). Explain what changed, why and which checks passed. Package only the skill under one gwyn/ root, without caches or project data. Verify the archive, extract and test it, install the validated files, compare to the archive and smoke-test the installed copy. Restore the snapshot if installation fails. Report a blocked install accurately and provide the validated package. Keep previous versions available.
+- For a meaningful release update SKILL.md, agent metadata and [changelog](../CHANGELOG.md). Explain what changed, why and which checks passed. Package only the skill under one clyde/ root, without caches or project data. Verify the archive, extract and test it, install the validated files, compare to the archive and smoke-test the installed copy. Restore the snapshot if installation fails. Report a blocked install accurately and provide the validated package. Keep previous versions available.
 
 ## 6. Save and report
 

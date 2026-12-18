@@ -1,4 +1,4 @@
-# GWYN release history
+# CLYDE release history
 
 ## 3.3 · 17 December 2026 · Six photoreal rendering upgrades
 
@@ -21,7 +21,7 @@ Ran the skill tests, the portrait starter tests and the decoded motion tests. Re
 ### A new Step 4 builds the world before the shots
 
 - New Three.js films are now set in a photorealistic world. World generation is Step 4, between the recorded voice and the timecoded plan. Production becomes Steps 5–8 and the post-production review becomes Step 9. Every finished film now runs nine steps.
-- The inked GWYN cast stays drawn. `inked()` gives each performer a real sun shadow cut from its own silhouette and a soft contact shadow, and can grade a performer for shade.
+- The inked CLYDE cast stays drawn. `inked()` gives each performer a real sun shadow cut from its own silhouette and a soft contact shadow, and can grade a performer for shade.
 - The starter adds src/photoreal.js: a physical sky or a photographed HDRI, image-based light, a shadowed sun, aerial fog, PBR surfaces, heightfield or elevation-model terrain with exact `heightAt`, instanced scatter, glTF models, reflective water, ambient occlusion, bloom and neutral, AgX or ACES tone mapping. Shots call `realWorld()` in place of `world()`. Guards, sightlines, hands and captions are unchanged.
 - A `world` record in assets/timing.json sets the look, place, period, sun, scale in metres, references, reconstruction notes and every asset with its source, licence, author and md5. `npm run check` validates it and every checksum, and plan.md repeats it.
 - The new scripts/world.mjs computes the real sun for a place, date and local time, downloads CC0 skies, surfaces and models from Poly Haven with md5 verification, and records your own licensed files.
