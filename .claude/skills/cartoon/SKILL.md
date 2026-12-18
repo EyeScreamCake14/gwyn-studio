@@ -1,5 +1,5 @@
 ---
-name: cartoon-shorts-kit
+name: cartoon
 description: Make vertical 55-70 s story shorts (1080x1920, 30 fps) of flat 2D "card" characters inside a detailed painted 3D world, with narration, word-by-word subtitles, very quiet music and sound effects on the frame, rendered with three.js inside Remotion. Use it when the user asks for a cartoon short or vertical video with 2D characters in a 3D world, a history or science fable told as a short, an idea or a script for one, or says "use the cartoon shorts kit".
 ---
 
