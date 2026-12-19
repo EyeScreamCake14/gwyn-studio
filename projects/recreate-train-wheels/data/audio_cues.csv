@@ -1,0 +1,41 @@
+cue,frame,burst_start_f,burst_peak_f,burst_end_f,dur_s,peak_dbfs,above_bed_db,low,mid,high,centroid_hz,mix_onset_f,mix_onset_minus_start_f,event_I,event_conf,tag,eids
+B01,5,7,10,16,0.32,-23.5,13.3,0.6,0.33,0.06,1079,5,-2,opening race; locomotives pass camera,Med,M frames; I event,E345 E347 E348
+B02,165,163,166,167,0.17,-21.6,16.5,0.03,0.61,0.35,4189,165,2,cutter shaves the wheel; shavings fall,Med,M frames; I event,E345 E347 E348
+B03,,227,229,230,0.1,-32.9,9.0,0.11,0.65,0.23,3391,232,5,yard; no clear visible event,Low,M frames; I event,E345 E347 E348
+B04,,366,367,369,0.12,-36.2,7.9,0.14,0.76,0.1,1662,371,5,yard; foreman beside the wheel,Low,M frames; I event,E345 E347 E348
+B05,431,431,434,439,0.27,-32.4,9.7,0.43,0.46,0.11,1634,431,0,whip into the hillside aerial,Low,M frames; I event,E345 E347 E348
+B06,,583,584,585,0.09,-31.3,10.8,0.35,0.52,0.13,1990,577,-6,flat red-spoke wheels close-up,Low,M frames; I event,E345 E347 E348
+B07,610,609,610,616,0.26,-24.3,17.9,0.01,0.14,0.85,8283,610,1,blue flat wheel slides in (bright metallic hit),Med,M frames; I event,E345 E347 E348
+B08,815,818,819,822,0.13,-32.6,9.7,0.28,0.62,0.1,1585,815,-3,wheel close-up glides,Low,M frames; I event,E345 E347 E348
+B09,,835,846,847,0.41,-32.8,12.7,0.24,0.6,0.17,2316,830,-5,whip across a spinning wheel,Med,M frames; I event,E345 E347 E348
+B10,883,883,884,886,0.1,-33.8,8.7,0.34,0.53,0.13,1867,883,0,cab of the blue locomotive,Low,M frames; I event,E345 E347 E348
+B11,,952,952,954,0.09,-31.2,7.7,0.29,0.58,0.12,1673,957,5,cone train wobbles,Low,M frames; I event,E345 E347 E348
+B12,,1028,1029,1030,0.09,-28.2,9.7,0.27,0.67,0.06,1469,1032,4,flat train passes on the parallel track,Med,M frames; I event,E345 E347 E348
+B13,,1219,1225,1228,0.31,-21.7,15.0,0.52,0.41,0.07,1022,1215,-4,fast whip past the red locomotive,Med,M frames; I event,E345 E347 E348
+B14,1237,1235,1239,1240,0.16,-28.4,8.7,0.41,0.49,0.1,1538,1237,2,red locomotive speeds up,Low,M frames; I event,E345 E347 E348
+B15,1411,1412,1412,1418,0.21,-20.4,9.7,0.04,0.47,0.48,4974,1411,-1,flange climbs the rail (screech),Med,M frames; I event,E345 E347 E348
+B16,1461,1461,1464,1468,0.24,-16.1,12.3,0.11,0.45,0.44,4210,1461,0,red locomotive leaves the track,Med,M frames; I event,E345 E347 E348
+B17,1490,1487,1495,1499,0.4,-17.4,11.6,0.04,0.3,0.66,6593,1490,3,crash into the hayfield,Med,M frames; I event,E345 E347 E348
+B18,,1521,1522,1523,0.07,-24.2,8.9,0.18,0.5,0.32,3779,1516,-5,hay settles; cone train passes,Low,M frames; I event,E345 E347 E348
+B19,1607,1604,1605,1607,0.11,-25.7,16.7,0.03,0.72,0.25,2984,1607,3,wheelset appears on the track,Med,M frames; I event,E345 E347 E348
+B20,1624,1624,1624,1626,0.08,-29.8,13.7,0.03,0.49,0.48,5511,1624,0,wheelset close-up,Low,M frames; I event,E345 E347 E348
+B21,1647,1646,1647,1654,0.27,-33.4,10.7,0.02,0.38,0.6,6386,1647,1,axle highlight appears (glow),Med,M frames; I event,E345 E347 E348
+B22,1696,1694,1697,1699,0.2,-32.7,11.4,0.16,0.4,0.43,3930,1696,2,wheelset turns together,Low,M frames; I event,E345 E347 E348
+B23,1774,1771,1772,1775,0.15,-28.4,14.8,0.18,0.28,0.54,3916,1774,3,path lines finish drawing,Med,M frames; I event,E345 E347 E348
+B24,,1783,1791,1801,0.6,-26.0,16.9,0.41,0.5,0.09,1577,1788,5,path lines drawing,Low,M frames; I event,E345 E347 E348
+B25,,1836,1837,1838,0.08,-27.8,8.3,0.05,0.58,0.36,3731,1841,5,sparks at the flange,Med,M frames; I event,E345 E347 E348
+B26,,1937,1938,1940,0.11,-32.8,12.1,0.3,0.63,0.08,1500,1942,5,wheelset front view,Low,M frames; I event,E345 E347 E348
+B27,1987,1989,1990,1993,0.15,-28.4,16.2,0.06,0.49,0.44,3473,1987,-2,tread highlight line appears,Med,M frames; I event,E345 E347 E348
+B28,2010,2012,2013,2014,0.06,-35.8,8.3,0.12,0.5,0.38,4025,2010,-2,path bars appear,Low,M frames; I event,E345 E347 E348
+B29,2022,2021,2022,2028,0.24,-29.3,14.6,0.06,0.45,0.49,3865,2022,1,path bars grow,Med,M frames; I event,E345 E347 E348
+B30,,2066,2067,2068,0.07,-38.2,8.0,0.14,0.71,0.14,2150,2061,-5,transition to the table scene,Low,M frames; I event,E345 E347 E348
+B31,2114,2115,2116,2121,0.21,-34.2,9.9,0.11,0.74,0.15,2186,2114,-1,paper cup tips over on the table,Med,M frames; I event,E345 E347 E348
+B32,2141,2142,2144,2144,0.07,-33.3,8.8,0.06,0.5,0.45,4285,2141,-1,circle line draws round the cup,Low,M frames; I event,E345 E347 E348
+B33,,2159,2163,2164,0.19,-26.8,13.9,0.03,0.54,0.44,4437,2165,6,crate with a conical wheel,Med,M frames; I event,E345 E347 E348
+B34,2172,2173,2174,2174,0.06,-25.9,14.1,0.05,0.7,0.24,2930,2172,-1,whip over the crate,Low,M frames; I event,E345 E347 E348
+B35,2205,2202,2205,2207,0.19,-22.7,14.0,0.04,0.78,0.18,2780,2205,3,yard with crates,Low,M frames; I event,E345 E347 E348
+B36,2211,2213,2218,2219,0.21,-26.1,11.5,0.08,0.78,0.14,2286,2211,-2,yard crates and wheels,Low,M frames; I event,E345 E347 E348
+B37,,2226,2231,2232,0.23,-23.8,14.7,0.04,0.77,0.18,2780,2231,5,yard crates and wheels,Low,M frames; I event,E345 E347 E348
+B38,2240,2240,2240,2248,0.3,-23.9,15.5,0.05,0.85,0.1,1914,2240,0,crates in the yard,Low,M frames; I event,E345 E347 E348
+B39,2297,2298,2299,2303,0.19,-33.0,8.1,0.13,0.74,0.12,1965,2297,-1,cast close-up,Low,M frames; I event,E345 E347 E348
+B40,,2330,2336,2338,0.3,-30.6,12.3,0.14,0.77,0.1,2156,2322,-8,final dissolve to the opening shot,Med,M frames; I event,E345 E347 E348

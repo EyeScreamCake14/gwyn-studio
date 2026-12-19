@@ -1,0 +1,23 @@
+shot,frame,start,end,key_deg_face,face_grad,key_fill,kf_plane,lit_box,shadow_box,warm_cool_face,hi_b,sh_b,split_b,y_p01,y_p99,shadow_key,shadow_search,caster_base,soft_edge,caster_h,key_view,rim,time_of_day,tod_conf,tag,eids
+S01,71,0,143,,,,,,,,7.724,-9.851,17.58,22.859,199.082,,,,,,"high sun, blue sky",no,day,Med,V; time of day I-Med,E123 E127 E131 E629
+S02,263,144,380,-159.3,12.47,1.208,1.183,583 512 10 10,634 485 10 10,9.06,23.534,-1.501,25.04,32.12,217.394,,,,,,low warm sun behind right; long ground shadows toward lower left,"yes, right edges, warm",golden hour,Med,M+V; time of day I-Med,E130 E123 E127 E131 E629
+S03,392,381,403,,,,,,,,30.492,-1.312,31.8,39.915,214.435,,,,,,warm key from right; magenta sky,"yes, top edges, warm",dusk,Med,V; time of day I-Med,E123 E127 E131
+S04,436,404,469,,,,,,,,2.831,5.69,-2.86,63.232,216.54,,,,,,low warm light across the valley; pink-violet sky,n/a (landscape),dusk,Med,V; time of day I-Med,E123 E127 E131
+S05,481,470,642,-150.8,11.76,1.122,1.181,151 594 10 10,178 578 10 10,3.73,26.346,0.92,25.43,33.159,229.387,,,,,,low warm sun behind right; ground shadows toward lower left; warm key with strong specular streaks on metal (517-642),"yes, right edges and specular, warm",golden hour,Med,M+V; time of day I-Med,E130 E123 E127 E131 E629
+S07,649,643,655,,,,,,,,18.803,-1.606,20.41,29.489,206.214,,,,,,warm flare on the rim,"yes, flare, warm",golden hour,Low,V; time of day I-Low,E123 E127 E131
+S08,692,656,728,,,,,,,,5.574,-8.005,13.58,23.413,183.649,,,,,,bright green day; sparks,no,day,Low,V; time of day I-Low,E123 E127 E131
+S09,755,729,781,,,,,,,,20.134,-0.239,20.37,28.5,209.5,,,,,,warm flare hot spot on the wheel,"yes, flare, warm",golden hour,Low,V; time of day I-Low,E123 E127 E131
+S10,792,782,802,,,,,,,,-3.556,0.544,-4.1,30.768,211.934,,,,,,"blue sky, sun from the right",no,day,Med,V; time of day I-Med,E123 E127 E131
+S11,827,803,851,,,,,,,,-10.728,-9.148,-1.58,24.206,186.95,,,,,,"close-up, cool teal metal","yes, rim highlight on the tyre",unknown,Low,V; time of day I-Low,E123 E127 E131
+S12,1038,852,1225,,,,,,,,10.529,-6.045,16.57,20.384,210.546,,,,,,"soft hazy daylight, pale sky, smoke",no,"day, hazy",Med,V; time of day I-Med,E123 E127 E131
+S13,1247,1226,1269,81.8,2.56,1.045,1.034,343 526 10 10,367 589 10 10,1.45,2.735,-4.416,7.15,16.824,215.981,,,,,,soft daylight,no,"day, hazy",Med,M+V; time of day I-Med,E130 E123 E127 E131
+S14,1280,1270,1291,,,,,,,,-16.136,-7.294,-8.84,22.229,182.032,,,,,,"dark close-up, highlights on red wheels","yes, rim highlights",unknown,Low,V; time of day I-Low,E123 E127 E131
+S15,1354,1292,1416,,,,,,,,13.931,-9.013,22.94,22.334,229.13,,,,,,warm glow at the wheel-rail contact,"yes, warm glow",golden hour,Low,V; time of day I-Low,E123 E127 E131
+S16,1471,1417,1525,,,,,,,,29.32,-8.213,37.53,21.23,180.467,,,,,,"blue sky with clouds, warm sun from the left","yes, top edges",day,Med,V; time of day I-Med,E123 E127 E131
+S17,1540,1526,1575,154.9,19.35,1.399,1.299,589 757 10 10,616 757 10 10,1.64,25.824,-9.14,34.96,26.881,206.486,,,,,,"green hills, sun from upper left",no,day,Med,M+V; time of day I-Med,E130 E123 E127 E131 E629
+S17b,1581,1576,1587,,,,,,,,31.198,-1.906,33.1,36.476,188.282,,,,,,soft daylight on the teal boiler and wheel; brass pipe highlights; no hard shadows,no,day,Low,V; time of day I-Low,E123 E629
+S18,1872,1588,2156,,,,,,,,8.845,-2.649,11.49,23.521,203.974,,,,,,"blue sky, white clouds, high sun; ballast shadows under the sleepers",no,day,Med,V; time of day I-Med,E123 E127 E131
+S19,2164,2157,2172,,,,,,,,36.373,-11.283,47.66,34.972,153.239,,,,,,warm low light into the crate,no,golden hour,Low,V; time of day I-Low,E123 E127 E131
+S20,2243,2173,2314,,,,,,,,22.471,-6.71,29.18,32.329,210.888,,,,,,pink sunset sky; low sun behind right,"yes, right edges of the wheels, warm",sunset,Med,V; time of day I-Med,E123 E127 E131
+S21,2323,2315,2332,,,,,,,,26.965,-4.041,31.01,34.389,218.372,,,,,,pink sunset clouds,"yes, warm",sunset,Med,V; time of day I-Med,E123 E127 E131
+S22,2337,2333,2342,,,,,,,,4.681,-3.489,8.17,24.425,203.833,,,,,,blue-pink sky,no,dusk,Low,V; time of day I-Low,E123 E127 E131

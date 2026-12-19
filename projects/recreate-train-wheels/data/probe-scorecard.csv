@@ -1,0 +1,81 @@
+P,element,f_ids,asis_tier,wa_tier,worst_sub_orig_vs_cand,eids
+all,Format and clock,F100,Pass (1 Pass),Pass (1 Pass),as-shipped: cut RT size: orig 720x1280 vs cand 720x1280 | with-workaround: cut RT size: orig 720x1280 vs cand 720x1280,E884 E885 E888
+P1,Shots and camera beats,F102,Off (1 Off),Off (1 Off),as-shipped: B002 start_f: orig 60 vs cand 82 | with-workaround: B002 end_f: orig 91 vs cand 75,E884 E885 E888 E823
+P1,Motion blur,F105,Off (1 Off),Close (1 Close),as-shipped: f69 blur_len: orig 8.3570 vs cand 2.4265 | with-workaround: f69 blur_len: orig 8.3570 vs cand 6.2106,E884 E885 E888 E823
+P1,Grain and vignette,F107,Off (1 Off),Off (1 Off),as-shipped: S01 noise_std: orig 0.1813 vs cand 8.2484 | with-workaround: S01 noise_std: orig 0.1813 vs cand 2.7101 | noise_std reads content at a fixed patch (E889),E884 E885 E888 E823
+P1,Lighting,F108,Pass (1 Pass),Pass (1 Pass),as-shipped: S01 rim: view Pass | with-workaround: S01 rim: view Pass,E884 E885 E888 E823
+P1,Captions: 150 cards C002-C150 and C018b,F300,Off (7 Off),Off (7 Off),as-shipped: C006 stroke_px: orig 4.8750 vs cand 7.4000 | with-workaround: C005 stroke_px: orig 4.3400 vs cand 7.2800,E884 E885 E888 E823
+P1,VX1 opening smoke puff,F340,Close (1 Close),Close (1 Close),as-shipped: VX1 duration: orig 66 vs cand 45 | with-workaround: VX1 duration: orig 66 vs cand 45,E884 E885 E888 E823
+P1,"Sets, props and vehicles (all items)",F360,Off (1 Off),Off (1 Off),as-shipped: SK1 present: view Off | with-workaround: SK1 present: view Off,E884 E885 E888 E823
+P1,"Composition on hero frames: subject boxes, horizon, key lines",F500,"Missing (1 Close, 2 Off, 3 Missing); 4 pending [V]","Missing (1 Close, 2 Off, 3 Missing); 4 pending [V]",as-shipped: f60 iou: orig  vs cand - (K1_head: key finds nothing in candidate) | with-workaround: f60 iou: orig  vs cand - (K1_head: key finds nothing in candidate),E884 E885 E888 E823
+P1,Phone view at 360x640,F501,Off (2 Off),Off (2 Off),as-shipped: f0 view: view Off | with-workaround: f0 view: view Off,E884 E885 E888 E823
+P2,Edits,F101,not probed (artifact only: extra X002 Off),not probed (artifact only: extra X002 Off),as-shipped: - | with-workaround: - | assembly artifact: extra X002 (E889),E884 E885 E888 E824
+P2,Grain and vignette,F107,Off (1 Off),Off (1 Off),as-shipped: S02 noise_std: orig 0.2327 vs cand 1.3786 | with-workaround: S02 noise_std: orig 0.2327 vs cand 14.4423 | noise_std reads content at a fixed patch (E889),E884 E885 E888 E824
+P2,Lighting,F108,Off (1 Off),Off (1 Off),as-shipped: S02 key_fill: orig 1.2082 vs cand 0.6009 | with-workaround: S02 rim: view Off,E884 E885 E888 E824
+P2,Captions: 150 cards C002-C150 and C018b,F300,"Off (1 Close, 5 Off)","Off (1 Close, 5 Off)",as-shipped: C018b cap_h: orig 41 vs cand 36 | with-workaround: C018b cap_h: orig 41 vs cand 36,E884 E885 E888 E824
+P2,"Cast: head silhouettes, heights, outline, mouth states",F350,Off (2 Off),"Missing (1 Off, 1 Missing)",as-shipped: K2@300 height: orig 88 vs cand 16 | with-workaround: K1_240@240 outline_px: orig 6.3650 vs cand - (no outline in candidate),E884 E885 E888 E824
+P2,"Sets, props and vehicles (all items)",F360,Off (1 Off),Off (1 Off),as-shipped: A05 present: view Off | with-workaround: A05 present: view Off,E884 E885 E888 E824
+P2,"Composition on hero frames: subject boxes, horizon, key lines",F500,"Missing (1 Pass, 5 Off, 1 Missing); 7 pending [V]","Missing (1 Pass, 4 Off, 2 Missing); 7 pending [V]",as-shipped: f234 line_angle: orig 146.7000 vs cand - (line 2 not found in candidate) | with-workaround: f234 line_angle: orig 146.7000 vs cand - (line 2 not found in candidate),E884 E885 E888 E824
+P2,Phone view at 360x640,F501,Off (1 Off),Off (1 Off),as-shipped: f262 view: view Off | with-workaround: f262 view: view Off,E884 E885 E888 E824
+P3,Edits,F101,"Off (1 Close, 2 Off)","Close (1 Pass, 1 Close)",as-shipped: D10 centre_f: orig 802.0000 vs cand 809.0000 | with-workaround: D09 centre_f: orig 782.0000 vs cand 784.0000,E884 E885 E888 E825
+P3,Shots and camera beats,F102,"Missing (2 Off, 2 Missing)","Missing (3 Off, 1 Missing)",as-shipped: B032 start_f: orig 795 vs cand - (no motion above 10.58 px/f in candidate) | with-workaround: B034 start_f: orig 821 vs cand - (no motion above 3.71 px/f in candidate),E884 E885 E888 E825
+P3,Look and grade,F106,Off (2 Off),Off (2 Off),as-shipped: S11 yavg: orig 73.4719 vs cand 90.1324 | with-workaround: S11 yavg: orig 73.4719 vs cand 104.4533,E884 E885 E888 E825
+P3,Grain and vignette,F107,Off (2 Off),"Off (1 Close, 1 Off)",as-shipped: S10 noise_std: orig 0.1828 vs cand 2.8750 | with-workaround: S10 noise_std: orig 0.1828 vs cand 1.0211 | noise_std reads content at a fixed patch (E889),E884 E885 E888 E825
+P3,Lighting,F108,"Off (1 Pass, 1 Off)","Off (1 Pass, 1 Off)",as-shipped: S11 rim: view Off | with-workaround: S11 rim: view Off,E884 E885 E888 E825
+P3,Captions: 150 cards C002-C150 and C018b,F300,Off (2 Off),Off (2 Off),as-shipped: C053 stroke_de: orig #020301 vs cand #201a26 | with-workaround: C053 stroke_de: orig #020301 vs cand #201928,E884 E885 E888 E825
+P3,"Sets, props and vehicles (all items)",F360,Close (1 Close),Close (1 Close),as-shipped: A03 present: view Close | with-workaround: A03 present: view Close,E884 E885 E888 E825
+P3,"Composition on hero frames: subject boxes, horizon, key lines",F500,"Missing (1 Off, 2 Missing); 1 pending [V]","Missing (1 Off, 2 Missing); 1 pending [V]",as-shipped: f848 iou: orig  vs cand - (cab_window: key finds nothing in candida) | with-workaround: f848 iou: orig  vs cand - (cab_window: key finds nothing in candida),E884 E885 E888 E825
+P3,Phone view at 360x640,F501,Off (3 Off),Off (3 Off),as-shipped: f803 view: view Off | with-workaround: f803 view: view Off,E884 E885 E888 E825
+P4,Edits,F101,Off (1 Off); artifact D15 Pass not counted,Off (1 Off); artifact D15 Pass not counted,as-shipped: extra X009 extra: orig  vs cand cut | with-workaround: extra X009 extra: orig  vs cand cut | assembly artifact: D15 (E889),E884 E885 E888 E852
+P4,Shots and camera beats,F102,"Missing (5 Off, 1 Missing)","Missing (4 Off, 2 Missing)",as-shipped: B061 start_f: orig 1480 vs cand - (no motion above 1.40 px/f in candidate) | with-workaround: B056 start_f: orig 1407 vs cand - (no motion above 3.18 px/f in candidate),E884 E885 E888 E852
+P4,Motion blur,F105,"Pass by scorer, false: no blur drawn",Close (1 Close),as-shipped: f1473 blur_len: orig 11.2360 vs cand 8.7579 | with-workaround: f1473 blur_len: orig 11.2360 vs cand 14.3020 | as-shipped Pass at 1473 is false: no blur drawn (E889),E884 E885 E888 E852
+P4,Grain and vignette,F107,Off (1 Off),Pass (1 Pass),as-shipped: S16 noise_std: orig 0.1552 vs cand 0.3649 | with-workaround: S16 noise_std: orig 0.1552 vs cand 0.3249 | noise_std reads content at a fixed patch (E889),E884 E885 E888 E852
+P4,Lighting,F108,Close (1 Close),Close (1 Close),as-shipped: S16 rim: view Close | with-workaround: S16 rim: view Close,E884 E885 E888 E852
+P4,Captions: 150 cards C002-C150 and C018b,F300,Off (4 Off),Off (4 Off),as-shipped: C099 stroke_de: orig #020102 vs cand #201929 | with-workaround: C099 stroke_de: orig #020102 vs cand #201929,E884 E885 E888 E852
+P4,VX7/VX8 dust and hay burst,F343,Off (1 Off),Off (1 Off),as-shipped: VX7 start_f: view Off | with-workaround: VX7 start_f: view Off,E884 E885 E888 E852
+P4,"Sets, props and vehicles (all items)",F360,Off (1 Off),Off (1 Off),as-shipped: A13 present: view Off | with-workaround: A13 present: view Off,E884 E885 E888 E852
+P4,"Composition on hero frames: subject boxes, horizon, key lines",F500,"Missing (1 Off, 1 Missing); 6 pending [V]","Missing (1 Pass, 1 Missing); 6 pending [V]",as-shipped: f1492 line_angle: orig 158.3000 vs cand - (line 1 not found in candidate) | with-workaround: f1492 line_angle: orig 158.3000 vs cand - (line 1 not found in candidate),E884 E885 E888 E852
+P4,Phone view at 360x640,F501,Off (2 Off),Off (2 Off),as-shipped: f1417 view: view Off | with-workaround: f1417 view: view Off,E884 E885 E888 E852
+P5,Edits,F101,Off (1 Off); artifact extra X011 Off not counted,Off (1 Off); artifact extra X011 Off not counted,as-shipped: extra X012 extra: orig  vs cand cut | with-workaround: extra X012 extra: orig  vs cand cut | assembly artifact: extra X011 (E889),E884 E885 E888 E853
+P5,Shots and camera beats,F102,"Off (1 Pass, 2 Off)","Off (1 Pass, 2 Off)",as-shipped: B067 median_speed: orig 2.1367 vs cand 3.7750 | with-workaround: B067 median_speed: orig 2.1367 vs cand 3.5200,E884 E885 E888 E853
+P5,Depth of field,F104,Off (1 Off),Off (1 Off),as-shipped: f1660 background_esw: orig 2.4504 vs cand 15.8189 | with-workaround: f1660 background_esw: orig 2.4504 vs cand 16.5630 | edge b3 finds no candidate edge (E889),E884 E885 E888 E853
+P5,Captions: 150 cards C002-C150 and C018b,F300,Off (3 Off),Off (3 Off),as-shipped: C108 stroke_de: orig #030000 vs cand #201a26 | with-workaround: C108 stroke_de: orig #030000 vs cand #201a26,E884 E885 E888 E853
+P5,O1 axle highlight,F330,Off (3 Off),Off (3 Off),as-shipped: O1@1650 width_px: orig 66.1430 vs cand 88.0542 | with-workaround: O1@1650 width_px: orig 66.1430 vs cand 87.8035,E884 E885 E888 E853
+P5,"Composition on hero frames: subject boxes, horizon, key lines",F500,"Off (1 Close, 1 Off); 1 pending [V]","Off (1 Close, 1 Off); 1 pending [V]",as-shipped: f1678 line_angle: orig 28.1600 vs cand 4.2900 | with-workaround: f1678 line_angle: orig 28.1600 vs cand 170.8000,E884 E885 E888 E853
+P6,Edits,F101,not probed (artifact only: extra X014 Off),not probed (artifact only: extra X014 Off),as-shipped: - | with-workaround: - | assembly artifact: extra X014 (E889),E884 E885 E888 E854
+P6,Shots and camera beats,F102,Off (3 Off),Off (3 Off),as-shipped: B072 end_f: orig 1754 vs cand 1728 | with-workaround: B072 end_f: orig 1754 vs cand 1728,E884 E885 E888 E854
+P6,Captions: 150 cards C002-C150 and C018b,F300,Off (5 Off),Off (5 Off),as-shipped: C116 stroke_de: orig #020000 vs cand #201929 | with-workaround: C116 stroke_de: orig #020000 vs cand #201929,E884 E885 E888 E854
+P6,O2y/O2m ground ribbons,F331,Off (11 Off),"Off (1 Close, 10 Off)",as-shipped: O2y@1786 hausdorff: orig 1463 vs cand 47 | with-workaround: O2m@1770 hausdorff: orig 2158 vs cand 1669,E884 E885 E888 E854
+P6,"Sets, props and vehicles (all items)",F360,Off (1 Off),Off (1 Off),as-shipped: A15 present: view Off | with-workaround: A15 present: view Off,E884 E885 E888 E854
+P6,"Composition on hero frames: subject boxes, horizon, key lines",F500,"Missing (5 Off, 1 Missing); 1 pending [V]",Off (6 Off); 1 pending [V],as-shipped: f1723 iou: orig  vs cand - (O2y: key finds nothing in candidate) | with-workaround: f1768 line_angle: orig 85.8400 vs cand 1.3000,E884 E885 E888 E854
+-,Lens: FOV and camera height,F103,untestable,untestable,-,E802 E884 E885
+-,Caption font,F301,untestable (no scorer metric; see F300),untestable (no scorer metric; see F300),-,E802 E884 E885
+-,Caption dock and layout,F302,untestable (no scorer metric; see F300),untestable (no scorer metric; see F300),-,E802 E884 E885
+-,"Caption fill, stroke and halo",F303,untestable (no scorer metric; see F300),untestable (no scorer metric; see F300),-,E802 E884 E885
+-,Caption pop-in,F304,untestable (no scorer metric; see F300),untestable (no scorer metric; see F300),-,E802 E884 E885
+-,Caption timing rule,F305,untestable (no scorer metric; see F300),untestable (no scorer metric; see F300),-,E802 E884 E885
+-,Narration take: length and placement,F310,untestable (no scorer metric; see the TT round),untestable (no scorer metric; see the TT round),-,E802 E884 E885
+-,Narration pace by window and paragraph,F311,untestable (no scorer metric; see the TT round),untestable (no scorer metric; see the TT round),-,E802 E884 E885
+-,Edit timing against phrase onsets,F312,"n/a (TT row, cut RT)","n/a (TT row, cut RT)",-,E802 E884 E885
+-,"Mix loudness, voice/bed balance and SFX cue timing",F320,"n/a (TT row, cut RT)","n/a (TT row, cut RT)",-,E802 E884 E885
+-,Voice/bed balance and ducking,F321,untestable (no scorer metric; see the TT round),untestable (no scorer metric; see the TT round),-,E802 E884 E885
+-,Music,F322,untestable (no scorer metric; see the TT round),untestable (no scorer metric; see the TT round),-,E802 E884 E885
+-,SFX cues,F323,untestable (no scorer metric; see the TT round),untestable (no scorer metric; see the TT round),-,E802 E884 E885
+-,O3 tread line,F332,not probed,not probed,-,E802 E884 E885
+-,O4m/O4y translucent bars over the wheels,F333,not probed,not probed,-,E802 E884 E885
+-,O5 circle line round the rolling cup,F334,untestable (no scorer metric; see F330/F331),untestable (no scorer metric; see F330/F331),-,E802 E884 E885
+-,VX2/VX3 yard shavings and steam,F341,not probed,not probed,-,E802 E884 E885
+-,VX4-VX6 wheel sparks and contact glow,F342,not probed,not probed,-,E802 E884 E885
+-,VX9 flange sparks,F344,not probed,not probed,-,E802 E884 E885
+-,VX10 closing smoke,F345,not probed,not probed,-,E802 E884 E885
+-,K1 cap-goggles figure,F351,untestable (no scorer metric; see F350 and views E887),untestable (no scorer metric; see F350 and views E887),-,E802 E884 E885 E887
+-,K2 peaked-cap bearded figure,F352,untestable (no scorer metric; see F350 and views E887),untestable (no scorer metric; see F350 and views E887),-,E802 E884 E885 E887
+-,K3 top-hat figure,F353,untestable (no scorer metric; see F350 and views E887),untestable (no scorer metric; see F350 and views E887),-,E802 E884 E885 E887
+-,K4 bowler figure,F354,untestable (no scorer metric; see F350 and views E887),untestable (no scorer metric; see F350 and views E887),-,E802 E884 E885 E887
+-,K5 striped-cap driver,F355,untestable (no scorer metric; see F350 and views E887),untestable (no scorer metric; see F350 and views E887),-,E802 E884 E885 E887
+-,Cast style,F356,untestable (no scorer metric; see F350 and views E887),untestable (no scorer metric; see F350 and views E887),-,E802 E884 E885 E887
+-,"Locomotives, wagons and tender",F361,untestable (no scorer metric; see F360 and views E887),untestable (no scorer metric; see F360 and views E887),-,E802 E884 E885 E887
+-,Wheels and wheelsets,F362,untestable (no scorer metric; see F360 and views E887),untestable (no scorer metric; see F360 and views E887),-,E802 E884 E885 E887
+-,Sets and terrain,F363,untestable (no scorer metric; see F360 and views E887),untestable (no scorer metric; see F360 and views E887),-,E802 E884 E885 E887
+-,Small props,F364,untestable (no scorer metric; see F360 and views E887),untestable (no scorer metric; see F360 and views E887),-,E802 E884 E885 E887
+-,Skies,F365,untestable (no scorer metric; see F360 and views E887),untestable (no scorer metric; see F360 and views E887),-,E802 E884 E885 E887

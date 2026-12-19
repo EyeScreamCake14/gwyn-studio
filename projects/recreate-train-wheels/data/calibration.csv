@@ -1,0 +1,165 @@
+variant,row,expected,got,ok,element,rule
+reencode,F100,every measured row Pass,row 3; P/C/O/M 1/0/0/0 of 1,yes,Format,all_pass
+reencode,F101,every measured row Pass,row 3; P/C/O/M 21/0/0/0 of 21,yes,Edits,all_pass
+reencode,F102,every measured row Pass,row 3; P/C/O/M 98/0/0/0 of 98,yes,Camera beats,all_pass
+reencode,F104,every measured row Pass,row 3; P/C/O/M 12/0/0/0 of 12,yes,Depth of field,all_pass
+reencode,F105,every measured row Pass,row 3; P/C/O/M 6/0/0/0 of 6,yes,Motion blur,all_pass
+reencode,F106,every measured row Pass,row 3; P/C/O/M 22/0/0/0 of 22,yes,Grade,all_pass
+reencode,F107,every measured row Pass,row 3; P/C/O/M 22/0/0/0 of 22,yes,"Grain, vignette",all_pass
+reencode,F108,every measured row Pass,row 3; P/C/O/M 4/0/0/0 of 4,yes,Lighting,all_pass
+reencode,F300,every measured row Pass,row 3; P/C/O/M 150/0/0/0 of 150,yes,Captions,all_pass
+reencode,F330,every measured row Pass,row 3; P/C/O/M 3/0/0/0 of 3,yes,Overlays,all_pass
+reencode,F331,every measured row Pass,row 3; P/C/O/M 11/0/0/0 of 11,yes,Overlays,all_pass
+reencode,F332,every measured row Pass,row 3; P/C/O/M 4/0/0/0 of 4,yes,Overlays,all_pass
+reencode,F333,every measured row Pass,row 3; P/C/O/M 9/0/0/0 of 9,yes,Overlays,all_pass
+reencode,F340,every measured row Pass,row 3; P/C/O/M 1/0/0/0 of 1,yes,VFX,all_pass
+reencode,F350,every measured row Pass,row 3; P/C/O/M 9/0/0/0 of 9,yes,Cast,all_pass
+reencode,F500,every measured row Pass,row 3; P/C/O/M 149/0/0/0 of 149,yes,Composition,all_pass
+shift2,F101,K=2: Edits Close,row 2; P/C/O/M 1/20/0/0 of 21,yes,Edits,row_tier_eq
+shift2,F300,K=2: Captions Pass,row 3; P/C/O/M 150/0/0/0 of 150,yes,Captions,all_pass
+shift2,F102,K=2: Camera beats Pass,row 3; P/C/O/M 98/0/0/0 of 98,yes,Camera beats,all_pass
+shift2,F100,none,row 3; P/C/O/M 1/0/0/0 of 1,n/a,Format,
+shift2,F104,none,row 1; P/C/O/M 9/1/2/0 of 12,n/a,Depth of field,
+shift2,F105,none,row 1; P/C/O/M 5/0/1/0 of 6,n/a,Motion blur,
+shift2,F106,none,row 2; P/C/O/M 21/1/0/0 of 22,n/a,Grade,
+shift2,F107,none,row 1; P/C/O/M 13/2/7/0 of 22,n/a,"Grain, vignette",
+shift2,F108,none,row 1; P/C/O/M 2/0/2/0 of 4,n/a,Lighting,
+shift2,F330,none,row 2; P/C/O/M 2/1/0/0 of 3,n/a,Overlays,
+shift2,F331,none,row 1; P/C/O/M 3/1/7/0 of 11,n/a,Overlays,
+shift2,F332,none,row 3; P/C/O/M 4/0/0/0 of 4,n/a,Overlays,
+shift2,F333,none,row 1; P/C/O/M 2/2/5/0 of 9,n/a,Overlays,
+shift2,F340,none,row 3; P/C/O/M 1/0/0/0 of 1,n/a,VFX,
+shift2,F350,none,row 1; P/C/O/M 2/2/5/0 of 9,n/a,Cast,
+shift2,F500,none,row 0; P/C/O/M 60/34/51/4 of 149,n/a,Composition,
+shift5,F101,K=5: Edits Off,row 1; P/C/O/M 0/0/21/0 of 21,yes,Edits,most_le
+shift5,F300,K=5: Captions Off,row 0; P/C/O/M 0/0/150/3 of 153,yes,Captions,most_le
+shift5,F100,none,row 3; P/C/O/M 1/0/0/0 of 1,n/a,Format,
+shift5,F102,none,row 1; P/C/O/M 11/6/81/0 of 98,n/a,Camera beats,
+shift5,F104,none,row 0; P/C/O/M 4/1/5/2 of 12,n/a,Depth of field,
+shift5,F105,none,row 1; P/C/O/M 2/3/1/0 of 6,n/a,Motion blur,
+shift5,F106,none,row 1; P/C/O/M 16/5/1/0 of 22,n/a,Grade,
+shift5,F107,none,row 1; P/C/O/M 5/6/11/0 of 22,n/a,"Grain, vignette",
+shift5,F108,none,row 3; P/C/O/M 4/0/0/0 of 4,n/a,Lighting,
+shift5,F330,none,row 1; P/C/O/M 0/0/3/0 of 3,n/a,Overlays,
+shift5,F331,none,row 0; P/C/O/M 0/1/5/5 of 11,n/a,Overlays,
+shift5,F332,none,row 1; P/C/O/M 2/0/2/0 of 4,n/a,Overlays,
+shift5,F333,none,row 0; P/C/O/M 0/2/6/1 of 9,n/a,Overlays,
+shift5,F340,none,row 3; P/C/O/M 1/0/0/0 of 1,n/a,VFX,
+shift5,F350,none,row 1; P/C/O/M 0/2/7/0 of 9,n/a,Cast,
+shift5,F500,none,row 0; P/C/O/M 34/25/82/8 of 149,n/a,Composition,
+mirror,F500,mirror: Composition Off on most hero frames,row 0; P/C/O/M 7/7/134/21 of 169,yes,Composition,most_le
+mirror,F100,none,row 3; P/C/O/M 1/0/0/0 of 1,n/a,Format,
+mirror,F101,none,row 3; P/C/O/M 21/0/0/0 of 21,n/a,Edits,
+mirror,F102,none,row 1; P/C/O/M 78/0/20/0 of 98,n/a,Camera beats,
+mirror,F104,none,row 0; P/C/O/M 1/0/4/7 of 12,n/a,Depth of field,
+mirror,F105,none,row 1; P/C/O/M 4/1/1/0 of 6,n/a,Motion blur,
+mirror,F106,none,row 3; P/C/O/M 22/0/0/0 of 22,n/a,Grade,
+mirror,F107,none,row 1; P/C/O/M 4/3/15/0 of 22,n/a,"Grain, vignette",
+mirror,F108,none,row 1; P/C/O/M 1/1/2/0 of 4,n/a,Lighting,
+mirror,F300,none,row 1; P/C/O/M 0/0/150/0 of 150,n/a,Captions,
+mirror,F330,none,row 1; P/C/O/M 1/0/2/0 of 3,n/a,Overlays,
+mirror,F331,none,row 1; P/C/O/M 1/0/10/0 of 11,n/a,Overlays,
+mirror,F332,none,row 0; P/C/O/M 0/0/0/4 of 4,n/a,Overlays,
+mirror,F333,none,row 1; P/C/O/M 1/0/8/0 of 9,n/a,Overlays,
+mirror,F340,none,row 2; P/C/O/M 0/1/0/0 of 1,n/a,VFX,
+mirror,F350,none,row 0; P/C/O/M 0/0/8/1 of 9,n/a,Cast,
+crop,F500,crop: Composition Close or worse,row 0; P/C/O/M 24/37/104/4 of 169,yes,Composition,most_le
+crop,F100,none,row 3; P/C/O/M 1/0/0/0 of 1,n/a,Format,
+crop,F101,none,row 1; P/C/O/M 19/2/2/0 of 23,n/a,Edits,
+crop,F102,none,row 1; P/C/O/M 68/22/8/0 of 98,n/a,Camera beats,
+crop,F104,none,row 0; P/C/O/M 3/1/5/3 of 12,n/a,Depth of field,
+crop,F105,none,row 2; P/C/O/M 5/1/0/0 of 6,n/a,Motion blur,
+crop,F106,none,row 3; P/C/O/M 22/0/0/0 of 22,n/a,Grade,
+crop,F107,none,row 1; P/C/O/M 8/7/7/0 of 22,n/a,"Grain, vignette",
+crop,F108,none,row 1; P/C/O/M 1/1/2/0 of 4,n/a,Lighting,
+crop,F300,none,row 1; P/C/O/M 0/0/171/0 of 171,n/a,Captions,
+crop,F330,none,row 1; P/C/O/M 1/0/2/0 of 3,n/a,Overlays,
+crop,F331,none,row 1; P/C/O/M 1/1/9/0 of 11,n/a,Overlays,
+crop,F332,none,row 1; P/C/O/M 1/1/2/0 of 4,n/a,Overlays,
+crop,F333,none,row 1; P/C/O/M 1/1/7/0 of 9,n/a,Overlays,
+crop,F340,none,row 3; P/C/O/M 1/0/0/0 of 1,n/a,VFX,
+crop,F350,none,row 1; P/C/O/M 0/1/8/0 of 9,n/a,Cast,
+othershot,F500,other shot: Composition Off,row 0; P/C/O/M 7/12/78/52 of 149,yes,Composition,most_le
+othershot,F102,other shot: Camera beats Off,row 0; P/C/O/M 1/2/47/48 of 98,yes,Camera beats,most_le
+othershot,F100,none,row 3; P/C/O/M 1/0/0/0 of 1,n/a,Format,
+othershot,F101,none,row 0; P/C/O/M 5/1/212/2 of 220,n/a,Edits,
+othershot,F104,none,row 0; P/C/O/M 0/0/5/7 of 12,n/a,Depth of field,
+othershot,F105,none,row 1; P/C/O/M 0/1/5/0 of 6,n/a,Motion blur,
+othershot,F106,none,row 1; P/C/O/M 0/1/21/0 of 22,n/a,Grade,
+othershot,F107,none,row 1; P/C/O/M 4/1/17/0 of 22,n/a,"Grain, vignette",
+othershot,F108,none,row 2; P/C/O/M 3/1/0/0 of 4,n/a,Lighting,
+othershot,F300,none,row 0; P/C/O/M 0/0/110/93 of 203,n/a,Captions,
+othershot,F330,none,row 0; P/C/O/M 0/0/0/3 of 3,n/a,Overlays,
+othershot,F331,none,row 0; P/C/O/M 0/0/2/9 of 11,n/a,Overlays,
+othershot,F332,none,row 0; P/C/O/M 0/0/0/4 of 4,n/a,Overlays,
+othershot,F333,none,row 0; P/C/O/M 0/0/0/9 of 9,n/a,Overlays,
+othershot,F340,none,row 2; P/C/O/M 0/1/0/0 of 1,n/a,VFX,
+othershot,F350,none,row 0; P/C/O/M 0/0/1/8 of 9,n/a,Cast,
+desat,F106,desaturate: Grade fails (Close or worse),row 2; P/C/O/M 0/22/0/0 of 22,yes,Grade,most_le
+desat,F100,none,row 3; P/C/O/M 1/0/0/0 of 1,n/a,Format,
+desat,F101,none,row 3; P/C/O/M 21/0/0/0 of 21,n/a,Edits,
+desat,F102,none,row 3; P/C/O/M 98/0/0/0 of 98,n/a,Camera beats,
+desat,F104,none,row 3; P/C/O/M 12/0/0/0 of 12,n/a,Depth of field,
+desat,F105,none,row 3; P/C/O/M 6/0/0/0 of 6,n/a,Motion blur,
+desat,F107,none,row 2; P/C/O/M 21/1/0/0 of 22,n/a,"Grain, vignette",
+desat,F108,none,row 3; P/C/O/M 4/0/0/0 of 4,n/a,Lighting,
+desat,F300,none,row 3; P/C/O/M 150/0/0/0 of 150,n/a,Captions,
+desat,F330,none,row 1; P/C/O/M 0/1/2/0 of 3,n/a,Overlays,
+desat,F331,none,row 1; P/C/O/M 6/3/2/0 of 11,n/a,Overlays,
+desat,F332,none,row 3; P/C/O/M 4/0/0/0 of 4,n/a,Overlays,
+desat,F333,none,row 1; P/C/O/M 8/0/1/0 of 9,n/a,Overlays,
+desat,F340,none,row 3; P/C/O/M 1/0/0/0 of 1,n/a,VFX,
+desat,F350,none,row 1; P/C/O/M 8/0/1/0 of 9,n/a,Cast,
+desat,F500,none,row 1; P/C/O/M 143/3/3/0 of 149,n/a,Composition,
+darken,F106,darken: Grade fails (Close or worse),row 1; P/C/O/M 0/0/22/0 of 22,yes,Grade,most_le
+darken,F500,darken keeps Composition Pass,row 1; P/C/O/M 140/5/4/0 of 149,no,Composition,all_pass
+darken,F100,none,row 3; P/C/O/M 1/0/0/0 of 1,n/a,Format,
+darken,F101,none,row 3; P/C/O/M 21/0/0/0 of 21,n/a,Edits,
+darken,F102,none,row 3; P/C/O/M 98/0/0/0 of 98,n/a,Camera beats,
+darken,F104,none,row 3; P/C/O/M 12/0/0/0 of 12,n/a,Depth of field,
+darken,F105,none,row 3; P/C/O/M 6/0/0/0 of 6,n/a,Motion blur,
+darken,F107,none,row 1; P/C/O/M 18/2/2/0 of 22,n/a,"Grain, vignette",
+darken,F108,none,row 3; P/C/O/M 4/0/0/0 of 4,n/a,Lighting,
+darken,F300,none,row 0; P/C/O/M 93/21/107/7 of 228,n/a,Captions,
+darken,F330,none,row 1; P/C/O/M 2/0/1/0 of 3,n/a,Overlays,
+darken,F331,none,row 2; P/C/O/M 10/1/0/0 of 11,n/a,Overlays,
+darken,F332,none,row 3; P/C/O/M 4/0/0/0 of 4,n/a,Overlays,
+darken,F333,none,row 1; P/C/O/M 6/2/1/0 of 9,n/a,Overlays,
+darken,F340,none,row 3; P/C/O/M 1/0/0/0 of 1,n/a,VFX,
+darken,F350,none,row 1; P/C/O/M 6/0/3/0 of 9,n/a,Cast,
+soften,F104,soften: DOF fails (Close or worse),row 1; P/C/O/M 0/2/10/0 of 12,yes,Depth of field,most_le
+soften,F107,soften: Grain fails (Close or worse),row 3; P/C/O/M 22/0/0/0 of 22,no,"Grain, vignette",most_le
+soften,F105,soften: blur length within +-25 % (negative control),blur_len: 4 of 4 scored Pass (values 0.1168 0.1237 0.1404 0.0343); frames 705 and 882 untestable (original I-Low; E723 E780),yes,Motion blur,subs_pass
+soften,F100,none,row 3; P/C/O/M 1/0/0/0 of 1,n/a,Format,
+soften,F101,none,row 3; P/C/O/M 21/0/0/0 of 21,n/a,Edits,
+soften,F102,none,row 2; P/C/O/M 92/6/0/0 of 98,n/a,Camera beats,
+soften,F106,none,row 3; P/C/O/M 22/0/0/0 of 22,n/a,Grade,
+soften,F108,none,row 3; P/C/O/M 4/0/0/0 of 4,n/a,Lighting,
+soften,F300,none,row 0; P/C/O/M 0/0/0/150 of 150,n/a,Captions,
+soften,F330,none,row 1; P/C/O/M 1/1/1/0 of 3,n/a,Overlays,
+soften,F331,none,row 1; P/C/O/M 2/4/5/0 of 11,n/a,Overlays,
+soften,F332,none,row 2; P/C/O/M 3/1/0/0 of 4,n/a,Overlays,
+soften,F333,none,row 1; P/C/O/M 7/1/1/0 of 9,n/a,Overlays,
+soften,F340,none,row 3; P/C/O/M 1/0/0/0 of 1,n/a,VFX,
+soften,F350,none,row 0; P/C/O/M 3/0/2/4 of 9,n/a,Cast,
+soften,F500,none,row 1; P/C/O/M 117/11/21/0 of 149,n/a,Composition,
+knownblur,F105kb,known blur: measured within +-10 % of 12 px,"blur_len cand 11.69 11.58 11.73 (target 12.0, errors -2.6% -3.5% -2.3%)",yes,Motion blur (validation frames),cand_within
+knownblur,F100,none,row 3; P/C/O/M 1/0/0/0 of 1,n/a,Format,
+knownblur,F101,none,row 3; P/C/O/M 21/0/0/0 of 21,n/a,Edits,
+knownblur,F102,none,row 3; P/C/O/M 98/0/0/0 of 98,n/a,Camera beats,
+knownblur,F104,none,row 1; P/C/O/M 11/0/1/0 of 12,n/a,Depth of field,
+knownblur,F105,none,row 3; P/C/O/M 6/0/0/0 of 6,n/a,Motion blur,
+knownblur,F106,none,row 3; P/C/O/M 22/0/0/0 of 22,n/a,Grade,
+knownblur,F107,none,row 3; P/C/O/M 22/0/0/0 of 22,n/a,"Grain, vignette",
+knownblur,F108,none,row 3; P/C/O/M 4/0/0/0 of 4,n/a,Lighting,
+knownblur,F300,none,row 1; P/C/O/M 148/2/1/0 of 151,n/a,Captions,
+knownblur,F330,none,row 3; P/C/O/M 3/0/0/0 of 3,n/a,Overlays,
+knownblur,F331,none,row 2; P/C/O/M 10/1/0/0 of 11,n/a,Overlays,
+knownblur,F332,none,row 3; P/C/O/M 4/0/0/0 of 4,n/a,Overlays,
+knownblur,F333,none,row 1; P/C/O/M 8/0/1/0 of 9,n/a,Overlays,
+knownblur,F340,none,row 3; P/C/O/M 1/0/0/0 of 1,n/a,VFX,
+knownblur,F350,none,row 1; P/C/O/M 8/0/1/0 of 9,n/a,Cast,
+knownblur,F500,none,row 1; P/C/O/M 146/2/1/0 of 149,n/a,Composition,
+colourpath_photoreal,F106cp,colour path: inside every Grade Pass threshold,row 3; P/C/O/M 7/0/0/0 of 7,yes,Grade (colour path),all_pass
+colourpath_stylized,F106cp,colour path: inside every Grade Pass threshold,row 3; P/C/O/M 7/0/0/0 of 7,yes,Grade (colour path),all_pass
+colourpath_toon,F106cp,colour path: inside every Grade Pass threshold,row 3; P/C/O/M 7/0/0/0 of 7,yes,Grade (colour path),all_pass

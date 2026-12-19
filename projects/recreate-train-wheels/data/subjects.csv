@@ -1,0 +1,360 @@
+frame,shot,role,subject,method,key,search,x,y,w,h,horizon_y,lines,vp,tag,eids,note
+0,S01,first,locoR,hand,,,472,320,248,600,,,,V,E507 E508,
+0,S01,first,locoL,hand,,,0,300,192,480,,,,V,E507 E508,
+0,S01,first,frame,geom,,,,,,,,566 1008 704 1257;15 1180 166 986;540 941 700 1101,,M,E503 E504 E508,
+15,S01,move,locoR,hand,,,480,340,240,580,,,,V,E507 E508,
+15,S01,move,locoL,hand,,,0,300,200,500,,,,V,E507 E508,
+30,S01,move,locoR,hand,,,500,380,220,480,,,,V,E507 E508,
+30,S01,move,locoL,hand,,,0,280,300,520,,,,V,E507 E508,
+30,S01,move,K1_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",166 460 137 96,190,484,89,48,,,,M,E505 E509,
+30,S01,move,frame,geom,,,,,,,,26 1141 168 986;547 982 623 1153;141 594 153 422,,M,E503 E504 E508,horizon cleared [V]: sky ends on an object or the frame edge
+45,S01,move,locoL,key,"hsv:180-206,0.5-1,0.3-1;open=2;close=3",0 295 348 476,0,363,290,340,,,,M,E505 E509,
+60,S01,move,locoL,key,"hsv:180-206,0.5-1,0.3-1;open=2;close=3",0 179 446 600,0,265,371,428,,,,M,E505 E509,
+60,S01,move,K1_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",247 356 110 100,271,380,62,52,,,,M,E505 E509,point moved after viewing
+71,S01,mid,locoL,hand,,,0,169,501,507,,,,V,E507 E508 E609,key not clean (centroid shift 0.021 under CRF 28): hand box
+71,S01,mid,K1_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",362 297 118 105,386,321,70,57,,,,M,E505 E509 E609,from 73 moved by flow -25 +6 px; point moved after viewing
+75,S01,move,locoL,key,"hsv:180-206,0.5-1,0.3-1;open=2;close=3",0 0 682 784,0,91,568,577,,,,M,E505 E509,
+75,S01,move,K1_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",424 270 122 108,448,294,74,60,,,,M,E505 E509,point moved after viewing
+90,S01,move,wheel,key,"hsv:212-245,0.4-1,0.3-1;open=2;close=3",0 498 535 411,77,557,381,322,,,,M,E505 E509,
+105,S01,move,wheel,hand,,,32,338,688,545,,,,V,E507 E508,key not clean (iou 0.617 share 0.712): hand box
+105,S01,move,frame,geom,,,,,,,,244 1219 652 1024;475 120 715 325;57 435 72 192,,M,E503 E504 E508,
+120,S01,move,wheel,hand,,,22,318,698,553,,,,V,E507 E508,key not clean (iou 0.998 share 0.569): hand box
+120,S01,move,frame,geom,,,,,,,,0 1061 487 940;346 1122 654 995;533 1 718 192,,M,E503 E504 E508,
+135,S01,move,wheel,key,"hsv:212-245,0.4-1,0.3-1;open=2;close=3",0 22 720 966,0,160,720,723,,,,M,E505 E509,
+135,S01,move,frame,geom,,,,,,,,0 1067 368 976;383 1130 670 1009;581 0 718 145,,M,E503 E504 E508,
+143,S01,last,wheel,hand,,,31,42,680,780,,,,V,E507 E508 E609,from 146 moved by flow -1 +2 px
+143,S01,last,K1_head,hand,,,603,417,116,106,,,,V,E507 E508 E609,from 146 moved by flow -1 +2 px; key not clean (iou 0.888 share 0.943): hand box
+144,S02,first,wheel,hand,,,0,4,519,800,,,,V,E507 E508 E609,from 147 moved by flow -1 +4 px
+144,S02,first,K1_head,hand,,,593,399,126,127,,,,V,E507 E508 E609,from 147 moved by flow -1 +4 px; key not clean (iou 0.885 share 0.891): hand box
+159,S02,move,K1_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",457 392 163 174,481,417,115,124,,,,M,E505 E509 E609,from 162 moved by flow +5 +20 px
+159,S02,move,wheel,hand,,,245,300,220,520,,,,V,E507 E508 E609,from 162 moved by flow +5 +20 px
+204,S02,move,K1_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",443 466 134 116,467,490,86,68,,,,M,E505 E509 E609,from 207 moved by flow -2 +0 px
+204,S02,move,K2_head,hand,,,57,399,132,48,,,,V,E507 E508 E609,from 207 moved by flow -2 +0 px; key not clean (iou 0.899 share 0.916): hand box
+204,S02,move,wheel,hand,,,338,320,160,500,,,,V,E507 E508 E609,from 207 moved by flow -2 +0 px
+204,S02,move,frame,geom,,,,,,,,1 849 228 769;528 600 719 610,,M,E503 E504 E508 E609,
+219,S02,move,K1_head,hand,,,480,484,93,80,,,,V,E507 E508 E609,key not clean (iou 0.858 share 0.896): hand box
+219,S02,move,K2_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",23 375 171 85,48,399,121,37,,,,M,E505 E509 E609,from 222 moved by flow -2 +0 px
+219,S02,move,wheel,hand,,,338,310,170,500,,,,V,E507 E508 E609,from 222 moved by flow -2 +0 px
+219,S02,move,frame,geom,,,,,,,,307 843 521 745;554 848 703 738;563 591 719 599,,M,E503 E504 E508 E609,
+234,S02,move,K1_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",473 453 146 123,497,477,98,75,,,,M,E505 E509 E609,from 237 moved by flow -3 +0 px
+234,S02,move,K2_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",25 414 152 148,49,438,104,100,,,,M,E505 E509 E609,from 237 moved by flow -3 +0 px
+234,S02,move,wheel,hand,,,337,300,180,540,,,,V,E507 E508 E609,from 237 moved by flow -3 +0 px
+234,S02,move,frame,geom,,,,,,,,300 849 557 743;289 1035 442 940;573 642 719 656,,M,E503 E504 E508 E609,
+249,S02,move,K1_head,hand,,,539,457,100,92,,,,V,E507 E508 E609,from 252 moved by flow -4 -0 px; key not clean (iou 0.893 share 0.941): hand box
+249,S02,move,K2_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",27 348 182 167,53,372,130,119,,,,M,E505 E509 E609,from 252 moved by flow -4 -0 px
+249,S02,move,wheel,hand,,,316,280,200,560,,,,V,E507 E508 E609,from 252 moved by flow -4 -0 px
+249,S02,move,frame,geom,,,,,,,,25 1069 301 940;94 849 311 783;536 1080 712 940,,M,E503 E504 E508 E609,
+262,S02,mid,K1_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",533 433 160 133,557,457,112,85,,,,M,E505 E509 E609,from 263 moved by flow -2 -0 px
+262,S02,mid,K2_head,hand,,,51,407,104,68,,,,V,E507 E508 E609,key not clean (iou 0.601 share 0.658): hand box
+262,S02,mid,wheel,hand,,,318,260,220,600,,,,V,E507 E508 E609,from 263 moved by flow -2 -0 px
+262,S02,mid,frame,geom,,,,,,,,77 1114 450 940;483 1119 716 962;202 849 457 773,,M,E503 E504 E508 E609,
+264,S02,move,K1_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",532 431 168 134,556,455,120,86,,,,M,E505 E509 E609,from 267 moved by flow -6 +0 px
+264,S02,move,K2_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",0 337 190 161,23,361,139,113,,,,M,E505 E509 E609,from 267 moved by flow -6 +0 px
+264,S02,move,wheel,hand,,,314,260,220,600,,,,V,E507 E508 E609,from 267 moved by flow -6 +0 px
+264,S02,move,frame,geom,,,,,,,,60 1120 454 940;469 1128 719 966;315 279 346 19,,M,E503 E504 E508 E609,
+279,S02,move,K2_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",67 371 159 120,91,395,111,72,,,,M,E505 E509 E609,from 282 moved by flow -18 -2 px
+279,S02,move,wheel,hand,,,322,238,380,640,,,,V,E507 E508 E609,from 282 moved by flow -18 -2 px
+279,S02,move,frame,geom,,,,,,,,0 1237 716 941;179 849 369 806,,M,E503 E504 E508 E609,
+294,S02,move,K2_head,hand,,,152,391,127,78,,,,V,E507 E508 E609,from 297 moved by flow -8 -1 px; key not clean (iou 0.639 share 0.676): hand box
+294,S02,move,wheel,hand,,,392,239,320,640,,,,V,E507 E508 E609,from 297 moved by flow -8 -1 px
+294,S02,move,frame,geom,,,,,,,,0 1175 714 957,,M,E503 E504 E508 E609,
+309,S02,move,K2_head,hand,,,175,396,131,75,,,,V,E507 E508 E609,from 312 moved by flow -1 -1 px; key not clean (iou 0.717 share 0.76): hand box
+309,S02,move,wheel,hand,,,419,239,300,640,,,,V,E507 E508 E609,from 312 moved by flow -1 -1 px
+309,S02,move,frame,geom,,,,,,,,278 1148 719 1008;293 668 329 813,,M,E503 E504 E508 E609,
+324,S02,move,K2_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",125 383 195 140,153,407,139,92,,,,M,E505 E509 E609,from 327 moved by flow -0 -1 px
+324,S02,move,wheel,hand,,,440,229,280,650,,,,V,E507 E508 E609,from 327 moved by flow -0 -1 px
+324,S02,move,frame,geom,,,,,,,,1 1141 476 1010;297 678 334 834,,M,E503 E504 E508 E609,
+339,S02,move,K2_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",131 378 203 147,160,402,145,99,,,,M,E505 E509 E609,from 342 moved by flow -3 -1 px
+339,S02,move,wheel,hand,,,477,219,240,680,,,,V,E507 E508 E609,from 342 moved by flow -3 -1 px
+339,S02,move,frame,geom,,,,,,,,0 1131 632 962;303 690 341 848,,M,E503 E504 E508 E609,
+354,S02,move,K2_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",184 372 150 123,208,396,102,75,,,,M,E505 E509 E609,from 357 moved by flow -2 -0 px
+354,S02,move,wheel,hand,,,478,220,240,680,,,,V,E507 E508 E609,from 357 moved by flow -2 -0 px
+354,S02,move,frame,geom,,,,,,,,0 1147 638 982;0 485 167 485,,M,E503 E504 E508 E609,
+369,S02,move,K2_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",170 380 153 122,194,404,105,74,,,,M,E505 E509 E609,from 372 moved by flow +42 -20 px
+369,S02,move,wheel,hand,,,502,220,218,620,,,,V,E507 E508 E609,from 372 moved by flow +42 -20 px
+369,S02,move,frame,geom,,,,,,,,251 1039 613 952,,M,E503 E504 E508 E609,
+380,S02,last,none,none,,,,,,,,,,V,E507 E508,whip blur
+381,S03,first,none,none,,,,,,,,,,V,E507 E508,whip blur
+392,S03,mid,K3_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",349 565 162 114,373,589,114,66,,,,M,E505 E509,
+396,S03,move,K3_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",302 570 193 145,330,594,137,97,,,,M,E505 E509,
+403,S03,last,none,none,,,,,,,,,,V,E507 E508,whip blur
+404,S04,first,none,none,,,,,,,,,,V,E507 E508,whip blur
+419,S04,move,sky,key,"hsv:290-345,0.06-0.35,0.7-1;open=3",0 0 720 574,0,0,720,478,,,,M,E505 E509,
+434,S04,move,sky,key,"hsv:290-345,0.06-0.35,0.7-1;open=3",0 0 720 646,0,0,720,538,,,,M,E505 E509,
+434,S04,move,frame,geom,,,,,,,,195 422 369 551;144 637 296 714;363 435 517 468,,M,E503 E504 E508,
+436,S04,mid,sky,key,"hsv:290-345,0.06-0.35,0.7-1;open=3",0 0 720 652,0,0,720,543,,,,M,E505 E509,
+436,S04,mid,frame,geom,,,,,,,,445 614 630 737;16 608 166 758,,M,E503 E504 E508,
+449,S04,move,sky,key,"hsv:290-345,0.06-0.35,0.7-1;open=3",0 0 720 662,0,0,720,551,,,,M,E505 E509,
+449,S04,move,frame,geom,,,,,,,,304 518 498 633;462 972 526 1115,,M,E503 E504 E508,
+464,S04,move,sky,key,"hsv:290-345,0.06-0.35,0.7-1;open=3",0 0 720 471,0,0,720,392,,,,M,E505 E509,
+469,S04,last,none,none,,,,,,,,,,V,E507 E508,whip blur
+470,S05,first,none,none,,,,,,,,,,V,E507 E508,whip blur
+485,S05,move,K3_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",19 528 298 252,62,564,212,201,,,,M,E505 E509,
+485,S05,move,K1_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",471 560 128 119,495,584,80,71,,,,M,E505 E509,
+485,S05,move,frame,geom,,,,,,,,132 802 579 830;405 940 486 1278;697 983 709 1224,,M,E503 E504 E508,horizon cleared [V]: sky ends on an object or the frame edge
+500,S05,move,K3_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",5 521 195 280,33,561,139,200,,,,M,E505 E509,
+500,S05,move,K1_head,hand,,,483,574,128,83,,,,V,E507 E508,key not clean (iou 0.767 share 0.91): hand box
+500,S05,move,frame,geom,,,,,,,,112 815 477 837;438 528 438 321;23 445 108 624,,M,E503 E504 E508,horizon cleared [V]: sky ends on an object or the frame edge
+515,S05,move,K1_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",248 538 192 129,276,562,136,81,,,,M,E505 E509,
+530,S05,move,K4_head,hand,,,523,449,160,101,,,,V,E507 E508 E609,from 532 moved by flow +43 +14 px; key not clean (iou 0.661 share 0.998): hand box
+545,S05,move,K4_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",160 392 291 157,202,416,207,109,,,,M,E505 E509 E609,from 547 moved by flow +28 -13 px
+556,S05,mid,K4_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",67 384 263 201,105,413,187,143,,,,M,E505 E509 E609,from 562 moved by flow -23 -40 px
+556,S05,mid,frame,geom,,,,,,,,285 332 711 310;270 1087 604 1136,,M,E503 E504 E508 E609,
+560,S05,move,K4_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",77 406 269 207,116,436,191,147,,,,M,E505 E509 E609,from 562 moved by flow -10 -16 px
+560,S05,move,frame,geom,,,,,,,,298 40 500 14;0 1089 158 1113,,M,E503 E504 E508 E609,
+575,S05,move,K4_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",167 532 276 213,207,563,196,151,,,,M,E505 E509 E609,from 577 moved by flow -8 -10 px
+575,S05,move,frame,geom,,,,,,,,0 1235 241 1277;352 150 587 119,,M,E503 E504 E508 E609,
+590,S05,move,K4_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",121 568 382 193,176,596,272,137,,,,M,E505 E509 E609,from 592 moved by flow +2 +7 px
+605,S05,move,K4_head,hand,,,0,215,421,323,,,,V,E507 E508 E609,from 607 moved by flow +0 +1 px; key not clean (iou 1.0 share 0.543): hand box
+620,S05,move,wheel_lip,key,"hsv:212-245,0.4-1,0.3-1;open=2;close=3",356 241 297 711,399,343,214,609,,,,M,E505 E509 E609,from 622 moved by flow +0 +0 px
+620,S05,move,frame,geom,,,,,,,,357 515 404 284;399 670 400 443;0 580 196 575,,M,E503 E504 E508 E609,
+635,S05,move,wheel_lip,key,"hsv:212-245,0.4-1,0.3-1;open=2;close=3",267 198 369 761,312,307,271,652,,,,M,E505 E509 E609,from 637 moved by flow +0 +0 px
+635,S05,move,frame,geom,,,,,,,,254 1172 274 943;408 242 597 242,,M,E503 E504 E508 E609,
+642,S05,last,wheel_lip,key,"hsv:212-245,0.4-1,0.3-1;open=2;close=3",229 229 397 725,277,333,292,621,,,,M,E505 E509,
+642,S05,last,frame,geom,,,,,,,,267 849 314 578,,M,E503 E504 E508,
+643,S07,first,wheel_lip,key,"hsv:212-245,0.4-1,0.3-1;open=2;close=3",225 260 395 689,273,359,290,590,,,,M,E505 E509,
+643,S07,first,frame,geom,,,,,,,,408 237 599 237;316 559 341 419,,M,E503 E504 E508,
+649,S07,mid,wheel_lip,key,"hsv:212-245,0.4-1,0.3-1;open=2;close=3",324 20 396 969,324,159,396,818,,,,M,E505 E509,
+649,S07,mid,frame,geom,,,,,,,,1 266 144 514;1 711 144 787,,M,E503 E504 E508,
+655,S07,last,none,none,,,,,,,,,,V,E507 E508,whip blur
+656,S08,first,none,none,,,,,,,,,,V,E507 E508,whip blur
+671,S08,move,loco_boiler,key,"hsv:212-245,0.4-1,0.3-1;open=2;close=3",0 0 564 656,24,21,450,529,,,,M,E505 E509,
+686,S08,move,loco_boiler,hand,,,138,287,449,474,,,,V,E507 E508,key not clean (iou 0.55 share 0.91): hand box
+692,S08,mid,loco_boiler,key,"hsv:212-245,0.4-1,0.3-1;open=2;close=3",220 229 427 514,281,303,305,366,,,,M,E505 E509,
+692,S08,mid,frame,geom,,,,,,,,299 414 459 638;518 1053 717 1025,,M,E503 E504 E508,
+701,S08,move,loco_boiler,key,"hsv:212-245,0.4-1,0.3-1;open=2;close=3",262 296 451 542,327,374,321,386,,,,M,E505 E509,
+701,S08,move,frame,geom,,,,,,,,299 426 525 762,,M,E503 E504 E508,
+716,S08,move,loco_boiler,key,"hsv:212-245,0.4-1,0.3-1;open=2;close=3",313 372 407 335,381,420,339,239,,,,M,E505 E509,
+728,S08,last,none,none,,,,,,,,,,V,E507 E508,whip blur
+729,S09,first,none,none,,,,,,,,,,V,E507 E508,whip blur
+744,S09,move,wheel,key,"hsv:340-12,0.6-1,0.35-1;open=2;close=3",0 237 720 615,51,325,573,439,,,,M,E505 E509,
+755,S09,mid,wheel,key,"hsv:340-12,0.6-1,0.35-1;open=2;close=3",0 0 720 907,0,110,720,664,,,,M,E505 E509,
+759,S09,move,wheel,key,"hsv:340-12,0.6-1,0.35-1;open=2;close=3",0 401 720 434,0,463,713,310,,,,M,E505 E509,
+774,S09,move,wheel,key,"hsv:340-12,0.6-1,0.35-1;open=2;close=3",111 61 264 377,149,61,188,323,,,,M,E505 E509,
+781,S09,last,none,none,,,,,,,,,,V,E507 E508,whip blur
+782,S10,first,none,none,,,,,,,,,,V,E507 E508,whip blur
+792,S10,mid,wagons,hand,,,0,40,720,560,,,,V,E507 E508,
+797,S10,move,none,none,,,,,,,,,,V,E507 E508,whip blur
+802,S10,last,none,none,,,,,,,,,,V,E507 E508,whip blur
+803,S11,first,none,none,,,,,,,,,,V,E507 E508,whip blur
+818,S11,move,wheel,key,"hsv:212-245,0.4-1,0.3-1;open=2;close=3",157 270 563 677,251,367,469,573,,,,M,E505 E509,
+827,S11,mid,none,none,,,,,,,,,,V,E507 E508,whip blur
+833,S11,move,none,none,,,,,,,,,,V,E507 E508,whip blur
+848,S11,move,cab_window,key,"hsv:212-245,0.4-1,0.3-1;open=2;close=3",237 36 339 517,286,110,241,369,,,,M,E505 E509,
+848,S11,move,frame,geom,,,,,,,,0 1225 396 1225,,M,E503 E504 E508,
+851,S11,last,K1_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",390 258 330 241,439,293,242,171,,,,M,E505 E509,
+852,S12,first,K1_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",330 309 334 241,378,344,238,171,,,,M,E505 E509,
+867,S12,move,K1_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",122 457 271 213,161,488,193,151,,,,M,E505 E509,
+867,S12,move,frame,geom,,,,,,,,191 1057 555 1141;629 719 629 504,,M,E503 E504 E508,
+882,S12,move,K1_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",323 490 189 149,350,514,135,101,,,,M,E505 E509,
+897,S12,move,K1_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",403 542 133 127,427,566,85,79,,,,M,E505 E509,
+897,S12,move,frame,geom,,,,,,,339.8,569 849 569 545,,M+V,E503 E504 E508,
+912,S12,move,K1_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",304 515 164 110,328,539,116,62,,,,M,E505 E509,
+912,S12,move,frame,geom,,,,,,,375.4,184 940 521 1277;493 665 710 758;169 941 221 1123,,M+V,E503 E504 E508,
+927,S12,move,K1_head,hand,,,347,479,68,132,,,,V,E507 E508,key not clean (iou 0.97 share 0.583): hand box
+927,S12,move,frame,geom,,,,,,,421.9,255 954 469 1168;463 696 718 805;97 557 283 557,,M+V,E503 E504 E508,
+942,S12,move,K1_head,hand,,,342,524,67,92,,,,V,E507 E508,key not clean (iou 0.598 share 0.626): hand box
+942,S12,move,frame,geom,,,,,,,449.2,442 940 571 1094;429 621 579 647,,M+V,E503 E504 E508,
+957,S12,move,K1_head,hand,,,290,556,66,76,,,,V,E507 E508,key not clean (iou 0.754 share 0.979): hand box
+972,S12,move,K1_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",359 497 151 143,383,521,103,95,,,,M,E505 E509,
+987,S12,move,K1_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",520 301 157 129,544,325,109,81,,,,M,E505 E509,
+1002,S12,move,tenderL,hand,,,0,320,280,920,,,,V,E507 E508,
+1002,S12,move,tenderR,hand,,,500,340,220,860,,,,V,E507 E508,
+1002,S12,move,frame,geom,,,,,,,,277 458 359 131;453 196 528 442;235 351 338 119,,M,E503 E504 E508,
+1017,S12,move,tenderL,hand,,,0,320,280,920,,,,V,E507 E508,
+1017,S12,move,tenderR,hand,,,500,340,220,860,,,,V,E507 E508,
+1017,S12,move,frame,geom,,,,,,,,485 114 597 380;246 337 351 70;449 93 519 363,,M,E503 E504 E508,
+1032,S12,move,tenderL,hand,,,0,320,280,920,,,,V,E507 E508,
+1032,S12,move,tenderR,hand,,,500,340,220,860,,,,V,E507 E508,
+1032,S12,move,frame,geom,,,,,,,,465 176 555 513;496 184 614 456;276 395 356 187,,M,E503 E504 E508,
+1038,S12,mid,tenderL,hand,,,0,320,280,920,,,,V,E507 E508,
+1038,S12,mid,tenderR,hand,,,500,340,220,860,,,,V,E507 E508,
+1038,S12,mid,frame,geom,,,,,,,,476 218 568 529;520 261 637 502;203 848 275 621,,M,E503 E504 E508,
+1047,S12,move,tenderL,hand,,,0,360,280,900,,,,V,E507 E508,
+1047,S12,move,frame,geom,,,,,,,,527 366 637 685;550 349 701 615;334 611 416 384,,M,E503 E504 E508,
+1062,S12,move,tenderL,hand,,,0,360,280,900,,,,V,E507 E508,
+1062,S12,move,frame,geom,,,,,,,255.8,577 431 718 763;151 1211 260 940;186 840 305 642,,M+V,E503 E504 E508,
+1077,S12,move,K4_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",259 554 115 133,283,578,67,85,,,,M,E505 E509,
+1077,S12,move,frame,geom,,,,,,,257.6,122 1278 274 944;140 849 278 678;630 488 719 654,,M+V,E503 E504 E508,
+1092,S12,move,K4_head,hand,,,292,514,140,129,,,,V,E507 E508,key not clean (iou 0.26 share 0.956): hand box
+1092,S12,move,frame,geom,,,,,,,288.9,121 1278 252 1020;338 668 455 528,,M+V,E503 E504 E508,
+1107,S12,move,K4_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",239 520 248 172,275,545,176,122,,,,M,E505 E509,
+1107,S12,move,frame,geom,,,,,,,278.7,398 827 516 605;319 763 479 572;564 785 604 633,,M+V,E503 E504 E508,
+1122,S12,move,K4_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",234 525 171 144,259,549,121,96,,,,M,E505 E509,
+1122,S12,move,frame,geom,,,,,,,286.1,190 1147 190 940;422 849 513 681;325 274 491 298,,M+V,E503 E504 E508,
+1137,S12,move,K4_head,hand,,,244,536,129,110,,,,V,E507 E508,key not clean (iou 0.887 share 0.926): hand box
+1137,S12,move,frame,geom,,,,,,,296.2,442 847 559 627;216 661 216 412;0 763 196 671,,M+V,E503 E504 E508,
+1152,S12,move,K4_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",201 511 202 160,230,535,144,112,,,,M,E505 E509,
+1152,S12,move,frame,geom,,,,,,,298.2,381 956 613 1188;194 607 194 368;195 1134 328 940,,M+V,E503 E504 E508,
+1167,S12,move,K4_head,hand,,,212,452,166,196,,,,V,E507 E508,key not clean (iou 0.872 share 0.932): hand box
+1167,S12,move,frame,geom,,,,,,,,183 1184 348 940;90 1204 90 941;253 272 478 316,,M,E503 E504 E508,
+1182,S12,move,K4_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",196 458 224 208,228,488,160,148,,,,M,E505 E509,
+1182,S12,move,frame,geom,,,,,,,,442 996 645 1199;218 1150 324 971,,M,E503 E504 E508,
+1197,S12,move,sign,hand,,,92,176,56,64,,,,V,E507 E508,box redrawn after viewing
+1212,S12,move,sign,hand,,,88,262,64,72,,,,V,E507 E508,box redrawn after viewing
+1225,S12,last,none,none,,,,,,,,,,V,E507 E508,whip blur
+1226,S13,first,none,none,,,,,,,,,,V,E507 E508,whip blur
+1241,S13,move,K5_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",275 499 244 145,310,523,174,97,,,,M,E505 E509,
+1241,S13,move,frame,geom,,,,,,,,96 716 623 804;659 718 667 497,,M,E503 E504 E508,horizon cleared [V]: sky ends on an object or the frame edge
+1247,S13,mid,K5_head,hand,,,306,507,181,111,,,,V,E507 E508,key not clean (iou 0.825 share 0.966): hand box
+1247,S13,mid,frame,geom,,,,,,,,17 732 651 810;689 654 694 499,,M,E503 E504 E508,horizon cleared [V]: sky ends on an object or the frame edge
+1256,S13,move,K5_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",315 476 167 165,339,500,119,117,,,,M,E505 E509,
+1256,S13,move,frame,geom,,,,,,,,0 775 421 801;705 633 710 488,,M,E503 E504 E508,horizon cleared [V]: sky ends on an object or the frame edge
+1269,S13,last,wheel,key,"hsv:340-12,0.6-1,0.35-1;open=2;close=3",124 1082 363 198,176,1115,259,165,,,,M,E505 E509,
+1270,S14,first,wheel,key,"hsv:340-12,0.6-1,0.35-1;open=2;close=3",0 876 576 404,38,918,448,342,,,,M,E505 E509,
+1280,S14,mid,wheel,key,"hsv:340-12,0.6-1,0.35-1;open=2;close=3",442 473 278 440,489,536,231,377,,,,M,E505 E509,
+1285,S14,move,wheel,key,"hsv:340-12,0.6-1,0.35-1;open=2;close=3",0 458 305 418,0,518,254,298,,,,M,E505 E509,
+1291,S14,last,none,none,,,,,,,,,,V,E507 E508,whip blur
+1292,S15,first,none,none,,,,,,,,,,V,E507 E508,whip blur
+1307,S15,move,none,none,,,,,,,,,,V,E507 E508,whip blur
+1322,S15,move,wheel,key,"hsv:212-245,0.4-1,0.3-1;open=2;close=3",229 0 491 1020,311,0,409,1020,,,,M,E505 E509,
+1337,S15,move,wheel,key,"hsv:212-245,0.4-1,0.3-1;open=2;close=3",242 312 367 628,294,402,262,480,,,,M,E505 E509,
+1352,S15,move,wheel,key,"hsv:212-245,0.4-1,0.3-1;open=2;close=3",262 0 458 1020,295,0,391,1020,,,,M,E505 E509,
+1354,S15,mid,wheel,key,"hsv:212-245,0.4-1,0.3-1;open=2;close=3",274 0 446 1004,317,80,403,924,,,,M,E505 E509,
+1367,S15,move,wheel,key,"hsv:212-245,0.4-1,0.3-1;open=2;close=3",351 0 369 1020,407,0,313,1020,,,,M,E505 E509,
+1367,S15,move,frame,geom,,,,,,,,547 961 719 1062;168 72 187 253;143 570 247 714,,M,E503 E504 E508,
+1382,S15,move,wheel,hand,,,280,0,440,980,,,,V,E507 E508,
+1397,S15,move,wheel_spokes,key,"hsv:340-12,0.6-1,0.35-1;open=2;close=3",205 149 227 462,238,215,161,330,,,,M,E505 E509,
+1412,S15,move,none,none,,,,,,,,,,V,E507 E508,no subject separates (blur)
+1416,S15,last,none,none,,,,,,,,,,V,E507 E508,no subject separates (blur)
+1417,S16,first,none,none,,,,,,,,,,V,E507 E508,no subject separates (blur)
+1432,S16,move,loco,hand,,,80,0,640,920,,,,V,E507 E508,
+1447,S16,move,loco,hand,,,0,0,720,690,,,,V,E507 E508,box redrawn after viewing
+1447,S16,move,frame,geom,,,,,,,,32 335 390 401,,M,E503 E504 E508,
+1462,S16,move,loco,hand,,,0,240,720,680,,,,V,E507 E508,
+1471,S16,mid,loco,hand,,,0,80,720,880,,,,V,E507 E508,
+1477,S16,move,loco,hand,,,0,0,720,900,,,,V,E507 E508,
+1492,S16,move,loco,hand,,,0,240,600,560,,,,V,E507 E508,
+1492,S16,move,frame,geom,,,,,,,,286 586 715 417,,M,E503 E504 E508,horizon cleared [V]: sky ends on an object or the frame edge
+1507,S16,move,loco,hand,,,0,260,620,560,,,,V,E507 E508,
+1507,S16,move,K4_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",290 169 126 100,314,193,78,52,,,,M,E505 E509,
+1507,S16,move,frame,geom,,,,,,,,291 607 718 452,,M,E503 E504 E508,horizon cleared [V]: sky ends on an object or the frame edge
+1522,S16,move,K4_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",278 196 117 104,302,220,69,56,,,,M,E505 E509,
+1522,S16,move,loco,hand,,,0,280,620,520,,,,V,E507 E508,
+1522,S16,move,frame,geom,,,,,,,,399 751 719 622,,M,E503 E504 E508,
+1525,S16,last,none,none,,,,,,,,,,V,E507 E508,whip blur
+1526,S17,first,none,none,,,,,,,,,,V,E507 E508,whip blur
+1541,S17,move,loco_red,hand,,,0,560,560,520,,,,V,E507 E508,
+1541,S17,move,frame,geom,,,,,,,187.4,287 178 660 213;148 1118 401 1008,,M+V,E503 E504 E508,
+1550,S17,mid,loco_teal,hand,,,0,380,699,200,,,,V,E507 E508 E609,from 1556 moved by flow -21 +0 px
+1556,S17,move,loco_teal,hand,,,0,380,720,200,,,,V,E507 E508,
+1556,S17,move,frame,geom,,,,,,,,33 546 364 546,,M,E503 E504 E508,horizon cleared [V]: sky ends on an object or the frame edge
+1571,S17,move,K4_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",39 576 293 222,81,608,209,159,,,,M,E505 E509,
+1571,S17,move,loco_teal,key,"hsv:180-206,0.5-1,0.3-1;open=2;close=3",478 181 242 419,519,241,201,299,,,,M,E505 E509,
+1575,S17,last,K4_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",198 535 353 277,249,575,251,197,,,,M,E505 E509 E609,from 1571 moved by flow +48 -0 px
+1575,S17,last,loco_teal,key,"hsv:180-206,0.5-1,0.3-1;open=2;close=3",352 76 368 496,414,147,306,354,,,,M,E505 E509 E609,from 1571 moved by flow +48 -0 px
+1576,S17b,first,K4_head,hand,,,269,575,251,197,,,,V,E507 E508 E609,key picks a strip off the face in whip blur [V]: hand box from 1575 moved by flow +20 0 px
+1576,S17b,first,loco_teal,key,"hsv:180-206,0.5-1,0.3-1;open=2;close=3",363 42 357 521,423,117,297,371,,,,M,E505 E509 E609,from 1571 moved by flow +67 -0 px
+1581,S17b,mid,wheel,key,"hsv:212-245,0.4-1,0.3-1;open=2;close=3",268 398 360 342,320,447,256,244,,,,M,E505 E509 E609,from 1586 moved by flow -3 +0 px
+1587,S17b,last,wheel,key,"hsv:212-245,0.4-1,0.3-1;open=2;close=3",203 348 462 206,269,378,330,146,,,,M,E505 E509,
+1587,S17b,last,frame,geom,,,,,,,,40 73 87 258,,M,E503 E504 E508,
+1588,S18,first,wheel,key,"hsv:212-245,0.4-1,0.3-1;open=2;close=3",185 350 468 193,252,378,334,137,,,,M,E505 E509,
+1588,S18,first,frame,geom,,,,,,,,50 97 90 243,,M,E503 E504 E508,
+1633,S18,move,wheel,hand,,,169,379,372,464,,,,V,E507 E508,key not clean (iou 0.701 share 0.939): hand box
+1633,S18,move,frame,geom,,,,,,,,0 1177 158 1017;276 1155 451 1116;545 579 560 439,,M,E503 E504 E508,
+1678,S18,move,wheelset,key,"hsv:212-245,0.4-1,0.3-1;open=2;close=3",0 208 720 749,38,315,591,549,,,,M,E505 E509,
+1678,S18,move,frame,geom,,,,,,,351.0,5 940 145 1278;252 735 457 848;152 838 351 831,,M+V,E503 E504 E508,
+1693,S18,move,wheelset,hand,,,86,464,484,365,,,,V,E507 E508,key not clean (iou 0.992 share 0.543): hand box
+1708,S18,move,wheelset,key,"hsv:212-245,0.4-1,0.3-1;open=2;close=3",181 327 437 410,244,386,311,292,,,,M,E505 E509,
+1723,S18,move,wheelset,key,"hsv:212-245,0.4-1,0.3-1;open=2;close=3",159 270 217 243,190,305,155,173,,,,M,E505 E509,
+1723,S18,move,O2y,key,"hsv:45-66,0.45-1,0.8-1",294 412 130 102,318,436,82,54,,,,M,E505 E509,
+1738,S18,move,O2y,key,"hsv:45-66,0.45-1,0.8-1",172 325 391 256,228,362,279,182,,,,M,E505 E509,
+1738,S18,move,O2m,key,"hsv:140-178,0.3-1,0.7-1",69 370 334 245,117,405,238,175,,,,M,E505 E509,
+1738,S18,move,wheelset,key,"hsv:212-245,0.4-1,0.3-1;open=2;close=3",85 199 202 241,114,234,144,171,,,,M,E505 E509,
+1738,S18,move,frame,geom,,,,,,,,277 1081 283 1271;313 849 342 663;551 1220 716 1246,,M,E503 E504 E508,
+1753,S18,move,O2y,key,"hsv:45-66,0.45-1,0.8-1",106 210 614 686,202,308,476,490,,,,M,E505 E509,
+1753,S18,move,O2m,key,"hsv:140-178,0.3-1,0.7-1",7 254 553 696,86,354,398,509,,,,M,E505 E509,
+1753,S18,move,wheelset,hand,,,78,223,116,132,,,,V,E507 E508,key not clean (iou 0.791 share 0.881): hand box
+1753,S18,move,frame,geom,,,,,,,,221 1271 311 988;272 848 283 554;154 573 356 775,,M,E503 E504 E508,
+1768,S18,move,O2y,key,"hsv:45-66,0.45-1,0.8-1",134 160 586 805,227,275,493,690,,,,M,E505 E509,
+1768,S18,move,O2m,key,"hsv:140-178,0.3-1,0.7-1",0 155 563 811,13,271,465,624,,,,M,E505 E509,
+1768,S18,move,wheelset,key,"hsv:212-245,0.4-1,0.3-1;open=2;close=3",80 79 217 278,104,119,162,198,,,,M,E505 E509,
+1768,S18,move,frame,geom,,,,,,,,84 393 183 763;194 968 212 1275;480 1220 719 1252,,M,E503 E504 E508,
+1783,S18,move,O2y,key,"hsv:45-66,0.45-1,0.8-1",202 167 518 797,289,281,431,643,,,,M,E505 E509,
+1783,S18,move,O2m,key,"hsv:140-178,0.3-1,0.7-1",0 126 563 845,15,247,463,649,,,,M,E505 E509,
+1783,S18,move,wheelset,key,"hsv:212-245,0.4-1,0.3-1;open=2;close=3",121 43 273 334,145,91,210,238,,,,M,E505 E509,
+1798,S18,move,none,none,,,,,,,,,,V,E507 E508,whip blur
+1813,S18,move,wheel,key,"hsv:212-245,0.4-1,0.3-1;open=2;close=3",294 0 403 1002,352,91,287,779,,,,M,E505 E509,
+1828,S18,move,wheel,key,"hsv:212-245,0.4-1,0.3-1;open=2;close=3",323 0 362 1020,374,0,259,879,,,,M,E505 E509,
+1828,S18,move,frame,geom,,,,,,,,324 11 348 241;376 251 405 80,,M,E503 E504 E508,
+1843,S18,move,wheel,key,"hsv:212-245,0.4-1,0.3-1;open=2;close=3",285 0 432 1020,344,0,311,876,,,,M,E505 E509,
+1843,S18,move,frame,geom,,,,,,,,494 458 506 286;381 407 396 574;384 381 420 533,,M,E503 E504 E508,
+1858,S18,move,wheel,key,"hsv:212-245,0.4-1,0.3-1;open=2;close=3",191 0 529 1020,278,0,434,883,,,,M,E505 E509,
+1858,S18,move,frame,geom,,,,,,,,363 303 405 489;478 521 497 377,,M,E503 E504 E508,
+1872,S18,mid,wheel,key,"hsv:212-245,0.4-1,0.3-1;open=2;close=3",384 0 336 1020,424,0,276,878,,,,M,E505 E509,
+1873,S18,move,wheel,key,"hsv:212-245,0.4-1,0.3-1;open=2;close=3",384 0 336 1020,438,0,266,864,,,,M,E505 E509,
+1888,S18,move,wheelset,key,"hsv:212-245,0.4-1,0.3-1;open=2;close=3",0 162 630 803,0,277,525,665,,,,M,E505 E509,
+1888,S18,move,frame,geom,,,,,,,,669 565 669 379;93 825 275 819;119 740 262 765,,M,E503 E504 E508,
+1903,S18,move,wheelset,hand,,,101,436,472,478,,,,V,E507 E508,key not clean (iou 0.84 share 0.645): hand box
+1903,S18,move,frame,geom,,,,,,,433.1,84 1122 387 1143,,M+V,E503 E504 E508,
+1918,S18,move,wheelset,key,"hsv:212-245,0.4-1,0.3-1;open=2;close=3",0 325 708 613,79,413,524,513,,,,M,E505 E509,
+1918,S18,move,frame,geom,,,,,,,,111 1028 429 1033;322 485 506 440,,M,E503 E504 E508,
+1933,S18,move,wheelset,key,"hsv:212-245,0.4-1,0.3-1;open=2;close=3",0 277 684 669,0,373,580,570,,,,M,E505 E509,
+1933,S18,move,frame,geom,,,,,,,,201 679 404 663;263 485 451 439;141 704 147 847,,M,E503 E504 E508,
+1948,S18,move,wheelset,key,"hsv:212-245,0.4-1,0.3-1;open=2;close=3",0 212 720 745,0,319,646,638,,,,M,E505 E509,point moved after viewing
+1948,S18,move,frame,geom,,,,,,,,236 942 457 942,,M,E503 E504 E508,
+1963,S18,move,wheelset,hand,,,0,307,555,652,,,,V,E507 E508,key not clean (iou 1.0 share 0.551): hand box
+1963,S18,move,frame,geom,,,,,,,,80 956 405 956;521 439 545 748;233 474 444 424,,M,E503 E504 E508,
+1978,S18,move,wheelset,hand,,,0,313,552,645,,,,V,E507 E508,key not clean (iou 1.0 share 0.55): hand box
+1978,S18,move,O3,key,"hsv:45-66,0.45-1,0.8-1",513 622 74 266,537,660,29,228,,,,M,E505 E509,
+1978,S18,move,frame,geom,,,,,,,,523 312 560 789;110 837 362 828,,M,E503 E504 E508,
+1993,S18,move,wheelset,hand,,,0,398,556,543,,,,V,E507 E508 E609,"key not clean (centroid shift 0.098, share 0.687 under CRF 28): hand box"
+1993,S18,move,O3,key,"hsv:45-66,0.45-1,0.8-1",524 678 69 201,548,707,22,172,,,,M,E505 E509,
+1993,S18,move,frame,geom,,,,,,,,135 1195 432 1215;511 487 532 730;528 379 681 363,,M,E503 E504 E508,
+2008,S18,move,wheelset,key,"hsv:212-245,0.4-1,0.3-1;open=2;close=3",29 566 581 332,112,614,417,284,,,,M,E505 E509,
+2008,S18,move,frame,geom,,,,,,,,182 1040 447 1038;524 699 540 839,,M,E503 E504 E508,horizon cleared [V]: sky ends on an object or the frame edge
+2023,S18,move,O4y,key,"hsv:45-72,0.12-1,0.85-1",489 181 113 524,513,256,65,374,,,,M,E505 E509,
+2023,S18,move,wheelset,key,"hsv:212-245,0.4-1,0.3-1;open=2;close=3",222 652 406 231,280,685,292,198,,,,M,E505 E509,
+2038,S18,move,O4y,key,"hsv:45-72,0.12-1,0.85-1",524 147 101 511,548,218,53,367,,,,M,E505 E509,
+2038,S18,move,wheelset,key,"hsv:212-245,0.4-1,0.3-1;open=2;close=3",255 594 391 299,311,637,297,256,,,,M,E505 E509,
+2053,S18,move,O4y,hand,,,522,208,35,297,,,,V,E507 E508,key not clean (iou 0.48 share 0.962): hand box
+2053,S18,move,wheelset,hand,,,341,557,249,263,,,,V,E507 E508,key not clean (iou 0.832 share 0.75): hand box
+2068,S18,move,K1_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",372 659 188 146,399,683,134,98,,,,M,E505 E509,
+2083,S18,move,K1_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",214 505 216 155,245,529,154,107,,,,M,E505 E509,
+2083,S18,move,frame,geom,,,,,,,,486 717 718 727,,M,E503 E504 E508,horizon cleared [V]: sky ends on an object or the frame edge
+2098,S18,move,K1_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",137 242 276 186,177,269,196,132,,,,M,E505 E509,
+2113,S18,move,cup,key,"hsv:0-360,0-0.2,0.72-1;close=5",506 596 100 106,530,620,52,58,,,,M,E505 E509,
+2113,S18,move,frame,geom,,,,,,,,361 753 589 748,,M,E503 E504 E508,
+2128,S18,move,cup,key,"hsv:0-360,0-0.2,0.72-1;close=5",116 500 124 128,140,524,76,80,,,,M,E505 E509,
+2128,S18,move,frame,geom,,,,,,,,6 1156 719 1068,,M,E503 E504 E508,
+2143,S18,move,cup,key,"hsv:0-360,0-0.2,0.72-1;close=5",420 779 124 95,440,803,80,71,,,,M,E505 E509,
+2143,S18,move,frame,geom,,,,,,,,1 1231 717 1013,,M,E503 E504 E508,
+2156,S18,last,cup,key,"hsv:0-360,0-0.2,0.72-1;close=5",497 490 114 119,521,514,66,71,,,,M,E505 E509,
+2156,S18,last,frame,geom,,,,,,,,70 417 603 239,,M,E503 E504 E508,
+2157,S19,first,cup,key,"hsv:0-360,0-0.2,0.72-1;close=5",487 475 113 119,511,499,65,71,,,,M,E505 E509,
+2157,S19,first,frame,geom,,,,,,,,105 1278 715 974;28 298 504 144,,M,E503 E504 E508,
+2164,S19,mid,crate_wheel,hand,,,90,470,560,340,,,,V,E507 E508,
+2164,S19,mid,frame,geom,,,,,,,,459 399 658 475;212 241 389 132;616 849 718 678,,M,E503 E504 E508,
+2172,S19,last,none,none,,,,,,,,,,V,E507 E508,whip blur
+2173,S20,first,none,none,,,,,,,,,,V,E507 E508,whip blur
+2188,S20,move,K1_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",251 634 155 158,275,658,107,110,,,,M,E505 E509,
+2188,S20,move,frame,geom,,,,,,,,110 1099 391 940;108 1102 398 1243;366 454 366 193,,M,E503 E504 E508,
+2203,S20,move,K1_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",204 676 150 125,228,700,102,77,,,,M,E505 E509,
+2218,S20,move,none,none,,,,,,,,,,V,E507 E508,no subject separates (blur)
+2233,S20,move,crates,hand,,,128,428,120,140,,,,V,E507 E508,box redrawn after viewing
+2243,S20,mid,K4_head,hand,,,360,569,95,47,,,,V,E507 E508,key not clean (iou 0.773 share 0.949): hand box
+2243,S20,mid,frame,geom,,,,,,,104.6,159 1279 493 940;149 684 304 719,,M+V,E503 E504 E508,
+2248,S20,move,K4_head,hand,,,367,574,97,48,,,,V,E507 E508,key not clean (iou 0.701 share 0.969): hand box
+2248,S20,move,frame,geom,,,,,,,,129 1279 512 940,,M,E503 E504 E508,
+2263,S20,move,K4_head,hand,,,390,595,126,61,,,,V,E507 E508,key not clean (iou 0.898 share 0.997): hand box
+2263,S20,move,frame,geom,,,,,,,,76 1243 635 940;476 614 651 623,,M,E503 E504 E508,
+2278,S20,move,K4_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",363 591 181 131,389,615,129,83,,,,M,E505 E509,
+2278,S20,move,frame,geom,,,,,,,,0 1237 719 1024;256 790 322 567;45 971 210 981,,M,E503 E504 E508,
+2293,S20,move,K4_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",228 573 236 284,262,614,168,202,,,,M,E505 E509,
+2293,S20,move,frame,geom,,,,,,,,3 1246 719 1060;469 819 621 742;195 1067 356 1077,,M,E503 E504 E508,
+2308,S20,move,K4_head,key,"hsv:0-360,0-0.2,0.72-1;close=5",258 582 193 154,286,606,137,106,,,,M,E505 E509,
+2308,S20,move,frame,geom,,,,,,,453.9,0 1250 716 1071;418 697 633 704;477 828 637 747,,M+V,E503 E504 E508,
+2314,S20,last,none,none,,,,,,,,,,V,E507 E508,whip blur
+2315,S21,first,none,none,,,,,,,,,,V,E507 E508,whip blur
+2323,S21,mid,none,none,,,,,,,,,,V,E507 E508,no subject separates (blur)
+2330,S21,move,wheel,hand,,,430,650,100,150,,,,V,E507 E508,
+2330,S21,move,frame,geom,,,,,,,347.3,339 1279 387 940;94 842 339 722;707 734 707 553,,M+V,E503 E504 E508,
+2332,S21,last,wheel,hand,,,430,650,100,150,,,,V,E507 E508,
+2332,S21,last,frame,geom,,,,,,,349.0,340 1273 386 940;80 849 310 735,,M+V,E503 E504 E508,
+2333,S22,first,wheel,hand,,,430,650,100,150,,,,V,E507 E508,
+2333,S22,first,frame,geom,,,,,,,348.2,340 1271 386 940;82 848 326 728,,M+V,E503 E504 E508,
+2337,S22,mid,locoL,hand,,,0,380,240,600,,,,V,E507 E508,
+2337,S22,mid,locoR,hand,,,520,330,200,600,,,,V,E507 E508,
+2337,S22,mid,frame,geom,,,,,,,443.7,418 942 653 1177;579 1015 717 1255;3 1170 3 943,,M+V,E503 E504 E508,
+2342,S22,last,locoL,hand,,,0,380,200,560,,,,V,E507 E508,
+2342,S22,last,locoR,hand,,,500,350,220,560,,,,V,E507 E508,

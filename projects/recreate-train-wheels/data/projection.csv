@@ -1,0 +1,49 @@
+F,element,tier_now,tier_after,capped_by,pass_rule_met
+F100,Format and clock,Pass,Pass,nothing: exact frame count and codecs are set by encode.mjs,yes
+F101,Edits,Off,"Pass, Close risk on whips",whip centres need the speed peak on the measured frame (+-1 f); moving dissolves measured Pass on D17 and D18 (E955),likely
+F102,Shots and camera beats,Missing,Close,99 beats keyed by hand; the flow median under-reads big motion over flat sky (E964); Pass needs speeds +-20 % and curve r >= 0.8 on every beat,no
+F103,Lens,untestable,untestable,FOV and height are [I]-Low in the original; the check leaves the denominator,n/a
+F104,Depth of field,Off,Close,needs matched staging (G17) and edges on the same objects; measured 0 tiers at probe frame 1660 (E978); toon has no lens pass,no
+F105,Motion blur,Off,Close,"estimator saturates near 11 px on rendered textures and caps at 48 px (E957, E889); shutter tuned per shot; x8 render cost",no
+F106,Look and grade,Off,Close,palette dE reads content colours: grade alone leaves S11 Off (E990); set colours and materials must match,no
+F107,Grain and vignette,Off,Off to Pass (scorer decides),"noise_std reads picture content at a fixed patch (E889, E724); falloff measured Pass with the vignette off (E985)",no
+F108,Lighting,Off,Close,"per-shot light rigs by hand (N3); rim and key:fill on the cast need the 3D cast (A7; proxy 1.02 vs 1.21, E983)",no
+F300,Captions,Off,Pass on most cards; some cards Close on glyph IoU,"measured Pass on 10 of 11 cards with style and font (E961); the 1-frame card C018b read Off on glyph IoU; Montserrat 800 glyph IoU p10 0.8965 is under the 0.9 Pass line (E312), so about 1 card in 10 may read Close; TT starts follow the take","unlikely: the gate needs all 150 cards to Pass, and E312 p10 0.8965 < 0.9"
+F301,Caption font,untestable,via F300,no scorer metric of its own (scored through F300),n/a
+F302,Caption dock and layout,untestable,via F300,no scorer metric of its own (scored through F300),n/a
+F303,"Caption fill, stroke and halo",untestable,via F300,no scorer metric of its own (scored through F300),n/a
+F304,Caption pop-in,untestable,via F300,"no scorer metric of its own; pop keys 1.107, 1.035, 1 set by the caption style item",n/a
+F305,Caption timing rule,untestable,via F300,cards mapped from measured frames through the time map (Step 7.6),n/a
+F310,Narration take,untestable,"reported, not scored",set by your read: drift per word is reported (Step 2 bar),n/a
+F311,Narration pace by window and paragraph,untestable,"reported, not scored",set by your read,n/a
+F312,Edit timing against phrase onsets,TT row (not in RT),Pass,the time map keeps each edit offset from its anchoring word; limited by word-onset accuracy of the take transcript,likely
+F320,"Mix loudness, voice/bed balance and SFX cue timing",TT row (not in RT),Close,"loudness range 3.2 LU comes from the take (a constant bed gives 0.4, E808); integrated, true peak and 25 of 25 cue frames measured within bands (E956)",uncertain
+F321,Voice/bed balance and ducking,untestable,listening check,ducking is ambiguous in the numbers (E344); needs your ears,n/a
+F322,Music,untestable,listening check,no tonal music measured (E346); a non-tonal bed works today (N4),n/a
+F323,SFX cues,untestable,listening check,cue timing is scored in F320; what each cue is needs your ears,n/a
+F330,O1 axle highlight,Off,Close,"glow width and alphas need tuning (core colour dE 8.2, E959); shape and draw-on by construction",no
+F331,O2y/O2m ground ribbons along the rails,Off,Close,ribbons not spiked; probe ribbons reached Close on 1 of 11 checks in a 9-minute build (E885),no
+F332,O3 tread line,not probed,Close,not probed; same overlay item,no
+F333,O4m/O4y translucent bars over the wheels,not probed,Close,not probed; translucent bars through the ribbon strip,no
+F334,O5 circle line round the rolling cup,untestable,view only,no reliable key in the original (view only),n/a
+F340,VX1 opening smoke puff,Close,"Close, Pass possible",duration tunable by plan numbers; exact puff shapes cannot be copied,no
+F341,VX2/VX3 yard shavings and steam,not probed,Close,not probed; exact shavings and steam shapes cannot be copied,no
+F342,VX4-VX6 wheel sparks and contact glow,not probed,Close,not probed; exact spark shapes cannot be copied,no
+F343,VX7/VX8 dust and hay burst,Off,Close,dust timing follows the plan (E960); hay preset not spiked,no
+F344,VX9 flange sparks,not probed,Close,not probed; exact spark shapes cannot be copied,no
+F345,VX10 closing smoke,not probed,Close,not probed; view only,no
+F350,Cast,Off,Close at best,"faces, mouths and poses modelled by hand; mouth agreement >= 85 % needs a mouth table; outline slope 5.0 vs 6.4 px per 100 px (E983)",no
+F351,K1 cap-goggles figure,untestable,"view, agent-checked",no scorer metric; lock sheet by eye at phone size,n/a
+F352,K2 peaked-cap bearded figure,untestable,"view, agent-checked",no scorer metric; lock sheet by eye at phone size,n/a
+F353,K3 top-hat figure,untestable,"view, agent-checked",no scorer metric; lock sheet by eye at phone size,n/a
+F354,K4 bowler figure,untestable,"view, agent-checked",no scorer metric; lock sheet by eye at phone size,n/a
+F355,K5 striped-cap driver,untestable,"view, agent-checked",no scorer metric; lock sheet by eye at phone size,n/a
+F356,Cast style,untestable,"view, agent-checked",no scorer metric; 3D toon style by eye,n/a
+F360,"Sets, props and vehicles (all items)",Off,Close,24 items built by hand; box IoU >= 0.7 needs matched staging; photographed surfaces need a tint (E963),no
+F361,"Locomotives, wagons and tender",untestable,view (via F360),no scorer metric of its own,n/a
+F362,Wheels and wheelsets,untestable,view (via F360),no scorer metric of its own,n/a
+F363,Sets and terrain,untestable,view (via F360),no scorer metric of its own,n/a
+F364,Small props,untestable,view (via F360),no scorer metric of its own,n/a
+F365,Skies,untestable,view (via F360),no scorer metric of its own,n/a
+F500,Composition on hero frames,Missing,Close,"rule 5 allows only start and end poses per beat, so mid-beat hero frames drift; colour keys flip on 1-3 % of frames (E725); 20 hand-rule boxes pending",no
+F501,Phone view at 360x640,Off,Close at best,Pass needs no visible difference at 360x640 and your confirmation,no

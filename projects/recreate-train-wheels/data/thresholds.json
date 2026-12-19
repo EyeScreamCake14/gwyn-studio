@@ -1,0 +1,939 @@
+{
+ "_about": "Frozen 1:1 bar for fidelity.py compare --thresholds (Step 2.14 calibration). Copied from 'The 1:1 bar' in prompts/recreate-reference-video-1to1-with-clyde.md Step 2. ",
+ "_status": "frozen",
+ "_changes": "data/threshold-changes.csv (old -> new, reason, E-ID); applied on top of fidelity.DEFAULT_THRESHOLDS and marked per sub-metric as _change",
+ "_how_read": "load_thresholds() merges every metric block key by key into fidelity.DEFAULT_THRESHOLDS. Keys starting with '_' are documentation only and are never read by a scorer.",
+ "_units": "f = frames (0-based decoded indices); px at 720x1280; shares of frame width/height; dE = CIEDE2000; LU, dBTP.",
+ "_kinds": {
+  "abs": "|cand - orig| <= pass -> Pass (3); <= close -> Close (2); else Off (1)",
+  "rel": "|cand - orig| / max(|orig|, floor) (0 if both below floor); graded as abs. With pass_abs / close_abs (REL_SLACK_RULE) Pass also when |cand - orig| <= pass_abs, Close when <= close_abs",
+  "abs+rel": "abs kinds with pass_rel / close_rel: the bound is max(pass, pass_rel x |orig|), Close likewise",
+  "max": "the value itself (a distance, dE, share) graded as abs",
+  "min": "the value itself (IoU, r, share): >= pass -> Pass; >= close -> Close; else Off",
+  "eq": "true -> Pass; false -> Off (close null: the bar gives no Close band)",
+  "view": "a [V] judgement from --views: 3 same at full size, 2 same at phone size only, 1 clearly different",
+  "missing": "an absent or unmeasurable candidate value is Missing (0)"
+ },
+ "_close_null": "close null means the bar gives no Close value, so anything outside Pass is Off.",
+ "_checks": "A check's tier is the lowest tier of its scored sub-metrics; a row's tier is the lowest of its checks. An original value tagged [I]-Low or [U] makes the check untestable (it leaves the denominator and is listed).",
+ "_verdict": "1:1 PASS: every Format, Edits, Edit timing, Captions and Sound check Passes; at least 90 % of all other checks Pass and none is Off or Missing; Phone view Passes (user-confirmed). CLOSE: at least 90 % of checks Pass or Close and none Missing. NOT 1:1: anything else. Only the latest RT and TT rounds together can earn 1:1 PASS; RT alone reports 'picture only'.",
+ "_rows": [
+  "format",
+  "edits",
+  "edit_timing",
+  "camera",
+  "composition",
+  "lens",
+  "dof",
+  "motion_blur",
+  "grade",
+  "lighting",
+  "grain_vignette",
+  "cast",
+  "sets_props",
+  "overlays",
+  "vfx",
+  "captions",
+  "sound",
+  "phone_view"
+ ],
+ "format": {
+  "_element": "Format",
+  "_cut": "both",
+  "_gate": true,
+  "_scope": "one check per cut ('cut RT' / 'cut TT')",
+  "_spec_rows": [
+   "F100"
+  ],
+  "_bar": "720x1280, 30/1 CFR, H.264+AAC; exactly N frames (RT) or take's last word + original's tail (TT) | Close: -",
+  "size": {
+   "kind": "eq",
+   "pass": null,
+   "close": null,
+   "_unit": "-",
+   "_pass_bar": "720x1280",
+   "_close_bar": null
+  },
+  "fps": {
+   "kind": "eq",
+   "pass": null,
+   "close": null,
+   "_unit": "-",
+   "_pass_bar": "r and avg frame rate 30/1",
+   "_close_bar": null
+  },
+  "cfr": {
+   "kind": "eq",
+   "pass": null,
+   "close": null,
+   "_unit": "s",
+   "_pass_bar": "every PTS gap 1/30 s (within 1 ms)",
+   "_close_bar": null
+  },
+  "vcodec": {
+   "kind": "eq",
+   "pass": null,
+   "close": null,
+   "_unit": "-",
+   "_pass_bar": "h264",
+   "_close_bar": null
+  },
+  "acodec": {
+   "kind": "eq",
+   "pass": null,
+   "close": null,
+   "_unit": "-",
+   "_pass_bar": "aac",
+   "_close_bar": null
+  },
+  "frames": {
+   "kind": "eq",
+   "pass": null,
+   "close": null,
+   "_unit": "f",
+   "_pass_bar": "RT: exactly N (= the original's decoded count); TT: timemap '# cand_frames' or inputs.tt_frames",
+   "_close_bar": null
+  }
+ },
+ "edits": {
+  "_element": "Edits",
+  "_cut": "RT",
+  "_gate": true,
+  "_scope": "one check per verified edit (data/edits_scored.csv), plus one per extra candidate edit",
+  "_spec_rows": [
+   "F101"
+  ],
+  "_bar": "every edit, same type; centre +-1 f; dissolve length +-1 f; max |a_orig(n) - a_new(n)| over blended frames <= 0.15; no extras | Close: +-3 f; +-2 f; <= 0.3",
+  "present": {
+   "kind": "eq",
+   "pass": null,
+   "close": null,
+   "_unit": "-",
+   "_pass_bar": "the edit's type signature is found in the match window",
+   "_close_bar": null
+  },
+  "type": {
+   "kind": "eq",
+   "pass": null,
+   "close": null,
+   "_unit": "-",
+   "_pass_bar": "same type",
+   "_close_bar": null
+  },
+  "centre_f": {
+   "kind": "abs",
+   "pass": 1,
+   "close": 3,
+   "_unit": "f",
+   "_pass_bar": "+-1 f",
+   "_close_bar": "+-3 f"
+  },
+  "dissolve_len_f": {
+   "kind": "abs",
+   "pass": 1,
+   "close": 2,
+   "_unit": "f",
+   "_pass_bar": "+-1 f",
+   "_close_bar": "+-2 f"
+  },
+  "alpha_maxdiff": {
+   "kind": "max",
+   "pass": 0.15,
+   "close": 0.3,
+   "_unit": "alpha",
+   "_pass_bar": "<= 0.15",
+   "_close_bar": "<= 0.3"
+  },
+  "extra": {
+   "kind": "eq",
+   "pass": null,
+   "close": null,
+   "_unit": "-",
+   "_pass_bar": "no extra candidate edit",
+   "_close_bar": null
+  },
+  "match_window_f": 6
+ },
+ "edit_timing": {
+  "_element": "Edit timing",
+  "_cut": "TT",
+  "_gate": true,
+  "_scope": "one check per edit in data/edit_onsets.csv",
+  "_spec_rows": [
+   "F312"
+  ],
+  "_bar": "each edit's offset from its anchoring phrase onset within +-1 f of the original's | Close: +-3 f",
+  "offset_f": {
+   "kind": "abs",
+   "pass": 1,
+   "close": 3,
+   "_unit": "f",
+   "_pass_bar": "+-1 f",
+   "_close_bar": "+-3 f"
+  }
+ },
+ "camera": {
+  "_element": "Camera beats",
+  "_cut": "RT",
+  "_gate": false,
+  "_scope": "one check per camera beat (data/camera.csv)",
+  "_spec_rows": [
+   "F102"
+  ],
+  "_bar": "same move and direction; start and end +-2 f; median and peak speed +-20 %; speed-curve r >= 0.8 | Close: +-40 %; r >= 0.6",
+  "move_dir": {
+   "kind": "eq",
+   "angle_tol_deg": 45,
+   "pass": null,
+   "close": null,
+   "_unit": "-",
+   "_pass_bar": "same move and direction (mean-flow angle within 45 deg, or the sign of div/curl)",
+   "_close_bar": null
+  },
+  "start_f": {
+   "kind": "abs",
+   "pass": 2,
+   "close": null,
+   "_unit": "f",
+   "_pass_bar": "+-2 f (outside the original's onset zone)",
+   "_close_bar": null
+  },
+  "end_f": {
+   "kind": "abs",
+   "pass": 2,
+   "close": null,
+   "_unit": "f",
+   "_pass_bar": "+-2 f",
+   "_close_bar": null
+  },
+  "median_speed": {
+   "kind": "rel",
+   "pass": 0.2,
+   "close": 0.4,
+   "floor": 0.5,
+   "pass_abs": 0.5,
+   "close_abs": 1.0,
+   "_unit": "share",
+   "_pass_bar": "+-20 %",
+   "_close_bar": "+-40 %",
+   "_change": "pass_abs none -> 0.5 (E741); close_abs none -> 1.0 (E741)"
+  },
+  "peak_speed": {
+   "kind": "rel",
+   "pass": 0.2,
+   "close": 0.4,
+   "floor": 0.5,
+   "pass_abs": 0.5,
+   "close_abs": 1.0,
+   "_unit": "share",
+   "_pass_bar": "+-20 %",
+   "_close_bar": "+-40 %",
+   "_change": "pass_abs none -> 0.5 (E741); close_abs none -> 1.0 (E741)"
+  },
+  "curve_r": {
+   "kind": "min",
+   "pass": 0.8,
+   "close": 0.6,
+   "_unit": "r",
+   "_pass_bar": ">= 0.8",
+   "_close_bar": ">= 0.6"
+  },
+  "moving_px": 1.0,
+  "onset_share": 0.25,
+  "window_f": 10
+ },
+ "composition": {
+  "_element": "Composition",
+  "_cut": "RT",
+  "_gate": false,
+  "_scope": "one check per hero frame (data/subjects.csv); score s is diagnostic only",
+  "_spec_rows": [
+   "F500"
+  ],
+  "_bar": "per hero frame: subject-box IoU >= 0.75; box size +-5 %; centroid +-2 % of frame size; horizon +-2 % of height; key-line angles +-3 deg or vanishing point +-3 % of width | Close: IoU >= 0.5; +-10 %; +-5 %; +-5 %; +-6 deg/+-6 %",
+  "iou": {
+   "kind": "min",
+   "pass": 0.75,
+   "close": 0.5,
+   "_unit": "IoU",
+   "_pass_bar": ">= 0.75",
+   "_close_bar": ">= 0.5"
+  },
+  "size": {
+   "kind": "max",
+   "pass": 0.05,
+   "close": 0.1,
+   "_unit": "share",
+   "_pass_bar": "+-5 % (|sqrt(area ratio) - 1|)",
+   "_close_bar": "+-10 %"
+  },
+  "centroid": {
+   "kind": "max",
+   "pass": 0.02,
+   "close": 0.05,
+   "_unit": "share of frame size",
+   "_pass_bar": "+-2 %",
+   "_close_bar": "+-5 %"
+  },
+  "horizon": {
+   "kind": "max",
+   "pass": 0.02,
+   "close": 0.05,
+   "_unit": "share of height",
+   "_pass_bar": "+-2 %",
+   "_close_bar": "+-5 %"
+  },
+  "line_angle": {
+   "kind": "max",
+   "pass": 3.0,
+   "close": 6.0,
+   "_unit": "deg",
+   "_pass_bar": "+-3 deg",
+   "_close_bar": "+-6 deg"
+  },
+  "vp": {
+   "kind": "max",
+   "pass": 0.03,
+   "close": 0.06,
+   "_unit": "share of width",
+   "_pass_bar": "+-3 %",
+   "_close_bar": "+-6 %"
+  }
+ },
+ "lens": {
+  "_element": "Lens",
+  "_cut": "RT",
+  "_gate": false,
+  "_scope": "one check per lens.csv row (shot)",
+  "_spec_rows": [
+   "F103"
+  ],
+  "_bar": "FOV +-3 deg; camera height +-10 %, same estimator on both films | Close: +-6 deg; +-20 %",
+  "fov_deg": {
+   "kind": "abs",
+   "pass": 3.0,
+   "close": 6.0,
+   "_unit": "deg",
+   "_pass_bar": "+-3 deg",
+   "_close_bar": "+-6 deg"
+  },
+  "cam_height": {
+   "kind": "rel",
+   "pass": 0.1,
+   "close": 0.2,
+   "floor": 1e-06,
+   "_unit": "share",
+   "_pass_bar": "+-10 %",
+   "_close_bar": "+-20 %"
+  }
+ },
+ "dof": {
+  "_element": "Depth of field",
+  "_cut": "RT",
+  "_gate": false,
+  "_scope": "one check per optics frame (all its edges) and one per focus pull",
+  "_spec_rows": [
+   "F104"
+  ],
+  "_bar": "edge-spread width: subject +-1 px, background +-20 %; focus pull +-3 f | Close: +-2 px; +-40 %; +-6 f",
+  "subject_esw_px": {
+   "kind": "abs",
+   "pass": 1.0,
+   "close": 2.0,
+   "_unit": "px at 720",
+   "_pass_bar": "+-1 px",
+   "_close_bar": "+-2 px"
+  },
+  "background_esw": {
+   "kind": "rel",
+   "pass": 0.2,
+   "close": 0.4,
+   "floor": 0.5,
+   "_unit": "share",
+   "_pass_bar": "+-20 %",
+   "_close_bar": "+-40 %"
+  },
+  "foreground_esw": {
+   "kind": "rel",
+   "pass": 0.2,
+   "close": 0.4,
+   "floor": 0.5,
+   "_unit": "share",
+   "_pass_bar": "+-20 % (as background)",
+   "_close_bar": "+-40 %"
+  },
+  "pull_f": {
+   "kind": "abs",
+   "pass": 3,
+   "close": 6,
+   "_unit": "f",
+   "_pass_bar": "+-3 f",
+   "_close_bar": "+-6 f"
+  }
+ },
+ "motion_blur": {
+  "_element": "Motion blur",
+  "_cut": "RT",
+  "_gate": false,
+  "_scope": "one check per blur scoring frame (data/blur.csv)",
+  "_spec_rows": [
+   "F105"
+  ],
+  "_bar": "blur length +-25 %; shutter fraction +-0.1 | Close: +-50 %; +-0.2",
+  "blur_len": {
+   "kind": "rel",
+   "pass": 0.25,
+   "close": 0.5,
+   "floor": 1.0,
+   "_unit": "share",
+   "_pass_bar": "+-25 %",
+   "_close_bar": "+-50 %"
+  },
+  "shutter": {
+   "kind": "abs",
+   "pass": 0.1,
+   "close": 0.2,
+   "_unit": "fraction",
+   "_pass_bar": "+-0.1",
+   "_close_bar": "+-0.2"
+  }
+ },
+ "grade": {
+  "_element": "Grade",
+  "_cut": "RT",
+  "_gate": false,
+  "_scope": "one check per shot (data/shots.csv)",
+  "_spec_rows": [
+   "F106"
+  ],
+  "_bar": "thumbnail dE2000 <= 4; share-weighted palette dE2000 <= 6; YAVG +-4; SATAVG +-10 %; glow +-50 % | Close: double each",
+  "thumb_de": {
+   "kind": "max",
+   "pass": 4.0,
+   "close": 8.0,
+   "_unit": "dE2000",
+   "_pass_bar": "<= 4",
+   "_close_bar": "<= 8"
+  },
+  "palette_de": {
+   "kind": "max",
+   "pass": 6.0,
+   "close": 12.0,
+   "_unit": "dE2000",
+   "_pass_bar": "<= 6",
+   "_close_bar": "<= 12"
+  },
+  "yavg": {
+   "kind": "abs",
+   "pass": 4.0,
+   "close": 8.0,
+   "_unit": "limited Y",
+   "_pass_bar": "+-4",
+   "_close_bar": "+-8"
+  },
+  "satavg": {
+   "kind": "rel",
+   "pass": 0.1,
+   "close": 0.2,
+   "floor": 1.0,
+   "_unit": "share",
+   "_pass_bar": "+-10 %",
+   "_close_bar": "+-20 %"
+  },
+  "glow": {
+   "kind": "rel",
+   "pass": 0.5,
+   "close": 1.0,
+   "floor": 0.05,
+   "_unit": "share",
+   "_pass_bar": "+-50 %",
+   "_close_bar": "+-100 %"
+  }
+ },
+ "lighting": {
+  "_element": "Lighting",
+  "_cut": "RT",
+  "_gate": false,
+  "_scope": "one check per lighting.csv row (shot)",
+  "_spec_rows": [
+   "F108"
+  ],
+  "_bar": "shadow direction +-15 deg; softness +-30 %; key:fill +-25 %; rim or back light matches [V] | Close: +-30 deg; +-60 %; +-50 %",
+  "shadow_dir_deg": {
+   "kind": "abs",
+   "pass": 15.0,
+   "close": 30.0,
+   "_unit": "deg",
+   "_pass_bar": "+-15 deg",
+   "_close_bar": "+-30 deg"
+  },
+  "softness": {
+   "kind": "rel",
+   "pass": 0.3,
+   "close": 0.6,
+   "floor": 1e-06,
+   "_unit": "share",
+   "_pass_bar": "+-30 %",
+   "_close_bar": "+-60 %"
+  },
+  "key_fill": {
+   "kind": "rel",
+   "pass": 0.25,
+   "close": 0.5,
+   "floor": 1e-06,
+   "_unit": "share",
+   "_pass_bar": "+-25 %",
+   "_close_bar": "+-50 %"
+  },
+  "rim": {
+   "kind": "view",
+   "pass": null,
+   "close": null,
+   "_unit": "[V]",
+   "_pass_bar": "same at full size",
+   "_close_bar": "same at phone size only"
+  }
+ },
+ "grain_vignette": {
+  "_element": "Grain, vignette",
+  "_cut": "RT",
+  "_gate": false,
+  "_scope": "one check per shot (noise patch and vignette falloff share the shot's check)",
+  "_spec_rows": [
+   "F107"
+  ],
+  "_bar": "noise std +-30 %; falloff +-10 % | Close: +-60 %; +-20 %",
+  "noise_std": {
+   "kind": "rel",
+   "pass": 0.3,
+   "close": 0.6,
+   "floor": 0.336,
+   "_unit": "share",
+   "_pass_bar": "+-30 %",
+   "_close_bar": "+-60 %",
+   "_change": "floor 0.1 -> 0.336 (E740)"
+  },
+  "falloff": {
+   "kind": "rel",
+   "pass": 0.1,
+   "close": 0.2,
+   "floor": 1e-06,
+   "_unit": "share",
+   "_pass_bar": "+-10 %",
+   "_close_bar": "+-20 %"
+  }
+ },
+ "cast": {
+  "_element": "Cast",
+  "_cut": "RT",
+  "_gate": false,
+  "_scope": "one check per cast.json entry x frame, plus mouth states per character",
+  "_spec_rows": [
+   "F350"
+  ],
+  "_bar": "silhouette IoU >= 0.8; height +-5 %; costume dE <= 5; outline +-1 px; lock-sheet features match [V]; mouth states agree >= 85 % of frames | Close: IoU >= 0.6; +-10 %; dE <= 10; +-2 px; >= 70 %",
+  "present": {
+   "kind": "eq",
+   "pass": null,
+   "close": null,
+   "_unit": "-",
+   "_pass_bar": "the key finds the character",
+   "_close_bar": null
+  },
+  "silhouette_iou": {
+   "kind": "min",
+   "pass": 0.8,
+   "close": 0.6,
+   "_unit": "IoU",
+   "_pass_bar": ">= 0.8",
+   "_close_bar": ">= 0.6"
+  },
+  "height": {
+   "kind": "rel",
+   "pass": 0.05,
+   "close": 0.1,
+   "floor": 1.0,
+   "_unit": "share",
+   "_pass_bar": "+-5 %",
+   "_close_bar": "+-10 %"
+  },
+  "costume_de": {
+   "kind": "max",
+   "pass": 5.0,
+   "close": 10.0,
+   "_unit": "dE2000",
+   "_pass_bar": "<= 5",
+   "_close_bar": "<= 10"
+  },
+  "outline_px": {
+   "kind": "abs",
+   "pass": 1.0,
+   "close": 2.0,
+   "_unit": "px at 720",
+   "_pass_bar": "+-1 px",
+   "_close_bar": "+-2 px"
+  },
+  "lock_sheet": {
+   "kind": "view",
+   "pass": null,
+   "close": null,
+   "_unit": "[V]",
+   "_pass_bar": "same at full size",
+   "_close_bar": "same at phone size only"
+  },
+  "mouth_agree": {
+   "kind": "min",
+   "pass": 0.85,
+   "close": 0.7,
+   "_unit": "share of frames",
+   "_pass_bar": ">= 0.85",
+   "_close_bar": ">= 0.70"
+  }
+ },
+ "sets_props": {
+  "_element": "Sets and props",
+  "_cut": "RT",
+  "_gate": false,
+  "_scope": "one check per assets.csv item x hero frame",
+  "_spec_rows": [
+   "F360"
+  ],
+  "_bar": "every item present; box IoU >= 0.7; dE <= 6; key proportions +-5 % | Close: IoU >= 0.5; dE <= 12; +-10 %",
+  "present": {
+   "kind": "eq",
+   "pass": null,
+   "close": null,
+   "_unit": "-",
+   "_pass_bar": "present",
+   "_close_bar": null
+  },
+  "box_iou": {
+   "kind": "min",
+   "pass": 0.7,
+   "close": 0.5,
+   "_unit": "IoU",
+   "_pass_bar": ">= 0.7",
+   "_close_bar": ">= 0.5"
+  },
+  "de": {
+   "kind": "max",
+   "pass": 6.0,
+   "close": 12.0,
+   "_unit": "dE2000",
+   "_pass_bar": "<= 6",
+   "_close_bar": "<= 12"
+  },
+  "proportion": {
+   "kind": "rel",
+   "pass": 0.05,
+   "close": 0.1,
+   "floor": 1e-06,
+   "_unit": "share",
+   "_pass_bar": "+-5 %",
+   "_close_bar": "+-10 %"
+  }
+ },
+ "overlays": {
+  "_element": "Overlays",
+  "_cut": "RT",
+  "_gate": false,
+  "_scope": "one check per overlay x hero frame (data/overlays.json)",
+  "_spec_rows": [
+   "F330",
+   "F331",
+   "F332",
+   "F333"
+  ],
+  "_bar": "path Hausdorff <= 2 % of width; width +-1 px; dE <= 5; draw-on +-2 f; anchored within 2 px | Close: 4 %; +-2 px; dE <= 10; +-4 f; 4 px",
+  "present": {
+   "kind": "eq",
+   "pass": null,
+   "close": null,
+   "_unit": "-",
+   "_pass_bar": "present",
+   "_close_bar": null
+  },
+  "hausdorff": {
+   "kind": "max",
+   "pass": 0.02,
+   "close": 0.04,
+   "_unit": "share of width (HD95)",
+   "_pass_bar": "<= 2 %",
+   "_close_bar": "<= 4 %"
+  },
+  "width_px": {
+   "kind": "abs",
+   "pass": 1.0,
+   "close": 2.0,
+   "pass_rel": 0.03,
+   "close_rel": 0.06,
+   "_unit": "px at 720",
+   "_pass_bar": "+-1 px",
+   "_close_bar": "+-2 px",
+   "_change": "pass_rel none -> 0.03 (E742); close_rel none -> 0.06 (E742)"
+  },
+  "de": {
+   "kind": "max",
+   "pass": 5.0,
+   "close": 10.0,
+   "_unit": "dE2000",
+   "_pass_bar": "<= 5",
+   "_close_bar": "<= 10"
+  },
+  "drawon_f": {
+   "kind": "abs",
+   "pass": 2,
+   "close": 4,
+   "_unit": "f",
+   "_pass_bar": "+-2 f",
+   "_close_bar": "+-4 f"
+  },
+  "anchor_px": {
+   "kind": "max",
+   "pass": 2.0,
+   "close": 4.0,
+   "_unit": "px at 720",
+   "_pass_bar": "<= 2 px",
+   "_close_bar": "<= 4 px"
+  }
+ },
+ "vfx": {
+  "_element": "VFX",
+  "_cut": "RT",
+  "_gate": false,
+  "_scope": "one check per VFX event (data/vfx.csv)",
+  "_spec_rows": [
+   "F340",
+   "F341",
+   "F342",
+   "F343",
+   "F344",
+   "F345"
+  ],
+  "_bar": "start +-2 f; duration +-20 %; region IoU >= 0.5; dE <= 8 | Close: +-4 f; +-40 %; IoU >= 0.3; dE <= 16",
+  "present": {
+   "kind": "eq",
+   "pass": null,
+   "close": null,
+   "_unit": "-",
+   "_pass_bar": "present",
+   "_close_bar": null
+  },
+  "start_f": {
+   "kind": "abs",
+   "pass": 2,
+   "close": 4,
+   "_unit": "f",
+   "_pass_bar": "+-2 f",
+   "_close_bar": "+-4 f"
+  },
+  "duration": {
+   "kind": "rel",
+   "pass": 0.2,
+   "close": 0.4,
+   "floor": 1.0,
+   "_unit": "share",
+   "_pass_bar": "+-20 %",
+   "_close_bar": "+-40 %"
+  },
+  "region_iou": {
+   "kind": "min",
+   "pass": 0.5,
+   "close": 0.3,
+   "_unit": "IoU",
+   "_pass_bar": ">= 0.5",
+   "_close_bar": ">= 0.3"
+  },
+  "de": {
+   "kind": "max",
+   "pass": 8.0,
+   "close": 16.0,
+   "_unit": "dE2000",
+   "_pass_bar": "<= 8",
+   "_close_bar": "<= 16"
+  },
+  "on_share": 0.2
+ },
+ "captions": {
+  "_element": "Captions",
+  "_cut": "both",
+  "_gate": true,
+  "_scope": "one check per verified card (data/captions.csv), plus one per extra candidate card",
+  "_spec_rows": [
+   "F300"
+  ],
+  "_bar": "same cards and text; start and end +-2 f (TT: against the take's words); centre x +-1 % of width; centre y +-1 % of height; cap height +-5 %; stroke +-1 px; fill and stroke dE <= 5; glyph IoU >= 0.9 | Close: +-4 f; +-3 %; +-3 %; +-10 %; +-2 px; dE <= 10; IoU >= 0.8",
+  "present": {
+   "kind": "eq",
+   "pass": null,
+   "close": null,
+   "_unit": "-",
+   "_pass_bar": "same card",
+   "_close_bar": null
+  },
+  "extra": {
+   "kind": "eq",
+   "pass": null,
+   "close": null,
+   "_unit": "-",
+   "_pass_bar": "no extra candidate card",
+   "_close_bar": null
+  },
+  "start_f": {
+   "kind": "abs",
+   "pass": 2,
+   "close": 4,
+   "_unit": "f",
+   "_pass_bar": "+-2 f",
+   "_close_bar": "+-4 f"
+  },
+  "end_f": {
+   "kind": "abs",
+   "pass": 2,
+   "close": 4,
+   "_unit": "f",
+   "_pass_bar": "+-2 f",
+   "_close_bar": "+-4 f"
+  },
+  "cx": {
+   "kind": "max",
+   "pass": 0.01,
+   "close": 0.03,
+   "_unit": "share of width",
+   "_pass_bar": "+-1 %",
+   "_close_bar": "+-3 %"
+  },
+  "cy": {
+   "kind": "max",
+   "pass": 0.01,
+   "close": 0.03,
+   "_unit": "share of height",
+   "_pass_bar": "+-1 %",
+   "_close_bar": "+-3 %"
+  },
+  "cap_h": {
+   "kind": "rel",
+   "pass": 0.05,
+   "close": 0.1,
+   "floor": 1.0,
+   "_unit": "share",
+   "_pass_bar": "+-5 %",
+   "_close_bar": "+-10 %"
+  },
+  "stroke_px": {
+   "kind": "abs",
+   "pass": 1.0,
+   "close": 2.0,
+   "_unit": "px at 720",
+   "_pass_bar": "+-1 px",
+   "_close_bar": "+-2 px"
+  },
+  "fill_de": {
+   "kind": "max",
+   "pass": 5.0,
+   "close": 10.0,
+   "_unit": "dE2000",
+   "_pass_bar": "<= 5",
+   "_close_bar": "<= 10"
+  },
+  "stroke_de": {
+   "kind": "max",
+   "pass": 5.0,
+   "close": 10.0,
+   "_unit": "dE2000",
+   "_pass_bar": "<= 5",
+   "_close_bar": "<= 10"
+  },
+  "glyph_iou": {
+   "kind": "min",
+   "pass": 0.9,
+   "close": 0.8,
+   "_unit": "IoU",
+   "_pass_bar": ">= 0.9",
+   "_close_bar": ">= 0.8"
+  }
+ },
+ "sound": {
+  "_element": "Sound",
+  "_cut": "TT",
+  "_gate": true,
+  "_scope": "one check per cut",
+  "_spec_rows": [
+   "F320"
+  ],
+  "_bar": "integrated +-1 LU; range +-1 LU; true peak <= the lower of original + 0.5 dB and -1 dBTP; bed under voice +-2 LU; >= 90 % of cues within +-2 f | Close: +-2 LU; +-2 LU; -; +-4 LU; >= 75 % within +-4 f",
+  "integrated_lu": {
+   "kind": "abs",
+   "pass": 1.0,
+   "close": 2.0,
+   "_unit": "LU",
+   "_pass_bar": "+-1 LU",
+   "_close_bar": "+-2 LU"
+  },
+  "range_lu": {
+   "kind": "abs",
+   "pass": 1.0,
+   "close": 2.0,
+   "_unit": "LU",
+   "_pass_bar": "+-1 LU",
+   "_close_bar": "+-2 LU"
+  },
+  "true_peak": {
+   "kind": "eq",
+   "margin_db": 0.5,
+   "ceiling_dbtp": -1.0,
+   "pass": null,
+   "close": null,
+   "_unit": "dBTP",
+   "_pass_bar": "<= min(original + 0.5 dB, -1 dBTP)",
+   "_close_bar": null
+  },
+  "bed_lu": {
+   "kind": "abs",
+   "pass": 2.0,
+   "close": 4.0,
+   "_unit": "LU",
+   "_pass_bar": "+-2 LU",
+   "_close_bar": "+-4 LU"
+  },
+  "cues": {
+   "kind": "min",
+   "pass": 0.9,
+   "close": 0.75,
+   "pass_f": 2,
+   "close_f": 4,
+   "_unit": "share of cues",
+   "_pass_bar": ">= 90 % within +-2 f",
+   "_close_bar": ">= 75 % within +-4 f"
+  }
+ },
+ "phone_view": {
+  "_element": "Phone view",
+  "_cut": "both",
+  "_gate": false,
+  "_scope": "one check per phone frame (data/phone_frames.csv); 'agent-checked' until the user confirms",
+  "_spec_rows": [
+   "F501"
+  ],
+  "_bar": "on phone_frames.csv: no difference visible at 360x640, and the user confirms it on the pair sheets | Close: differences listed, none in a hero moment",
+  "view": {
+   "kind": "view",
+   "pass": null,
+   "close": null,
+   "_unit": "[V]",
+   "_pass_bar": "no difference visible at 360x640 (user-confirmed)",
+   "_close_bar": "differences listed, none in a hero moment"
+  }
+ },
+ "_knobs": {
+  "edits.match_window_f": "frames either side of an edit searched for its signature (min; dissolves use length + 3)",
+  "camera.moving_px": "a beat is moving if its 5-frame-median peak speed >= this (px/f)",
+  "camera.onset_share": "onset/end level = max(0.5 px/f, share x original's peak)",
+  "camera.window_f": "frames either side of a beat searched for its onset and end",
+  "camera.move_dir.angle_tol_deg": "mean-flow angle tolerance for 'same direction'",
+  "vfx.on_share": "a VFX event runs while its key area >= this share of its maximum",
+  "sound.true_peak.margin_db / ceiling_dbtp": "limit = min(orig TP + margin, ceiling)",
+  "sound.cues.pass_f / close_f": "cue windows in frames"
+ },
+ "_frozen": "Frozen 2026-12-19 in Step 2.14 (E781). This file, tools/fidelity.py and data/spec.json are pinned by sha256 in E781. Nothing here moves without the user's approval; compares must pass --thresholds data/thresholds.json."
+}

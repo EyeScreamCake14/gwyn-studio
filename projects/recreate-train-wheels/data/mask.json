@@ -1,0 +1,169 @@
+{
+ "version": 1,
+ "units": "px at 720x1280; frames are 0-based decoded indices of private/source.mp4 (N=2343)",
+ "use": "fidelity.py: every flow, sharpness and colour metric drops pixels inside a watermark box active on that frame (grown by pad) and inside the caption band (all frames). Caption detection skips watermark boxes. For a TT cut the boxes are looked up through the time map (cand frame -> orig frame).",
+ "watermark": {
+  "label": "handle watermark (`celyxi`)",
+  "pad": 6,
+  "positions": [
+   {
+    "x": 79,
+    "y": 181,
+    "w": 111,
+    "h": 33
+   },
+   {
+    "x": 528,
+    "y": 181,
+    "w": 111,
+    "h": 33
+   },
+   {
+    "x": 79,
+    "y": 734,
+    "w": 111,
+    "h": 33
+   }
+  ],
+  "boxes": [
+   {
+    "x": 79,
+    "y": 181,
+    "w": 111,
+    "h": 33,
+    "first": 89,
+    "last": 270
+   },
+   {
+    "x": 528,
+    "y": 181,
+    "w": 111,
+    "h": 33,
+    "first": 270,
+    "last": 451
+   },
+   {
+    "x": 79,
+    "y": 734,
+    "w": 111,
+    "h": 33,
+    "first": 453,
+    "last": 631
+   },
+   {
+    "x": 79,
+    "y": 181,
+    "w": 111,
+    "h": 33,
+    "first": 629,
+    "last": 810
+   },
+   {
+    "x": 528,
+    "y": 181,
+    "w": 111,
+    "h": 33,
+    "first": 810,
+    "last": 990
+   },
+   {
+    "x": 79,
+    "y": 734,
+    "w": 111,
+    "h": 33,
+    "first": 990,
+    "last": 1170
+   },
+   {
+    "x": 79,
+    "y": 181,
+    "w": 111,
+    "h": 33,
+    "first": 1172,
+    "last": 1351
+   },
+   {
+    "x": 528,
+    "y": 181,
+    "w": 111,
+    "h": 33,
+    "first": 1349,
+    "last": 1531
+   },
+   {
+    "x": 79,
+    "y": 734,
+    "w": 111,
+    "h": 33,
+    "first": 1531,
+    "last": 1710
+   },
+   {
+    "x": 79,
+    "y": 181,
+    "w": 111,
+    "h": 33,
+    "first": 1710,
+    "last": 1891
+   },
+   {
+    "x": 528,
+    "y": 181,
+    "w": 111,
+    "h": 33,
+    "first": 1889,
+    "last": 2070
+   },
+   {
+    "x": 79,
+    "y": 734,
+    "w": 111,
+    "h": 33,
+    "first": 2071,
+    "last": 2250
+   },
+   {
+    "x": 79,
+    "y": 181,
+    "w": 111,
+    "h": 33,
+    "first": 2249,
+    "last": 2328
+   }
+  ],
+  "absent": [
+   [
+    0,
+    88
+   ],
+   [
+    2329,
+    2342
+   ]
+  ],
+  "method": "high-pass luma template match (TM_CCOEFF_NORMED) over every frame, then at the 3 fixed positions; frame ranges = score > 0.2 (fades included) grown by 2 frames; text box from the temporal median of 400 frames per position",
+  "evidence": [
+   "E10",
+   "E11",
+   "E12"
+  ]
+ },
+ "caption_band": {
+  "x": 0,
+  "y": 850,
+  "w": 720,
+  "h": 90,
+  "frames": "all",
+  "fill_rows": [
+   866,
+   923
+  ],
+  "fill_centre_y_median": 893.8,
+  "fill_centre_x_median": 359.5,
+  "method": "caption fill mask (fidelity.py caption_mask) over every frame; band = fill rows 866-923 grown by 16 px for the dark stroke and shadow",
+  "evidence": [
+   "E13",
+   "E14"
+  ]
+ }
+}

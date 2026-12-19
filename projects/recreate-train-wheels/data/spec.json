@@ -1,0 +1,1009 @@
+{
+ "version": 1,
+ "root": "..",
+ "mask": "data/mask.json",
+ "about": "Merged fidelity spec (Step 2). root = project folder. Rows with metric 'none' are build-spec rows scored through 'scored_by' (compare lists them as untestable: unknown metric). Inputs under private/ are made later (take, candidate) or are private tables; compare reads a missing one as untestable.",
+ "rows": [
+  {
+   "id": "F100",
+   "element": "Format and clock",
+   "frames": [
+    0,
+    2342
+   ],
+   "values": "720x1280; H.264 Main yuv420p, bt709 tv range; 30/1 CFR (PTS gaps 0.033333-0.033334 s); N = 2343 decoded frames (durationInFrames); first PTS 0.033008 s, last 78.099674 s; video stream 78.100 s; AAC LC 44.1 kHz stereo, 78.238 s (3368 packets, 3,448,832 samples = 78.205 s decoded); container 78.238 s; video 1.61 Mb/s, audio 128 kb/s; 17 keyframes",
+   "tag": "M",
+   "eids": [
+    "E100",
+    "E101",
+    "E102",
+    "E103"
+   ],
+   "weight": "H",
+   "metric": "format",
+   "inputs": {}
+  },
+  {
+   "id": "F101",
+   "element": "Edits",
+   "frames": [
+    144,
+    2337
+   ],
+   "values": "21 scored edits: 2 hard cuts (1270, 1417); 5 dissolves, each 5 blended frames (144-148, 643-647, 1588-1592, 2157-2161, 2333-2337; alpha curves fitted with the caption band and watermark masked, data/edits.csv). Outgoing shot during the dissolve: D06 .231 vs .273, D17 .242 vs .313, D18 .217 vs .341, D21 .191 vs .213 (moving-ends vs frozen residual), so it keeps moving; D17 3.6 and D18 2.1 px/f clearly, D06 0.6 and D21 0.7 px/f only a slow drift (about 3 px over the dissolve); D01 unclear (out-flow 4.8 px/f, moving-ends fit .378 not better than frozen .369). 14 whips by the E601 rule (a fast move that ends on a different set-up [V]: 3-frame-median peak flow >= 30 px/f with prominence >= 1.15 over the speed 6 f before or after, or a flow failure in blur: D11, D14); peak flow 22-70 px/f; spans 4-30 frames. Plus 12 in-camera changes (I01-I06, I08-I13, not scored; I13 = the foreground wheel wipe at 517, was whip D05; I07 became whip D22). No flashes. Template detectors find 1 boundary (scdet 1269; PySceneDetect 0)",
+   "tag": "M+V",
+   "eids": [
+    "E105",
+    "E106",
+    "E107",
+    "E108",
+    "E109",
+    "E110",
+    "E111",
+    "E112",
+    "E113",
+    "E114",
+    "E600",
+    "E601",
+    "E602",
+    "E603",
+    "E604",
+    "E605"
+   ],
+   "weight": "H",
+   "metric": "edits",
+   "inputs": {
+    "edits": "data/edits_scored.csv"
+   }
+  },
+  {
+   "id": "F102",
+   "element": "Shots and camera beats",
+   "frames": [
+    0,
+    2342
+   ],
+   "values": "22 shots S01-S22 (S06 merged into S05; S17 split into S17 and S17b; median 51.5 f = 1.72 s; mean 106.5; 10-569 f); 99 beats. Runtime share: pushThrough 47.8 %, pull 29.6 %, truck 7.2 %, static 4.2 %, pan 2.8 %, tilt 2.7 %, crane 2.6 %, topDown 2.2 %, arc 0.9 %. One static rule: median translation < 1 px/f and |mean div| < 0.4 px/f (B066 is static: its 16 px/f mean flow is the spinning wheel). Translation beats median speed p50 6.55, p90 22.06 px/f at 720. Easing: constant 44, out 25, in 16, spike 11, in-out 3 beats. Shake >= 3 px/f on 16 beats (derail B056-B057 about 10.6 px/f)",
+   "tag": "M+V",
+   "eids": [
+    "E115",
+    "E116",
+    "E117",
+    "E118",
+    "E606",
+    "E607",
+    "E608"
+   ],
+   "weight": "H",
+   "metric": "camera",
+   "inputs": {
+    "camera": "data/camera.csv"
+   }
+  },
+  {
+   "id": "F103",
+   "element": "Lens: FOV and camera height",
+   "frames": [
+    73,
+    1948
+   ],
+   "values": "Vanishing points only (no rail-gauge ruler reading held): frame 1630 VFOV 20.9-21.3 deg (f 3398-3475 px) but the two horizons disagree by about 1000 px; frame 1660 VFOV 33.7 deg, HFOV 19.4 deg (f 2111 px), second family inconsistent. Camera heights [I]-Low by eye: S01 and S18 about 0.5 m, S02 about 1.6 m, S12 about 6-8 m. Untestable (Low)",
+   "tag": "I-Low",
+   "eids": [
+    "E119"
+   ],
+   "weight": "M",
+   "metric": "lens",
+   "inputs": {
+    "lens": "data/lens.csv"
+   }
+  },
+  {
+   "id": "F104",
+   "element": "Depth of field",
+   "frames": [
+    175,
+    2300
+   ],
+   "values": "Subject edges crisp: 10-90 % width 0.55-1.69 px at 720 (22 edges on 11 still frames, median 1.08). In-focus background edges 0.88-7.7 px (13 edges on 9 frames, median 1.53). Only edges with a well-defined width are kept (re-measured with half the profile length and with a 3-line profile, both within max(0.5 px, 30 %)): 35 of the 51 E128 probes. The 4 near-foreground probes all fail that test, so near-foreground softness (1660, 1948, 2300) is a view reading [I-Low], not a measured width. Mostly deep focus, far hills softened by haze; no shallow-focus bokeh. log10 Laplacian-variance subject minus background 1.13-2.54 (diagnostic only). No focus pulls (7 automatic candidates viewed: content or motion changes)",
+   "tag": "M+V",
+   "eids": [
+    "E122",
+    "E125",
+    "E126",
+    "E127",
+    "E128",
+    "E617",
+    "E620"
+   ],
+   "weight": "M",
+   "metric": "dof",
+   "inputs": {
+    "optics": "data/optics.csv",
+    "pulls": "data/pulls.csv"
+   }
+  },
+  {
+   "id": "F105",
+   "element": "Motion blur",
+   "frames": [
+    69,
+    1473
+   ],
+   "values": "Estimator acf (validation 100 % within 10 %; ratio method 1.6-13 %). 295 moving frames: blur length along the flow grows with flow (slope 0.88, r 0.62); shutter fraction p50 0.72-0.89 by flow band (about a 260-320 deg shutter); blur across the flow about 3.3 px. Blur follows moving parts as well as the camera (spokes and sparks smeared) [V]. 6 scoring frames (69, 417, 567, 705, 882, 1473), one in each of 6 shots, where one linear motion dominates: |div| + |curl| <= 1.25 x the translation, shutter <= 1, viewed; push/pull frames (159, 741), rotating ones (2220) and frames with a tracked sharp subject on a smeared background (1722, 1782) are out",
+   "tag": "M",
+   "eids": [
+    "E120",
+    "E121",
+    "E128",
+    "E612"
+   ],
+   "weight": "H",
+   "metric": "motion_blur",
+   "inputs": {
+    "blur": "data/blur.csv",
+    "blurcal": "data/blurcal.json"
+   }
+  },
+  {
+   "id": "F106",
+   "element": "Look and grade",
+   "frames": [
+    0,
+    2342
+   ],
+   "values": "Per shot in data/grade.csv. Film (length-weighted): YAVG 96.7 (shots 68-135), SATAVG 20.0 (12-30), Lab 38.2/5.6/1.4 (thumbnail Lab 39.9/5.9/1.2); L* std 21.3; Y p01 27 (lifted blacks), Y p99 208, max 235.0 with 0 % of pixels above 235 (glow 0); split tone b* shadows -4.35, highlights +14.0. Bloom halos on hot spots r50 22-152 px. Nearest clyde demo look: stylized/photoreal (distance 1.11), toon 1.47; the film is darker (L* 38 vs 54-66) and warmer in highlights",
+   "tag": "M",
+   "eids": [
+    "E123",
+    "E129",
+    "E132",
+    "E133",
+    "E135",
+    "E629"
+   ],
+   "weight": "H",
+   "metric": "grade",
+   "inputs": {
+    "shots": "data/shots.csv"
+   }
+  },
+  {
+   "id": "F107",
+   "element": "Grain and vignette",
+   "frames": [
+    0,
+    2342
+   ],
+   "values": "Noise std in the flattest 48x48 patch per shot 0.02-0.54 (median 0.21): no visible grain. Vignette: film-average image corner/centre falloff 1.09 (edges brighter; no darkening vignette); per-shot falloff 0.66-2.38 follows content",
+   "tag": "M",
+   "eids": [
+    "E123",
+    "E124",
+    "E629"
+   ],
+   "weight": "L",
+   "metric": "grain_vignette",
+   "inputs": {
+    "patches": "data/patches.csv",
+    "shots": "data/shots.csv"
+   }
+  },
+  {
+   "id": "F108",
+   "element": "Lighting",
+   "frames": [
+    0,
+    2342
+   ],
+   "values": "Key:fill on cast faces 1.04-1.40 (4 shots, near-flat face shading); face gradient points to the screen left in S02, S05, S17 (key_deg -159 to 155) and up in S13. Scene key [V]: low warm sun behind right with rim light in golden and sunset shots, high sun in day shots. Split tone warm highlights / cool shadows in 18 of 22 shots. Time of day [I]: day 41.7 %, hazy day 17.8 %, golden hour 26.3 %, sunset 6.8 %, dusk 4.2 %, unknown 3.0 % of runtime. Shadow direction and softness not measured (no caster keys)",
+   "tag": "M+V",
+   "eids": [
+    "E123",
+    "E127",
+    "E130",
+    "E131",
+    "E134",
+    "E629"
+   ],
+   "weight": "M",
+   "metric": "lighting",
+   "inputs": {
+    "lighting": "data/lighting.csv"
+   }
+  },
+  {
+   "id": "F300",
+   "element": "Captions: 150 verified one/two-word cards C002-C150 and C018b (timing, position, size, stroke, fill, text identity)",
+   "frames": [
+    0,
+    2329
+   ],
+   "values": "starts/ends/geometry per card in data/captions.csv; 2284 caption frames; C018b is a 1-frame one-word card at 233 and C019 starts at 234; the automatic detector (fidelity CARDS_RULE 2) segments the same 150 cards; text identity by glyph IoU on the glyph mask inside the original card's box",
+   "tag": "M",
+   "eids": [
+    "E310",
+    "E311",
+    "E313",
+    "E320",
+    "E610",
+    "E611",
+    "E620",
+    "E621"
+   ],
+   "weight": "H",
+   "metric": "captions",
+   "inputs": {
+    "cards": "data/captions.csv",
+    "card_words": "data/card_words.json",
+    "take_words": "private/take/words.json"
+   }
+  },
+  {
+   "id": "F301",
+   "element": "Caption font",
+   "frames": [
+    0,
+    2329
+   ],
+   "values": "Montserrat ExtraBold 800 (OFL-1.1, Fontsource 5.3.1); 49.25 px at 720 wide (73.9 px at 1080); cap height 34.5 px, x-height 26.75 px; mean glyph IoU 0.912 (next best Montserrat 900 0.869; clyde's Nunito Sans 900 0.808)",
+   "tag": "M",
+   "eids": [
+    "E303",
+    "E312"
+   ],
+   "weight": "H",
+   "metric": "none",
+   "inputs": {},
+   "scored_by": "F300 glyph_iou, cap_h"
+  },
+  {
+   "id": "F302",
+   "element": "Caption dock and layout",
+   "frames": [
+    0,
+    2329
+   ],
+   "values": "centre x 359.5 px (p10-p90 358.5-360.5), centre y 892 px = 0.697 H (890.5-896.5), baseline y 910, cap top 874; one line, 1-2 words, box_w p50 200 px (62-400)",
+   "tag": "M",
+   "eids": [
+    "E311"
+   ],
+   "weight": "H",
+   "metric": "none",
+   "inputs": {},
+   "scored_by": "F300 cx, cy"
+  },
+  {
+   "id": "F303",
+   "element": "Caption fill, stroke and halo",
+   "frames": [
+    0,
+    2329
+   ],
+   "values": "fill #fafbfa-#fcfffe; black stroke #000000-#000007 about 5.6 px (p50 5.61, p10-p90 5.48-5.79 on the 102 cards with a light enough background; left blank on 48 cards whose background 14-20 px outside the fill is darker than luma 60, among them C002 and C080, where the stroke cannot be told from the background); soft dark halo to about 15 px",
+   "tag": "M",
+   "eids": [
+    "E311",
+    "E611"
+   ],
+   "weight": "M",
+   "metric": "none",
+   "inputs": {},
+   "scored_by": "F300 stroke_px, fill_de, stroke_de"
+  },
+  {
+   "id": "F304",
+   "element": "Caption pop-in",
+   "frames": [
+    0,
+    2329
+   ],
+   "values": "every card of 2 frames or more: scale x1.107 on its first frame, x1.035 on the second, 1.0 after; about the card centre (dcx 0, dcy -0.5 px); the 1-frame card C018b shows at full size",
+   "tag": "M",
+   "eids": [
+    "E310",
+    "E610",
+    "E611"
+   ],
+   "weight": "M",
+   "metric": "none",
+   "inputs": {},
+   "scored_by": "F300 start_f + view"
+  },
+  {
+   "id": "F305",
+   "element": "Caption timing rule",
+   "frames": [
+    0,
+    2342
+   ],
+   "values": "card start = first-word onset - 2 f (p50; 83% within 0-3 f); 64 one-word / 86 two-word cards, none longer; length p50 14 f (1-31; C018b 1 f, else 6-31); next card starts on the frame after; 7 caption-free gaps of 5-10 f (after C018, C087, C103, C104, C132, C140, C144) and none on 2330-2342",
+   "tag": "M",
+   "eids": [
+    "E311",
+    "E610",
+    "E611"
+   ],
+   "weight": "H",
+   "metric": "none",
+   "inputs": {},
+   "scored_by": "F300 start_f, end_f"
+  },
+  {
+   "id": "F310",
+   "element": "Narration take: length and placement",
+   "frames": [
+    0,
+    2342
+   ],
+   "values": "236 words (word indices 0-235, private/words.json; ASR token 28, dropped in E320, is restored as word 27: it is the 1-frame card C018b); first word at frame 0, last word ends frame 2329 (77.62 s), 14 f tail; 3.04 words/s over speech, 181.3 words/min over picture; 26 pauses > 250 ms; voice = a human recording (never generated, cloned or imitated)",
+   "tag": "M",
+   "eids": [
+    "E301",
+    "E302",
+    "E320",
+    "E321",
+    "E322",
+    "E610",
+    "E619"
+   ],
+   "weight": "H",
+   "metric": "none",
+   "inputs": {},
+   "scored_by": "pacing.csv vs the take's words.json (integrator)"
+  },
+  {
+   "id": "F311",
+   "element": "Narration pace by window and paragraph",
+   "frames": [
+    0,
+    2342
+   ],
+   "values": "5 s windows (words) 18 16 14 16 13 12 16 14 16 16 14 16 16 14 15 10; paragraphs P1-P8 start at C002, C013, C026, C044, C056, C080, C104, C139 with 18/21/29/17/32/39/63/17 words (data/pacing.csv)",
+   "tag": "M",
+   "eids": [
+    "E322",
+    "E619"
+   ],
+   "weight": "M",
+   "metric": "none",
+   "inputs": {},
+   "scored_by": "pacing.csv vs take"
+  },
+  {
+   "id": "F312",
+   "element": "Edit timing against phrase onsets",
+   "frames": [
+    0,
+    2342
+   ],
+   "values": "21 scored edits (D01-D04, D06-D22): offset_f (edit centre - last phrase onset) 3-99 f, median 30 (data/edit_onsets.csv)",
+   "tag": "M",
+   "eids": [
+    "E323",
+    "E619"
+   ],
+   "weight": "M",
+   "metric": "edit_timing",
+   "inputs": {
+    "edits": "data/edits_scored.csv",
+    "onsets": "data/edit_onsets.csv",
+    "take_words": "private/take/words.json"
+   }
+  },
+  {
+   "id": "F320",
+   "element": "Mix loudness, voice/bed balance and SFX cue timing",
+   "frames": [
+    0,
+    2342
+   ],
+   "values": "-14.0 LUFS integrated, LRA 3.2 LU, true peak +0.1 dBTP (candidate limit -1 dBTP), near-mono (side 21 dB under mid); bed -13.56 LU under voice; 25 scored cue frames",
+   "tag": "M",
+   "eids": [
+    "E340",
+    "E341",
+    "E342",
+    "E343",
+    "E344",
+    "E347"
+   ],
+   "weight": "H",
+   "metric": "sound",
+   "inputs": {
+    "bed": {
+     "orig_lu": -13.56,
+     "cand_lu": null,
+     "method": "accomp-stem LUFS minus vocal-stem LUFS (tools/stems.py + tools/audiocues.py)"
+    },
+    "cues": "data/audio_cues.csv"
+   }
+  },
+  {
+   "id": "F321",
+   "element": "Voice/bed balance and ducking",
+   "frames": [
+    0,
+    2342
+   ],
+   "values": "accomp stem -27.72 LUFS vs vocals -14.29; bed 1.9 LU louder in gaps; local gap - adjacent speech +3.8 dB median; envelope corr -0.12: ducking ambiguous [I Low]",
+   "tag": "M",
+   "eids": [
+    "E344"
+   ],
+   "weight": "M",
+   "metric": "none",
+   "inputs": {},
+   "scored_by": "F320 bed_lu + listening"
+  },
+  {
+   "id": "F322",
+   "element": "Music",
+   "frames": [
+    0,
+    2342
+   ],
+   "values": "no tonal music bed: chroma concentration 0.13 (noise 0.10, chord 0.36), bass stem -66 LUFS; non-vocal track = ambience + SFX",
+   "tag": "I",
+   "eids": [
+    "E346"
+   ],
+   "weight": "M",
+   "metric": "none",
+   "inputs": {},
+   "scored_by": "listening check by the user"
+  },
+  {
+   "id": "F323",
+   "element": "SFX cues",
+   "frames": [
+    0,
+    2342
+   ],
+   "values": "40 bursts B01-B40 (accomp >= 6 dB over its running median for >= 60 ms); 25 with a mix onset get a cue frame; events [I] in data/audio_cues.csv; chance hit rate 0.73 at +-2 f",
+   "tag": "M",
+   "eids": [
+    "E345",
+    "E347",
+    "E348",
+    "E349"
+   ],
+   "weight": "M",
+   "metric": "none",
+   "inputs": {},
+   "scored_by": "F320 cues + listening"
+  },
+  {
+   "id": "F330",
+   "element": "O1 axle highlight",
+   "frames": [
+    1630,
+    1685
+   ],
+   "values": "3D emissive ramp along the solid axle: 1641-1674, draw-on 1641->1663, peak 1670; width 10->53->35 px; #f8a837 -> #ffeb54; glow half-width 3 px; locked (lock err 0.32 px vs flow 1.54)",
+   "tag": "M",
+   "eids": [
+    "E360",
+    "E361",
+    "E362",
+    "E363",
+    "E616"
+   ],
+   "weight": "H",
+   "metric": "overlays",
+   "inputs": {
+    "overlays": "data/overlays.json"
+   }
+  },
+  {
+   "id": "F331",
+   "element": "O2y/O2m ground ribbons along the rails",
+   "frames": [
+    1708,
+    1795
+   ],
+   "values": "yellow (outer rail) 1715-1787, draw-on 1715->1775 (starts with the glowing dot head), width p50 17 px, #fefc48-#fed72b; mint (inner rail) 1715-1787, draw-on 1715->1781, width p50 17 px, #6dfebf-#65e8d8; glowing dot heads; glow 2-5 px; stay on the rails through the move at 1786 [V]; end recolour 1786-1790 as the wheelset swaps: yellow -> orange (O2y_end, #fdc029-#fbae2a) and mint -> light blue (O2m_end, #51c2de), gone from 1791. Frames by the run rule (>= 150 cleaned key px, tight search boxes)",
+   "tag": "M",
+   "eids": [
+    "E360",
+    "E361",
+    "E362",
+    "E363",
+    "E616"
+   ],
+   "weight": "H",
+   "metric": "overlays",
+   "inputs": {
+    "overlays": "data/overlays.json"
+   }
+  },
+  {
+   "id": "F332",
+   "element": "O3 tread line",
+   "frames": [
+    1960,
+    2003
+   ],
+   "values": "yellow line on the outer wheel tread 1965-2021 (the end is not separable from O4y's yellow, which enters the box from 2004), draw-on 1965->1970, 12-14 px, #ffea59/#fef952, glow 3-4 px; locked (1.46 vs 2.68)",
+   "tag": "M",
+   "eids": [
+    "E362",
+    "E363",
+    "E616"
+   ],
+   "weight": "M",
+   "metric": "overlays",
+   "inputs": {
+    "overlays": "data/overlays.json"
+   }
+  },
+  {
+   "id": "F333",
+   "element": "O4m/O4y translucent bars over the wheels",
+   "frames": [
+    2004,
+    2070
+   ],
+   "values": "mint bar with dark-blue ticks 2004-2065 (draw-on 2004->2031, #b6ffb8) and yellow bar about 2006-2065 (area doubles 2004->2006, 90% at 2022, #fffc99; its key also takes O3's yellow, so its first/last are not separable); 4-24 px; stay over the wheels as the camera pulls back [V]; O4y draw-on scored by view only",
+   "tag": "M",
+   "eids": [
+    "E362",
+    "E363",
+    "E364",
+    "E365",
+    "E616"
+   ],
+   "weight": "M",
+   "metric": "overlays",
+   "inputs": {
+    "overlays": "data/overlays.json"
+   }
+  },
+  {
+   "id": "F334",
+   "element": "O5 circle line round the rolling cup",
+   "frames": [
+    2100,
+    2165
+   ],
+   "values": "thin white line (about 2 px) traced round the cup about 2108-2156; no reliable key",
+   "tag": "V",
+   "eids": [
+    "E361",
+    "E362"
+   ],
+   "weight": "L",
+   "metric": "none",
+   "inputs": {},
+   "scored_by": "view (data/overlays.json view_only; no reliable key)"
+  },
+  {
+   "id": "F340",
+   "element": "VX1 opening smoke puff",
+   "frames": [
+    0,
+    73
+   ],
+   "values": "dark grey puff top right 0-65, peak 34 (41,303 px), box 300 83 420 367, #645c5e",
+   "tag": "M",
+   "eids": [
+    "E370",
+    "E372"
+   ],
+   "weight": "M",
+   "metric": "vfx",
+   "inputs": {
+    "vfx": "data/vfx.csv"
+   }
+  },
+  {
+   "id": "F341",
+   "element": "VX2/VX3 yard shavings and steam",
+   "frames": [
+    140,
+    390
+   ],
+   "values": "shavings at the cutter about 150-180 (#fcdbb0); soft steam wisps 180-390",
+   "tag": "V",
+   "eids": [
+    "E370",
+    "E371"
+   ],
+   "weight": "L",
+   "metric": "vfx",
+   "inputs": {
+    "vfx": "data/vfx.csv"
+   },
+   "scored_by": "view"
+  },
+  {
+   "id": "F342",
+   "element": "VX4-VX6 wheel sparks and contact glow",
+   "frames": [
+    640,
+    1425
+   ],
+   "values": "spark specks 655-700 (peak 666), 733-786 (peak 737), 1292-1420 (peak 1418); warm white #f9e1bd-#ffeab8; glow spot 1340-1352",
+   "tag": "M",
+   "eids": [
+    "E370",
+    "E371"
+   ],
+   "weight": "M",
+   "metric": "vfx",
+   "inputs": {
+    "vfx": "data/vfx.csv"
+   },
+   "scored_by": "view (speck counts in vfx.csv)"
+  },
+  {
+   "id": "F343",
+   "element": "VX7/VX8 dust and hay burst",
+   "frames": [
+    1430,
+    1580
+   ],
+   "values": "dust kick-up about 1440-1470; hay burst 1470-1575, peak 1505, #deb446",
+   "tag": "V",
+   "eids": [
+    "E370",
+    "E371"
+   ],
+   "weight": "M",
+   "metric": "vfx",
+   "inputs": {
+    "vfx": "data/vfx.csv"
+   },
+   "scored_by": "view"
+  },
+  {
+   "id": "F344",
+   "element": "VX9 flange sparks",
+   "frames": [
+    1810,
+    1900
+   ],
+   "values": "specks 1820-1888, peak 1871 (99), #ffefb3",
+   "tag": "M",
+   "eids": [
+    "E370"
+   ],
+   "weight": "M",
+   "metric": "vfx",
+   "inputs": {
+    "vfx": "data/vfx.csv"
+   },
+   "scored_by": "view (speck counts in vfx.csv)"
+  },
+  {
+   "id": "F345",
+   "element": "VX10 closing smoke",
+   "frames": [
+    2333,
+    2342
+   ],
+   "values": "repeat of the VX1 framing",
+   "tag": "V",
+   "eids": [
+    "E371"
+   ],
+   "weight": "L",
+   "metric": "vfx",
+   "inputs": {
+    "vfx": "data/vfx.csv"
+   },
+   "scored_by": "view"
+  },
+  {
+   "id": "F350",
+   "element": "Cast: head silhouettes, heights, outline, mouth states",
+   "frames": [
+    0,
+    2342
+   ],
+   "values": "9 keyed head checks (K1@150/240/2070/2100, K2@300, K3@480, K4@1140/2280, K5@1230); mouth states data/mouth_orig.csv; lock sheets in data/cast.json",
+   "tag": "M",
+   "eids": [
+    "E380",
+    "E383",
+    "E384",
+    "E385"
+   ],
+   "weight": "H",
+   "metric": "cast",
+   "inputs": {
+    "cast": "data/cast.json",
+    "mouth_orig": "data/mouth_orig.csv",
+    "mouth_cand": "private/take/mouth_cand.csv"
+   }
+  },
+  {
+   "id": "F351",
+   "element": "K1 cap-goggles figure",
+   "frames": [
+    0,
+    2342
+   ],
+   "values": "white disc head (91-190 px), dot eyes, mouth decal; teal-blue shirt #355e7b, apron, cap #5b5346 with brass goggles; stick limbs, mitten hands; outline 7-16 px, #231c24-like plum-black; drives the teal locomotive [I Med]",
+   "tag": "V",
+   "eids": [
+    "E380",
+    "E381",
+    "E382",
+    "E383",
+    "E385"
+   ],
+   "weight": "H",
+   "metric": "none",
+   "inputs": {},
+   "scored_by": "F350 + lock-sheet view"
+  },
+  {
+   "id": "F352",
+   "element": "K2 peaked-cap bearded figure",
+   "frames": [
+    180,
+    2230
+   ],
+   "values": "white captain's cap #fef6ea, black peak and badge; grey beard #8e8e90 hides the mouth; navy double-breasted coat #262e4a with gold buttons; boots",
+   "tag": "V",
+   "eids": [
+    "E380",
+    "E381",
+    "E382",
+    "E613"
+   ],
+   "weight": "M",
+   "metric": "none",
+   "inputs": {},
+   "scored_by": "F350 + view"
+  },
+  {
+   "id": "F353",
+   "element": "K3 top-hat figure",
+   "frames": [
+    381,
+    516
+   ],
+   "values": "grey top hat #72757d with gold band #d7a345; red coat #752733; holds the numbered sign and a red flag",
+   "tag": "V",
+   "eids": [
+    "E380",
+    "E381",
+    "E382"
+   ],
+   "weight": "M",
+   "metric": "none",
+   "inputs": {},
+   "scored_by": "F350 + view"
+  },
+  {
+   "id": "F354",
+   "element": "K4 bowler figure",
+   "frames": [
+    517,
+    2314
+   ],
+   "values": "black bowler #373737; thick black mustache; angular brows; red coat #7e1e3e; mouth closed / open shout / closed-eye grin; sweat drop and briefcase late",
+   "tag": "V",
+   "eids": [
+    "E380",
+    "E381",
+    "E382",
+    "E383"
+   ],
+   "weight": "H",
+   "metric": "none",
+   "inputs": {},
+   "scored_by": "F350 + view"
+  },
+  {
+   "id": "F355",
+   "element": "K5 striped-cap driver",
+   "frames": [
+    1226,
+    1269
+   ],
+   "values": "grey pinstripe engineer cap with goggles; white hair/beard (#ece9e6, the sample once filed as the scarf); red neckerchief, hex [U] (no clean sample); seen in the red cab window",
+   "tag": "V",
+   "eids": [
+    "E380",
+    "E382",
+    "E613"
+   ],
+   "weight": "L",
+   "metric": "none",
+   "inputs": {},
+   "scored_by": "F350 + view"
+  },
+  {
+   "id": "F356",
+   "element": "Cast style",
+   "frames": [
+    0,
+    2342
+   ],
+   "values": "3D toon models with drawn face decals and dark outlines (back views, shading, hat highlights); outline grows with head size (corr 0.79, +6.4 px per 100 px head) -> geometric/inverted-hull outline, not clyde's constant screen-space ink; outline colour median #231c24",
+   "tag": "I",
+   "eids": [
+    "E380",
+    "E382",
+    "E384",
+    "E385"
+   ],
+   "weight": "H",
+   "metric": "none",
+   "inputs": {},
+   "scored_by": "view"
+  },
+  {
+   "id": "F360",
+   "element": "Sets, props and vehicles (all items)",
+   "frames": [
+    0,
+    2342
+   ],
+   "values": "24 items A01-A21, SK1-SK3 with hero frames, boxes and palettes (data/assets.csv); the palettes are view aids (unseeded k-means, not reproducible to dE 5 on A04 and A16); no item keys -> one view per item, no colour is dE-scored",
+   "tag": "V",
+   "eids": [
+    "E300",
+    "E392",
+    "E395",
+    "E614"
+   ],
+   "weight": "H",
+   "metric": "sets_props",
+   "inputs": {
+    "assets": "data/assets.csv"
+   }
+  },
+  {
+   "id": "F361",
+   "element": "Locomotives, wagons and tender",
+   "frames": [
+    0,
+    2342
+   ],
+   "values": "A01 teal locomotive; A02 red-cab locomotive no. 1 with dark navy boiler, gold bands, red spoked wheels; A03 brown-red boxcars; A09 red tender with coal",
+   "tag": "V",
+   "eids": [
+    "E300",
+    "E392",
+    "E395"
+   ],
+   "weight": "H",
+   "metric": "none",
+   "inputs": {},
+   "scored_by": "F360 views"
+  },
+  {
+   "id": "F362",
+   "element": "Wheels and wheelsets",
+   "frames": [
+    144,
+    2172
+   ],
+   "values": "A04 large blue wheel on a work stand; A10 wide cylindrical rim; A14 cylindrical-tread wheelset with solid axle on straight track; A16 tapered-tread wheelset on a curve; A18 wheel in a lettered crate (about 18 spokes [I Low]); wheel diameter about 1.2 x gauge [I Low]",
+   "tag": "V",
+   "eids": [
+    "E391",
+    "E392",
+    "E395",
+    "E629"
+   ],
+   "weight": "H",
+   "metric": "none",
+   "inputs": {},
+   "scored_by": "F360 views"
+  },
+  {
+   "id": "F363",
+   "element": "Sets and terrain",
+   "frames": [
+    144,
+    2332
+   ],
+   "values": "A05 station yard; A07 terraced hillside; A11 farmland plain with track, poles, conifers, flowers; A13 hayfield; A15 top-down curve with red marker and white stripes; A19 crate yard; A20 sunset track; A21 station tracks",
+   "tag": "V",
+   "eids": [
+    "E300",
+    "E392",
+    "E395",
+    "E629"
+   ],
+   "weight": "M",
+   "metric": "none",
+   "inputs": {},
+   "scored_by": "F360 views"
+  },
+  {
+   "id": "F364",
+   "element": "Small props",
+   "frames": [
+    381,
+    2156
+   ],
+   "values": "A06 numbered sign; A08 red flag; A12 track-side number sign; A17 table and paper cup (rolls in a circle)",
+   "tag": "V",
+   "eids": [
+    "E392",
+    "E395"
+   ],
+   "weight": "M",
+   "metric": "none",
+   "inputs": {},
+   "scored_by": "F360 views"
+  },
+  {
+   "id": "F365",
+   "element": "Skies",
+   "frames": [
+    0,
+    2314
+   ],
+   "values": "SK1 blue sky with cumulus; SK2 pink-lilac; SK3 sunset peach-pink",
+   "tag": "V",
+   "eids": [
+    "E392",
+    "E395"
+   ],
+   "weight": "M",
+   "metric": "none",
+   "inputs": {},
+   "scored_by": "F360 views"
+  },
+  {
+   "id": "F500",
+   "element": "Composition on hero frames: subject boxes, horizon, key lines",
+   "frames": [
+    0,
+    2342
+   ],
+   "values": "203 hero frames in 22 shots (first, middle, last + every 15 f inside non-static camera moves; data/hero_frames.csv). data/subjects.csv: 359 rows on all 203 frames, each with its E-IDs: 134 colour-keyed subject boxes from 8 HSV keys, each clean under two CRF 28 re-encodes (box IoU >= 0.9, min 0.903, median 0.991; largest-component share >= 0.6, min 0.614; centroid shift <= 2 % of the frame, max 0.009); 91 hand boxes on 73 frames drawn from sheets by the written rule [V]; 34 frames with no separable subject (whip blur or haze, method none); 169 frames carry at least one scored box. 100 frames with 1-3 key lines (46 with 3, 33 with 2, 21 with 1); 20 horizons where sky meets far land; vanishing points not marked (line angles are scored instead)",
+   "tag": "M+V",
+   "eids": [
+    "E500",
+    "E502",
+    "E503",
+    "E504",
+    "E505",
+    "E506",
+    "E507",
+    "E508",
+    "E509",
+    "E513",
+    "E518",
+    "E521",
+    "E609"
+   ],
+   "weight": "H",
+   "metric": "composition",
+   "inputs": {
+    "subjects": "data/subjects.csv",
+    "cand_subjects": "private/cand/cand_subjects.csv",
+    "reencode_tables": "private/work/I/crf28_tables"
+   }
+  },
+  {
+   "id": "F501",
+   "element": "Phone view at 360x640",
+   "frames": [
+    0,
+    2314
+   ],
+   "values": "39 frames: first, middle and last of 13 of the 14 H-weight shots (S01 S02 S04 S05 S08 S09 S11 S12 S15 S16 S17 S18 S20; S13 dropped as the shortest to stay at or under 40) in data/phone_frames.csv; viewed on pair sheets at 360 wide; reads agent-checked until the user confirms",
+   "tag": "V",
+   "eids": [
+    "E500",
+    "E501",
+    "E609"
+   ],
+   "weight": "H",
+   "metric": "phone_view",
+   "inputs": {
+    "phone_frames": "data/phone_frames.csv"
+   }
+  }
+ ]
+}

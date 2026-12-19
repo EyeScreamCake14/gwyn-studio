@@ -1,0 +1,8 @@
+metric,sub,field,old,new,reason,eid
+grain_vignette,noise_std,floor,0.1,0.336,"floor = 8-bit limited-range quantisation noise in the scorer's luma units ((255/219)/sqrt(12)); every original patch measures 0.02-0.54, a sigma-1.5 blur leaves them unchanged and a CRF 28 re-encode moves them as much (S18 0.156 -> 0.109 vs 0.107), so below the floor the metric reads quantisation contours, not grain",E740
+camera,median_speed,pass_abs,none,0.5,"absolute slack = the flow speed's measurement noise: a CRF 28 re-encode moves beats under 5 px/f by up to 0.42 px/f, which the 20 % band calls Close on slow beats (REL_SLACK_RULE: Pass when the difference is within 20 % or 0.5 px/f)",E741
+camera,median_speed,close_abs,none,1.0,"Close slack = 2 x the Pass slack, as the bar doubles 20 % to 40 %",E741
+camera,peak_speed,pass_abs,none,0.5,"as camera.median_speed.pass_abs (re-encode B043 peak 2.01 -> 2.43 px/f)",E741
+camera,peak_speed,close_abs,none,1.0,"as camera.median_speed.close_abs",E741
+overlays,width_px,pass_rel,none,0.03,"width band grows with the stroke: Pass within max(1 px, 3 % of the original width); a 68 px band moves 1.43 px on a CRF 28 re-encode (2.1 %) while thin strokes keep the bar's 1 px",E742
+overlays,width_px,close_rel,none,0.06,"Close within max(2 px, 6 % of the original width), the Pass share doubled as the bar doubles 1 px to 2 px",E742

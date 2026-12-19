@@ -1,0 +1,22 @@
+edit_id,type,centre_f,word_index,onset_f,offset_f,onset_t,phrase_rule,prev_word_index,prev_word_offset_f
+D01,dissolve,146.0,8,73,73.0,2.42,"first word or after . ? ! , ; : or quote",17,13.0
+D02,whip,381.0,39,373,8.0,12.42,"first word or after . ? ! , ; : or quote",39,8.0
+D03,whip,404.0,39,373,31.0,12.42,"first word or after . ? ! , ; : or quote",43,4.0
+D04,whip,470.0,48,459,11.0,15.3,"first word or after . ? ! , ; : or quote",50,1.0
+D06,dissolve,645.0,61,580,65.0,19.32,"first word or after . ? ! , ; : or quote",67,11.0
+D07,whip,656.0,68,653,3.0,21.78,"first word or after . ? ! , ; : or quote",68,3.0
+D08,whip,729.0,70,675,54.0,22.5,"first word or after . ? ! , ; : or quote",74,14.0
+D09,whip,782.0,75,739,43.0,24.62,"first word or after . ? ! , ; : or quote",79,6.0
+D10,whip,803.0,80,790,13.0,26.34,"first word or after . ? ! , ; : or quote",81,6.0
+D11,whip,852.0,84,848,4.0,28.28,"first word or after . ? ! , ; : or quote",84,4.0
+D12,whip,1226.0,120,1223,3.0,40.76,"first word or after . ? ! , ; : or quote",121,0.0
+D13,cut,1270.0,124,1262,8.0,42.06,"first word or after . ? ! , ; : or quote",125,0.0
+D14,whip,1292.0,124,1262,30.0,42.06,"first word or after . ? ! , ; : or quote",128,0.0
+D15,cut,1417.0,129,1318,99.0,43.94,"first word or after . ? ! , ; : or quote",142,6.0
+D16,whip,1526.0,151,1511,15.0,50.38,"first word or after . ? ! , ; : or quote",153,0.0
+D22,whip,1576.0,151,1511,65.0,50.38,"first word or after . ? ! , ; : or quote",155,22.0
+D17,dissolve,1590.0,156,1577,13.0,52.56,"first word or after . ? ! , ; : or quote",157,11.0
+D18,dissolve,2159.0,211,2104,55.0,70.12,"first word or after . ? ! , ; : or quote",218,8.0
+D19,whip,2173.0,219,2166,7.0,72.2,"first word or after . ? ! , ; : or quote",221,0.0
+D20,whip,2315.0,226,2254,61.0,75.12,"first word or after . ? ! , ; : or quote",234,4.0
+D21,dissolve,2335.0,226,2254,81.0,75.12,"first word or after . ? ! , ; : or quote",235,18.0

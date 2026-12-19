@@ -1,0 +1,276 @@
+{
+ "about": "Step 2.12 loudness, music and SFX. Audio cannot be heard by the agent: numbers are [M], readings are [I], listening checks go to the user. Word/cue frame = round(t*30) on the decoded WAV timeline (E321).",
+ "mix": {
+  "integrated_lufs": -14.0,
+  "threshold_lufs": -24.0,
+  "lra_lu": 3.2,
+  "lra_low": -15.5,
+  "lra_high": -12.3,
+  "true_peak_dbtp": 0.1,
+  "method": "ffmpeg ebur128=peak=true on private/source.mp4",
+  "tag": "M",
+  "eids": [
+   "E340"
+  ]
+ },
+ "silences_minus35db_0p25s": {
+  "count": 0,
+  "tag": "M",
+  "eids": [
+   "E341"
+  ]
+ },
+ "stereo": {
+  "mid_lufs": -17.0,
+  "mid_lra": 3.2,
+  "mid_peak_dbfs": 0.1,
+  "mid_rms_db": -16.83,
+  "side_lufs": -35.8,
+  "side_lra": 12.9,
+  "side_peak_dbfs": -9.1,
+  "side_rms_db": -37.8,
+  "side_minus_mid_rms_db": -20.97,
+  "reading": "near-mono, small side content",
+  "tag": "M",
+  "eids": [
+   "E342"
+  ]
+ },
+ "stems": {
+  "method": "demucs htdemucs (tools/stems.py), BS.1770 via pyloudnorm (tools/audiocues.py)",
+  "lufs": {
+   "mix": -14.01,
+   "vocals": -14.29,
+   "vocals_under_speech": -13.88,
+   "vocals_in_gaps": -21.08,
+   "accomp": -27.72,
+   "accomp_under_speech": -27.44,
+   "accomp_in_gaps": -29.38
+  },
+  "speech_s": 68.49,
+  "gap_s": 9.72,
+  "tag": "M",
+  "eids": [
+   "E343",
+   "E344"
+  ]
+ },
+ "bed": {
+  "bed_minus_voice_lu": -13.56,
+  "bed_gap_minus_speech_lu": -1.94,
+  "accomp_rms_dbfs_per_5s": [
+   -34.8,
+   -41.3,
+   -42.8,
+   -44.1,
+   -29.9,
+   -40.2,
+   -38.5,
+   -38.6,
+   -34.9,
+   -30.1,
+   -37.5,
+   -43.3,
+   -39.8,
+   -45.5,
+   -39.8,
+   -41.0
+  ],
+  "gaps_ge_250ms": 12,
+  "gap_minus_adjacent_speech_db": {
+   "median": 3.82,
+   "p10": 0.85,
+   "p90": 6.15
+  },
+  "gaps": [
+   {
+    "start_f": 222,
+    "end_f": 235,
+    "delta_db": 3.68
+   },
+   {
+    "start_f": 364,
+    "end_f": 371,
+    "delta_db": 6.26
+   },
+   {
+    "start_f": 728,
+    "end_f": 737,
+    "delta_db": 0.69
+   },
+   {
+    "start_f": 836,
+    "end_f": 847,
+    "delta_db": 11.42
+   },
+   {
+    "start_f": 1054,
+    "end_f": 1061,
+    "delta_db": 3.96
+   },
+   {
+    "start_f": 1309,
+    "end_f": 1317,
+    "delta_db": 2.29
+   },
+   {
+    "start_f": 1565,
+    "end_f": 1576,
+    "delta_db": -2.0
+   },
+   {
+    "start_f": 1586,
+    "end_f": 1594,
+    "delta_db": 2.9
+   },
+   {
+    "start_f": 2035,
+    "end_f": 2042,
+    "delta_db": 4.12
+   },
+   {
+    "start_f": 2062,
+    "end_f": 2073,
+    "delta_db": 2.58
+   },
+   {
+    "start_f": 2184,
+    "end_f": 2193,
+    "delta_db": 4.79
+   },
+   {
+    "start_f": 2245,
+    "end_f": 2252,
+    "delta_db": 5.2
+   }
+  ],
+  "corr_voice_env_bed_env_300ms": -0.119,
+  "ducking": {
+   "reading": "ambiguous: bed only 1.9 LU louder in gaps, local gaps +3.8 dB median, envelope correlation -0.12",
+   "tag": "I",
+   "confidence": "Low"
+  },
+  "tag": "M",
+  "eids": [
+   "E344"
+  ]
+ },
+ "music": {
+  "verdict": "no tonal music bed; the non-vocal track reads as ambience plus SFX",
+  "tag": "I",
+  "confidence": "Med",
+  "basis": {
+   "lufs_other": -29.95,
+   "lufs_bass": -66.31,
+   "lufs_drums": -30.3,
+   "chroma_concentration": {
+    "other": 0.136,
+    "accomp": 0.13,
+    "vocals": 0.162,
+    "control_noise": 0.104,
+    "control_chord": 0.363
+   },
+   "flatness_other": 0.0064,
+   "pulse_clarity": {
+    "mix": 0.052,
+    "accomp": 0.082,
+    "drums": 0.108,
+    "other": 0.071,
+    "vocals": 0.038
+   }
+  },
+  "listening_check": "user: is there any music under the voice?",
+  "eids": [
+   "E346"
+  ]
+ },
+ "onsets": {
+  "mix": {
+   "count": 300,
+   "per_s": 3.84,
+   "beat_track_bpm": 123.0,
+   "pulse_clarity": 0.052,
+   "pulse_lag_s": 0.975
+  },
+  "accomp": {
+   "count": 273,
+   "per_s": 3.49,
+   "beat_track_bpm": 123.0,
+   "pulse_clarity": 0.082,
+   "pulse_lag_s": 0.418
+  },
+  "drums": {
+   "count": 257,
+   "per_s": 3.29,
+   "beat_track_bpm": 143.6,
+   "pulse_clarity": 0.108,
+   "pulse_lag_s": 0.789
+  },
+  "other": {
+   "count": 365,
+   "per_s": 4.67,
+   "beat_track_bpm": 123.0,
+   "pulse_clarity": 0.071,
+   "pulse_lag_s": 0.998
+  },
+  "vocals": {
+   "count": 349,
+   "per_s": 4.46,
+   "beat_track_bpm": 103.4,
+   "pulse_clarity": 0.038,
+   "pulse_lag_s": 0.975
+  },
+  "mix_fidelity_flux": {
+   "count": 451
+  }
+ },
+ "cues": {
+  "file": "data/audio_cues.csv",
+  "bursts": 40,
+  "scored_with_frame": 25,
+  "rule": "accomp RMS >= 6 dB over its 3 s running median for >= 60 ms; frame = mix flux onset within 3 f of the burst start",
+  "chance_hit_rate": {
+   "within_2f": 0.73,
+   "within_4f": 0.913,
+   "onsets": 456,
+   "note": "share of all frames with a fidelity.audio_onsets onset within the window",
+   "eids": [
+    "E349"
+   ]
+  },
+  "tag": "M",
+  "eids": [
+   "E345",
+   "E347",
+   "E348",
+   "E349"
+  ]
+ },
+ "compare_bed_input": {
+  "orig_lu": -13.56,
+  "method": "accompaniment-stem LUFS minus vocal-stem LUFS (demucs htdemucs, pyloudnorm BS.1770); run tools/stems.py + tools/audiocues.py on the candidate"
+ },
+ "references": {
+  "earlier_film_PLe2Gu3FDuA": {
+   "lufs": -15.1,
+   "lra": 2.3,
+   "tp": -3.1
+  },
+  "railroad_film": {
+   "lufs": -14.2,
+   "lra": 1.5,
+   "tp": -2.1
+  },
+  "clyde_3_4": "three.md:23 typically -16 LUFS +-2 and up to -1 dBTP"
+ },
+ "suggested_mix": {
+  "integrated_lufs": -14.0,
+  "tolerance_lu": 0.5,
+  "lra_lu": 3.2,
+  "true_peak_max_dbtp": -1.0,
+  "bed_minus_voice_lu": -13.6,
+  "note": "-14 LUFS sits inside clyde's -16 +-2 band; the original's +0.1 dBTP is above clyde's -1 dBTP gate, so the gate wins (fidelity: min(TP+0.5, -1))",
+  "tag": "I",
+  "confidence": "Med"
+ }
+}

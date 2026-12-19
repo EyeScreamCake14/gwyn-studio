@@ -1,0 +1,12 @@
+id,kind,first,last,key,x,y,w,h,peak_f,peak_val,hex,size_unit,tag,eids,speck_key,note
+VX1,"smoke puff (dark grey, top right)",0,65,"hsv:0-360,0-0.12,0.2-0.45",300,83,420,367,34,41303,#645c5e,key area px,M,E370,,"rises and spreads 0-34, thins to 65"
+VX2,metal shavings / sparks at the cutter,150,180,,250,612,350,284,,,#fcdbb0,,V,E370 E371,"hsv:20-58,0.2-0.85,0.95-1",speck key turns into wood texture after about 180; end frame [V]
+VX3,chimney steam wisps in the yard,180,390,,0,0,720,640,,,,,V,E371,,"soft white wisps, slow drift"
+VX4,wheel/rail sparks,655,700,,0,600,720,532,666,85,#ffeab8,specks 3-300 px,M,E370,"hsv:20-58,0.2-0.85,0.95-1",speck count; raw-key area is not specific (E370)
+VX5,spark spray with heavy blur,733,786,,0,200,720,694,737,74,#ffe4b6,specks 3-300 px,M,E370,"hsv:20-58,0.2-0.85,0.95-1",no explosion: 780 is spray plus blur [V]
+VX6,"grinding sparks, intermittent",1292,1420,,0,500,720,780,1418,77,#f9e1bd,specks 3-300 px,M,E370,"hsv:20-58,0.2-0.85,0.95-1",
+VX6g,hot glow spot at the flange contact,1340,1352,,0,500,720,780,,,,,V,E371,,small orange glow on the contact point
+VX7,dust kick-up,1440,1470,,0,500,720,780,,,,,V,E371,,dust key inverted on this set (E370)
+VX8,hay burst,1470,1575,,0,0,720,1280,1505,441257,#deb446,key area px (includes static hay field),V,E370 E371,"hsv:38-56,0.45-0.95,0.6-1",key saturates the window; timing [V]
+VX9,flange sparks,1820,1888,,0,400,685,677,1871,99,#ffefb3,specks 3-300 px,M,E370,"hsv:20-58,0.2-0.85,0.95-1",
+VX10,closing smoke (repeat of VX1 framing),2333,2342,,300,0,420,450,,,,,V,E371,,

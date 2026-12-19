@@ -1,0 +1,665 @@
+{
+ "about": "Step 2.6 cast. Frames 0-based. px at 720x1280. Tags: V = read off private/frames/cast/*.png; I = inference. 'cast' is the input for fidelity.py compare (metric cast): head silhouettes keyed white (E384); costume_key left empty because compare samples it inside the head box. mouth_orig = data/mouth_orig.csv.",
+ "style": {
+  "verdict": "3D toon models with drawn face decals and dark outlines, not flat 2D cards",
+  "tag": "I",
+  "confidence": "Med",
+  "basis": "back views at 2190, scene shading on bodies, specular highlights on hats, outlines follow silhouettes in every view (E382)",
+  "outline_scaling": {
+   "corr_head_h_vs_outline": 0.792,
+   "n": 11,
+   "slope_px_per_100px_head": 6.4,
+   "tag": "I",
+   "confidence": "Low-Med",
+   "reading": "outline grows with head size: geometry/inverted-hull style, not a constant screen-space line",
+   "eids": [
+    "E380"
+   ]
+  },
+  "outline_methods_disagree": "dark-run measure (E380) 5-16 px vs fidelity.outline_width 2.3-6.4 px (E384); fidelity's ring reference at 8 px caps the reading",
+  "card_or_3d_tests": {
+   "turns_with_camera_yaw": "yes: K1 back view at 2190, K4 three-quarter and front views [V]",
+   "parallax": "bodies and heads keep depth order against sets as the camera moves [V Low]",
+   "outline_scales_with_size": "yes (corr 0.79, E380)",
+   "takes_scene_shading": "yes: shaded bodies, hat highlights, warm sunset tint at 2250-2314 [V]"
+  },
+  "outline_colour": {
+   "median_hex": "#231c24",
+   "range": "#1a182a-#37242f",
+   "luma_p10_p90": [
+    19.7,
+    51.5
+   ],
+   "method": "dark pixels (Y < 80) 2-5 px outside the keyed head",
+   "eids": [
+    "E385"
+   ]
+  },
+  "screen_heights": "head heights in head_measures; full-body heights not measured [U]",
+  "clyde_compare": "clyde 3.4 src/ink.js sets lineWidth in screen space (lines 65-66, 114-115): a constant-width ink line would not scale with head size; see open question",
+  "eids": [
+   "E380",
+   "E382",
+   "E384",
+   "E385"
+  ]
+ },
+ "characters": [
+  {
+   "id": "K1",
+   "label": "cap-goggles figure",
+   "role_I": "young worker; also drives the teal locomotive [I Med]",
+   "appearances": [
+    [
+     0,
+     146
+    ],
+    [
+     147,
+     380
+    ],
+    [
+     470,
+     642
+    ],
+    [
+     852,
+     1225
+    ],
+    [
+     2040,
+     2130
+    ],
+    [
+     2173,
+     2314
+    ],
+    [
+     2333,
+     2342
+    ]
+   ],
+   "hero_frames": [
+    150,
+    240,
+    2070,
+    2100
+   ],
+   "lock_sheet": {
+    "name": "K1 cap-goggles figure",
+    "role": "young worker; also drives the teal locomotive [I Med]",
+    "head": "plain white disc, no ears or hair",
+    "outline": "dark plum-black outline #21202b-#291e22, 7/10/14/16 px at the measured head heights (E380)",
+    "eyes": "black dot eyes",
+    "eyebrows": "short dark strokes [V Low]",
+    "mouth": "drawn mouth decal; open talk/smile shapes, closed smile",
+    "body": "small teal-blue shirt body with apron, thin stick limbs, mitten hands",
+    "signature_costume_item": "dark grey-brown flat cap with brass goggles on the brim",
+    "costume_color": "shirt #355e7b, cap #5b5346",
+    "design_locked": true
+   },
+   "head_measures": [
+    {
+     "frame": 150,
+     "head_h_px": 190,
+     "outline_px_dark_run": 14.0,
+     "outline_px_p25_p75": [
+      14.0,
+      15.0
+     ],
+     "head_hex": "#e3ded9",
+     "note": "",
+     "outline_px_fidelity_halfrise": 2.54
+    },
+    {
+     "frame": 240,
+     "head_h_px": 91,
+     "outline_px_dark_run": 7.0,
+     "outline_px_p25_p75": [
+      6.0,
+      8.0
+     ],
+     "head_hex": "#fbf8ed",
+     "note": "",
+     "outline_px_fidelity_halfrise": 6.36
+    },
+    {
+     "frame": 2070,
+     "head_h_px": 97,
+     "outline_px_dark_run": 10.0,
+     "outline_px_p25_p75": [
+      9.0,
+      10.0
+     ],
+     "head_hex": "#f9f4ec",
+     "note": "",
+     "outline_px_fidelity_halfrise": null
+    },
+    {
+     "frame": 2100,
+     "head_h_px": 136,
+     "outline_px_dark_run": 16.0,
+     "outline_px_p25_p75": [
+      15.0,
+      16.75
+     ],
+     "head_hex": "#f1ebe7",
+     "note": "",
+     "outline_px_fidelity_halfrise": null
+    }
+   ],
+   "costume_hex": {
+    "shirt": {
+     "hex": "#355e7b",
+     "frame": 240,
+     "xy": [
+      564,
+      640
+     ],
+     "patch_std": 1.1
+    },
+    "cap": {
+     "hex": "#5b5346",
+     "frame": 2100,
+     "xy": [
+      237,
+      140
+     ],
+     "patch_std": 1.4
+    }
+   },
+   "tag": "V",
+   "eids": [
+    "E380",
+    "E381",
+    "E382",
+    "E383",
+    "E384",
+    "E385"
+   ],
+   "scales_cropped": 4,
+   "drift": "no costume or face-design drift seen between shots [V]; head luma #f1e9e8-#fefaec follows scene light"
+  },
+  {
+   "id": "K2",
+   "label": "peaked-cap bearded figure",
+   "role_I": "yard foreman [I Med]",
+   "appearances": [
+    [
+     180,
+     380
+    ],
+    [
+     2173,
+     2230
+    ]
+   ],
+   "hero_frames": [
+    300
+   ],
+   "lock_sheet": {
+    "name": "K2 peaked-cap bearded figure",
+    "role": "yard foreman [I Med]",
+    "head": "white disc mostly covered by a full grey beard",
+    "outline": "dark plum-black outline #231e22, 9 px at the measured head heights (E380)",
+    "eyes": "black dot eyes",
+    "eyebrows": "[U]",
+    "mouth": "hidden by the beard",
+    "body": "navy double-breasted coat with gold buttons, thin legs, boots",
+    "signature_costume_item": "white captain's cap with black peak and badge",
+    "costume_color": "coat #262e4a, cap #fef6ea, beard #8e8e90",
+    "design_locked": true
+   },
+   "head_measures": [
+    {
+     "frame": 300,
+     "head_h_px": 63,
+     "outline_px_dark_run": 9.0,
+     "outline_px_p25_p75": [
+      8.0,
+      9.0
+     ],
+     "head_hex": "#e0dae2",
+     "note": "",
+     "outline_px_fidelity_halfrise": 2.32
+    }
+   ],
+   "costume_hex": {
+    "coat": {
+     "hex": "#262e4a",
+     "frame": 300,
+     "xy": [
+      184,
+      650
+     ],
+     "patch_std": 0.0
+    },
+    "cap": {
+     "hex": "#fef6ea",
+     "frame": 300,
+     "xy": [
+      229,
+      357
+     ],
+     "patch_std": 1.3
+    },
+    "beard": {
+     "hex": "#8e8e90",
+     "frame": 300,
+     "xy": [
+      244,
+      485
+     ],
+     "patch_std": 18.0
+    }
+   },
+   "tag": "V",
+   "eids": [
+    "E380",
+    "E381",
+    "E382",
+    "E383",
+    "E384",
+    "E385",
+    "E613"
+   ],
+   "scales_cropped": 1,
+   "drift": "no costume or face-design drift seen between shots [V]; head luma #f1e9e8-#fefaec follows scene light"
+  },
+  {
+   "id": "K3",
+   "label": "top-hat figure",
+   "role_I": "boss [I Med]",
+   "appearances": [
+    [
+     381,
+     403
+    ],
+    [
+     470,
+     516
+    ]
+   ],
+   "hero_frames": [
+    480
+   ],
+   "lock_sheet": {
+    "name": "K3 top-hat figure",
+    "role": "boss [I Med]",
+    "head": "white disc",
+    "outline": "dark plum-black outline #281f23, 7 px at the measured head heights (E380)",
+    "eyes": "black dot eyes",
+    "eyebrows": "[U]",
+    "mouth": "small drawn mouth [V Low]",
+    "body": "red coat, thin legs; holds the numbered sign (A06) and a red flag (A08)",
+    "signature_costume_item": "grey top hat with a gold band",
+    "costume_color": "coat #752733, top_hat #72757d, hat_band #d7a345",
+    "design_locked": true
+   },
+   "head_measures": [
+    {
+     "frame": 480,
+     "head_h_px": 70,
+     "outline_px_dark_run": 7.0,
+     "outline_px_p25_p75": [
+      6.0,
+      12.0
+     ],
+     "head_hex": "#fbf2ed",
+     "note": "",
+     "outline_px_fidelity_halfrise": 6.01
+    }
+   ],
+   "costume_hex": {
+    "coat": {
+     "hex": "#752733",
+     "frame": 480,
+     "xy": [
+      145,
+      733
+     ],
+     "patch_std": 7.5
+    },
+    "top_hat": {
+     "hex": "#72757d",
+     "frame": 480,
+     "xy": [
+      138,
+      523
+     ],
+     "patch_std": 4.0
+    },
+    "hat_band": {
+     "hex": "#d7a345",
+     "frame": 480,
+     "xy": [
+      138,
+      553
+     ],
+     "patch_std": 23.5
+    }
+   },
+   "tag": "V",
+   "eids": [
+    "E380",
+    "E381",
+    "E382",
+    "E383",
+    "E384",
+    "E385"
+   ],
+   "scales_cropped": 1,
+   "drift": "no costume or face-design drift seen between shots [V]; head luma #f1e9e8-#fefaec follows scene light"
+  },
+  {
+   "id": "K4",
+   "label": "bowler figure",
+   "role_I": "older worker, rival of K1 [I Med]",
+   "appearances": [
+    [
+     517,
+     642
+    ],
+    [
+     1080,
+     1190
+    ],
+    [
+     1500,
+     1587
+    ],
+    [
+     2250,
+     2314
+    ]
+   ],
+   "hero_frames": [
+    1140,
+    2280
+   ],
+   "lock_sheet": {
+    "name": "K4 bowler figure",
+    "role": "older worker, rival of K1 [I Med]",
+    "head": "white disc",
+    "outline": "dark plum-black outline #1a182a-#37242f, 5/9/11 px at the measured head heights (E380)",
+    "eyes": "heavy-lidded eyes; closed in the grin",
+    "eyebrows": "angular dark brows",
+    "mouth": "drawn decal under a thick black mustache: closed, wide open shout, closed-eye grin",
+    "body": "red coat, thin limbs; sweat drop and briefcase in 2250-2314",
+    "signature_costume_item": "black bowler hat and thick mustache",
+    "costume_color": "coat #7e1e3e, bowler #373737",
+    "design_locked": true
+   },
+   "head_measures": [
+    {
+     "frame": 600,
+     "head_h_px": 70,
+     "outline_px_dark_run": 11.0,
+     "outline_px_p25_p75": [
+      10.0,
+      11.0
+     ],
+     "head_hex": "#fdf8e9",
+     "note": "segmentation partial",
+     "outline_px_fidelity_halfrise": null
+    },
+    {
+     "frame": 1140,
+     "head_h_px": 110,
+     "outline_px_dark_run": 11.0,
+     "outline_px_p25_p75": [
+      10.0,
+      11.0
+     ],
+     "head_hex": "#c7c3dc",
+     "note": "",
+     "outline_px_fidelity_halfrise": 2.55
+    },
+    {
+     "frame": 2250,
+     "head_h_px": 49,
+     "outline_px_dark_run": 5.0,
+     "outline_px_p25_p75": [
+      4.0,
+      11.0
+     ],
+     "head_hex": "#f1e9e8",
+     "note": "",
+     "outline_px_fidelity_halfrise": 4.01
+    },
+    {
+     "frame": 2280,
+     "head_h_px": 84,
+     "outline_px_dark_run": 9.0,
+     "outline_px_p25_p75": [
+      8.0,
+      13.0
+     ],
+     "head_hex": "#f4ecec",
+     "note": "",
+     "outline_px_fidelity_halfrise": 2.74
+    }
+   ],
+   "costume_hex": {
+    "coat": {
+     "hex": "#7e1e3e",
+     "frame": 2280,
+     "xy": [
+      446,
+      767
+     ],
+     "patch_std": 1.7
+    },
+    "bowler": {
+     "hex": "#373737",
+     "frame": 2280,
+     "xy": [
+      438,
+      542
+     ],
+     "patch_std": 5.0
+    }
+   },
+   "tag": "V",
+   "eids": [
+    "E380",
+    "E381",
+    "E382",
+    "E383",
+    "E384",
+    "E385"
+   ],
+   "scales_cropped": 4,
+   "drift": "no costume or face-design drift seen between shots [V]; head luma #f1e9e8-#fefaec follows scene light"
+  },
+  {
+   "id": "K5",
+   "label": "striped-cap driver",
+   "role_I": "driver of the red-cab locomotive [I Med]",
+   "appearances": [
+    [
+     1226,
+     1269
+    ]
+   ],
+   "hero_frames": [
+    1230
+   ],
+   "lock_sheet": {
+    "name": "K5 striped-cap driver",
+    "role": "driver of the red-cab locomotive [I Med]",
+    "head": "white disc with white hair or beard",
+    "outline": "dark plum-black outline #1e171f, 8 px at the measured head heights (E380)",
+    "eyes": "black dot eyes",
+    "eyebrows": "[U]",
+    "mouth": "[U]",
+    "body": "seen in the cab window only; red neckerchief",
+    "signature_costume_item": "grey pinstripe engineer cap with goggles",
+    "costume_color": "beard #ece9e6; neckerchief red, hex [U]",
+    "design_locked": true
+   },
+   "head_measures": [
+    {
+     "frame": 1230,
+     "head_h_px": 82,
+     "outline_px_dark_run": 8.0,
+     "outline_px_p25_p75": [
+      8.0,
+      8.0
+     ],
+     "head_hex": "#fefaec",
+     "note": "",
+     "outline_px_fidelity_halfrise": 2.69
+    }
+   ],
+   "costume_hex": {
+    "beard": {
+     "hex": "#ece9e6",
+     "frame": 1230,
+     "xy": [
+      448,
+      682
+     ],
+     "patch_std": 1.1,
+     "note": "sample lies on the white beard, not the neckerchief [V] (E613)"
+    },
+    "neckerchief": {
+     "hex": "",
+     "tag": "U",
+     "note": "red neckerchief seen in the cab window [V]; no clean sample (E613)"
+    }
+   },
+   "tag": "V",
+   "eids": [
+    "E380",
+    "E381",
+    "E382",
+    "E383",
+    "E384",
+    "E385",
+    "E613"
+   ],
+   "scales_cropped": 1,
+   "drift": "no costume or face-design drift seen between shots [V]; head luma #f1e9e8-#fefaec follows scene light"
+  }
+ ],
+ "cast": [
+  {
+   "id": "K1",
+   "frames": [
+    150
+   ],
+   "key": "hsv:0-360,0-0.2,0.72-1;close=5",
+   "search": "413 260 307 342",
+   "costume_key": "",
+   "check": {
+    "box_iou_vs_E380": 0.995,
+    "jpeg40_mask_iou": 0.996
+   }
+  },
+  {
+   "id": "K1_240",
+   "frames": [
+    240
+   ],
+   "key": "hsv:0-360,0-0.2,0.72-1;close=5",
+   "search": "474 429 171 163",
+   "costume_key": "",
+   "check": {
+    "box_iou_vs_E380": 0.843,
+    "jpeg40_mask_iou": 0.97
+   }
+  },
+  {
+   "id": "K1_2070",
+   "frames": [
+    2070
+   ],
+   "key": "hsv:0-360,0-0.2,0.72-1;close=5",
+   "search": "332 619 239 173",
+   "costume_key": "",
+   "check": {
+    "box_iou_vs_E380": 1.0,
+    "jpeg40_mask_iou": 0.994
+   }
+  },
+  {
+   "id": "K1_2100",
+   "frames": [
+    2100
+   ],
+   "key": "hsv:0-360,0-0.2,0.72-1;close=5",
+   "search": "82 157 378 244",
+   "costume_key": "",
+   "check": {
+    "box_iou_vs_E380": 1.0,
+    "jpeg40_mask_iou": 0.99
+   }
+  },
+  {
+   "id": "K2",
+   "frames": [
+    300
+   ],
+   "key": "hsv:0-360,0-0.2,0.72-1;close=5",
+   "search": "169 383 159 113",
+   "costume_key": "",
+   "check": {
+    "box_iou_vs_E380": 0.514,
+    "jpeg40_mask_iou": 0.914
+   }
+  },
+  {
+   "id": "K3",
+   "frames": [
+    480
+   ],
+   "key": "hsv:0-360,0-0.2,0.72-1;close=5",
+   "search": "45 537 198 126",
+   "costume_key": "",
+   "check": {
+    "box_iou_vs_E380": 0.677,
+    "jpeg40_mask_iou": 0.957
+   }
+  },
+  {
+   "id": "K4",
+   "frames": [
+    1140
+   ],
+   "key": "hsv:0-360,0-0.2,0.72-1;close=5",
+   "search": "191 492 235 198",
+   "costume_key": "",
+   "check": {
+    "box_iou_vs_E380": 0.965,
+    "jpeg40_mask_iou": 0.994
+   }
+  },
+  {
+   "id": "K4_2280",
+   "frames": [
+    2280
+   ],
+   "key": "hsv:0-360,0-0.2,0.72-1;close=5",
+   "search": "339 579 212 150",
+   "costume_key": "",
+   "check": {
+    "box_iou_vs_E380": 0.724,
+    "jpeg40_mask_iou": 0.997
+   }
+  },
+  {
+   "id": "K5",
+   "frames": [
+    1230
+   ],
+   "key": "hsv:0-360,0-0.2,0.72-1;close=5",
+   "search": "318 507 194 146",
+   "costume_key": "",
+   "check": {
+    "box_iou_vs_E380": 0.76,
+    "jpeg40_mask_iou": 0.994
+   }
+  }
+ ]
+}

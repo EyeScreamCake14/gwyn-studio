@@ -1,0 +1,7 @@
+shot,frame,fov_conf,vfov_deg,hfov_deg,f_px,method,lines,ruler_key,ruler_search,ruler_m,horizon_y,cam_h_conf,cam_h_m,tag,eids,note
+S18,1630,Low,21.1,12.0,3436,"vanishing points (lens_vp: LSD + RANSAC, two line families)",,,,,,Low,,I-Low,E119,two VP pairs give f 3475 and 3398 px but their horizons differ by about 1000 px: not a consistent pinhole reading
+S18,1660,Low,33.7,19.4,2111,vanishing points (lens_vp),,,,,,Low,,I-Low,E119,one family pair only; the other pair gives no real f; differs from frame 1630 by 12.6 deg VFOV in the same shot
+S01,73,Low,,,,none (no straight line families),,,,,,Low,0.5,I-Low,E104 E127,"camera near the ballast, below wheel-hub height [V]"
+S02,174,Low,,,,none,,,,,,Low,1.6,I-Low,E127 E131,about cast eye level [V]
+S12,1038,Low,,,,none,,,,,,Low,6-8,I-Low,E127,"high follow above the train, looking down the track [V]"
+S18,1948,Low,,,,none,,,,,,Low,0.5,I-Low,E127 E131,near axle height beside the wheelset [V]
