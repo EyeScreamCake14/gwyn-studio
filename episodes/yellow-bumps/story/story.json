@@ -1,0 +1,269 @@
+{
+ "title": "The Yellow Bumps Under Your Feet",
+ "duration": 150,
+ "status": "provisional: times are estimates at the last narrator pace (184 wpm) plus breath; the recorded take sets them",
+ "throughline": "A yellow strip that rush-hour crowds walk over without looking turns out to be a message, invented by an Okayama businessman for people who read the ground.",
+ "recurringDetail": "One yellow dotted tile at a platform edge: ignored by the crowd in the opening, read by the blind traveller at the end, its single extra ridge now understood.",
+ "scenes": [
+  {
+   "at": 0.0,
+   "shot": "rush-hour",
+   "line": "Picture rush hour at a station in Japan."
+  },
+  {
+   "at": 2.7,
+   "shot": "rush-hour",
+   "line": "Hundreds of shoes cross a strip of yellow tiles."
+  },
+  {
+   "at": 5.7,
+   "shot": "rush-hour",
+   "line": "Nobody looks down."
+  },
+  {
+   "at": 6.7,
+   "shot": "rush-hour",
+   "line": "It's just bumps."
+  },
+  {
+   "at": 7.7,
+   "shot": "cane-stop",
+   "line": "Then a white cane finds them."
+  },
+  {
+   "at": 9.7,
+   "shot": "cane-stop",
+   "line": "A foot feels the dots and stops, about a step back from the edge."
+  },
+  {
+   "at": 14.4,
+   "shot": "cane-stop",
+   "line": "The train roars in."
+  },
+  {
+   "at": 15.8,
+   "shot": "cane-stop",
+   "line": "He hasn't moved."
+  },
+  {
+   "at": 16.8,
+   "shot": "language",
+   "line": "Those bumps speak a simple language."
+  },
+  {
+   "at": 18.8,
+   "shot": "language",
+   "line": "Dots mean stop and take care."
+  },
+  {
+   "at": 20.8,
+   "shot": "language",
+   "line": "Lines mean go this way."
+  },
+  {
+   "at": 22.5,
+   "shot": "name",
+   "line": "In Japan, they're called tenji blocks."
+  },
+  {
+   "at": 24.5,
+   "shot": "name",
+   "line": "Braille blocks."
+  },
+  {
+   "at": 25.2,
+   "shot": "name",
+   "line": "But they don't spell a single word."
+  },
+  {
+   "at": 27.5,
+   "shot": "question",
+   "line": "So who taught the floor to say stop?"
+  },
+  {
+   "at": 30.2,
+   "shot": "road",
+   "line": "It started on a road, not a platform."
+  },
+  {
+   "at": 32.9,
+   "shot": "okayama-near-miss",
+   "line": "Meet Seiichi Miyake, a businessman and amateur inventor in Okayama."
+  },
+  {
+   "at": 36.3,
+   "shot": "okayama-near-miss",
+   "line": "In the 1960s, he saw a blind pedestrian nearly hit by a car at a crossing."
+  },
+  {
+   "at": 41.6,
+   "shot": "okayama-near-miss",
+   "line": "It shook him."
+  },
+  {
+   "at": 42.7,
+   "shot": "friend",
+   "line": "And it was personal."
+  },
+  {
+   "at": 44.0,
+   "shot": "friend",
+   "line": "His friend, Hideyuki Iwahashi, was losing his own sight."
+  },
+  {
+   "at": 47.0,
+   "shot": "workshop",
+   "line": "Miyake and his younger brother Saburo developed a grey concrete slab, studded with forty-nine raised domes."
+  },
+  {
+   "at": 52.4,
+   "shot": "workshop",
+   "line": "Bumps your feet could read."
+  },
+  {
+   "at": 54.1,
+   "shot": "workshop",
+   "line": "He paid for the first blocks himself."
+  },
+  {
+   "at": 56.4,
+   "shot": "first-crossing",
+   "line": "On March the eighteenth, 1967, they laid two hundred and thirty of them at a busy crossing near a school for the blind."
+  },
+  {
+   "at": 64.2,
+   "shot": "first-crossing",
+   "line": "Its pupils crossed there on their way to class."
+  },
+  {
+   "at": 67.2,
+   "shot": "silence",
+   "line": "Then, silence."
+  },
+  {
+   "at": 67.8,
+   "shot": "silence",
+   "line": "For years the blocks barely sold, and Miyake nearly ran out of money."
+  },
+  {
+   "at": 72.2,
+   "shot": "osaka-1970",
+   "line": "In 1970, staff at a school for the blind in Osaka petitioned the national railway, which laid the blocks at the station next door."
+  },
+  {
+   "at": 80.3,
+   "shot": "osaka-1970",
+   "line": "Reportedly, the railway's first station to get them."
+  },
+  {
+   "at": 83.0,
+   "shot": "yellow",
+   "line": "Around then, the blocks turned yellow, so people with partial sight could spot them too."
+  },
+  {
+   "at": 88.0,
+   "shot": "spread",
+   "line": "Slowly, the path spread."
+  },
+  {
+   "at": 89.3,
+   "shot": "spread",
+   "line": "To Tokyo."
+  },
+  {
+   "at": 90.0,
+   "shot": "spread",
+   "line": "Along platforms."
+  },
+  {
+   "at": 90.7,
+   "shot": "spread",
+   "line": "Across the country."
+  },
+  {
+   "at": 91.7,
+   "shot": "miyake-dies",
+   "line": "Miyake died in 1982."
+  },
+  {
+   "at": 93.0,
+   "shot": "miyake-dies",
+   "line": "Nineteen years later, Japan made the bumps a national standard."
+  },
+  {
+   "at": 96.4,
+   "shot": "miyake-dies",
+   "line": "He didn't live to see it."
+  },
+  {
+   "at": 98.4,
+   "shot": "platform-edge",
+   "line": "A 2021 government report found that visually impaired people were falling from Japanese platforms about seventy-five times a year."
+  },
+  {
+   "at": 104.8,
+   "shot": "platform-edge",
+   "line": "To help, many platform edges now carry one extra ridge, on the platform side."
+  },
+  {
+   "at": 109.5,
+   "shot": "coverage",
+   "line": "By 2019, about ninety-five percent of Japan's busier stations had tactile blocks."
+  },
+  {
+   "at": 113.5,
+   "shot": "world",
+   "line": "The idea began in Japan."
+  },
+  {
+   "at": 115.2,
+   "shot": "world",
+   "line": "Now versions of it, in many shapes and colours, are found around the world."
+  },
+  {
+   "at": 119.9,
+   "shot": "monument",
+   "line": "At that Okayama crossing today, a stone reads, in Japanese: from here to the world, from here to the future."
+  },
+  {
+   "at": 126.6,
+   "shot": "return",
+   "line": "Back at rush hour, the crowd still steps over the strip."
+  },
+  {
+   "at": 130.3,
+   "shot": "return-ridge",
+   "line": "But he reads it."
+  },
+  {
+   "at": 131.7,
+   "shot": "return-ridge",
+   "line": "Dots say stop."
+  },
+  {
+   "at": 132.7,
+   "shot": "return-ridge",
+   "line": "One ridge says, this side is safe."
+  },
+  {
+   "at": 135.0,
+   "shot": "return-message",
+   "line": "To everyone else, it's just bumps."
+  },
+  {
+   "at": 137.0,
+   "shot": "return-message",
+   "line": "To him, it's a message that began with a near-miss on a road, two brothers, and a friend who was losing his sight."
+  },
+  {
+   "at": 144.8,
+   "shot": "doors-open",
+   "line": "He waits, a step back from the edge."
+  },
+  {
+   "at": 147.4,
+   "shot": "doors-open",
+   "line": "The doors open."
+  }
+ ]
+}

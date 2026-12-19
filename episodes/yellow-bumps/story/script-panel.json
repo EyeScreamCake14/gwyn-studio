@@ -1,0 +1,973 @@
+{
+ "winner": "C",
+ "totals": {
+  "Draft A": 6.5,
+  "Draft B": 9.5,
+  "Draft C": 8.5,
+  "A": 14,
+  "B": 12.5,
+  "C": 16
+ },
+ "drafts": [
+  {
+   "key": "A",
+   "title": "Lead draft",
+   "text": "Rush hour. Thousands of shoes cross a strip of yellow bumps, and almost nobody looks down.\n\nExcept him. His cane finds the bumps. His feet feel the dots. He stops, one step back from the edge.\n\nThe ground just told him where the danger is.\n\nThose bumps speak a simple language. Dots mean stop and take care. Lines mean go this way. You read them through the soles of your shoes, or the tip of a white cane.\n\nIn Japan, they're called tenji blocks. Braille blocks. But they don't spell a single word.\n\nSo who taught the ground to talk?\n\nOkayama, the 1960s. Seiichi Miyake runs a small business and invents things in his spare time.\n\nAt a crossing, he sees a blind man with a white cane as a car speeds past. He can't forget it.\n\nAnd his friend Hideyuki Iwahashi, a leader in welfare for blind people, is losing his sight.\n\nSo Miyake turns his home into a tiny research centre. With his younger brother Saburo, who'd worked in construction, he casts concrete slabs. Forty-nine raised domes on each one. Miyake pays for all of it himself.\n\nOn the eighteenth of March, 1967, they lay two hundred and thirty grey blocks at a busy crossing, the one children from the nearby school for the blind use every day.\n\nAnd then, nothing. For years, almost no one orders them. The money runs low.\n\nThen, in 1970, staff at a school for the blind in Osaka ask the national railway for help. The station beside their school gets the blocks on its platform, reportedly the first in Japan.\n\nAround the same time, the blocks turn yellow, so people with a little sight can spot them too.\n\nSlowly, the path spreads. To Tokyo. Along platforms. Across the country.\n\nMiyake doesn't live to see it finished. He died in 1982, nineteen years before Japan made his bumps a national standard.\n\nAnd the danger never went away. Visually impaired people still fall from Japanese platforms, about seventy-five times a year.\n\nSo the edge tile changed again. One extra ridge, on the platform side, tells a foot which way is safe.\n\nToday, about ninety-five percent of Japan's busier stations have them. An international standard says they were invented in Japan, and now they're used around the world, in colours and shapes of every kind.\n\nBack in Okayama, at that same crossing, a stone now reads: From here to the world. From here to the future.\n\nSo next time you feel those bumps under your shoes, look down for a second, and keep them clear.\n\nSomeone is reading them.",
+   "rationale": "Lead draft by the director",
+   "words": 434
+  },
+  {
+   "key": "B",
+   "title": "The Yellow Bumps Under Your Feet",
+   "text": "Look down. One yellow tile, about thirty centimetres square, covered in bumps. Why is it here?\n\nPicture rush hour at a Japanese station. Hundreds of feet cross the yellow strip without a glance. Then a blind traveller's cane taps it. His feet find the bumps. And he stops, a step back from the edge.\n\nThose bumps just told him something. That message starts with a slab of grey concrete.\n\nOkayama, the 1960s. Seiichi Miyake, a local businessman and amateur inventor, sees a blind pedestrian with a white cane nearly hit by a car at a crossing. It shakes him. And his friend Hideyuki Iwahashi, a leader in welfare for blind people, is losing his sight.\n\nSo Miyake and his younger brother Saburo, who'd worked in construction, start casting slabs. By 1965, they have a design. Plain grey concrete, studded with forty-nine raised domes. Something you could feel underfoot, or with the tip of a cane.\n\nMiyake pays for the first blocks himself, through a small research centre he runs from his home.\n\nOn the 18th of March, 1967, two hundred and thirty grey blocks are laid at a busy crossing near a school for the blind in Okayama.\n\nAnd then? Almost nothing. For years the blocks barely sell, and Miyake nearly runs out of money.\n\nThen, in 1970, staff at a school for the blind in Osaka petition the national railway. It lays the blocks on a platform there, reportedly its first.\n\nAround then, the blocks turn yellow. Yellow makes the path visible to people with partial sight.\n\nGrey slab. Yellow tile. Same idea. Dots mean stop and take care.\n\nAcceptance comes slowly, through the 1970s. Miyake dies in 1982, nineteen years before Japan makes the bumps a national standard.\n\nPlatforms raise the stakes. In recent years, visually impaired people have fallen from Japanese platforms about seventy-five times a year. In the 2000s, stations began adding one extra ridge to the edge strip, on the safe side. Dots say stop. The ridge says which side is safe.\n\nBy 2019, about ninety-five percent of Japan's busier stations had tactile blocks. Japan got there first. Today, tiles built on the same idea are found worldwide, each country with its own version.\n\nBack in Okayama, a stone monument now marks that first crossing. It reads: from here to the world, from here to the future.\n\nSo look again at that yellow tile. Its story began with forty-nine grey domes at one crossing. Most of us walk right over it, and that's fine. It isn't really for the feet that hurry past. It's for the ones that stop, a step back from the edge.",
+   "rationale": "Length: 440 words by wc -w. At the last take's pace of about 184 words per minute, that is roughly 143 seconds before pauses, so about 150 seconds with breaths and a final hold. It sits at the top of the 400-440 range. If it runs long, cut \"Platforms raise the stakes.\" first (4 words), then \"and that's fine\" (3 words). A working copy is at /tmp/claude-0/s/115293782050/scratchpad/narr/draft3.txt.\n\nAngle (object first): it opens on a single yellow dotted tile and asks why it's there. The illustrative rush-hour scene is introduced with \"Picture\" so it reads as illustrative. The grey 1967 slab with 49 domes and today's yellow tile are paired three times: \"a slab of grey concrete\", \"Grey slab. Yellow tile. Same idea.\", and \"Its story began with forty-nine grey domes\". That gives the viewer a before and after they can point to. The payoff goes back to the opening tile and the stop \"a step back from the edge\". The tile everyone ignored in the opening turns out to be meant for the one person who stops.\n\nFact-sheet mapping, all in or very close to the sheet's safeWording:\n- Tile about 30 cm square: F30. Usually yellow: F21.\n- Stops a step back from the edge (not at the edge): F35.\n- Felt underfoot and with a cane: F29.\n- \"Local businessman and amateur inventor\": F02. Avoids \"engineer\" and \"self-taught\", which are in 'dropped'.\n- Near-miss with a white cane at a crossing: F06.\n- Iwahashi, \"a leader in welfare for blind people\" and \"losing his sight\", never shown fully blind and not called a childhood friend: F04, F05.\n- Saburo, who had worked in construction: F03.\n- Invented 1965, first laid 1967: F08.\n- Paid for himself through a research centre at his home, not called a foundation: F07.\n- 18 March 1967, 230 blocks, a crossing near (not outside) a school for the blind: F09, F10, F11.\n- Grey concrete with 49 domes: F12.\n- Blocks barely sold and money nearly ran out: F15.\n- 1970 Osaka platform after a petition from school staff, \"reportedly its first\", with no braille-petition or month detail: F17.\n- Turned yellow around 1970, and why yellow: F14, F22.\n- Dots mean stop and take care: F27.\n- Died 1982, 19 years before the 2001 national standard: F15, F23. The colour rule isn't credited to the standard (F24).\n- About 75 falls a year in recent years: F52. The narration doesn't say the ridge reduces or fails to reduce falls (F54).\n- Inner line began in the 2000s, one ridge on the safe side: F32, F33.\n- About 95% of busier stations by 2019: F38.\n- Worldwide: \"Japan got there first\", \"built on the same idea\", \"each country with its own version\": F44, F77. There is no copying claim, no identical yellow tiles, and no \"150 countries\".\n- Monument and the researchers' translated inscription: F46.\n\nNothing relies on how anyone looks. Numbers are written to be spoken: years as digits, counts and percentages in words, and the date as \"the 18th of March, 1967\".\n\nLeft out on purpose: the \"tenji block / braille block\" name (F79, F81), to stay within the word budget. If it's wanted, a short safe line from F79 is \"Miyake and his brother called it a tenji block, a braille block, because the dots brought braille to mind.\" It would need a trim elsewhere to fit.\n\nNothing in this report came from user memory.",
+   "words": 440
+  },
+  {
+   "key": "C",
+   "title": "The Yellow Bumps Under Your Feet",
+   "text": "Picture rush hour at a station in Japan.\n\nHundreds of shoes cross a strip of yellow tiles. Nobody looks down. It's just bumps.\n\nThen a white cane finds them. A foot feels the dots and stops, about a step back from the edge. The train roars in. He hasn't moved.\n\nSo who taught the floor to say stop?\n\nIt started on a road, not a platform.\n\nIn the early 1960s, an Okayama businessman and amateur inventor, Seiichi Miyake, saw a blind pedestrian nearly hit by a car at a crossing. It shook him.\n\nAnd it was personal. His friend Hideyuki Iwahashi, a leader in welfare for blind people, was losing his own sight.\n\nWith his younger brother Saburo, who'd worked in construction, Miyake cast grey concrete slabs, each studded with forty-nine raised domes. Bumps your feet could read. He paid for the first blocks himself.\n\nOn March the eighteenth, 1967, they laid two hundred and thirty of them at a busy road crossing near a school for the blind in Okayama. Its pupils crossed there on their way to school.\n\nNo trains. Just a road, and people who needed to cross it.\n\nThen, silence. For years the blocks barely sold, and Miyake nearly ran out of money.\n\nIn 1970, after staff at a nearby school for the blind petitioned, Japan's national railway laid the blocks on a platform in Osaka. Reportedly, its first.\n\nAround then, the blocks turned yellow, so people with partial sight could see the path too.\n\nAcceptance came slowly. Miyake died in 1982. Japan made the bumps a national standard in 2001, nineteen years later. He didn't live to see it.\n\nPlatforms are still dangerous. In recent years, visually impaired people have fallen from Japanese platforms about seventy-five times a year. In the 2000s, stations began adding one extra ridge to the edge strip, on the safe side, so feet and canes can tell which side is safe.\n\nBy 2019, about ninety-five percent of Japan's busier stations had tactile blocks. Japan got there first. Now, tiles built on the same idea, in many shapes and colours, are found around the world.\n\nAt that Okayama crossing today, a stone reads, in Japanese: from here to the world, from here to the future.\n\nBack at rush hour, the crowd still steps over the strip.\n\nBut he reads it. Dots: stop. One ridge: this side is safe.\n\nTo everyone else, it's just bumps. To him, it's a message that began with a near-miss on a road, two brothers, and a friend who was losing his sight.\n\nHe waits, a step back from the edge. The doors open.",
+   "rationale": "Length: 437 words by a whitespace count. At the user's measured 184 wpm that's about 142 seconds of speech, which leaves roughly 8 seconds for the opening reaction, pauses around the reveals and the final hold, landing near the 150-second target. Numbers are spelled out where a voice would stumble (forty-nine, two hundred and thirty, seventy-five, ninety-five percent, nineteen). Years stay as digits. A clean copy is at /tmp/claude-0/s/115293782050/scratchpad/narr/final.txt.\n\nAngle and structure (human-first): the illustrative hook is framed with \"Picture\" and ends on \"just bumps\". The question \"who taught the floor to say stop?\" leads into \"It started on a road, not a platform,\" then the near-miss and the friend losing his sight. The stakes line \"Just a road, and people who needed to cross it\" keeps the 1967 laying about one person crossing safely. After the silence, the 1970 Osaka platform, the yellow change and his death before the standard, the edge ridge is set up. The payoff returns to the same traveller and the same tile: the crowd still ignores it, but he reads \"Dots: stop. One ridge: this side is safe.\" The ridge was never mentioned in the hook, so the tile means something new the second time. \"It's just bumps\" comes back changed into a message from a near-miss, two brothers and a friend.\n\nFact mapping, close to the safe wording:\n- F02 Okayama businessman and amateur inventor\n- F06 shaken by a blind pedestrian nearly hit by a car; \"early 1960s\" stands for around 1963–64\n- F04/F05 Iwahashi as a leader in welfare for blind people who was losing his sight; never called fully blind or a childhood friend\n- F03 younger brother Saburo, who had worked in construction\n- F12 grey concrete slabs with 49 raised domes\n- F07 paid for the first blocks himself\n- F09/F10/F11 230 blocks, 18 March 1967, a busy road crossing near a school for the blind in Okayama, so not \"at\" or \"outside\" the school\n- F15 barely sold, nearly ran out of money, slow acceptance, died 1982, 19 years before the standard\n- F17 1970 Osaka platform after the school staff's petition, \"reportedly\" its first, with no month and no braille petition\n- F14/F22 turned yellow around 1970, visible to people with partial sight\n- F23 national standard in 2001\n- F52 about 75 falls a year in recent years\n- F32/F33 an extra ridge added in the 2000s on the safe side; I don't say it reduced falls (F54)\n- F38 about 95% of busier stations by 2019\n- F44/F77 Japan first, tiles built on the same idea in many shapes and colours worldwide; nothing says they're identical or that the world copied Japan\n- F46 the monument wording, introduced as \"in Japanese\" because the translation is the researchers' own\n- F35/F27/F29 \"about a step back from the edge\", dots mean stop, felt by cane and feet\n\nChoices the next step should know about:\n1. \"Its pupils crossed there on their way to school\" comes from the F10 statement, not its safe wording. Cut it if only safe wording is allowed.\n2. The sheet doesn't say where the near-miss happened, so the narration never puts it in Okayama. The payoff says \"a near-miss on a road\" for the same reason. The visuals shouldn't place the near-miss at the 1967 crossing.\n3. No line depends on a real person's likeness.\n4. I didn't name the blocks \"tenji blocks\" and avoided \"braille\" entirely, for words and to keep clear of the not-braille trap (F79/F81). If the name is wanted, add one line from the F79/F81 safe wording, about 15 words.\n5. Staging: in the hook the traveller's foot meets the dots. In the payoff he also reads the inner ridge on the platform side. Keep the 1967 slabs grey, and keep the monument out of 1967 scenes.\n\nMemory: none consulted or relevant.",
+   "words": 437
+  }
+ ],
+ "judges": [
+  {
+   "lens": "accuracy",
+   "drafts": [
+    {
+     "draft": "Draft A",
+     "score": 6.5,
+     "strengths": [
+      "The 1967 scene is correct: 'grey blocks', 'tiny research centre' (not the 1974 foundation), Iwahashi 'is losing his sight' (not fully blind), and a 'nearby' school (not 'outside' it).",
+      "The best explanation of how the tiles work, close to the sheet's safe wording (F27, F28, F29): 'Dots mean stop and take care. Lines mean go this way... soles of your shoes, or the tip of a white cane.'",
+      "Handles the name correctly (F79, F81): 'tenji blocks. Braille blocks. But they don't spell a single word.'",
+      "Credits the 'invented in Japan' claim to the international standard (ISO 23599, F25 and F44), which is the most careful way to say Japan was first. It does not say the world copied Japan.",
+      "The near-miss line 'as a car speeds past. He can't forget it.' is the closest of the three to the foundation's own account (F06).",
+      "The monument is placed in the present with 'now'. No dropped claims are used (2021 Doodle, 150 countries, childhood friend, engineer, mandatory)."
+     ],
+     "mustFix": [
+      {
+       "quote": "The station beside their school gets the blocks on its platform, reportedly the first in Japan.",
+       "problem": "This widens the claim. F17's safe wording limits it to 'reportedly its first', meaning the national railway's first. Nikkei (2024) says it is unclear which station was first overall, and Japanese Wikipedia limits 'first' to JNR stations. 'Reportedly' does not fix a claim that is too broad.",
+       "fix": "Then, in 1970, staff at a school for the blind in Osaka petition the national railway. It lays the blocks on a platform beside their school, reportedly its first."
+      },
+      {
+       "quote": "Today, about ninety-five percent of Japan's busier stations have them.",
+       "problem": "The 94.7% figure is from the end of FY2018 (F38). 'Today' presents it as current, and the sheet warns that the FY2024 46.5% figure measures something else. Also, 'them' comes straight after the edge-tile sentence, so a listener can hear that 95% of stations have the ridged edge tile. The figure covers tactile blocks of any kind.",
+       "fix": "By 2019, about ninety-five percent of Japan's busier stations had tactile blocks."
+      },
+      {
+       "quote": "Visually impaired people still fall from Japanese platforms, about seventy-five times a year. So the edge tile changed again.",
+       "problem": "F52's figure is a ten-year average from MLIT's 2021 report. The safe wording is 'in recent years', and 'still' presents it as today's rate. The 'So' also gets the order backwards: inner-line tiles came in during the 2000s (F33), before most of that window, and F54 shows most fall-and-train cases happened where the line was already in place. The draft also never dates the ridge.",
+       "fix": "In recent years, visually impaired people have fallen from Japanese platforms about seventy-five times a year. In the 2000s, stations began adding one extra ridge to the edge strip, on the safe side. (Drop 'So'.)"
+      },
+      {
+       "quote": "he sees a blind man with a white cane as a car speeds past",
+       "problem": "Minor. F06 says 'a blind person', and the safe wording says 'blind pedestrian'. Nothing supports the gender.",
+       "fix": "he sees a blind pedestrian with a white cane as a car speeds past"
+      },
+      {
+       "quote": "Miyake pays for all of it himself.",
+       "problem": "Minor overclaim. F10 says the school, the prefecture and the local association of the visually impaired asked for the installation, and the Ministry of Construction's Okayama road office helped. The safe wording (F07) is 'paid for the first blocks himself'.",
+       "fix": "Miyake pays for the first blocks himself."
+      },
+      {
+       "quote": "the one children from the nearby school for the blind use every day",
+       "problem": "Minor. F10 says only that 'the school's pupils used it on their way to and from school'. 'Children' and 'every day' are inferences, and schools for the blind also teach older students.",
+       "fix": "the one pupils from the nearby school for the blind cross on their way to school"
+      },
+      {
+       "quote": "in colours and shapes of every kind",
+       "problem": "Minor exaggeration. F44 and ISO 23599 say only that patterns and installation methods vary from country to country.",
+       "fix": "in many colours and shapes"
+      },
+      {
+       "quote": "He stops, one step back from the edge.",
+       "problem": "Nit. The strip sits about 80 to 100 cm back (F35). The safe wording is 'about a step back', and 'one step' sounds measured.",
+       "fix": "He stops, about a step back from the edge."
+      }
+     ],
+     "graftLines": [
+      "Dots mean stop and take care. Lines mean go this way. You read them through the soles of your shoes, or the tip of a white cane.",
+      "In Japan, they're called tenji blocks. Braille blocks. But they don't spell a single word.",
+      "He can't forget it.",
+      "An international standard says they were invented in Japan, and now they're used around the world, in many colours and shapes.",
+      "look down for a second, and keep them clear."
+     ]
+    },
+    {
+     "draft": "Draft B",
+     "score": 9.5,
+     "strengths": [
+      "Almost every factual sentence is the sheet's safe wording, close to word for word: the near-miss and the friend (F06), the self-funded research centre (F07), the date, count and location (F09, F10, F11), slow sales and money running out (F15), the Osaka platform as 'reportedly its first' (F17), why yellow (F22), the falls statistic 'in recent years' (F52), the inner line 'in the 2000s' (F33), coverage 'by 2019' (F38), and the worldwide line (F44, F77).",
+      "'By 1965, they have a design' matches F08 exactly: invented in 1965, laid in 1967.",
+      "Grey in 1967 is made explicit and contrasted with yellow later ('Grey slab. Yellow tile. Same idea.'). Yellow is tied to 'around then', after 1970.",
+      "Every number carries its date or hedge, so nothing presents an old figure as current.",
+      "'Each country with its own version' meets the rule against identical yellow tiles worldwide and against saying the world copied Japan.",
+      "The modern tile's 'about thirty centimetres square' is correct (F30). The monument is placed in the present with 'now'. No dropped claims are used."
+     ],
+     "mustFix": [
+      {
+       "quote": "By 2019, about ninety-five percent of Japan's busier stations had tactile blocks. Japan got there first.",
+       "problem": "Minor ambiguity. Coming straight after the coverage figure, 'got there first' can sound as if Japan reached that coverage first, which the sheet does not say. F77 means Japan invented them first.",
+       "fix": "Separate it from the coverage figure and join it to the worldwide line: 'Japan got there first. Today, tiles built on the same idea are found worldwide, each country with its own version.' (Or open that sentence with 'The idea began in Japan.')"
+      },
+      {
+       "quote": "And he stops, a step back from the edge.",
+       "problem": "Nit. F35's safe wording is 'about a step back'. The final line can stay as it is, since it echoes the opening.",
+       "fix": "And he stops, about a step back from the edge."
+      }
+     ],
+     "graftLines": [
+      "By 1965, they have a design. Plain grey concrete, studded with forty-nine raised domes.",
+      "Miyake pays for the first blocks himself, through a small research centre he runs from his home.",
+      "Then, in 1970, staff at a school for the blind in Osaka petition the national railway. It lays the blocks on a platform there, reportedly its first.",
+      "In recent years, visually impaired people have fallen from Japanese platforms about seventy-five times a year. In the 2000s, stations began adding one extra ridge to the edge strip, on the safe side.",
+      "By 2019, about ninety-five percent of Japan's busier stations had tactile blocks.",
+      "Today, tiles built on the same idea are found worldwide, each country with its own version.",
+      "Its story began with forty-nine grey domes at one crossing."
+     ]
+    },
+    {
+     "draft": "Draft C",
+     "score": 8.5,
+     "strengths": [
+      "'about a step back from the edge' is F35's safe wording exactly, and the hook is clearly illustrative ('Picture...').",
+      "'It started on a road, not a platform' and 'Its pupils crossed there on their way to school' are both accurate to F10, a crossing near the school rather than at it.",
+      "Most careful handling of the monument: 'At that Okayama crossing today, a stone reads, in Japanese:'. This marks it as modern and admits the English is a translation (F46).",
+      "'in many shapes and colours' avoids the identical-yellow-tiles problem. The inner line is dated to the 2000s, and the falls figure is 'in recent years'.",
+      "The 2001 standard and the 'nineteen years later' arithmetic are correct, with 1982 stated separately. Grey slabs, the research centre (not the foundation), and Iwahashi 'losing his own sight' are all right. No dropped claims are used."
+     ],
+     "mustFix": [
+      {
+       "quote": "In 1970, after staff at a nearby school for the blind petitioned, Japan's national railway laid the blocks on a platform in Osaka.",
+       "problem": "Misreading risk. The last school named was the Okayama one, and 'nearby' comes before Osaka is mentioned, so a listener can hear that the Okayama school petitioned. Per F17, it was staff of the Osaka Prefectural School for the Blind, just west of Abikochō Station. The safe wording's 'nearby' only works once the station is in view.",
+       "fix": "In 1970, after staff at a school for the blind in Osaka petitioned, Japan's national railway laid the blocks on a platform beside their school. Reportedly, its first."
+      },
+      {
+       "quote": "In the early 1960s, an Okayama businessman and amateur inventor",
+       "problem": "Minor overprecision. F06 dates the idea to 'around 1963–64' and gives no date for the near-miss. That is not clearly the 'early' 1960s.",
+       "fix": "In the 1960s, an Okayama businessman and amateur inventor"
+      },
+      {
+       "quote": "By 2019, about ninety-five percent of Japan's busier stations had tactile blocks. Japan got there first.",
+       "problem": "Minor ambiguity, the same as in Draft B. After the coverage figure, 'got there first' can sound like a claim about coverage rather than invention (F77).",
+       "fix": "Put 'Japan got there first.' with the worldwide sentence that follows, after a paragraph break from the 2019 figure."
+      }
+     ],
+     "graftLines": [
+      "A foot feels the dots and stops, about a step back from the edge.",
+      "It started on a road, not a platform.",
+      "Its pupils crossed there on their way to school.",
+      "Japan made the bumps a national standard in 2001, nineteen years later. He didn't live to see it.",
+      "At that Okayama crossing today, a stone reads, in Japanese: from here to the world, from here to the future.",
+      "Now, tiles built on the same idea, in many shapes and colours, are found around the world.",
+      "Dots: stop. One ridge: this side is safe."
+     ]
+    }
+   ],
+   "winner": "Draft B",
+   "reasoning": "I checked every factual sentence against /tmp/claude-0/s/115293782050/scratchpad/tp-research.json (facts F01–F83, the dropped list and the conflicts list).\n\nAll three drafts avoid the major traps. The 1967 blocks are grey, the 1967 body is a research centre rather than the 1974 foundation, Iwahashi is losing his sight rather than fully blind, the 2010 monument is placed in the present, and the crossing is near the school rather than outside it. None uses a dropped claim (2021 Doodle, 150+ countries, childhood friend, engineer, 'mandatory', or the world copying Japan).\n\nDraft B wins on accuracy. Almost every factual line is the sheet's safe wording: 'By 1965, they have a design', 'reportedly its first' scoped to the national railway, 'in recent years' on the falls figure, the inner line dated to 'the 2000s', 'By 2019' on the 95% figure, and 'each country with its own version'. Its only problems are small: 'Japan got there first' sits next to the coverage figure, and one line drops 'about' from 'a step back'.\n\nDraft C (8.5) is nearly as careful. It has the best monument line ('today... in Japanese') and the exact 'about a step back'. But 'a nearby school for the blind' comes before Osaka is named, so listeners may think the Okayama school petitioned. 'Early 1960s' is also more precise than the sheet's 'around 1963–64'.\n\nDraft A (6.5) has the best line on how the tiles work and the best handling of the tenji name, and it credits 'invented in Japan' to the ISO standard. But it makes three real errors:\n- 'reportedly the first in Japan' widens F17 beyond 'its first'.\n- 'Today... have them' presents a FY2018 figure as current, and 'them' can sound like the ridged edge tile.\n- 'still fall... about seventy-five times a year. So the edge tile changed again' drops 'in recent years' and reverses the order: the inner line came in the 2000s, before most of the falls window, and F54 shows most fall-and-train cases happened where the line already existed.\n\nIt also has smaller overreaches: 'blind man', 'pays for all of it', 'children... every day', 'of every kind'.\n\nFor the final script, take B as the factual base. Add A's line on how the tiles work and its tenji/braille line, C's 'about a step back', 'It started on a road, not a platform' and the 'in Japanese' monument line, and A's ISO attribution with 'in many colours and shapes'.\n\nNothing in this review came from user memory."
+  },
+  {
+   "lens": "ear",
+   "drafts": [
+    {
+     "draft": "A",
+     "score": 7,
+     "strengths": [
+      "The punchiest opening rhythm of the three. 'Except him. His cane finds the bumps. His feet feel the dots. He stops, one step back from the edge.' gives four short beats that are easy to read aloud and leave room for pauses.",
+      "'The ground just told him where the danger is.' is a clear discovery line on its own, and stronger than B's vague 'told him something'.",
+      "It explains how the tiles work best and earliest: 'Dots mean stop and take care. Lines mean go this way.' It also gives the tenji/braille idea a small turn ('But they don't spell a single word') that matches F81.",
+      "'Okayama, the 1960s.' has its own beat before the first name, so a first-time listener is told the place before hearing 'Seiichi Miyake'.",
+      "It follows the primary account of the motive closely ('a blind man with a white cane as a car speeds past. He can't forget it.'), and 'He can't forget it' lands quietly.",
+      "The slump is handled well: 'And then, nothing. For years, almost no one orders them. The money runs low.' The spread line works too: 'Slowly, the path spreads. To Tokyo. Along platforms. Across the country.'",
+      "'So the edge tile changed again' links the inner line back to the colour change.",
+      "'Someone is reading them' is a restrained last line that answers 'almost nobody looks down' and the 'language' idea."
+     ],
+     "mustFix": [
+      {
+       "quote": "Rush hour. Thousands of shoes cross a strip of yellow bumps, and almost nobody looks down.",
+       "problem": "The hook is an illustrative scene, but nothing tells the ear it is imagined. The narration guide says to use 'imagine' for an illustrative scene. As written it sounds like reportage about a real person.",
+       "fix": "Open with 'Picture rush hour at a station in Japan.' and then 'Thousands of shoes cross...'"
+      },
+      {
+       "quote": "at a busy crossing, the one children from the nearby school for the blind use every day.",
+       "problem": "This garden-paths when heard. 'the one children' briefly sounds like a noun phrase, and the listener has to back up at the emotional height of the origin story.",
+       "fix": "'at a busy crossing near a school for the blind. Its pupils crossed there every day.'"
+      },
+      {
+       "quote": "Miyake doesn't live to see it finished. He died in 1982, nineteen years before Japan made his bumps a national standard.",
+       "problem": "The tense jumps from the historical present to the past mid-beat, right where the emotional low should land cleanly.",
+       "fix": "Keep one tense: 'He dies in 1982, nineteen years before Japan makes his bumps a national standard. He doesn't live to see it.' Give the last sentence its own breath."
+      },
+      {
+       "quote": "The station beside their school gets the blocks on its platform, reportedly the first in Japan.",
+       "problem": "'The first in Japan' goes beyond the safe wording ('reportedly its first', meaning the national railway's). Nikkei says the first station overall is unclear.",
+       "fix": "'...reportedly the railway's first.'"
+      },
+      {
+       "quote": "Today, about ninety-five percent of Japan's busier stations have them.",
+       "problem": "The figure is from FY2018/2019, and the sheet warns that newer figures measure something else. 'Today' presents a dated number as current.",
+       "fix": "'By 2019, about ninety-five percent of Japan's busier stations had them.'"
+      },
+      {
+       "quote": "look down for a second, and keep them clear.",
+       "problem": "'Keep them clear' is a public-service instruction the story never set up, since obstacles on the strip are never mentioned. It makes the payoff feel preachy just before the best line.",
+       "fix": "Cut 'and keep them clear', or set up the bag-on-the-strip hazard (F58) earlier. Also trim the four 'So...' sentence openers ('So who taught', 'So Miyake turns', 'So the edge tile', 'So next time'), which become a verbal tic when heard."
+      }
+     ],
+     "graftLines": [
+      "The ground just told him where the danger is.",
+      "Dots mean stop and take care. Lines mean go this way. You read them through the soles of your shoes, or the tip of a white cane.",
+      "In Japan, they're called tenji blocks. Braille blocks. But they don't spell a single word.",
+      "Okayama, the 1960s.",
+      "He can't forget it.",
+      "So Miyake turns his home into a tiny research centre.",
+      "And then, nothing. For years, almost no one orders them. The money runs low.",
+      "Slowly, the path spreads. To Tokyo. Along platforms. Across the country.",
+      "So the edge tile changed again.",
+      "Back in Okayama, at that same crossing, a stone now reads:",
+      "Someone is reading them."
+     ]
+    },
+    {
+     "draft": "B",
+     "score": 6,
+     "strengths": [
+      "Its returning detail matches the brief most literally: one yellow tile at the start, 'So look again at that yellow tile' at the end, framed by 'Look down' and 'look again'.",
+      "The last two lines are the best closing words on the panel: 'It isn't really for the feet that hurry past. It's for the ones that stop, a step back from the edge.' They echo the hook's phrase with a changed meaning.",
+      "'Most of us walk right over it, and that's fine.' earns a gentle smile without forced humour and avoids lecturing the viewer.",
+      "'That message starts with a slab of grey concrete.' is a good bridge that sets up the grey-to-yellow change.",
+      "'Grey slab. Yellow tile. Same idea.' has strong rhythm when spoken.",
+      "'Dots say stop. The ridge says which side is safe.' explains the inner line compactly.",
+      "'Something you could feel underfoot, or with the tip of a cane.' is tactile and easy on the ear."
+     ],
+     "mustFix": [
+      {
+       "quote": "Look down. One yellow tile, about thirty centimetres square, covered in bumps. Why is it here?",
+       "problem": "The film opens twice: a static tile with a measurement, then 'Picture rush hour'. A number in the first three seconds slows the hook, and 'Why is it here?' is a generic question. The guide wants the hook to start mid-movement.",
+       "fix": "Cut the size and open on 'Picture rush hour...'. Keep the single tile for the close, or isolate it visually as the cane touches it."
+      },
+      {
+       "quote": "Those bumps just told him something.",
+       "problem": "The tease is vague, and the listener doesn't learn what the dots mean until about 90 seconds in. The discovery beat loses force.",
+       "fix": "'Those bumps just told him: stop.' or 'The ground just told him where the danger is.'"
+      },
+      {
+       "quote": "Seiichi Miyake, a local businessman and amateur inventor, sees a blind pedestrian with a white cane nearly hit by a car at a crossing.",
+       "problem": "A 24-word sentence with the name first, a long appositive and three stacked qualifiers. It is followed by another appositive-heavy sentence about Iwahashi, which makes two Japanese names inside one long breath.",
+       "fix": "Split it: 'Seiichi Miyake runs a business and invents things on the side. At a crossing, he sees a blind man with a white cane nearly hit by a car. It shakes him.'"
+      },
+      {
+       "quote": "Miyake pays for the first blocks himself, through a small research centre he runs from his home.",
+       "problem": "This is the fact sheet's safe wording pasted in, and it reads like a written source. 'Yellow makes the path visible to people with partial sight.' has the same textbook register.",
+       "fix": "'He turns his home into a tiny research centre and pays for the first blocks himself.' And: 'so people with partial sight can see the path too.'"
+      },
+      {
+       "quote": "two hundred and thirty grey blocks are laid at a busy crossing near a school for the blind in Okayama.",
+       "problem": "The passive voice removes the brothers from their own big moment, and 'in Okayama' repeats a place already established.",
+       "fix": "'the brothers lay two hundred and thirty grey blocks at a busy crossing near a school for the blind.'"
+      },
+      {
+       "quote": "Acceptance comes slowly, through the 1970s. Miyake dies in 1982, nineteen years before Japan makes the bumps a national standard.",
+       "problem": "The emotional low is told in abstract, flat language with no breath to let it land.",
+       "fix": "Add a short line on its own, such as 'He never saw it.', before moving on."
+      },
+      {
+       "quote": "Platforms raise the stakes. In recent years, visually impaired people have fallen",
+       "problem": "'Platforms raise the stakes' tells the listener how to feel instead of showing it. The second half also drifts tenses (present, 'have fallen', 'began', 'had'), and 'on the safe side... which side is safe' repeats 'safe'.",
+       "fix": "Cut the line, keep one tense, and say 'one extra ridge on the platform side'."
+      }
+     ],
+     "graftLines": [
+      "That message starts with a slab of grey concrete.",
+      "Something you could feel underfoot, or with the tip of a cane.",
+      "Grey slab. Yellow tile. Same idea.",
+      "Dots say stop. The ridge says which side is safe.",
+      "Most of us walk right over it, and that's fine.",
+      "It isn't really for the feet that hurry past. It's for the ones that stop, a step back from the edge."
+     ]
+    },
+    {
+     "draft": "C",
+     "score": 8,
+     "strengths": [
+      "It best follows the guide's payoff rule: the film goes back to the same rush-hour scene under changed conditions, and the phrase 'It's just bumps' comes back with a new meaning: 'To everyone else, it's just bumps. To him, it's a message...'",
+      "The hook is framed as illustrative ('Picture rush hour'), uses the exact safe wording 'about a step back from the edge', and adds tension through sound: 'The train roars in. He hasn't moved.'",
+      "The traveller stays anonymous ('a white cane... a foot... He'), which suits the stick-figure rule and keeps the focus on the action.",
+      "'It started on a road, not a platform.' is a real discovery or turn that overturns the listener's guess from the hook.",
+      "'And it was personal.' signals the emotional shift before the Iwahashi line, and 'his own sight' adds weight without implying he was fully blind.",
+      "The death beat gets its own breath: 'He didn't live to see it.' This is the quiet observation the guide recommends for sensitive moments.",
+      "The tense structure is clean for the ear: the rush-hour frame is in the present and the history in the past, with no slips.",
+      "The closing triad 'a near-miss on a road, two brothers, and a friend who was losing his sight' gathers the story emotionally rather than repeating the facts.",
+      "The restrained finish ('He waits, a step back from the edge. The doors open.') lets the visual carry the last beat."
+     ],
+     "mustFix": [
+      {
+       "quote": "In 1970, after staff at a nearby school for the blind petitioned, Japan's national railway laid the blocks on a platform in Osaka.",
+       "problem": "On first hearing, 'a nearby school' attaches to the Okayama school just mentioned, and 'in Osaka' only corrects it at the end of a front-loaded clause. The listener is confused for a moment.",
+       "fix": "'In 1970, staff at a school for the blind in Osaka asked the national railway for help, and the station next door got the blocks on its platform. Reportedly, the railway's first.'"
+      },
+      {
+       "quote": "Miyake died in 1982. Japan made the bumps a national standard in 2001, nineteen years later. He didn't live to see it.",
+       "problem": "Three numbers in two short sentences (1982, 2001, nineteen) blur the most emotional moment. 2001 and 'nineteen years later' say the same thing twice.",
+       "fix": "'Miyake died in 1982. Nineteen years later, Japan made his bumps a national standard. He didn't live to see it.'"
+      },
+      {
+       "quote": "In the early 1960s, an Okayama businessman and amateur inventor, Seiichi Miyake, saw a blind pedestrian nearly hit by a car at a crossing.",
+       "problem": "Three Japanese words arrive in one 25-word breath, and the place is used as an adjective instead of being set as a scene. 'Early 1960s' also strains F06's 1963–64.",
+       "fix": "'Okayama, the 1960s. A local businessman and amateur inventor, Seiichi Miyake, sees...' or past tense: 'Okayama, the 1960s. Seiichi Miyake, a businessman and amateur inventor, saw a blind man nearly hit by a car at a crossing.'"
+      },
+      {
+       "quote": "His friend Hideyuki Iwahashi, a leader in welfare for blind people, was losing his own sight.",
+       "problem": "The appositive puts the key emotional verb behind a long title, right after a long full Japanese name that is heard only once.",
+       "fix": "'His friend, Hideyuki Iwahashi, was losing his own sight. Iwahashi spent his life working for blind people.' Or cut the title and keep 'his friend, Hideyuki Iwahashi, was losing his own sight.'"
+      },
+      {
+       "quote": "on the safe side, so feet and canes can tell which side is safe.",
+       "problem": "'Safe side... which side is safe' is an audible repetition and blunts the explanation that the ending later relies on.",
+       "fix": "'one extra ridge on the platform side, so feet and canes can tell which way is safe.'"
+      },
+      {
+       "quote": "Dots: stop. One ridge: this side is safe.",
+       "problem": "Colon fragments tend to come out stilted or list-like in an ElevenLabs read, and this is the decoding moment of the payoff.",
+       "fix": "'Dots say stop. One ridge says, this side is safe.'"
+      },
+      {
+       "quote": "No trains. Just a road, and people who needed to cross it.",
+       "problem": "This is the third time the road-not-platform point is made ('It started on a road', 'busy road crossing', this line), and the close says it a fourth time. The guide says to trim repeated explanation first, and these words would be better spent as pauses.",
+       "fix": "Cut the line and use the roughly three seconds for breaths around 'Then, silence.' and 'He didn't live to see it.'"
+      }
+     ],
+     "graftLines": [
+      "Picture rush hour at a station in Japan.",
+      "Nobody looks down. It's just bumps.",
+      "The train roars in. He hasn't moved.",
+      "So who taught the floor to say stop?",
+      "It started on a road, not a platform.",
+      "And it was personal.",
+      "Bumps your feet could read.",
+      "Then, silence.",
+      "He didn't live to see it.",
+      "Back at rush hour, the crowd still steps over the strip.",
+      "To everyone else, it's just bumps. To him, it's a message that began with a near-miss on a road, two brothers, and a friend who was losing his sight.",
+      "He waits, a step back from the edge. The doors open."
+     ]
+    }
+   ],
+   "winner": "C",
+   "reasoning": "My lens covers writing for the ear and for emotion, following the narration guide. C wins because it uses the guide's full arc: a hook framed as illustrative with a sound-driven moment of tension ('The train roars in. He hasn't moved.'), a real turn ('It started on a road, not a platform.'), a quiet emotional landing that gets its own breath ('He didn't live to see it.'), and a payoff that returns to the opening scene under changed conditions. In that payoff the repeated phrase 'It's just bumps' clearly changes meaning, and the traveller is back in the frame. C also keeps the cleanest tense structure, present for the frame and past for the history.\n\nIts faults are fixable in a few words. 'A nearby school for the blind' misleads the ear before 'Osaka'. The numbers bunch up (1982 / 2001 / nineteen). The Miyake and Iwahashi sentences carry heavy appositives. 'Safe' is repeated, the colon fragments may come out stilted in TTS, and the road point is made three times.\n\nA (7) has the best early rhythm and the clearest explanation of how the tiles work ('The ground just told him where the danger is'; the dots/lines and tenji lines). It has several problems:\n- The illustrative hook is not framed as imagined.\n- 'The one children...' garden-paths.\n- The tense slips at the death beat.\n- 'Reportedly the first in Japan' and 'Today, ninety-five percent' go beyond the safe wording.\n- 'Keep them clear' is an unearned public-service instruction just before the good last line.\n\nB (6) has the most literal single-tile bookend and the best closing sentence on the panel ('It's for the ones that stop, a step back from the edge.'). But it opens twice, with a measurement in the hook. The 'told him something' tease is vague, the middle is flattened by safe-wording sentences in a written register and a passive climax, the death beat is rushed, and 'Platforms raise the stakes' tells the listener how to feel.\n\nSuggested final: take C's structure. Graft in A's 'Okayama, the 1960s.' as its own beat, A's mechanism and tenji lines, and A's 'Slowly, the path spreads...' triad. Use B's 'Dots say stop. The ridge says which side is safe.' instead of C's colon fragments. Optionally replace C's last line with B's 'It's for the ones that stop, a step back from the edge.', but use only one 'a step back from the edge' close.\n\nOn the fact sheet, none of the three makes Iwahashi fully blind, makes the 1967 blocks yellow or claims identical tiles worldwide. The accuracy items listed under A (and C's 'early 1960s') are worth passing to the fact-check judge. All three run 434–440 words, about 142–144 seconds at 184 wpm, so pauses must come from trims, not additions. I used no memory for this review."
+  },
+  {
+   "lens": "film",
+   "drafts": [
+    {
+     "draft": "A",
+     "score": 7,
+     "strengths": [
+      "Best map spine of the three. 'Okayama, the 1960s.' gives the locator its own beat, Osaka is followed by 'The station beside their school' (matches the Abikocho reference, where the school stands just west of the station), and 'To Tokyo. Along platforms. Across the country.' works as one route shot that introduces Tokyo and the nationwide spread together.",
+      "Most room on the clock. 434 words come to about 440 spoken words once the four years are read out, which is about 143.5 s at 184 wpm. That leaves about 6.5 s for pauses, the unfamiliar names and the final hold. It also has 22 short paragraphs, so the cues have natural places to sit.",
+      "'Dots mean stop and take care. Lines mean go this way.' is a clear insert: a dot tile next to a bar tile, read by a sole and a cane tip.",
+      "The grey slab, the 1967 crossing with its pupils, the empty order book and the change from grey to yellow are all concrete, stageable actions.",
+      "'Someone is reading them.' is a short last line that holds well."
+     ],
+     "mustFix": [
+      {
+       "quote": "reportedly the first in Japan",
+       "problem": "This goes beyond the fact sheet. Abikocho is reportedly the national railway's first, and Nikkei says the first station overall is unclear. A 'first in Japan' badge on screen would be wrong.",
+       "fix": "reportedly the national railway's first"
+      },
+      {
+       "quote": "Today, about ninety-five percent of Japan's busier stations have them.",
+       "problem": "The 95% figure is FY2018 data (safe wording: 'By 2019'), so any on-screen date label would be wrong.",
+       "fix": "By 2019, about ninety-five percent of Japan's busier stations had tactile blocks."
+      },
+      {
+       "quote": "So the edge tile changed again.",
+       "problem": "It comes straight after 'still fall ... about seventy-five times a year' (a recent-years figure). With the causal 'So' and no date, the sequence on screen says the ridge was a recent fix that solved the problem. In fact it dates from the 2000s, and most falls happened where the line already existed (F54).",
+       "fix": "In the 2000s, the edge tile changed again."
+      },
+      {
+       "quote": "look down for a second, and keep them clear.",
+       "problem": "'Keep them clear' asks the viewer to do something the script never set up; obstruction is never mentioned. Showing it needs a new prop and scene (a bag or bike on the strip) in the last 6 s, which eats the final hold. The payoff also never goes back to the traveller, so the opening detail gets no second meaning.",
+       "fix": "Drop 'and keep them clear', or set up a bag on the strip earlier. Better: go back to the traveller at the edge before 'Someone is reading them.'"
+      },
+      {
+       "quote": "Miyake doesn't live to see it finished. He died in 1982, nineteen years before Japan made",
+       "problem": "The draft is told in the present tense but slips into the past here, which is jarring when read aloud.",
+       "fix": "Miyake doesn't live to see it finished. He dies in 1982, nineteen years before Japan makes his bumps a national standard."
+      },
+      {
+       "quote": "Miyake pays for all of it himself.",
+       "problem": "'All of it' goes beyond the safe wording, which is 'the first blocks'.",
+       "fix": "Miyake pays for the first blocks himself."
+      },
+      {
+       "quote": "An international standard says they were invented in Japan, and now they're used around the world",
+       "problem": "This is about 4 s of abstract exposition: the only picture for it is a document. Next to 'used around the world' it also edges towards 'the world copied Japan'.",
+       "fix": "Japan got there first. Now they're used around the world, in colours and shapes of every kind."
+      }
+     ],
+     "graftLines": [
+      "Okayama, the 1960s.",
+      "Dots mean stop and take care. Lines mean go this way.",
+      "So who taught the ground to talk?",
+      "The station beside their school gets the blocks on its platform",
+      "Slowly, the path spreads. To Tokyo. Along platforms. Across the country.",
+      "Someone is reading them."
+     ]
+    },
+    {
+     "draft": "B",
+     "score": 6.5,
+     "strengths": [
+      "'Those bumps just told him something. That message starts with a slab of grey concrete.' is the best transition in the set: a match cut from the yellow tile to the grey slab.",
+      "It literally bookends 'one yellow tile' from the brief. 'So look again at that yellow tile' and 'It's for the ones that stop, a step back from the edge.' bring both the prop and the hook phrase back.",
+      "'Grey slab. Yellow tile. Same idea.' is a clean side-by-side, and it stays accurate as long as the slabs show their real dome counts (49 for 1967, 36 for around 1970).",
+      "'Dots say stop. The ridge says which side is safe.' is a clear close-up insert of the inner line.",
+      "It uses the safe wording closely for the Osaka petition, the research centre, 2019 and 'Japan got there first'."
+     ],
+     "mustFix": [
+      {
+       "quote": "Look down. One yellow tile, about thirty centimetres square, covered in bumps. Why is it here?",
+       "problem": "Timing and hook. With its 8 numeric years plus '18th', B reads as about 452 spoken words, roughly 147 s at 184 wpm. That leaves about 2.5 s for pauses, the Japanese names and the final hold, and the last paragraph alone is about 16 s. The film also opens twice: a static prop with a measurement nobody uses, then 'Picture rush hour'. The guide asks for an action already underway.",
+       "fix": "Open on rush hour and push in to the one tile. Cut 'about thirty centimetres square' (or the whole first paragraph), and plant the tile visually in the hook instead."
+      },
+      {
+       "quote": "By 1965, they have a design.",
+       "problem": "An extra date and about 2 s the runtime can't afford. It adds nothing you can see beyond the casting shot.",
+       "fix": "Cut it."
+      },
+      {
+       "quote": "On the 18th of March, 1967",
+       "problem": "The clean script goes to ElevenLabs, and the brief asks for speakable numbers. The other drafts spell this out.",
+       "fix": "On the eighteenth of March, 1967"
+      },
+      {
+       "quote": "Most of us walk right over it, and that's fine.",
+       "problem": "'And that's fine' is an odd tonal aside, and it eats into a final hold that is already starved.",
+       "fix": "Most of us walk right over it."
+      },
+      {
+       "quote": "In the 2000s, stations began adding one extra ridge",
+       "problem": "A past-tense slip in present-tense narration. It also sits after 'In recent years', so the on-screen timeline jumps backwards.",
+       "fix": "In the 2000s, stations begin adding one extra ridge, or give a clear date card that steps back from the recent-years figure."
+      }
+     ],
+     "graftLines": [
+      "Those bumps just told him something. That message starts with a slab of grey concrete.",
+      "Grey slab. Yellow tile. Same idea.",
+      "Dots say stop. The ridge says which side is safe.",
+      "It isn't really for the feet that hurry past. It's for the ones that stop, a step back from the edge."
+     ]
+    },
+    {
+     "draft": "C",
+     "score": 8,
+     "strengths": [
+      "The strongest hook for film. 'The train roars in. He hasn't moved.' puts the action in front and the consequence behind it in one readable frame, which is exactly the reference's opening move. It also gives a sound accent, and the short first line names Japan for an inset locator.",
+      "'It started on a road, not a platform.' changes the set cleanly and stops viewers assuming the first blocks were on a platform.",
+      "The best payoff structure: it goes back to the opening scene with new meaning. 'Back at rush hour, the crowd still steps over the strip. / But he reads it. Dots: stop. One ridge: this side is safe.' The viewer now understands the tile they saw at 0:10. That is the guide's 'give one detail a second meaning'.",
+      "The payoff runs about 20 s on the platform and ends on motion: 'He waits, a step back from the edge. The doors open.' A prop carries the last movement, which is a good final hold.",
+      "It is careful with the facts: grey slabs, 'about a step back', 'reportedly its first', Iwahashi 'losing his own sight', 'in many shapes and colours', and 'a stone reads, in Japanese:', which justifies the Japanese inscription on screen."
+     ],
+     "mustFix": [
+      {
+       "quote": "In 1970, after staff at a nearby school for the blind petitioned, Japan's national railway laid the blocks on a platform in Osaka.",
+       "problem": "'Nearby' reads as the Okayama school from the line before. Osaka comes at the very end of the sentence, so its locator lands late, and the viewer can't tell which school is on screen.",
+       "fix": "In 1970, staff at a school for the blind in Osaka petitioned the national railway, and it laid the blocks on the platform beside their school. Reportedly, its first."
+      },
+      {
+       "quote": "In the early 1960s, an Okayama businessman and amateur inventor, Seiichi Miyake, saw",
+       "problem": "Okayama is buried as an adjective inside a clause that also carries a name card and the near-miss, so the first Okayama map has no clean beat. 'Early' also stretches the 1963-64 date in the foundation's history.",
+       "fix": "Okayama, the 1960s. A businessman and amateur inventor, Seiichi Miyake, saw a blind pedestrian nearly hit by a car at a crossing."
+      },
+      {
+       "quote": "No trains. Just a road, and people who needed to cross it.",
+       "problem": "This repeats 'It started on a road, not a platform.' C reads as about 449 spoken words, roughly 146 s at 184 wpm, which leaves only about 4 s for pauses, names and the final hold.",
+       "fix": "Cut it, which saves about 4 s."
+      },
+      {
+       "quote": "Japan made the bumps a national standard in 2001, nineteen years later. He didn't live to see it.",
+       "problem": "Redundant: it makes the same point twice and costs about 2 s.",
+       "fix": "Miyake died in 1982, nineteen years before Japan made the bumps a national standard."
+      },
+      {
+       "quote": "on the safe side, so feet and canes can tell which side is safe",
+       "problem": "'Safe side ... which side is safe' repeats itself, and the payoff's 'One ridge: this side is safe' says it again. Saving the full explanation for the payoff makes that return land harder.",
+       "fix": "In the 2000s, stations began adding one extra ridge to the edge strip, on the safe side."
+      }
+     ],
+     "graftLines": [
+      "The train roars in. He hasn't moved.",
+      "It started on a road, not a platform.",
+      "At that Okayama crossing today, a stone reads, in Japanese: from here to the world, from here to the future.",
+      "Back at rush hour, the crowd still steps over the strip.",
+      "But he reads it. Dots: stop. One ridge: this side is safe.",
+      "He waits, a step back from the edge. The doors open."
+     ]
+    }
+   ],
+   "winner": "C",
+   "reasoning": "Lens: filmability and timing. I estimated timing at 184 wpm with the years read out in full: A is about 440 spoken words (about 143.5 s, about 6.5 s left for pauses and the hold), B about 452 (about 147 s, about 2.5 s left), and C about 449 (about 146 s, about 3.5 s left). Every draft still has to make room for the Japanese names and the final hold.\n\nC wins because its structure suits a portrait 3D film best. The hook has an action in front and a consequence behind it (the train roars in, he hasn't moved). It moves cleanly from road to platform. The payoff spends about 20 s back on the opening scene, and the same tile now reads differently ('One ridge: this side is safe'), ending on 'The doors open.' Every line can be staged. C's problems are all fixable: the Okayama locator is buried in a clause and needs its own beat ('Okayama, the 1960s.'); 'a nearby school' points the viewer at the wrong school and puts the Osaka locator late; and about 25 words of repetition (the road/no-trains repeat, 'nineteen years later... didn't live to see it', 'safe side... which side is safe') should be cut to give back about 8 s of hold.\n\nA is second. It has the best map spine (Okayama, Osaka beside the school, a Tokyo route shot, the country, the world) and the most runtime margin. But it explains the code up front, ends on a viewer instruction ('keep them clear') that the script never set up and that needs a new prop, and never goes back to the traveller. It also has fact slips that change what can be shown: 'first in Japan', 'Today' for the 2019 figure, the undated causal 'So the edge tile changed again', and 'all of it'.\n\nB has the best match cut (grey slab to yellow tile) and the literal one-tile bookend. But it opens twice, starting on a static prop with an unused measurement. Its spread section has no concrete place, it writes '18th' as digits, and its 16-second last paragraph leaves almost no final hold.\n\nFor the final draft: use C's hook and payoff, take 'Okayama, the 1960s.' from A and B, A's 'The station beside their school' and 'To Tokyo. Along platforms. Across the country.' route beat, and B's 'That message starts with a slab of grey concrete.' transition. In production, the 1967 grey slab should show 49 domes and the yellow block from around 1970 should show 36. The closing platform should be one without screen doors, with train doors opening, to match the continuous edge strip with its inner line."
+  }
+ ],
+ "synth": {
+  "text": "Picture rush hour at a station in Japan.\n\nHundreds of shoes cross a strip of yellow tiles. Nobody looks down. It's just bumps.\n\nThen a white cane finds them. A foot feels the dots and stops, about a step back from the edge. The train roars in. He hasn't moved.\n\nThose bumps speak a simple language. Dots mean stop and take care. Lines mean go this way.\n\nIn Japan, they're called tenji blocks. Braille blocks. But they don't spell a single word.\n\nSo who taught the floor to say stop?\n\nIt started on a road, not a platform.\n\nOkayama, the 1960s. A businessman and amateur inventor, Seiichi Miyake, saw a blind pedestrian nearly hit by a car at a crossing. It shook him.\n\nAnd it was personal. His friend, Hideyuki Iwahashi, was losing his own sight.\n\nWith his younger brother Saburo, Miyake cast grey concrete slabs, each studded with forty-nine raised domes. Bumps your feet could read. He paid for the first blocks himself.\n\nOn March the eighteenth, 1967, they laid two hundred and thirty of them at a busy crossing near a school for the blind. Its pupils crossed there on their way to school.\n\nThen, silence. For years the blocks barely sold, and Miyake nearly ran out of money.\n\nIn 1970, staff at a school for the blind in Osaka petitioned the national railway, which laid the blocks on the platform next door. Reportedly, the railway's first.\n\nAround then, the blocks turned yellow, so people with partial sight could spot them too.\n\nSlowly, the path spread. To Tokyo. Along platforms. Across the country.\n\nMiyake died in 1982. Nineteen years later, Japan made his design a national standard. He didn't live to see it.\n\nIn recent years, visually impaired people have fallen from Japanese platforms about seventy-five times a year. In the 2000s, stations began adding one extra ridge to the edge strip, on the platform side.\n\nBy 2019, about ninety-five percent of Japan's busier stations had tactile blocks.\n\nThe idea began in Japan. Now, versions of it, in many shapes and colours, are found around the world.\n\nAt that Okayama crossing today, a stone reads, in Japanese: from here to the world, from here to the future.\n\nBack at rush hour, the crowd still steps over the strip.\n\nBut he reads it. Dots say stop. One ridge says, this side is safe.\n\nTo everyone else, it's just bumps. To him, it's a message that began with a near-miss on a road, two brothers, and a friend who was losing his sight.\n\nHe waits, a step back from the edge. The doors open.\n\n---\nThe narration is 434 words by whitespace count. With the six years read out in full, that comes to about 440 spoken words, or about 143 s at 184 wpm. That leaves about 7 s for pauses, the Japanese names and the final hold, against the 150 s target. It has no tags or stage directions. A copy is saved at /tmp/claude-0/s/115293782050/scratchpad/final/narration-final.txt. I checked it against every safeWording entry, every note, the dropped list and the conflicts list. It uses no dropped claim: no 2021 Doodle, no 150 countries, no 'childhood friend', no 'engineer', no 'mandatory', no 'outside the school', no yellow 1967 blocks, and nothing saying the world copied Japan. I used no memory.",
+  "changes": [
+   "Base: Draft C, keeping its structure. Its illustrative hook ('Picture rush hour'), 'about a step back from the edge', 'The train roars in. He hasn't moved.', 'It started on a road, not a platform.', 'And it was personal.', 'Then, silence.', the monument line with 'in Japanese', and the rush-hour payoff ending on 'The doors open' are all kept.",
+   "Accuracy must-fix (C, Osaka): replaced 'after staff at a nearby school for the blind petitioned... a platform in Osaka' with 'staff at a school for the blind in Osaka petitioned the national railway, which laid the blocks on the platform next door. Reportedly, the railway's first.' Osaka is now named before the school, and 'first' is limited to the national railway (F17). This also covers the ear and film fixes for the same line.",
+   "Accuracy must-fix (C): 'In the early 1960s' became 'the 1960s' (F06 gives about 1963-64). Following the ear and film fixes, it is now its own locator beat, 'Okayama, the 1960s.', so 'Okayama' is no longer buried as an adjective inside the near-miss sentence.",
+   "Accuracy must-fix (C, 'Japan got there first'): separated from the 2019 coverage figure by a paragraph break, and reworded to the accuracy judge's alternative, 'The idea began in Japan.' It can no longer be heard as a claim about coverage. Joined to the worldwide line: 'Now, versions of it, in many shapes and colours, are found around the world.' (F44, F77; no identical tiles, no copying.)",
+   "Accuracy-sourced wording kept or added throughout: 'blind pedestrian' (F06), 'paid for the first blocks himself' (F07), 'grey concrete slabs... forty-nine raised domes' (F12), 'near a school for the blind... Its pupils crossed there on their way to school' (F10), 'In recent years... about seventy-five times a year' (F52), the ridge dated 'In the 2000s' with no causal 'So' (F33), 'By 2019... had tactile blocks' (F38), and 'Nineteen years later... his design a national standard' (F15, F23).",
+   "Graft from Draft A: the tile code moved near the top, 'Those bumps speak a simple language. Dots mean stop and take care. Lines mean go this way.' (F27, F28). The ear judge flagged that listeners otherwise learn the code too late.",
+   "Graft from Draft A: 'In Japan, they're called tenji blocks. Braille blocks. But they don't spell a single word.' (F79, F81).",
+   "Graft from Draft A (liked by the ear and film judges): 'Slowly, the path spread. To Tokyo. Along platforms. Across the country.' It replaces C's flat 'Acceptance came slowly.' and is put into C's past tense.",
+   "Graft from Draft A: 'spot them too' in the yellow line ('so people with partial sight could spot them too'). This avoids saying 'path' twice in a row.",
+   "Ear must-fix (death beat): removed the bunched '2001... nineteen years later' repeat, so it now reads 'Miyake died in 1982. Nineteen years later, Japan made his design a national standard. He didn't live to see it.' This also deals with the film judge's redundancy point (the duplicate 2001). I kept the short closing line because the narration guide favours a quiet observation at a sensitive moment. That goes against the film judge's suggestion to merge it into one sentence; to keep the runtime, I made cuts elsewhere instead.",
+   "Ear must-fix (Iwahashi): cut the appositive title, so it now reads 'His friend, Hideyuki Iwahashi, was losing his own sight.' He is still not shown as fully blind (F05).",
+   "Ear and film must-fix ('safe side... which side is safe'): the ridge sentence now ends 'on the platform side', and the full explanation is saved for the payoff.",
+   "Ear must-fix (TTS colon fragments): 'Dots: stop. One ridge: this side is safe.' became 'Dots say stop. One ridge says, this side is safe.'",
+   "Ear and film must-fix: cut the repeated 'No trains. Just a road, and people who needed to cross it.'",
+   "Trims for time, so that spoken words stay at about 440 or fewer with room for the final hold: cut 'Platforms are still dangerous.' (it tells the listener how to feel, as the ear judge said of B's 'raise the stakes'), cut the 'road' in 'busy road crossing' (one fewer repeat of the road point), and cut 'who'd worked in construction' and 'in Okayama' from the 1967 sentence (Okayama is already set up).",
+   "Considered and not used: Draft A's 'Today... have them', 'reportedly the first in Japan', 'still fall... So the edge tile changed again', 'blind man', 'pays for all of it', and 'keep them clear' (all flagged). Also Draft B's '30 cm' opener and 'By 1965' (runtime), and the ISO-attribution sentence (the film judge called it abstract; 'The idea began in Japan' is the accuracy judge's own alternative)."
+  ],
+  "words": 550
+ },
+ "check": {
+  "issues": [
+   {
+    "quote": "Miyake cast grey concrete slabs",
+    "problem": "The sheet never says who cast the slabs. F12 says only that they were \"cast in moulds\". F03 says Saburo drew the design and made many prototypes. F11 says the brothers donated, hand-washed and laid the 230 blocks. No fact says the brothers cast the production blocks themselves, so 'Miyake cast' claims more than the sources do.",
+    "severity": "overclaim",
+    "fix": "With his younger brother Saburo, Miyake developed grey concrete slabs, each studded with forty-nine raised domes. ('Developed' is F03's own verb. 'Designed' would also be safe.)",
+    "factIds": [
+     "F03",
+     "F11",
+     "F12"
+    ]
+   },
+   {
+    "quote": "Japan made his design a national standard",
+    "problem": "F15's safeWording does say 'his design', but here it misleads. Two paragraphs earlier the narration describes his 49-dome slab, so listeners will take 'his design' to mean that 7 x 7 slab. The 2001 JIS (F23) settled on one pattern after manufacturers had produced 44 rival dot and bar patterns. Today's JIS dot block has at least 5 x 5 = 25 dots with 12 mm tops (F30), not 49 domes. The JIS also covers line (bar) blocks, and the sheet never credits those to Miyake.",
+    "severity": "overclaim",
+    "fix": "Nineteen years later, Japan made the blocks a national standard. (F23 safeWording: 'Japan made the bumps a national standard in 2001.')",
+    "factIds": [
+     "F12",
+     "F14",
+     "F15",
+     "F23",
+     "F30"
+    ]
+   },
+   {
+    "quote": "Okayama, the 1960s. A businessman and amateur inventor, Seiichi Miyake, saw a blind pedestrian nearly hit by a car at a crossing.",
+    "problem": "Putting the scene-setter right before the near-miss places the near-miss in Okayama. F06 and the origin-story visual reference say only 'at a crossing' and give no place. Miyake lived and worked in Okayama (F02), so it is plausible, but it is not sourced.",
+    "severity": "style",
+    "fix": "In the 1960s, Seiichi Miyake, an Okayama businessman and amateur inventor, saw a blind pedestrian nearly hit by a car at a crossing. (This ties Okayama to the man, as in F02's safeWording, and not to the crossing.)",
+    "factIds": [
+     "F02",
+     "F06"
+    ]
+   },
+   {
+    "quote": "In recent years, visually impaired people have fallen from Japanese platforms about seventy-five times a year.",
+    "problem": "F52's figure is a ten-year average from MLIT's 2021 interim report, so its window ends around 2020. In a film made in late 2026, 'in recent years' plus 'have fallen' presents data at least six years old as current. The wording matches F52's safeWording, so this is a low-priority wording note. The order also runs backwards in time. This figure covers years after the inner-line ridge arrived in the 2000s, and F54 says most fall-and-contact cases happened where the line was already in place. So the sentence should not be heard as the reason the ridge was added.",
+    "severity": "style",
+    "fix": "Over the decade before 2021, visually impaired people fell from Japanese platforms about seventy-five times a year.",
+    "factIds": [
+     "F52",
+     "F33",
+     "F54"
+    ]
+   }
+  ],
+  "lineSupport": [
+   {
+    "sentence": "Picture rush hour at a station in Japan.",
+    "factIds": [],
+    "illustrative": true
+   },
+   {
+    "sentence": "Hundreds of shoes cross a strip of yellow tiles.",
+    "factIds": [
+     "F21",
+     "F35"
+    ],
+    "illustrative": true
+   },
+   {
+    "sentence": "Nobody looks down.",
+    "factIds": [],
+    "illustrative": true
+   },
+   {
+    "sentence": "It's just bumps.",
+    "factIds": [],
+    "illustrative": true
+   },
+   {
+    "sentence": "Then a white cane finds them.",
+    "factIds": [
+     "F29"
+    ],
+    "illustrative": true
+   },
+   {
+    "sentence": "A foot feels the dots and stops, about a step back from the edge.",
+    "factIds": [
+     "F29",
+     "F32",
+     "F35"
+    ],
+    "illustrative": true
+   },
+   {
+    "sentence": "The train roars in.",
+    "factIds": [],
+    "illustrative": true
+   },
+   {
+    "sentence": "He hasn't moved.",
+    "factIds": [],
+    "illustrative": true
+   },
+   {
+    "sentence": "Those bumps speak a simple language.",
+    "factIds": [
+     "F27",
+     "F28"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "Dots mean stop and take care.",
+    "factIds": [
+     "F27"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "Lines mean go this way.",
+    "factIds": [
+     "F28"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "In Japan, they're called tenji blocks.",
+    "factIds": [
+     "F79",
+     "F80",
+     "F82"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "Braille blocks.",
+    "factIds": [
+     "F79"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "But they don't spell a single word.",
+    "factIds": [
+     "F81"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "So who taught the floor to say stop?",
+    "factIds": [
+     "F08",
+     "F27"
+    ],
+    "illustrative": true
+   },
+   {
+    "sentence": "It started on a road, not a platform.",
+    "factIds": [
+     "F10",
+     "F17"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "Okayama, the 1960s.",
+    "factIds": [
+     "F02",
+     "F06",
+     "F08"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "A businessman and amateur inventor, Seiichi Miyake, saw a blind pedestrian nearly hit by a car at a crossing.",
+    "factIds": [
+     "F02",
+     "F06"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "It shook him.",
+    "factIds": [
+     "F06"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "And it was personal.",
+    "factIds": [
+     "F04",
+     "F06"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "His friend, Hideyuki Iwahashi, was losing his own sight.",
+    "factIds": [
+     "F04",
+     "F05"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "With his younger brother Saburo, Miyake cast grey concrete slabs, each studded with forty-nine raised domes.",
+    "factIds": [
+     "F03",
+     "F12"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "Bumps your feet could read.",
+    "factIds": [
+     "F29"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "He paid for the first blocks himself.",
+    "factIds": [
+     "F07",
+     "F11"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "On March the eighteenth, 1967, they laid two hundred and thirty of them at a busy crossing near a school for the blind.",
+    "factIds": [
+     "F09",
+     "F10",
+     "F11"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "Its pupils crossed there on their way to school.",
+    "factIds": [
+     "F10"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "Then, silence.",
+    "factIds": [
+     "F15"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "For years the blocks barely sold, and Miyake nearly ran out of money.",
+    "factIds": [
+     "F07",
+     "F15"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "In 1970, staff at a school for the blind in Osaka petitioned the national railway, which laid the blocks on the platform next door.",
+    "factIds": [
+     "F17"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "Reportedly, the railway's first.",
+    "factIds": [
+     "F17"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "Around then, the blocks turned yellow, so people with partial sight could spot them too.",
+    "factIds": [
+     "F14",
+     "F22"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "Slowly, the path spread.",
+    "factIds": [
+     "F15"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "To Tokyo.",
+    "factIds": [
+     "F16"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "Along platforms.",
+    "factIds": [
+     "F17",
+     "F18",
+     "F78"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "Across the country.",
+    "factIds": [
+     "F15",
+     "F19"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "Miyake died in 1982.",
+    "factIds": [
+     "F01"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "Nineteen years later, Japan made his design a national standard.",
+    "factIds": [
+     "F15",
+     "F23"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "He didn't live to see it.",
+    "factIds": [
+     "F01",
+     "F15",
+     "F23"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "In recent years, visually impaired people have fallen from Japanese platforms about seventy-five times a year.",
+    "factIds": [
+     "F52"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "In the 2000s, stations began adding one extra ridge to the edge strip, on the platform side.",
+    "factIds": [
+     "F32",
+     "F33"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "By 2019, about ninety-five percent of Japan's busier stations had tactile blocks.",
+    "factIds": [
+     "F38"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "The idea began in Japan.",
+    "factIds": [
+     "F08",
+     "F25",
+     "F44",
+     "F77"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "Now, versions of it, in many shapes and colours, are found around the world.",
+    "factIds": [
+     "F25",
+     "F44",
+     "F77"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "At that Okayama crossing today, a stone reads, in Japanese: from here to the world, from here to the future.",
+    "factIds": [
+     "F46",
+     "F48"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "Back at rush hour, the crowd still steps over the strip.",
+    "factIds": [],
+    "illustrative": true
+   },
+   {
+    "sentence": "But he reads it.",
+    "factIds": [
+     "F29"
+    ],
+    "illustrative": true
+   },
+   {
+    "sentence": "Dots say stop.",
+    "factIds": [
+     "F27"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "One ridge says, this side is safe.",
+    "factIds": [
+     "F32"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "To everyone else, it's just bumps.",
+    "factIds": [],
+    "illustrative": true
+   },
+   {
+    "sentence": "To him, it's a message that began with a near-miss on a road, two brothers, and a friend who was losing his sight.",
+    "factIds": [
+     "F03",
+     "F05",
+     "F06"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "He waits, a step back from the edge.",
+    "factIds": [
+     "F35"
+    ],
+    "illustrative": true
+   },
+   {
+    "sentence": "The doors open.",
+    "factIds": [],
+    "illustrative": true
+   }
+  ],
+  "verdict": "needs-fix"
+ }
+}

@@ -1,0 +1,1544 @@
+{
+ "sheet": {
+  "facts": [
+   {
+    "id": "F01",
+    "topic": "Inventor: life dates",
+    "statement": "Seiichi Miyake (三宅精一) lived from 1926 to 1982. After years of overwork he developed hepatitis and in September 1976 went into Okayama University Hospital with chronic hepatitis. He died in Okayama in July 1982; Wikipedia gives 10 July, citing Nichigai's 日本人物レファレンス事典 and the Yomiuri Shimbun of 13 July 1982. He was 56 by Western count. Japanese sources give 享年57, which is the traditional count.",
+    "safeWording": "Seiichi Miyake (1926–1982)",
+    "status": "verified",
+    "notes": "56 and 57 come from different counting conventions, so they do not conflict. The exact birth date (5 Feb 1926) and birthplace (Kurashiki) come only from Wikipedia, and the birth date has no inline citation. Leave both out of narration.",
+    "sources": [
+     "http://www.tsrc.or.jp/anzen/history/",
+     "https://www.dinf.ne.jp/doc/japanese/prdl/jsrd/norma/n383/n383001.html",
+     "https://en.wikipedia.org/wiki/Seiichi_Miyake",
+     "https://ja.wikipedia.org/wiki/三宅精一"
+    ]
+   },
+   {
+    "id": "F02",
+    "topic": "Inventor: occupation",
+    "statement": "Miyake was a self-employed businessman in Okayama City who was also an amateur 'town inventor' (町の発明家) with a strong interest in traffic problems. Reports say the business was a ryokan (inn). He held many patents and built more than 100 prototypes. He did not work as an engineer for a company or the government.",
+    "safeWording": "an Okayama businessman and amateur inventor",
+    "status": "qualified",
+    "notes": "Miyake's foundation says only 'self-employed' (自営業). The ryokan detail comes from Precious.jp and Japanese Wikipedia. English media call him an 'engineer'. No source says 'self-taught'. Japanese Wikipedia also mentions other inventions, such as a snow-melting device for car number plates.",
+    "sources": [
+     "http://www.tsrc.or.jp/anzen/history/",
+     "https://precious.jp/articles/-/14045",
+     "https://ja.wikipedia.org/wiki/三宅精一",
+     "https://www.mentalfloss.com/article/577187/seiichi-miyake-and-tactile-paving-google-doodle",
+     "https://www.daily.co.jp/society/life/2023/09/29/0016863159.shtml"
+    ]
+   },
+   {
+    "id": "F03",
+    "topic": "Inventor: brother Saburo",
+    "statement": "Miyake developed the blocks with his younger brother, Saburo Miyake (三宅三郎). Saburo had worked for a building company. Using that experience, he drew the shape, layout, number and dimensions of the bumps on the concrete blocks and made many prototypes. In 1982 he became the foundation's second chairman. A passage by Iwahashi describes the block as 'made by Seiichi and Saburo'.",
+    "safeWording": "together with his younger brother Saburo, who had worked in construction",
+    "status": "verified",
+    "notes": "The 'Saburo = second chairman' link combines two sources. The foundation's first-person history is written by Seiichi's younger brother, who says he became second chairman in 1982 (the author's name was not in the extracted text), and Precious.jp names that brother as Saburo. The Iwahashi passage quoted in the history reads '精一と三郎によりつくられた36点の山を持つ点字ブロック'.",
+    "sources": [
+     "http://www.tsrc.or.jp/anzen/history/",
+     "https://precious.jp/articles/-/14045"
+    ]
+   },
+   {
+    "id": "F04",
+    "topic": "Origin: friend Hideyuki Iwahashi",
+    "statement": "The friend linked to the invention is Hideyuki Iwahashi (岩橋英行, 1925–1984). He chaired Nippon Lighthouse (日本ライトハウス), an Osaka welfare organisation for blind people, from 1954, and was a vice-president of the World Council for the Welfare of the Blind. In his own book, Iwahashi dates his bond with the Miyakes to 1961 and says it formed through St Bernard dogs: a trainer he sent came to see the brothers' St Bernard puppies, and the families became close. The foundation calls him Seiichi's friend and good supporter (良き理解者).",
+    "safeWording": "his friend Hideyuki Iwahashi, a leader in welfare for blind people",
+    "status": "verified",
+    "notes": "Do not say 'childhood friend'. That phrase comes only from a Japan Up Close search excerpt whose page could not be read (HTTP 403), and it conflicts with Iwahashi's own date of 1961, when both men were in their mid-30s and from different cities. Precious.jp says they met through Saburo. 1961 marks when the link began; the family visits deepened around 1963–64. A World Blind Union obituary (2025) says Iwahashi served as WCWB vice-president for 20 years. The earlier sentence 'Iwahashi introduced the blocks abroad, which led other countries to adopt them' has been split out: the introduction is now the qualified fact F64, and the causal claim is in 'dropped'.",
+    "sources": [
+     "http://www.tsrc.or.jp/anzen/history/",
+     "https://www.dinf.ne.jp/doc/japanese/prdl/jsrd/norma/n383/n383001.html",
+     "https://kotobank.jp/word/%E5%B2%A9%E6%A9%8B%E8%8B%B1%E8%A1%8C-1639383",
+     "https://www.lighthouse.or.jp/introduction/history100/",
+     "https://precious.jp/articles/-/14045",
+     "https://japanupclose.web-japan.org/tech/t20211008_1.html",
+     "https://wbu.ngo/wp-content/uploads/2025/09/WBU-GA-2025-Obituary-1.docx"
+    ]
+   },
+   {
+    "id": "F05",
+    "topic": "Origin: Iwahashi's sight",
+    "statement": "Iwahashi had been told he would go blind, and he lost his sight around 1969.",
+    "safeWording": "a friend who was losing his sight",
+    "status": "verified",
+    "notes": "No source says how much sight he had in 1965–67, so do not show him as fully blind in 1965–67 scenes. Google says only 'a friend whose vision was becoming impaired' and does not name him.",
+    "sources": [
+     "https://kotobank.jp/word/%E5%B2%A9%E6%A9%8B%E8%8B%B1%E8%A1%8C-1639383",
+     "https://www.lighthouse.or.jp/introduction/history100/",
+     "https://doodles.google/doodle/celebrating-seiichi-miyake/"
+    ]
+   },
+   {
+    "id": "F06",
+    "topic": "Origin: motivation",
+    "statement": "Miyake's foundation says the idea came around 1963–64. At a crossing, Miyake saw a blind person with a white cane as a car sped past, and after that safe walking for blind people stayed on his mind. His 'fateful' acquaintance with Iwahashi then made the plan grow quickly. Google and English media shorten this to helping a friend whose sight was failing.",
+    "safeWording": "Miyake was shaken by seeing a blind pedestrian nearly hit by a car, and spurred on by a friend who was losing his sight.",
+    "status": "qualified",
+    "notes": "The Japanese primary account has two parts: the near-miss and Iwahashi's influence. Google, Mental Floss and Ota City give only the friend. 乗りものニュース merges the two into seeing a friend walking with a white cane. 'Inspired by a friend who was losing his sight' is acceptable but simplified.",
+    "sources": [
+     "http://www.tsrc.or.jp/anzen/history/",
+     "https://precious.jp/articles/-/14045",
+     "https://trafficnews.jp/post/678277",
+     "https://www.city.ota.tokyo.jp/seikatsu/fukushi/shougai/mizikana_kaishoho/motto/braile-block.html",
+     "https://doodles.google/doodle/celebrating-seiichi-miyake/"
+    ]
+   },
+   {
+    "id": "F07",
+    "topic": "Origin: self-funding",
+    "statement": "Miyake paid for the work himself. In 1965 he opened his own home as a small private research centre and put up the sign 安全交通試験研究センター. The centre was an informal group until it became a foundation on 1 October 1974. It donated the first blocks, and the brothers kept giving blocks to other cities until 'the money was nearly gone'. Iwahashi wrote that Seiichi was driven to the brink of bankruptcy. In 1974 Seiichi put his own assets into the new foundation's endowment.",
+    "safeWording": "Miyake paid for the first blocks himself, through a small research centre he ran from his home.",
+    "status": "verified",
+    "notes": "Calling it 'Miyake's foundation' in 1967 is anachronistic, because the foundation dates from 1974. Say 'his research centre'.",
+    "sources": [
+     "https://doodles.google/doodle/celebrating-seiichi-miyake/",
+     "http://www.tsrc.or.jp/anzen/history/",
+     "https://trafficnews.jp/post/678277",
+     "https://www.dinf.ne.jp/doc/japanese/prdl/jsrd/norma/n383/n383001.html",
+     "https://precious.jp/articles/-/14045",
+     "https://ja.wikipedia.org/wiki/三宅精一"
+    ]
+   },
+   {
+    "id": "F08",
+    "topic": "Origin: year of invention",
+    "statement": "Miyake devised the tactile block in 1965, and the first installation followed in 1967. His foundation dates the first idea to around 1963–64. ISO 23599 also states that tactile walking surface indicators were invented in Japan in 1965.",
+    "safeWording": "invented in 1965, first laid in 1967",
+    "status": "verified",
+    "notes": "1965 is the year of invention, not of installation. English Wikipedia and a Japan Up Close excerpt that put an installation in 1965 conflict with every Japanese primary source. The foundation's own 'about' page also says Miyake devised the block in 1965 (昭和40年) and it was first laid in March 1967. A US Access Board report (2000), using information from Masaki Tauchi of Okayama Prefectural University, says Japanese warning and guidance surfaces 'have been used in Japan since 1967' and that their use began in Okayama Prefecture.",
+    "sources": [
+     "https://www.city.okayama.jp/shisei/cmsfiles/contents/0000069/69664/20250311_tenjinohi.pdf",
+     "https://www.iatss.or.jp/entry_img/iatss40_practice_14.pdf",
+     "https://iatss.or.jp/en/entry_img/iatss40_practice_14.pdf",
+     "https://doodles.google/doodle/celebrating-seiichi-miyake/",
+     "https://www.city.ota.tokyo.jp/seikatsu/fukushi/shougai/mizikana_kaishoho/motto/braile-block.html",
+     "https://trafficnews.jp/post/678277",
+     "http://www.tsrc.or.jp/anzen/history/",
+     "http://www.tsrc.or.jp/about/",
+     "https://standards.iteh.ai/catalog/standards/iso/f7955b65-3c3b-4a77-b671-5f1d3bf13979/iso-23599-2019",
+     "https://cdn.standards.iteh.ai/samples/iso/iso-23599-2019/3c3b3a306da04c53a5f4f58b94bade01/iso-23599-2019.pdf",
+     "https://libraryarchives.metro.net/dpgtl/publications/us-access-board/2000-detectable-warnings-synthesis-of-us-and-international-practice.pdf"
+    ]
+   },
+   {
+    "id": "F09",
+    "topic": "Origin: first installation date",
+    "statement": "The world's first tactile blocks were laid in Okayama on 18 March 1967.",
+    "safeWording": "on 18 March 1967",
+    "status": "verified",
+    "notes": "The foundation's own history page says only 'March 1967'. Okayama City, the prefectural association of the visually impaired, JSRPD's Normalization magazine, 乗りものニュース, Google and UPI all give 18 March.",
+    "sources": [
+     "https://www.city.okayama.jp/shisei/cmsfiles/contents/0000069/69664/20250311_tenjinohi.pdf",
+     "https://www.ossk-33.jp/tenji-block.html",
+     "https://www.ossk-33.jp/braille_block/",
+     "https://www.dinf.ne.jp/doc/japanese/prdl/jsrd/norma/n383/n383001.html",
+     "https://trafficnews.jp/post/678277",
+     "https://doodles.google/doodle/celebrating-seiichi-miyake/",
+     "https://www.upi.com/Top_News/World-News/2019/03/18/Google-honors-inventor-Seiichi-Miyake-with-new-Doodle/1681552903825/"
+    ]
+   },
+   {
+    "id": "F10",
+    "topic": "Origin: location",
+    "statement": "The first blocks went on a pedestrian crossing at the Haraojima (原尾島) intersection. The road was then National Route 2, a national highway, and is now numbered Route 250. The crossing is near Okayama Prefectural Okayama School for the Blind, and the school's pupils used it on their way to and from school. The site is in what is now Naka Ward, Okayama City. The school (official address 4-16-53 Haraojima, Naka Ward) lies about 0.4–0.6 km from the crossing. The school, Okayama Prefecture and the city's association of the visually impaired asked for the installation, and the Ministry of Construction's Okayama national-road office helped.",
+    "safeWording": "at a busy road crossing near a school for the blind in Okayama",
+    "status": "verified",
+    "notes": "The crossing was not 'outside' or 'at' the school, as Mental Floss, English Wikipedia and the brief say. Route 2 (old) and Route 250 (now) are the same road. Naka Ward did not exist in 1967, so say 'present-day'. The 0.4–0.6 km distance is the verifier's own calculation from OpenStreetMap.",
+    "sources": [
+     "https://www.ossk-33.jp/tenji-block.html",
+     "https://www.ossk-33.jp/braille_block/",
+     "https://www.dinf.ne.jp/doc/japanese/prdl/jsrd/norma/n383/n383001.html",
+     "https://www.pref.okayama.lg.jp/uploaded/attachment/263425.pdf",
+     "https://doodles.google/doodle/celebrating-seiichi-miyake/",
+     "https://www.city.okayama.jp/shisei/cmsfiles/contents/0000069/69664/20250311_tenjinohi.pdf",
+     "https://www.pref.okayama.lg.jp/site/182/835418.html",
+     "https://www.pref.okayama.lg.jp/page/950468.html",
+     "https://articles.mapple.net/bk/13580/?pg=2",
+     "https://bizspa.jp/post-754751/",
+     "https://www.pref.okayama.lg.jp/site/16/detail-2646.html",
+     "https://www.openstreetmap.org/way/1300155024",
+     "http://www.tsrc.or.jp/anzen/history/",
+     "https://iatss.or.jp/entry_img/28-1-10.pdf",
+     "https://www.mentalfloss.com/article/577187/seiichi-miyake-and-tactile-paving-google-doodle",
+     "https://en.wikipedia.org/wiki/Seiichi_Miyake"
+    ]
+   },
+   {
+    "id": "F11",
+    "topic": "Origin: 230 blocks",
+    "statement": "The first installation used 230 blocks, donated and laid by Miyake's research centre. The foundation says the brothers first washed every block by hand with detergent and a scrubbing brush.",
+    "safeWording": "230 blocks, paid for by Miyake",
+    "status": "verified",
+    "notes": "Every count goes back to Miyake's foundation (the Normalization article is by a foundation director). Secondary outlets repeat it, and no independent count exists, though no source disputes it. The hand-washing detail comes from the foundation alone. Precious.jp says Miyake paid privately; other sources say his centre donated the blocks. Both fit.",
+    "sources": [
+     "https://www.dinf.ne.jp/doc/japanese/prdl/jsrd/norma/n383/n383001.html",
+     "http://www.tsrc.or.jp/anzen/history/",
+     "https://precious.jp/articles/-/14045",
+     "https://articles.mapple.net/bk/13580/?pg=2",
+     "https://www.daily.co.jp/society/life/2023/09/29/0016863159.shtml"
+    ]
+   },
+   {
+    "id": "F12",
+    "topic": "Original block: material, colour, pattern",
+    "statement": "The 1967 blocks were not yellow. They were plain cement-grey concrete slabs, cast in moulds, with 49 hemispherical dome-shaped bumps in a square 7 × 7 grid.",
+    "safeWording": "grey concrete slabs studded with 49 raised domes",
+    "status": "verified",
+    "notes": "The grey colour is stated by foundation sources (the foundation history and Normalization) and repeated by Daily, Mapple and Bizspa. The foundation history says the colour 'remained cement colour' (色はセメント色のままであった). No source contradicts it. Headlines about the 'first yellow block' describe today's blocks. In a 1967 scene the blocks must be grey.",
+    "sources": [
+     "https://www.dinf.ne.jp/doc/japanese/prdl/jsrd/norma/n383/n383001.html",
+     "http://www.tsrc.or.jp/anzen/history/",
+     "https://kyoritsu.repo.nii.ac.jp/record/2000072/files/%E5%85%B1%E7%AB%8B%E5%A5%B3%E5%AD%90%E7%9F%AD%E6%9C%9F%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%B4%BB%E7%A7%91%E5%AD%A6%E7%A7%91%E7%B4%80%E8%A6%8167_3horioka.pdf",
+     "https://www.daily.co.jp/society/life/2023/09/29/0016863159.shtml",
+     "https://precious.jp/articles/-/14045",
+     "https://www.jsce.or.jp/journal/student/korette/201904.pdf",
+     "https://bizspa.jp/post-754751/",
+     "https://articles.mapple.net/bk/13580/?pg=2"
+    ]
+   },
+   {
+    "id": "F13",
+    "topic": "Original block: size",
+    "statement": "The original block was a flat square about 30 cm per side; one business-news site says 34 cm. One academic paper, citing a Mainichi Shimbun (Okayama edition) article of 19 March 1967, gives each dome as about 2.5 cm across and 0.5 cm high.",
+    "safeWording": "a square slab about 30 cm across (or leave the size out of narration)",
+    "status": "qualified",
+    "notes": "The 30 cm figure comes from Horioka (2024), citing Tauchi and Sawai (1994). The 34 cm figure comes from Bizspa, citing unnamed press reports. The dome size comes from one paper citing one 1967 newspaper item. Do not mix this up with Mapple's 3.5 cm dome, which belongs to the later yellow 6 × 6 block.",
+    "sources": [
+     "https://kyoritsu.repo.nii.ac.jp/record/2000072/files/%E5%85%B1%E7%AB%8B%E5%A5%B3%E5%AD%90%E7%9F%AD%E6%9C%9F%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%B4%BB%E7%A7%91%E5%AD%A6%E7%A7%91%E7%B4%80%E8%A6%8167_3horioka.pdf",
+     "https://bizspa.jp/post-754751/"
+    ]
+   },
+   {
+    "id": "F14",
+    "topic": "Design change to yellow",
+    "statement": "Around 1970, when Tokyo adopted the blocks, the design changed to 6 × 6 = 36 domes and the blocks began to be coloured yellow. Yellow was chosen because partially sighted people can see it easily and it stands out from its surroundings. One travel-media source describes the revised block as yellow and 30 cm square, with 6 × 6 domes 3.5 cm across and 5 mm high.",
+    "safeWording": "Around 1970 the blocks turned yellow.",
+    "status": "verified",
+    "notes": "No source gives an exact year. The foundation ties the change to Tokyo's adoption around 1970, and Japanese Wikipedia (citing the Railway Technical Research Institute) says yellow became common from about 1970.",
+    "sources": [
+     "http://www.tsrc.or.jp/anzen/history/",
+     "https://www.daily.co.jp/society/life/2023/09/29/0016863159.shtml",
+     "https://trafficnews.jp/post/678277/2",
+     "https://articles.mapple.net/bk/13580/?pg=2",
+     "https://ja.wikipedia.org/wiki/視覚障害者誘導用ブロック",
+     "https://www.dinf.ne.jp/doc/japanese/prdl/jsrd/norma/n383/n383001.html"
+    ]
+   },
+   {
+    "id": "F15",
+    "topic": "Slow acceptance",
+    "statement": "For years after 1967 the blocks barely spread. No orders or even enquiries came, and about six years after the invention the brothers asked whether to stop because their money was running out. Acceptance came during the 1970s. In 1974 the Ministry of Construction asked for research cooperation; a ministry-funded study that year counted several hundred thousand blocks laid nationwide. On 1 October 1974 the centre became a formal foundation. Miyake died in 1982 'with his ambition half-fulfilled', 19 years before Japan standardised the block in 2001. Nationwide spread took off in the 1980s.",
+    "safeWording": "For years the blocks barely sold and Miyake nearly ran out of money. Acceptance came slowly through the 1970s, and he died in 1982, before Japan made his design a national standard.",
+    "status": "verified",
+    "notes": "Most of this account comes from Miyake's own foundation. Independent reporting (乗りものニュース) agrees that nationwide spread took about 20 years.",
+    "sources": [
+     "http://www.tsrc.or.jp/anzen/history/",
+     "https://www.dinf.ne.jp/doc/japanese/prdl/jsrd/norma/n383/n383001.html",
+     "https://webdesk.jsa.or.jp/preview/pre_jis_t_09251_000_000_2014_j_ed10_ch.pdf",
+     "https://trafficnews.jp/post/678277/2"
+    ]
+   },
+   {
+    "id": "F16",
+    "topic": "Spread: Tokyo (Takadanobaba)",
+    "statement": "Tokyo's first large-scale use of tactile blocks was east of Takadanobaba Station, where many institutions for blind people are clustered (Japan Braille Library, Japan Blind Welfare Centre, Tokyo Helen Keller Association). Miyake's foundation says Tokyo decided to adopt the blocks in 1970 and in October 1970 named the area Japan's first 'traffic safety model district'. A 2021 Traicy article quotes JR East calling the area Japan's first large-scale installation. In its own narration, Traicy gives 1972 for blocks around the station and 1973 for inside it.",
+    "safeWording": "in the early 1970s",
+    "status": "qualified",
+    "notes": "The year is disputed: 1970 (foundation; AFP says the tiles took 'another three years' after 1967 to reach Tokyo) versus 1972–73 (Traicy's narration, which it does not attribute to JR East).",
+    "sources": [
+     "http://www.tsrc.or.jp/anzen/history/",
+     "https://www.traicy.com/posts/20210413206152/",
+     "https://www.thestar.com.my/tech/tech-news/2021/09/06/seeing-squares-japan039s-tenji-block-paving-guides-visually-impaired"
+    ]
+   },
+   {
+    "id": "F17",
+    "topic": "Spread: first railway platform",
+    "statement": "In 1970 Japanese National Railways (JNR) laid tactile blocks on the platform of Abikochō Station (我孫子町駅) on the Hanwa Line in Sumiyoshi-ku, Osaka, after a petition (陳情) from staff of the Osaka Prefectural School for the Blind, which stands just west of the station. Miyake's foundation and a 2015 article by the Railway Technical Research Institute (RTRI, the research body that grew out of JNR) call it the first installation at any railway station, after which JNR's major stations followed. Japanese Wikipedia and Nikkei (2024) limit 'first' to JNR stations, and Nikkei says it is unclear which station was first overall. The month, March 1970, comes from a foundation director's article and from Nikkei, which reports it as hearsay (という). The detail that the petition was written in braille comes from the foundation alone.",
+    "safeWording": "In 1970, after staff at a nearby school for the blind petitioned, Japan's national railway laid the blocks on a platform in Osaka, reportedly its first.",
+    "status": "qualified",
+    "notes": "RTRI's article is from an independent publisher, but its photo of the first platform installation and its only historical reference are from Iwahashi's 1983 book, which the foundation published, so it probably repeats the foundation's account. No JNR or JR West record was found. Do not narrate 'March' or 'in braille' as settled. This is not Abiko Station (我孫子駅) in Chiba. A possible independent check, the Osaka school's 1974 60th-anniversary history 『翔(はばたき)』 (held at Osaka Municipal Library), has not been read.",
+    "sources": [
+     "https://www.dinf.ne.jp/doc/japanese/prdl/jsrd/norma/n383/n383001.html",
+     "http://www.tsrc.or.jp/anzen/history/",
+     "https://bunken.rtri.or.jp/doc/fileDown.jsp?RairacID=0004006291",
+     "https://www.nikkei.com/article/DGXZQOUD04D290U4A600C2000000/",
+     "https://ja.wikipedia.org/wiki/視覚障害者誘導用ブロック",
+     "https://trafficnews.jp/post/678277/2",
+     "https://maidonanews.jp/article/15014576?page=2",
+     "https://www.city.osaka.lg.jp/toshikeikaku/cmsfiles/contents/0000207/207372/abiko_kihon1.pdf",
+     "https://ndlsearch.ndl.go.jp/books/R100000001-I27211000080217838"
+    ]
+   },
+   {
+    "id": "F18",
+    "topic": "Spread: JNR design guidance",
+    "statement": "JNR's facilities bureau began studying station facilities for disabled passengers in fiscal 1974. In 1977 JNR compiled a design reference that set out a systematic approach for blind passengers, including tactile floor paving for hazard warning and guidance. The foundation gives its title as 「身体障害者の利用を考慮した旅客設備設計資料集」; a 2015 RTRI article gives 「身体障害者の利用を考慮した旅客駅設備設計資料集」 and says that it, together with the Ministry of Construction's 1975 design reference, became the basis for later guidelines.",
+    "safeWording": "Within about a decade, Japan's national railway had written the blocks into its station design guidance.",
+    "status": "qualified",
+    "notes": "The two sources that mention the 1977 document are the foundation and RTRI, and RTRI's only historical source is the foundation's book. The document itself was not found: NDL Search and CiNii return zero hits for either title, so it was probably internal. Do not quote the exact title as settled. Claims that the blocks became 'mandatory' on JNR (Google ~1977; Japan Up Close 1975; V&A 1975) are unverified. Do not say 'mandatory' or 'law'. Independent evidence that JNR took up the blocks by the mid-1970s is in F78.",
+    "sources": [
+     "http://www.tsrc.or.jp/anzen/history/",
+     "https://bunken.rtri.or.jp/doc/fileDown.jsp?RairacID=0004006291",
+     "https://ndlsearch.ndl.go.jp/search?cs=bib&keyword=身体障害者の利用を考慮した旅客設備設計資料集",
+     "https://doodles.google/doodle/celebrating-seiichi-miyake/",
+     "https://collections.vam.ac.uk/item/O1360400",
+     "https://trafficnews.jp/post/678277/2"
+    ]
+   },
+   {
+    "id": "F19",
+    "topic": "Spread: scale by 1983",
+    "statement": "In his 1983 book 『白波に向いて』, Iwahashi wrote that the first blocks had grown to a cumulative ('延べ') total of about 3,000 km, which he had never imagined. A 2003 IATSS Review paper calls Japan the country with the world's largest installed quantity of tactile blocks.",
+    "safeWording": "By the early 1980s, Iwahashi estimated that some 3,000 km of the blocks had been laid across Japan.",
+    "status": "qualified",
+    "notes": "This is Iwahashi's own estimate, not an audited count. The figure comes from his 1983 book (as quoted by IATSS), not from a speech. The 1974 figure ('several hundred thousand') counts blocks, not length. No current official total length exists; the foundation says it does not track one. RTRI writes the book title as 『白浪に向いて』 (浪 rather than 波).",
+    "sources": [
+     "https://iatss.or.jp/entry_img/28-1-10.pdf",
+     "https://ndlsearch.ndl.go.jp/books/R100000038-I1094727",
+     "http://www.tsrc.or.jp/anzen/history/"
+    ]
+   },
+   {
+    "id": "F20",
+    "topic": "Standards: 1985 national road guideline",
+    "statement": "On 21 August 1985 Japan's Ministry of Construction issued national guidelines for installing tactile blocks on roads under the Road Act (視覚障害者誘導用ブロック設置指針; notice from the City Bureau Street Division and Road Bureau Planning Division chiefs). They defined linear (guiding) and dot (warning) blocks and said the walking surface and bumps 'shall in principle be yellow' (原則として黄色とする).",
+    "safeWording": "By 1985 Japan had national road guidelines making yellow the standard colour.",
+    "status": "verified",
+    "notes": "Covers roads only; stations were handled separately. 'In principle' allows exceptions. It replaced the blind-pedestrian section of a 1973 notice.",
+    "sources": [
+     "https://www.mlit.go.jp/notice/noticedata/sgml/069/79000102/79000102.html",
+     "https://www.pref.saitama.lg.jp/a0601/kokoronobf/tactilegroundsurfaceindicators.html"
+    ]
+   },
+   {
+    "id": "F21",
+    "topic": "Colour rules today: usually, not always, yellow",
+    "statement": "Yellow is Japan's default, not an absolute rule. The road accessibility ordinance (MLIT Ordinance No. 116 of 2006, Art. 45(4)) requires 'yellow or another colour that is easily distinguished, e.g. by a large luminance ratio to the surrounding road surface'. The rail-station ordinance (No. 111 of 2006) asks for a large difference from the floor in lightness, hue or saturation and does not name yellow. MLIT's September 2025 passenger-facility guideline says yellow in principle, with exceptions only where yellow cannot give enough contrast or a clear, continuous route. Since the 1980s some 'design-first' blocks in pavement-like colours have spread, and low-vision users find them hard to see.",
+    "safeWording": "usually yellow / yellow by default",
+    "status": "verified",
+    "notes": "Avoid 'always yellow'. The word 'default' or 'in principle' comes from the guidelines, not from the ordinance.",
+    "sources": [
+     "https://laws.e-gov.go.jp/law/418M60000800116",
+     "https://www.mlit.go.jp/notice/noticedata/sgml/069/79000102/79000102.html",
+     "https://www.mlit.go.jp/sogoseisaku/barrierfree/content/002028273.pdf",
+     "http://nichimou.org/impaired-vision/barrier-free/induction-block/",
+     "https://laws.e-gov.go.jp/api/1/lawdata/418M60000800111",
+     "https://www.pref.okayama.lg.jp/page/950468.html",
+     "https://www.pref.saitama.lg.jp/a0601/kokoronobf/tactilegroundsurfaceindicators.html"
+    ]
+   },
+   {
+    "id": "F22",
+    "topic": "Why yellow",
+    "statement": "Yellow is used so that people with low vision (弱視者) can pick the blocks out against the floor. Japanese guidance recommends a luminance ratio of at least 2.0 between block and floor. It warns that yellow on white or pale-grey floors is hard to see, so borders should be added, and that grey floors with silver studs are very hard to see.",
+    "safeWording": "Yellow makes the path visible to people with partial sight.",
+    "status": "verified",
+    "notes": "",
+    "sources": [
+     "https://www.pref.tottori.lg.jp/secure/1397632/22_yuudoubur.pdf",
+     "https://www.pref.osaka.lg.jp/o130170/kenshi_kikaku/fukushi_top/faq-block.html",
+     "http://nichimou.org/impaired-vision/barrier-free/induction-block/",
+     "https://www.pref.saitama.lg.jp/a0601/kokoronobf/tactilegroundsurfaceindicators.html",
+     "https://www.pref.okayama.lg.jp/page/950468.html",
+     "https://trafficnews.jp/post/678277/2"
+    ]
+   },
+   {
+    "id": "F23",
+    "topic": "Standards: JIS T 9251",
+    "statement": "Japan standardised the shape, size and layout of the bumps in Japanese Industrial Standard JIS T 9251, established on 20 September 2001 and revised on 20 May 2014. The 2014 edition is in force and was reconfirmed unchanged in 2019 and 2024. When the trade ministry began a standardisation project in 1997, manufacturers' brochures showed 44 different dot and bar patterns, and blind users had been asking for one design.",
+    "safeWording": "Japan made the bumps a national standard in 2001.",
+    "status": "verified",
+    "notes": "The JSA product page lists JIS T 9251:2014 as in force, confirmed 2019-10-21 and 2024-10-21. It is fine to call it 'current'.",
+    "sources": [
+     "https://webdesk.jsa.or.jp/preview/pre_jis_t_09251_000_000_2014_j_ed10_ch.pdf",
+     "https://webdesk.jsa.or.jp/books/W11M0090/index/?bunsyo_id=JIS%20T%209251:2014",
+     "http://nichimou.org/impaired-vision/barrier-free/induction-block/",
+     "https://www.pref.saitama.lg.jp/a0601/kokoronobf/tactilegroundsurfaceindicators.html",
+     "https://iatss.or.jp/entry_img/28-1-10.pdf",
+     "https://www.dinf.ne.jp/doc/japanese/prdl/jsrd/norma/n383/n383001.html"
+    ]
+   },
+   {
+    "id": "F24",
+    "topic": "Standards: JIS sets no colour",
+    "statement": "JIS T 9251 covers only the shape, dimensions and arrangement of the raised parts and sets no colour; its general principle asks only for distinguishability (識別性). Colour and luminance contrast are left to MLIT guidelines and ordinances.",
+    "safeWording": "The national standard fixes the shape of the bumps; the colour rule comes from government guidelines.",
+    "status": "verified",
+    "notes": "Annex JA of the JIS says explicitly that contrast requirements are handled by MLIT guidelines and not by the JIS.",
+    "sources": [
+     "https://webdesk.jsa.or.jp/preview/pre_jis_t_09251_000_000_2014_j_ed10_ch.pdf",
+     "https://kikakurui.com/t9/T9251-2014-01.html",
+     "https://www.fukushi.metro.tokyo.lg.jp/documents/d/fukushi/10_siryouhennjis",
+     "https://laws.e-gov.go.jp/law/418M60000800116"
+    ]
+   },
+   {
+    "id": "F25",
+    "topic": "Standards: ISO 23599",
+    "statement": "The international standard ISO 23599 (Assistive products for blind and vision-impaired persons — Tactile walking surface indicators) was first published in March 2012. A second edition, a minor revision, replaced it in January 2019. It requires contrast rather than a fixed colour: luminance contrast with the adjacent surface must exceed 30% (Michelson formula), and 50% or more should be used for discrete units and hazard warnings. A note says safety yellow has the best colour conspicuity, and red/green combinations shall be avoided. Its introduction states that these indicators were invented in Japan in 1965, are now used around the world, and that patterns and installation methods vary from country to country.",
+    "safeWording": "An international standard followed in 2012.",
+    "status": "verified",
+    "notes": "A claim that ISO confirmed the standard again in 2025 was seen only in a search snippet and is not verified. The introduction says nothing about how the indicators spread from country to country.",
+    "sources": [
+     "https://standards.iteh.ai/catalog/standards/iso/f7955b65-3c3b-4a77-b671-5f1d3bf13979/iso-23599-2019",
+     "https://cdn.standards.iteh.ai/samples/iso/iso-23599-2019/3c3b3a306da04c53a5f4f58b94bade01/iso-23599-2019.pdf",
+     "https://committee.iso.org/standard/55867.html",
+     "https://webdesk.jsa.or.jp/preview/pre_jis_t_09251_000_000_2014_j_ed10_ch.pdf",
+     "https://www.iso.org/standard/76106.html"
+    ]
+   },
+   {
+    "id": "F26",
+    "topic": "Standards: JIS–ISO relationship",
+    "statement": "JIS T 9251:2014 is based on ISO 23599:2012, modified for Japan ('MOD'). It takes only the ISO items on the shape, size and arrangement of the bumps and adds items ISO does not have, such as the platform-edge warning block, citing long domestic use. JIS fixes a single dot size (top diameter 12.0–13.5 mm, nominal height 5 mm), while ISO allows ranges (top diameter 12–25 mm, height 4–5 mm). The Japan Federation of the Visually Impaired says the 2012 ISO standard was itself based on Japan's JIS.",
+    "safeWording": "Japan's design shaped the international standard, and Japan then aligned its own standard with it.",
+    "status": "qualified",
+    "notes": "Influence ran both ways, and the sources frame it differently.",
+    "sources": [
+     "https://webdesk.jsa.or.jp/preview/pre_jis_t_09251_000_000_2014_j_ed10_ch.pdf",
+     "https://kikakurui.com/t9/T9251-2014-01.html",
+     "http://nichimou.org/impaired-vision/barrier-free/induction-block/",
+     "https://standards.iteh.ai/catalog/standards/iso/f7955b65-3c3b-4a77-b671-5f1d3bf13979/iso-23599-2019"
+    ]
+   },
+   {
+    "id": "F27",
+    "topic": "How it works: dot (warning) blocks",
+    "statement": "Dot blocks (点状ブロック) mean 'take care here'. They warn of a possible hazard ahead or of a change in walking direction. They are laid at the top and bottom of stairs, ramps and escalators, in front of hazards and platform edges, at branches, bends and stopping points of guide lines, and in front of destinations such as tactile maps, ticket machines and lifts (30 cm from the lift call panel).",
+    "safeWording": "Dots mean 'stop and take care'.",
+    "status": "verified",
+    "notes": "",
+    "sources": [
+     "https://webdesk.jsa.or.jp/preview/pre_jis_t_09251_000_000_2014_j_ed10_ch.pdf",
+     "https://kikakurui.com/t9/T9251-2014-01.html",
+     "https://www.pref.tottori.lg.jp/secure/1397632/22_yuudoubur.pdf",
+     "https://www.pref.saitama.lg.jp/a0601/kokoronobf/tactilegroundsurfaceindicators.html",
+     "https://www.mlit.go.jp/common/001426521.pdf",
+     "https://www.mlit.go.jp/sogoseisaku/barrierfree/content/002028273.pdf",
+     "https://www8.cao.go.jp/shougai/whitepaper/h24hakusho/zenbun/column/column25.html"
+    ]
+   },
+   {
+    "id": "F28",
+    "topic": "How it works: line (guiding) blocks",
+    "statement": "Line blocks (線状ブロック) show which way to walk. Their raised bars run parallel to the route, so the long axis of the bars points the way, and the blocks are laid as a continuous path.",
+    "safeWording": "Lines mean 'go this way'.",
+    "status": "verified",
+    "notes": "",
+    "sources": [
+     "https://www.mlit.go.jp/common/001426521.pdf",
+     "https://kikakurui.com/t9/T9251-2014-01.html",
+     "https://www.mlit.go.jp/notice/noticedata/sgml/069/79000102/79000102.html",
+     "https://www.pref.tottori.lg.jp/secure/1397632/22_yuudoubur.pdf",
+     "https://www.mlit.go.jp/sogoseisaku/barrierfree/content/002028273.pdf",
+     "https://www.pref.saitama.lg.jp/a0601/kokoronobf/tactilegroundsurfaceindicators.html"
+    ]
+   },
+   {
+    "id": "F29",
+    "topic": "How it works: detection",
+    "statement": "People detect the blocks through the soles of their shoes and with a white cane. Both JIS T 9251 and ISO 23599 define the blocks this way. Japan's 1985 road guideline describes them as felt 'mainly through the sense of touch in the soles of the feet' (主に足の裏の触感覚) during normal walking. The truncated-dome pattern used in the US was chosen because it is 'highly detectable both by cane and underfoot'.",
+    "safeWording": "felt through the soles of the feet and the tip of a white cane",
+    "status": "verified",
+    "notes": "",
+    "sources": [
+     "https://webdesk.jsa.or.jp/preview/pre_jis_t_09251_000_000_2014_j_ed10_ch.pdf",
+     "https://standards.iteh.ai/catalog/standards/iso/f7955b65-3c3b-4a77-b671-5f1d3bf13979/iso-23599-2019",
+     "https://www.mlit.go.jp/notice/noticedata/sgml/069/79000102/79000102.html",
+     "https://www.pref.saitama.lg.jp/a0601/kokoronobf/tactilegroundsurfaceindicators.html",
+     "http://nichimou.org/impaired-vision/barrier-free/induction-block/",
+     "https://www.govinfo.gov/content/pkg/FR-1994-04-12/html/94-8676.htm"
+    ]
+   },
+   {
+    "id": "F30",
+    "topic": "Modern dot tile specification (JIS T 9251:2014)",
+    "statement": "A modern dot block is at least 300 mm square including joints, with at least 25 dots in a 5 × 5 grid (more on bigger blocks). Each dot is a half-dome with a 12 mm top diameter (tolerance up to 13.5 mm), a base 10 mm wider (about 22 mm) and a nominal height of 5 mm (+1 mm). Dot centres are 55–60 mm apart, and the rows line up with the main walking direction.",
+    "safeWording": "a tile about 30 cm square with 25 bumps, each about 5 mm high",
+    "status": "verified",
+    "notes": "The 25-dot minimum applies to all dot blocks, not only platform-edge blocks. Tolerances apply, so say 'about'.",
+    "sources": [
+     "https://www.fukushi.metro.tokyo.lg.jp/documents/d/fukushi/10_siryouhennjis",
+     "https://kikakurui.com/t9/T9251-2014-01.html",
+     "http://nichimou.org/impaired-vision/barrier-free/induction-block/",
+     "https://www.pref.tottori.lg.jp/secure/1397632/22_yuudoubur.pdf",
+     "https://www.mlit.go.jp/sogoseisaku/barrierfree/content/002028273.pdf",
+     "https://kyoritsu.repo.nii.ac.jp/record/2000072/files/%E5%85%B1%E7%AB%8B%E5%A5%B3%E5%AD%90%E7%9F%AD%E6%9C%9F%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%B4%BB%E7%A7%91%E5%AD%A6%E7%A7%91%E7%B4%80%E8%A6%8167_3horioka.pdf"
+    ]
+   },
+   {
+    "id": "F31",
+    "topic": "Modern line tile specification (JIS T 9251:2014)",
+    "statement": "A line block has at least 4 bars, aligned with the walking direction. Each bar has a 17 mm top width, a base 10 mm wider (27 mm), a nominal height of 5 mm (+1 mm) and a top length of at least 270 mm. Bar centres are 75 mm apart, and where water may pool, drainage gaps of up to 30 mm are left between bar ends.",
+    "safeWording": "a tile with four raised bars about 5 mm high",
+    "status": "verified",
+    "notes": "",
+    "sources": [
+     "https://www.fukushi.metro.tokyo.lg.jp/documents/d/fukushi/10_siryouhennjis",
+     "https://kikakurui.com/t9/T9251-2014-01.html",
+     "https://www.pref.chiba.lg.jp/kenshidou/machizukuri/jourei/aramashi/documents/24seibikijun-kyotsu.pdf",
+     "https://www.mlit.go.jp/sogoseisaku/barrierfree/content/002028273.pdf"
+    ]
+   },
+   {
+    "id": "F32",
+    "topic": "Platform-edge block with inner line",
+    "statement": "Japan's platform-edge warning block (ホーム縁端警告ブロック, also called 内方線付き点状ブロック) is a dot block with one extra raised bar, the 'inner line' (内方線), on the platform side. The bar tells feet or a cane which side is the safe inner side of the platform, and so which side the trains come from. The JIS specification is at least 25 (5 × 5) dots plus 1 bar, with the bar's centre 90 mm (±5 mm) from the nearest dots.",
+    "safeWording": "On platforms, the dotted strip carries one extra ridge on the safe side.",
+    "status": "verified",
+    "notes": "The two names describe the same design.",
+    "sources": [
+     "http://nichimou.org/impaired-vision/barrier-free/induction-block/",
+     "https://www.fukushi.metro.tokyo.lg.jp/documents/d/fukushi/10_siryouhennjis",
+     "https://kikakurui.com/t9/T9251-2014-01.html",
+     "https://www.pref.saitama.lg.jp/a0601/kokoronobf/tactilegroundsurfaceindicators.html",
+     "https://www8.cao.go.jp/shougai/whitepaper/h24hakusho/zenbun/column/column25.html",
+     "https://www.mlit.go.jp/sogoseisaku/barrierfree/content/002028273.pdf",
+     "https://www8.cao.go.jp/koutu/taisaku/h29kou_haku/english/pdf/topics11.pdf"
+    ]
+   },
+   {
+    "id": "F33",
+    "topic": "Inner-line history",
+    "statement": "Inner-line platform blocks came into use in Japan in the 2000s and were written into JIS T 9251 in the 2014 revision. The earliest dated case found is Osaka's municipal subway (now Osaka Metro). It began studying the design before the national guideline addendum of December 2002, ran a field trial with visually impaired participants at Morinomiya Station in January 2003, and added the bars to existing dot blocks at all stations without platform doors between FY2002 and FY2007.",
+    "safeWording": "In the 2000s Japanese stations began adding a single raised line to the platform-edge strip, and it became part of the national standard in 2014.",
+    "status": "qualified",
+    "notes": "Osaka is the earliest case the researchers found, not a proven first. MLIT documents cite block research from 2001–02, and the December 2002 guideline addendum was already in play.",
+    "sources": [
+     "https://subway.osakametro.co.jp/barriafree/page/naihou-jikkenn.php",
+     "http://nichimou.org/impaired-vision/barrier-free/induction-block/",
+     "https://ja.wikipedia.org/wiki/%E8%A6%96%E8%A6%9A%E9%9A%9C%E5%AE%B3%E8%80%85%E8%AA%98%E5%B0%8E%E7%94%A8%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF",
+     "https://kikakurui.com/t9/T9251-2014-01.html",
+     "https://www8.cao.go.jp/shougai/whitepaper/h24hakusho/zenbun/column/column25.html"
+    ]
+   },
+   {
+    "id": "F34",
+    "topic": "2011 national push for inner-line blocks",
+    "statement": "In August 2011 a Ministry of Land, Infrastructure, Transport and Tourism (MLIT) panel noted that about 80% of 1,253 platform fall or contact accidents (FY2002–FY2009) happened at stations with 10,000 or more daily users. It asked those stations to install inner-line blocks as quickly as possible. At stations with 100,000 or more users, platform doors or JIS inner-line blocks were to come first, with the blocks within about five years. By the end of FY2015 the target was broadly met at 100,000+ stations and well advanced at 10,000+ stations.",
+    "safeWording": "From 2011 Japan pushed its busy stations to add the warning line.",
+    "status": "verified",
+    "notes": "This was a panel's 'strive to' guidance, not a binding order. MLIT does not name the January 2011 Mejiro death as the trigger. The file 001238698.pdf is a 2018 report, not the '2016 panel summary'.",
+    "sources": [
+     "https://www.mlit.go.jp/common/000163008.pdf",
+     "https://www.mlit.go.jp/common/001238698.pdf",
+     "https://www.japan-press.co.jp/s/news/?id=1561"
+    ]
+   },
+   {
+    "id": "F35",
+    "topic": "Platform strip placement",
+    "statement": "On platforms without platform doors, Japanese guidance puts the inner-line edge-warning strip about 80–100 cm back from the track-side edge, laid continuously and parallel to the track, with the inner line on the platform side. The current guideline (MLIT, September 2025) still says this. A blind traveller who stops at the strip is therefore about a metre short of the edge.",
+    "safeWording": "stops at the yellow strip, about a step back from the edge",
+    "status": "verified",
+    "notes": "This contradicts the brief's hook that the traveller 'stops exactly at the platform edge'.",
+    "sources": [
+     "https://www.mlit.go.jp/common/001197541.pdf",
+     "https://www.mlit.go.jp/sogoseisaku/barrierfree/content/002028273.pdf",
+     "https://www.mlit.go.jp/common/001238698.pdf"
+    ]
+   },
+   {
+    "id": "F36",
+    "topic": "Station layout",
+    "statement": "In Japanese stations, bar-type guiding blocks run from the entrance through the ticket gates to the boarding points. Dot blocks mark the top and bottom of stairs, escalators and ramps, every branch, bend and stopping point of the guide line, and the spots in front of doors, ticket machines, lifts and tactile maps. Where the line from the stairs meets the platform-edge strip, dot blocks are placed inside the strip.",
+    "safeWording": "A line of bars leads from the street to the train, with dots at every decision point.",
+    "status": "verified",
+    "notes": "",
+    "sources": [
+     "https://www.mlit.go.jp/sogoseisaku/barrierfree/content/002028273.pdf",
+     "https://www.pref.saitama.lg.jp/a0601/kokoronobf/tactilegroundsurfaceindicators.html"
+    ]
+   },
+   {
+    "id": "F37",
+    "topic": "Law: station requirements",
+    "statement": "Under Japan's 2006 Barrier-Free Act, MLIT Ordinance No. 111 of 2006 requires stations and other passenger facilities to lay tactile guide blocks, or provide audio or other guidance, along routes from the public walkway to boarding points. It requires dot blocks near the top and bottom of stairs, ramps and escalators, and blocks must conform to JIS T 9251. Platforms must have platform doors, inner-line warning blocks or similar fall-prevention equipment. The 2006 act merged the Heart Building Act (1994) and the Transportation Barrier-Free Act (2000).",
+    "safeWording": "Japanese law requires accessible guidance along station routes, and tactile blocks are the standard way to provide it.",
+    "status": "verified",
+    "notes": "Audio guidance is an allowed alternative, routes between staffed points are exempt, and the rules bind new or substantially renovated facilities. Do not say every station must have blocks.",
+    "sources": [
+     "https://laws.e-gov.go.jp/api/1/lawdata/418M60000800111",
+     "https://www8.cao.go.jp/shougai/whitepaper/r03hakusho/zenbun/h2_06_01_01.html"
+    ]
+   },
+   {
+    "id": "F38",
+    "topic": "Coverage at stations",
+    "statement": "At the end of fiscal 2018, 94.7% of Japanese railway stations with 3,000 or more average daily users had tactile guide blocks, according to MLIT.",
+    "safeWording": "By 2019, about 95% of Japan's busier stations had tactile blocks.",
+    "status": "verified",
+    "notes": "The FY2024 figure of 46.5% measures compliance with the stricter 2020 standard and covers a different set of stations. It is not comparable and does not mean that only half of stations have blocks.",
+    "sources": [
+     "https://www.mlit.go.jp/report/press/tetsudo07_hh_000166.html",
+     "https://www.mlit.go.jp/report/press/tetsudo07_hh_000316.html"
+    ]
+   },
+   {
+    "id": "F39",
+    "topic": "Spread abroad: Hong Kong",
+    "statement": "Maidona News (2023) reports that, according to the foundation's record 『点字ブロック50年の記録』, the foundation's own tactile tiles were first laid overseas in April 1986, at the Hong Kong Society for the Blind (香港盲人輔導會). The foundation says it does not know how this came about.",
+    "safeWording": "By the mid-1980s Miyake's foundation was sending its tiles abroad, starting with Hong Kong.",
+    "status": "qualified",
+    "notes": "This is the first overseas installation of the foundation's own tiles, not the first tactile paving outside Japan: the UK laid its first blister-paved crossing in 1983 (F66), and DfT says red blister paving has been established since 1981. Only one secondary article supports the Hong Kong date; searches found no foundation record copy and no Hong Kong Society for the Blind report confirming it. The organisation's correct name is the Hong Kong Society for the Blind.",
+    "sources": [
+     "https://maidonanews.jp/article/15014576?page=2",
+     "https://oelawhk.lib.hku.hk/items/show/3561",
+     "https://assets.publishing.service.gov.uk/media/61df0c91e90e07037794fe90/guidance-on-the-use-of-tactile-paving-surfaces.pdf",
+     "https://api.parliament.uk/historic-hansard/written-answers/1983/oct/31/pedestrian-crossings"
+    ]
+   },
+   {
+    "id": "F40",
+    "topic": "Spread abroad: UK colours and guidance",
+    "statement": "In the UK, the Department of the Environment, Transport and the Regions published 'Guidance on the Use of Tactile Paving Surfaces' in 1998 (Crown Copyright 1998). The Department for Transport's December 2021 guidance replaced it and is still current; it is published on the 'Inclusive mobility: using tactile paving surfaces' page from January 2022. Both say blister paving at controlled crossings should be red, and the 2021 guidance (p.12) calls red 'the colour that has been established for this application since 1981'. In 1991 blister paving was extended to uncontrolled crossings, where it is buff or any colour other than red.",
+    "safeWording": "Britain uses red blister paving at controlled crossings and buff at other crossings.",
+    "status": "qualified",
+    "notes": "The 1981 date is DfT's statement about when red was established for this use. It is not a documented installation date: the earliest documented UK blister crossing is from 1983 and the first formal circular from 1986 (F66). A gap-research verifier wrongly said no source gives 1981; the DfT 2021 PDF does (checked at merge stage). Do not narrate '1981' as the year blister paving appeared. Do not show UK streets with yellow tiles as typical. The DETR document also says uncontrolled-crossing use was 'introduced in the 1990s', a small inconsistency in its own text.",
+    "sources": [
+     "https://assets.publishing.service.gov.uk/media/5f621c65e90e072bb72ad60a/tactile-paving-surfaces.pdf",
+     "https://assets.publishing.service.gov.uk/media/61df0c91e90e07037794fe90/guidance-on-the-use-of-tactile-paving-surfaces.pdf",
+     "https://www.gov.uk/government/publications/inclusive-mobility-using-tactile-paving-surfaces",
+     "https://www.gov.uk/government/publications/guidance-on-the-use-of-tactile-paving-surfaces"
+    ]
+   },
+   {
+    "id": "F41",
+    "topic": "Spread abroad: US",
+    "statement": "In the United States, the 1991 Americans with Disabilities Act Accessibility Guidelines (ADAAG) required 'detectable warnings' made of raised truncated domes at curb ramps, hazardous vehicular areas, reflecting pools, and transit platform edges without screens or guard rails. The curb-ramp and related requirements were suspended from 1994 until 26 July 2001. The platform-edge requirement was never suspended.",
+    "safeWording": "The US has required raised warning domes at train platform edges since 1991.",
+    "status": "verified",
+    "notes": "Federal rules set the colour by contrast, not as yellow (F68). Yellow platform warnings are common in practice and required by California state code, but they are not a federal rule. There is no national guiding-bar requirement like Japan's. The US chose its domes after its own research (F67).",
+    "sources": [
+     "https://archive.ada.gov/archive/nprm98.htm",
+     "https://www.govinfo.gov/content/pkg/FR-1994-04-12/html/94-8676.htm",
+     "https://archive.ada.gov/archive/detwarn.htm",
+     "https://www.access-board.gov/ada/"
+    ]
+   },
+   {
+    "id": "F42",
+    "topic": "Spread abroad: Australia",
+    "statement": "Australia published its first national standard for tactile ground surface indicators, AS 1428.4-1992, on 16 April 1992. It was later replaced by AS/NZS 1428.4:2002 and AS/NZS 1428.4.1:2009.",
+    "safeWording": "Australia set a national standard in 1992.",
+    "status": "verified",
+    "notes": "'First' rests on the absence of any listed earlier edition. Tactile indicators may have been used in Australia before 1992. For Australian colour rules see F70.",
+    "sources": [
+     "https://store.standards.org.au/product/as-1428-4-1992",
+     "https://shop.standards.ie/en-ie/standards/as-1428-4-1992-127770_saig_as_as_269996"
+    ]
+   },
+   {
+    "id": "F43",
+    "topic": "Spread abroad: China",
+    "statement": "China's first tactile paving opened in Beijing in 1991. China Daily says it was a 1.6 km path in the downtown area.",
+    "safeWording": "China's first tactile path opened in Beijing in 1991.",
+    "status": "qualified",
+    "notes": "The year and city are backed by China Daily, The Paper and the Beijing News. The 1.6 km length comes from China Daily alone. For China's colour recommendation see F71.",
+    "sources": [
+     "https://www.chinadaily.com.cn/a/201908/15/WS5d54c18fa310cf3e35565e55.html",
+     "https://m.thepaper.cn/baijiahao_31142177",
+     "https://www.bjnews.com.cn/detail/1764761800129044.html"
+    ]
+   },
+   {
+    "id": "F44",
+    "topic": "Worldwide use",
+    "statement": "Google's 2019 Doodle page states that tactile paving 'is now used around the world'. The introduction to the international standard ISO 23599 says: 'TWSIs were invented in Japan in 1965. They are now used around the world to help blind or vision-impaired persons travel independently. At present, TWSI patterns and installation methods vary from country to country.' An IATSS report likewise says the blocks were devised in Japan in 1965, are now installed throughout the world, and are made under each region's own rules without international uniformity. Designs and colours differ by country: the UK uses red or buff blister paving, the US uses truncated warning domes set by contrast rules, and Japan's rail ordinance specifies contrast rather than yellow.",
+    "safeWording": "Today tiles like these, built on the same idea, are found around the world.",
+    "status": "verified",
+    "notes": "Do not state '150+ countries'; that figure is unsourced. One survey counts 110 countries and regions (F76). Do not show identical yellow tiles in every city. None of these sources says how the idea spread (F77). The IATSS project leader, Katsumi Tokuda, co-wrote the F76 survey, so IATSS and that survey are not independent of each other.",
+    "sources": [
+     "https://doodles.google/doodle/celebrating-seiichi-miyake/",
+     "https://cdn.standards.iteh.ai/samples/iso/iso-23599-2019/3c3b3a306da04c53a5f4f58b94bade01/iso-23599-2019.pdf",
+     "https://iatss.or.jp/en/entry_img/iatss40_practice_14.pdf",
+     "https://www.iatss.or.jp/entry_img/iatss40_practice_14.pdf",
+     "https://maidonanews.jp/article/15014576",
+     "https://assets.publishing.service.gov.uk/media/61df0c91e90e07037794fe90/guidance-on-the-use-of-tactile-paving-surfaces.pdf",
+     "https://archive.ada.gov/archive/nprm98.htm"
+    ]
+   },
+   {
+    "id": "F45",
+    "topic": "Google Doodle",
+    "statement": "The Google Doodle honouring Seiichi Miyake ran on 18 March 2019, not 2021. That was 52 years after the first installation. It appeared in 26 countries and territories, including Japan, the US and the UK. It was animated and showed the Google logo as embossed tactile blocks on a yellow background.",
+    "safeWording": "In 2019, Google honoured Miyake with a Doodle.",
+    "status": "verified",
+    "notes": "The brief's '2021' is wrong. 'About 25 others' overstates the count: there were 23 besides Japan, the US and the UK. Google never says '52nd anniversary'; that number is simply 2019 − 1967. One Yale page gives 19 March, probably because of time zones.",
+    "sources": [
+     "https://doodles.google/doodle/celebrating-seiichi-miyake/",
+     "https://www.upi.com/Top_News/World-News/2019/03/18/Google-honors-inventor-Seiichi-Miyake-with-new-Doodle/1681552903825/",
+     "https://en.wikipedia.org/wiki/Seiichi_Miyake"
+    ]
+   },
+   {
+    "id": "F46",
+    "topic": "Birthplace monument",
+    "statement": "On 18 March 2010 a stone monument inscribed 点字ブロック発祥の地 ('birthplace of tactile blocks') was put up at the Haraojima intersection (Haraojima 4-chome, Naka Ward, Okayama; Route 250). The monument also carries the words 「ここから世界へ ここから未来へ」 ('From here to the world, from here to the future'). On Tactile Paving Day the Okayama School for the Blind cleans the site with Misaoyama Junior High School's volunteer committee.",
+    "safeWording": "Today a stone monument marks the spot: 'From here to the world, from here to the future.'",
+    "status": "verified",
+    "notes": "The English translation is the researchers' own. The line layout of the inscription and the number of stones are unverified. The monument is modern, so keep it out of the 1967 scene.",
+    "sources": [
+     "https://www.dinf.ne.jp/doc/japanese/prdl/jsrd/norma/n383/n383001.html",
+     "https://www.pref.okayama.lg.jp/site/182/835418.html",
+     "https://www.pref.okayama.lg.jp/uploaded/attachment/263425.pdf",
+     "https://www.pref.okayama.jp/uploaded/attachment/263425.pdf",
+     "https://www.pref.okayama.jp/uploaded/attachment/278744.pdf",
+     "http://www.tsrc.or.jp/anzen/history/",
+     "https://www.okayama-kanko.jp/okatabi/835/page",
+     "https://www.pref.okayama.lg.jp/page/950468.html",
+     "https://www.openstreetmap.org/node/7159818377"
+    ]
+   },
+   {
+    "id": "F47",
+    "topic": "Monument: embedded original block",
+    "statement": "A foundation director wrote in 2013 that blocks from the original 1967 installation are set into the monument. Okayama's tourism site hedges this: it calls the embedded piece a block 'said to be' the first laid there.",
+    "safeWording": "a block said to come from the first installation is set into the ground there",
+    "status": "qualified",
+    "notes": "The two sources differ in certainty, and no official source confirms the claim independently.",
+    "sources": [
+     "https://www.dinf.ne.jp/doc/japanese/prdl/jsrd/norma/n383/n383001.html",
+     "https://www.okayama-kanko.jp/okatabi/835/page"
+    ]
+   },
+   {
+    "id": "F48",
+    "topic": "Monument: map position",
+    "statement": "The birthplace memorial stone is at about 34.6692 N, 133.9520 E, next to traffic signals named 原尾島 (about 34.6695 N, 133.9524 E). That is about 3 km east-north-east of JR Okayama Station.",
+    "safeWording": "about 3 km east of Okayama Station",
+    "status": "qualified",
+    "notes": "The coordinates come from OpenStreetMap, which anyone can edit. The verifier calculated 3.16 km from OSM data. Search snippets of a Yomiuri/The Japan News feature agree on about 3 km, and KSB gives a walking route of about 4 km.",
+    "sources": [
+     "https://www.openstreetmap.org/node/7159818377",
+     "https://www.inkl.com/news/okayama-crossing-gives-birth-to-roads-with-eyes",
+     "https://news.ksb.co.jp/article/14864925",
+     "https://ph.trip.com/travel-guide/attraction/okayama/braille-block-birthplace-monument-50599883?curr=GBP"
+    ]
+   },
+   {
+    "id": "F49",
+    "topic": "Tactile Paving Day",
+    "statement": "18 March is Tactile Paving Day (点字ブロックの日). The Okayama Prefectural Association of the Visually Impaired applied for it in 2010 and it was accepted. 2025 was its 15th anniversary.",
+    "safeWording": "Since 2010, 18 March has been marked in Japan as Tactile Paving Day.",
+    "status": "verified",
+    "notes": "No primary source says who accepted the day. Secondary sites name the Japan Anniversary Association (日本記念日協会), but this is unconfirmed. It is a registered commemorative day, not a public holiday.",
+    "sources": [
+     "https://www.city.okayama.jp/shisei/cmsfiles/contents/0000069/69664/20250311_tenjinohi.pdf",
+     "https://news.ksb.co.jp/article/15671484",
+     "https://zatsuneta.com/archives/103183.html"
+    ]
+   },
+   {
+    "id": "F50",
+    "topic": "Okayama Castle lit yellow",
+    "statement": "For Tactile Paving Day 2025, Okayama City lit Okayama Castle in yellow on 18 March, from sunset until midnight, to promote tactile blocks and safe walking for visually impaired people.",
+    "safeWording": "In 2025, Okayama lit its castle yellow on Tactile Paving Day.",
+    "status": "verified",
+    "notes": "Confirmed for 2025 only; not shown to be an annual event.",
+    "sources": [
+     "https://www.city.okayama.jp/shisei/cmsfiles/contents/0000069/69664/20250311_tenjinohi.pdf"
+    ]
+   },
+   {
+    "id": "F51",
+    "topic": "Wear and repair near the birthplace",
+    "statement": "In 2024, students at Misaoyama Junior High School in Okayama's Naka Ward surveyed the tactile blocks in their school district with the NPO Hikari Kanata Fund and visually impaired people. They found 62 spots needing repair and asked the mayor to fix them on 23 July 2024. The group was then to clean the birthplace monument.",
+    "safeWording": "Even in the same Okayama ward, students found 62 damaged spots needing repair.",
+    "status": "verified",
+    "notes": "The release does not say the first-laying site lies inside the school district, so say 'the same ward'.",
+    "sources": [
+     "https://www.city.okayama.jp/shisei/cmsfiles/contents/0000068/68856/20250217_tenjiblock.pdf",
+     "https://www.pref.okayama.jp/uploaded/attachment/263425.pdf"
+    ]
+   },
+   {
+    "id": "F52",
+    "topic": "Stakes: platform falls",
+    "statement": "MLIT's 2021 interim report says visually impaired people fell from Japanese station platforms about 75 times a year on average over the previous ten years. About 2.1 of those falls a year ended in contact with a train.",
+    "safeWording": "about 75 falls a year in recent years",
+    "status": "verified",
+    "notes": "The report does not give the exact years of the ten-year window. Toyo Keizai, citing MLIT, reported 389 accidents in FY2010–2014 (about 78 a year, counting falls and contacts together), which broadly agrees.",
+    "sources": [
+     "https://www.mlit.go.jp/tetudo/content/001412168.pdf",
+     "https://www.mlit.go.jp/common/001446657.txt",
+     "https://toyokeizai.net/articles/-/144624"
+    ]
+   },
+   {
+    "id": "F53",
+    "topic": "Stakes: fatal cases",
+    "statement": "Japanese railway accident reports for FY2010 to FY2020 record 22 cases in which a visually impaired person fell from a platform and was hit by a train. 18 were fatal and 4 caused injury. They include Mejiro Station (JR Yamanote Line, 16 January 2011) and Aoyama-itchome Station (Tokyo Metro Ginza Line, 15 August 2016).",
+    "safeWording": "Between 2010 and 2020, 18 visually impaired people died after falling from platforms and being hit by trains.",
+    "status": "verified",
+    "notes": "The 18/4 split is the researchers' count from MLIT's table; it is not printed there. The table covers only falls that ended in contact with a train, and FY2020 is only partly covered (the last entry is 26 July 2020). After the Mejiro death, JR East said it would replace the old-type platform-edge tiles there.",
+    "sources": [
+     "https://www.mlit.go.jp/common/001446657.txt",
+     "https://www.japan-press.co.jp/s/news/?id=1561"
+    ]
+   },
+   {
+    "id": "F54",
+    "topic": "Stakes: falls despite the warning line",
+    "statement": "Of those 22 fall-and-contact cases, 14 happened on platforms that already had inner-line warning blocks and 8 on platforms without them. None of the 22 people had a helper with them when they fell. Most of these falls therefore happened even where the warning line was installed.",
+    "safeWording": "Most of these falls happened even where the warning line was in place.",
+    "status": "verified",
+    "notes": "MLIT gives counts only, with no comparison of fall rates, so do not say the blocks reduce risk or that they fail. The blind federation separately says some installed inner-line blocks are worn or hard to detect.",
+    "sources": [
+     "https://www.mlit.go.jp/common/001446657.txt"
+    ]
+   },
+   {
+    "id": "F55",
+    "topic": "Stakes: 2016 Aoyama-itchome death",
+    "statement": "On 15 August 2016 a visually impaired man fell from the platform at Aoyama-itchome Station on Tokyo Metro's Ginza Line and was killed. He was a guide-dog user, and the dog stayed on the platform unharmed. Eleven days later, on 26 August 2016, MLIT held the first meeting of a committee on station platform safety.",
+    "safeWording": "In 2016 a blind man with a guide dog fell to his death in a Tokyo subway station, and the government convened a platform-safety committee days later.",
+    "status": "verified",
+    "notes": "MLIT's press releases say only 'a visually impaired person'. The guide-dog detail comes from Japan Today and from Professor Emeritus Motohiro Okura's slide in MLIT's 2020 materials.",
+    "sources": [
+     "https://www.mlit.go.jp/common/001157542.pdf",
+     "https://www.mlit.go.jp/report/press/tetsudo07_hh_000105.html",
+     "https://japantoday.com/category/national/man-with-guide-dog-killed-after-falling-off-platform-on-ginza-subway-line",
+     "https://www.mlit.go.jp/common/001446657.txt"
+    ]
+   },
+   {
+    "id": "F56",
+    "topic": "Response: FY2018 target",
+    "statement": "The committee's interim summary (December 2016) set a goal: by FY2018, install inner-line warning blocks at stations with 10,000 or more daily users. Stations with firm platform-door plans, or with renovation under way or planned, were excluded. At the July 2017 follow-up, 391 of the 394 target stations were expected to be done by FY2018. The December 2018 follow-up said the target was largely complete.",
+    "safeWording": "Within about two years, almost every busy station without platform doors had the warning line.",
+    "status": "verified",
+    "notes": "July 2017 was the follow-up date, not the completion date. The 'about 90%' share of platform falls at 10,000+ stations refers to all users (91.6%); for visually impaired people it was 87.5%.",
+    "sources": [
+     "https://www8.cao.go.jp/koutu/taisaku/h30kou_haku/zenbun/genkyo/topics/topic_17.html",
+     "https://www.mlit.go.jp/common/001158077.txt",
+     "https://www8.cao.go.jp/koutu/taisaku/r01kou_haku/zenbun/genkyo/topics/topic_15.html"
+    ]
+   },
+   {
+    "id": "F57",
+    "topic": "Platform doors",
+    "statement": "MLIT says platform doors are the most effective way to prevent platform falls. They take a long time and a lot of money to install, and some platforms are structurally hard to fit, so measures that do not rely on doors are still needed. At the end of FY2024, 2,830 platform tracks (番線) in Japan had platform doors.",
+    "safeWording": "Platform doors work best, but they are slow and costly to install, so the tactile strip still matters.",
+    "status": "verified",
+    "notes": "'Most effective' (最も有効) appears in the 2021 summary; the 2020 committee statement says only 'effective'.",
+    "sources": [
+     "https://www.mlit.go.jp/tetudo/content/001412168.pdf",
+     "https://www.mlit.go.jp/common/001446657.txt",
+     "https://www.mlit.go.jp/report/press/tetsudo07_hh_000316.html"
+    ]
+   },
+   {
+    "id": "F58",
+    "topic": "Hazard: luggage on the blocks",
+    "statement": "An MLIT expert committee heard this case. A visually impaired passenger following the inner-line block found another passenger's luggage beside it. Because passengers heading for the exit were still streaming along the inner side, the person stepped toward the track side to get round it, fell onto the tracks after three or four steps, and broke a bone on hitting the rail. In the same committee's survey, 17 of 57 recalled falls happened while walking along the dotted blocks.",
+    "safeWording": "Even a single bag on the strip can push someone toward the edge.",
+    "status": "verified",
+    "notes": "This is one case, given without station or date; present it as an example, not a typical cause. The person had low vision and had turned down an offer of help.",
+    "sources": [
+     "https://www.mlit.go.jp/common/001446657.txt",
+     "https://www.mlit.go.jp/tetudo/content/001412168.pdf"
+    ]
+   },
+   {
+    "id": "F59",
+    "topic": "Hazard: obstacles and damage on streets",
+    "statement": "Between December 2017 and April 2018, the Kanto Regional Administrative Evaluation Bureau of the Ministry of Internal Affairs and Communications walked priority districts in the Kanto region. It found obstacles on or right next to tactile blocks at 60 places on local-government roads and 10 on national roads. On local-government roads it also found 238 places where blocks were cut off by manholes and similar fittings, and 93 where blocks were damaged or worn. The national-road figures were 45 and 25. Kagoshima Prefecture warns that bicycles, signs, goods and luggage left on the blocks can cause collisions and falls.",
+    "safeWording": "A government survey found bikes, signs and other obstacles left on the blocks, and many places where the blocks were broken or cut off.",
+    "status": "verified",
+    "notes": "The survey covers selected districts in the Kanto region, not all of Japan. Its report is dated April 2018.",
+    "sources": [
+     "https://www.soumu.go.jp/main_content/000546856.pdf",
+     "https://www.pref.kagoshima.jp/ja23/20261118.html"
+    ]
+   },
+   {
+    "id": "F60",
+    "topic": "Hazard: collisions and smartphones",
+    "statement": "In a September 2020 letter to the transport minister, Japan's national federation of the blind (日本視覚障害者団体連合) said the most common accident visually impaired people meet on platforms is colliding with other pedestrians. It said many recent collisions involved people walking while looking at their smartphones (歩きスマホ), and that such a collision can disorient a blind person and lead to a fall. It added that quite a few installed inner-line blocks are not functioning.",
+    "safeWording": "Japan's federation of the blind says the most common platform accident is being bumped by other people, often someone looking at a phone.",
+    "status": "verified",
+    "notes": "This is the federation's own assessment in a request letter, not survey data. Attribute it to the federation.",
+    "sources": [
+     "https://www.mlit.go.jp/common/001446657.txt"
+    ]
+   },
+   {
+    "id": "F61",
+    "topic": "Trade-offs for other users",
+    "statement": "The UK Department for Transport's tactile paving guidance (December 2021, still current) says research found negative effects of tactile paving on wheelchair users and people with walking difficulties. It advises keeping the amount of tactile paving to a minimum and says surfaces are designed not to be a trip hazard or to cause undue discomfort, for example to people with arthritis or to wheelchair and mobility-scooter users. A Japanese government-funded study (KAKEN, Okayama Prefectural University, 2014–2018) suggested the traditional bump height of 5 mm or more might hinder older pedestrians or cause falls, and concluded that a height of about 3.5–4.0 mm is needed.",
+    "safeWording": "The bumps are a balancing act: they must be felt by blind people without tripping or jolting others.",
+    "status": "qualified",
+    "notes": "The Japanese study's harm claim is a hypothesis plus a design proposal, not measured harm, and no revised standard has lowered the bumps. No authoritative source covers strollers. The UK itself switched from rounded to truncated domes in 1991 for comfort (F66).",
+    "sources": [
+     "https://assets.publishing.service.gov.uk/media/61df0c91e90e07037794fe90/guidance-on-the-use-of-tactile-paving-surfaces.pdf",
+     "https://www.gov.uk/government/publications/inclusive-mobility-using-tactile-paving-surfaces",
+     "https://www.gov.uk/government/publications/guidance-on-the-use-of-tactile-paving-surfaces",
+     "https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-26350665"
+    ]
+   },
+   {
+    "id": "F62",
+    "topic": "Map: Okayama's position",
+    "statement": "Okayama Prefecture lies in the middle of the Sanyo side of western Honshu. Hyogo is to the east, Hiroshima to the west, the Seto Inland Sea and Shikoku to the south, and the San'in region to the north. Okayama City is the prefectural capital.",
+    "safeWording": "Okayama, halfway between Osaka and Hiroshima on the Inland Sea",
+    "status": "verified",
+    "notes": "",
+    "sources": [
+     "https://www.pref.okayama.lg.jp/page/295714.html"
+    ]
+   },
+   {
+    "id": "F63",
+    "topic": "Map: rail distances",
+    "statement": "By Sanyo Shinkansen fare-kilometres, Okayama is 180.3 km west of Shin-Osaka and 161.3 km east of Hiroshima (Shin-Osaka to Hiroshima is 341.6 km). It sits roughly midway between the two, slightly closer to Hiroshima.",
+    "safeWording": "roughly midway between Osaka and Hiroshima",
+    "status": "verified",
+    "notes": "These are 2008 rail fare distances, which are longer than track length and are not straight-line distances.",
+    "sources": [
+     "https://www.mlit.go.jp/kisha/kisha07/08/081220/01.pdf"
+    ]
+   },
+   {
+    "id": "F64",
+    "topic": "Iwahashi's presentation to the World Council for the Welfare of the Blind",
+    "statement": "According to Miyake's foundation and a Precious.jp editorial (2019), Iwahashi presented the new blocks to the executive committee of the World Council for the Welfare of the Blind (世界盲人福祉協議会実行委員会), where experts from many countries praised them. Neither source gives a year or names any country that then adopted them.",
+    "safeWording": "Iwahashi is said to have shown the blocks to blindness experts from around the world.",
+    "status": "qualified",
+    "notes": "No independent record confirms it: searches in English, Japanese and Chinese found no WCWB records, and Precious.jp cites only general sources (HuffPost, TABIZINE, Wikipedia, PARASAPO). Iwahashi's WCWB role is real: a 2025 World Blind Union obituary says he was its vice-president for 20 years, but it does not mention the blocks. Do not say this presentation led other countries to adopt them (see 'dropped').",
+    "sources": [
+     "https://precious.jp/articles/-/14045",
+     "http://www.tsrc.or.jp/anzen/history/",
+     "https://wbu.ngo/wp-content/uploads/2025/09/WBU-GA-2025-Obituary-1.docx"
+    ]
+   },
+   {
+    "id": "F65",
+    "topic": "UK: home-grown development of blister paving",
+    "statement": "UK records credit British blister paving to UK work. Ministers told Parliament in 1983 and 1987 that the Transport and Road Research Laboratory (TRRL) developed the textured crossing surface in close consultation with organisations of and for disabled people, and in 1986 that trials at the Abingdon Street crossing and other sites showed it helped visually impaired people find ramped crossings. Ann Frye OBE, writing for CIHT (2019) and the European Blind Union (2021), credits the idea to blind campaigner Jill Allen-King of Westcliff-on-Sea, who showed the Department's new Disability Unit a 'knobbly' patch of pavement, and says the research was led by Cranfield University. None of these UK sources mentions Japan. A 2020 TRL review notes only that 'Japan is often considered the home of tactile paving'.",
+    "safeWording": "Britain developed its own blister paving in the early 1980s, after a push from blind campaigners.",
+    "status": "qualified",
+    "notes": "Sources differ on who did the research: TRRL (Hansard), Cranfield-led (Frye), Road Research Laboratory (Allen-King's own submission, seen only as an excerpt). One possible but unverified explanation is that TRRL developed the 1983 surface and Cranfield did later contract work (Gallon et al. 1991; Cranfield 1996). 'No Japanese influence' rests on absence of evidence: the TRL review's origins section covers only 1991–97 papers, and the original 1983 TRRL leaflet was not read. The V&A and English Wikipedia imply the UK followed Japan, but neither cites evidence for that.",
+    "sources": [
+     "https://api.parliament.uk/historic-hansard/written-answers/1983/oct/31/pedestrian-crossings",
+     "https://api.parliament.uk/historic-hansard/written-answers/1987/jul/13/tactile-crossings",
+     "https://api.parliament.uk/historic-hansard/written-answers/1986/apr/10/blind-persons-pedestrian-crossing",
+     "https://api.parliament.uk/historic-hansard/written-answers/1990/nov/22/tactile-surfaces",
+     "https://www.ciht.org.uk/blogs/whoever-thought-of-tactile-surfaces/",
+     "https://euroblind.org/newsletter/2021/september/en/whoever-thought-tactile-surfaces",
+     "https://committees.parliament.uk/writtenevidence/73279/html",
+     "https://assets.publishing.service.gov.uk/media/5e4d40eb86650c10e7d8e12a/accessible-public-realm-annex-1-tactile-paving.pdf",
+     "https://collections.vam.ac.uk/item/O1360400",
+     "https://en.wikipedia.org/wiki/Tactile_paving"
+    ]
+   },
+   {
+    "id": "F66",
+    "topic": "UK: first crossing (1983) and first circular (1986)",
+    "statement": "The UK's first tactile blister crossing was laid in 1983 in Westminster, beside Parliament. Sources name the spot three ways: Parliament Square (Frye), outside the House of Commons (Allen-King), and the Abingdon Street crossing, the trial site assessed in 1986 (Hansard). Hansard confirms that a TRRL surface had been laid and was being monitored by 31 October 1983. TRRL's 1983 laboratory tests, the first in the UK, picked rounded domes 25 mm across, 6 mm high and 67 mm apart. Formal advice to highway authorities followed in Department of Transport circular DU 1/86, dated 13 October 1986. It was revised in 1991 (Disability Unit Circular 1/91): the domes became truncated for comfort (5 mm ± 0.5 high, 25 mm base, 64–67 mm apart), and use was extended to uncontrolled crossings.",
+    "safeWording": "Britain laid its first blister-paved crossing near Parliament in 1983.",
+    "status": "verified",
+    "notes": "The three location names are probably the same site, but no source links them explicitly. The launch date of 18 July 1983 by the Secretary of State comes only from Allen-King's submission, seen as a search excerpt (HTTP 403), so keep it out of narration. The US Access Board's 2000 synthesis contradicts itself on dates ('since 1983' on p.17, 'since 1986' on p.52); this probably reflects first installation versus first circular. The research notes' page citations for that report were off by about two pages; the page numbers given here are corrected.",
+    "sources": [
+     "https://api.parliament.uk/historic-hansard/written-answers/1983/oct/31/pedestrian-crossings",
+     "https://api.parliament.uk/historic-hansard/written-answers/1986/apr/10/blind-persons-pedestrian-crossing",
+     "https://api.parliament.uk/historic-hansard/written-answers/1987/jul/13/tactile-crossings",
+     "https://api.parliament.uk/historic-hansard/written-answers/1990/nov/22/tactile-surfaces",
+     "https://euroblind.org/newsletter/2021/september/en/whoever-thought-tactile-surfaces",
+     "https://www.ciht.org.uk/blogs/whoever-thought-of-tactile-surfaces/",
+     "https://committees.parliament.uk/writtenevidence/73279/html",
+     "https://libraryarchives.metro.net/dpgtl/publications/us-access-board/2000-detectable-warnings-synthesis-of-us-and-international-practice.pdf",
+     "https://assets.publishing.service.gov.uk/media/5f621c65e90e072bb72ad60a/tactile-paving-surfaces.pdf"
+    ]
+   },
+   {
+    "id": "F67",
+    "topic": "US: where the truncated dome came from",
+    "statement": "The US Access Board's 2000 synthesis of US and international practice (Bentzen, Barlow and Tabor) says, looking back, that the truncated-dome surface was recommended as the US standard warning 'because similar surfaces were being used for warnings in Japan and England', and that 'linear surfaces were being used in Japan as directional surfaces' (p.19). But the 1987 Peck and Bentzen transit report that made the recommendation does not mention Japan or England. It argued from detectability, the value of a single standard warning, and keeping the linear 'corduroy' surface for possible guidance paths. The US had run its own research on warning surfaces since 1980 (p.18), and ADAAG's 1991 dome specification was 'based on the extensive program of research' in the US (p.23). Before that, ANSI A117.1-1980 allowed exposed aggregate concrete, rubber or plastic cushioned surfaces, raised strips or grooves, not domes (p.21).",
+    "safeWording": "American researchers knew about Japanese and British warning surfaces, but the US chose its domes through its own testing.",
+    "status": "qualified",
+    "notes": "Japan as a model is the Access Board's later framing. Bentzen co-wrote both documents. The 1987 report's searchable text is OCR of a scan, so a missed word is possible, but its recommendation passage reads cleanly. The 1987 report recommended the 'Pathfinder Warning Tile', which was already laid at a busy Sacramento intersection, and a standard yellow warning colour. The Access Board report also has a Japan section (p.50) saying Japanese surfaces have been used since 1967, starting in Okayama.",
+    "sources": [
+     "https://libraryarchives.metro.net/dpgtl/publications/us-access-board/2000-detectable-warnings-synthesis-of-us-and-international-practice.pdf",
+     "https://rosap.ntl.bts.gov/view/dot/37721",
+     "https://rosap.ntl.bts.gov/view/dot/37721/dot_37721_DS1.pdf"
+    ]
+   },
+   {
+    "id": "F68",
+    "topic": "US: colour rules today",
+    "statement": "Federal ADA Standards set no colour for platform-edge detectable warnings. Section 810.5.2 requires them along the full public-use length of platform edges not protected by screens or guards. Section 705.2 makes them 24 inches (610 mm) wide. Section 705.1.3 requires only that they 'contrast visually with adjacent walking surfaces either light-on-dark, or dark-on-light'. States can go further: California's building code (11B-705.1.1.3.1) says detectable warnings 'shall be yellow and approximate 33538 of SAE AMS-STD-595A'.",
+    "safeWording": "In the US the law asks for strong contrast, and many platforms, including all of California's, use yellow.",
+    "status": "verified",
+    "notes": "The word 'yellow' appears in the federal text only for escalator step markings. The California wording was read from a CORADA pocket guide, not the official code text. California's 70% contrast alternative applies only to some existing curb ramps, islands and medians, not platforms. The WMATA (Washington DC) tile colour is unverified.",
+    "sources": [
+     "https://www.access-board.gov/ada/",
+     "https://www.corada.com/documents/2025CBCPG/11b-705-1-1-3-color-and-contrast",
+     "https://www.corada.com/documents/2025CBCPG/11b-705-1-detectable-warnings"
+    ]
+   },
+   {
+    "id": "F69",
+    "topic": "New York City: 'the yellow strip'",
+    "statement": "New York's MTA describes 'the yellow strip' along subway platform edges. Its policy brief on platform barriers (updated 17 July 2026) describes waist-high guardrails 'positioned in front of the yellow strip', and an MTA press release about barriers at 191 St station places them 'adjacent to the yellow tactile warning strip'. The yellow is operator practice; the federal rule asks only for contrast.",
+    "safeWording": "In New York, subway riders know it as 'the yellow strip'.",
+    "status": "verified",
+    "notes": "No MTA design standard setting the colour was found. The 191 St wording was seen only as a search excerpt (the page returned 403). Not every NYC platform has a strip: City Limits (2020) and an NYU Wagner report, citing an MTA spokesperson, put the number of stations with edge strips at about 350.",
+    "sources": [
+     "https://www.mta.info/article/policy-brief-subway-platform-barriers",
+     "https://www.mta.info/press-release/mta-installs-platform-barriers-191-st-1-station",
+     "https://citylimits.org/2020/01/08/underground-and-underserved-to-be-blind-or-deaf-and-ride-the-nyc-subway/",
+     "https://wagner.nyu.edu/files/faculty/publications/Making Transit Accessible for All New Yorkers (4).pdf"
+    ]
+   },
+   {
+    "id": "F70",
+    "topic": "Australia: contrast, not a set colour",
+    "statement": "Australia's standard AS/NZS 1428.4.1 (2009) sets luminance-contrast minimums for tactile indicators, not a colour; secondary sources give 30% for integrated, 45% for discrete and 60% for composite indicators. The federal Transport Standards (DSAPT) have pointed to AS/NZS 1428.4.1 for platform-edge warning indicators only since the DSAPT Amendment 2026 took effect on 13 October 2026. Before that, DSAPT 18.4 required 'colour contrasted tactile indicators' at railway platform edges 'as prescribed by AS1428.4 (1992) Clause 6.7'. Neither version uses the word 'yellow'. Some authorities steer away from yellow: Brisbane City Council's streetscape drawing BSD-5218 (not a rail-platform standard) says 'Yellow TGSI are not to be used unless directed.' In Sydney, Transport for NSW describes a 60 cm deep band of raised tiles behind the yellow line, which is generally 75 cm from the platform edge, and does not say what colour the tiles are.",
+    "safeWording": "Australia asks for contrast rather than yellow, and some cities deliberately use other colours.",
+    "status": "verified",
+    "notes": "AS/NZS 1428.4.1 itself was not read (paywalled; marked 'Pending Revision'); the percentages come from a supplier, Tacpro. Queensland TMR's register lists compliant TGSI products in black, yellow and other colours. In Sydney the yellow is a painted line separate from the tiles; a personal blog says some stations have a yellow line of tactiles instead, but this is unverified. No Melbourne source was found.",
+    "sources": [
+     "https://docs.brisbane.qld.gov.au/standard-drawings/December%202023/bsd-5218_c_tactile-ground-surface-indicator-details.pdf",
+     "https://legislation.gov.au/F2005B01059/asmade/2002-08-15/text/original/epub/OEBPS/document_1/document_1.html",
+     "https://www.legislation.gov.au/F2026L01002/asmade/2026-07-30/text/original/epub/OEBPS/document_1/document_1.html",
+     "https://www.infrastructure.gov.au/sites/default/files/documents/summary-of-amendments-to-the-disability-standards-for-accessible-public-transport-2002-october2026_0.pdf",
+     "https://transportnsw.info/travel-info/using-public-transport/accessible-travel/access-to-trains",
+     "https://tacpro.com.au/pages/colour-contrast",
+     "https://www.tmr.qld.gov.au/-/media/busind/businesswithus/Approved-products-and-suppliers/Traffic_engineering_and_road_safety/010TGSIRegSupp.pdf?la=en"
+    ]
+   },
+   {
+    "id": "F71",
+    "topic": "Mainland China: yellow recommended, not required",
+    "statement": "Mainland China's national Codes for Accessibility Design GB 50763-2012, clause 3.2.1(4), say blind roads (盲道), both directional and warning types, should (宜, a recommendation, not mandatory) contrast with the adjacent pavement and should use medium yellow (中黄色), which the explanatory note calls bright and easy to spot. The 2001 code also said 'should be medium yellow'. Practice varies: a 2019 Changjiang Daily survey found blind roads in Wuhan in yellow, brick red, dark grey and light grey, and a design-institute expert called the yellow wording 'not a hard rule'.",
+    "safeWording": "China's design code recommends yellow, though not every city follows it.",
+    "status": "verified",
+    "notes": "Whether the newer mandatory code GB 55019-2021 says anything about colour is unverified (only a partial excerpt was read). The researcher reports that Shenzhen's local standard SJG 103-2021 drops the yellow wording and asks only for a colour or material difference; the verifier did not check this. Whether Beijing or Shanghai metro platform edges have yellow strips is unverified, and many of their platforms have screen doors.",
+    "sources": [
+     "https://gf.cabr-fire.com/article-47368.htm",
+     "https://m.app.dawuhanapp.com/p/87665.html",
+     "https://m.thepaper.cn/baijiahao_25424033",
+     "https://ghzrzyw.beijing.gov.cn/biaozhunguanli/bzzl/202112/P020211228345970190464.pdf"
+    ]
+   },
+   {
+    "id": "F72",
+    "topic": "Hong Kong: contrast, not colour",
+    "statement": "Hong Kong follows its own rules, not mainland China's code. The Buildings Department's Design Manual: Barrier Free Access 2008 says tactile warning strips 'should have a minimum luminous contrast of 70% with the adjoining surfaces' and names no colour.",
+    "safeWording": "Hong Kong asks for strong contrast rather than a set colour.",
+    "status": "verified",
+    "notes": "The researcher reports that a Highways Department standard drawing gives 'yellow tactile pavers on grey / red footway' only as an example of contrast; the verifier did not check this.",
+    "sources": [
+     "https://www.bd.gov.hk/doc/en/resources/codes-and-references/code-and-design-manuals/BFA2008_e.pdf"
+    ]
+   },
+   {
+    "id": "F73",
+    "topic": "South Korea: yellow by default",
+    "statement": "South Korea's national standard KS F 4561 (tactile blocks for the visually impaired, 2013 edition) makes yellow (황색) the basic colour, leaves other colours to agreement between the parties, and gives no exact yellow value or contrast figure. The Enforcement Rule of Korea's act on promoting convenience for disabled, elderly and pregnant people (Annex 1, item 16) likewise says blocks are yellow in principle, or another colour where yellow is hard to tell apart from the floor, and sets a standard size of 0.3 m × 0.3 m. A 2014 installation manual says yellow, or white or green on yellowish floors. Korean transport-accessibility rules put dotted blocks 0.3 m in front of platforms, stairs, lifts and toilets.",
+    "safeWording": "In South Korea, too, the blocks are yellow by default.",
+    "status": "verified",
+    "notes": "The KS F 4561 text itself is paywalled, so its colour rule comes from two 2016 peer-reviewed papers (one confirms that the 2013 revision left shape, size and colour unchanged). The law text was read from a secondary copy plus a 2026 Hankyung report, because law.go.kr could not be opened. Installed 'yellow' blocks vary widely in shade.",
+    "sources": [
+     "https://koreascience.kr/article/JAKO201610254116802.pdf",
+     "https://koreascience.kr/article/JAKO201610254116808.pdf",
+     "https://www.easylaw.go.kr/CSA/template/hwp/csm/2860/3-1-1-2/parsed/content.view.html",
+     "https://www.nepla.ai/wiki/%EB%B3%B5%EC%A7%80%EC%99%80-%EA%B1%B4%EA%B0%95/%EC%82%AC%ED%9A%8C%EB%B3%B5%EC%A7%80/-%EC%9C%A0%EA%B6%8C%ED%95%B4%EC%84%9D-%EC%9E%A5%EC%95%A0%EC%9D%B8-%EB%85%B8%EC%9D%B8-%EC%9E%84%EC%82%B0%EB%B6%80-%EB%93%B1%EC%9D%98-%ED%8E%B8%EC%9D%98%EC%A6%9D%EC%A7%84-%EB%B3%B4%EC%9E%A5%EC%97%90-%EA%B4%80%ED%95%9C-%EB%B2%95%EB%A5%A0-%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99-%EB%B3%84%ED%91%9C-1-%ED%8E%B8%EC%9D%98%EC%8B%9C%EC%84%A4%EC%9D%98-%EA%B5%AC%EC%A1%B0%C2%B7%EC%9E%AC%EC%A7%88%EB%93%B1%EC%97%90-%EA%B4%80%ED%95%9C-%EC%84%B8%EB%B6%80%EA%B8%B0%EC%A4%80-%EC%A0%9C2%EC%A1%B0%EC%A0%9C1%ED%95%AD%EA%B4%80%EB%A0%A8-1509xgx0mnol",
+     "https://www.hankyung.com/article/202608276286i"
+    ]
+   },
+   {
+    "id": "F74",
+    "topic": "Seoul: platforms behind screen doors",
+    "statement": "Platform screen doors were completed at every station on Seoul Subway Lines 1–8 by the end of 2009: 262 stations, a year ahead of the 2010 target. Counting Line 9 and light rail, about 345 stations have them.",
+    "safeWording": "Seoul's subway platforms are behind screen doors.",
+    "status": "verified",
+    "notes": "Open-edge yellow platform strips are rare on the Seoul subway, so Seoul is a weak setting for an open-edge platform shot, even though yellow is Korea's standard block colour.",
+    "sources": [
+     "https://mediahub.seoul.go.kr/archives/2013196",
+     "https://www.koreatimes.co.kr/southkorea/20090505/all-metro-stations-in-seoul-to-have-screen-doors-this-year",
+     "https://www.asiae.co.kr/en/article/2025011014250513224"
+    ]
+   },
+   {
+    "id": "F75",
+    "topic": "Singapore: MRT behind screen doors",
+    "statement": "Singapore installed platform screen doors at MRT stations from 2009 and finished in 2012, so MRT platforms have no open edge. The existing LRT system has fixed barriers with intermittent gaps instead of screen doors. LTA's tactile guiding system was written into the building accessibility code in 2002, first installed in 2003 on the North East Line and Sengkang LRT, and leads passengers to station services and to the screen door designated for priority boarding.",
+    "safeWording": "In Singapore, tactile paths lead passengers to a platform screen door.",
+    "status": "verified",
+    "notes": "No source gives a colour rule. The BCA Code on Accessibility could not be retrieved (403/404), so a yellow requirement is neither confirmed nor ruled out. Taiwan was also checked without result: the Ministry of Interior guidance found covers street-crossing warning bands and names no colour, and no Taipei Metro source on platform tile colour was found.",
+    "sources": [
+     "https://www.mot.gov.sg/news-resources/newsroom/safety-measures-on-train-platforms-following-fatal-incident-at-segar-lrt-station/",
+     "https://www.lta.gov.sg/content/ltagov/en/who_we_are/statistics_and_publications/Connect/tactile-guiding-system.html"
+    ]
+   },
+   {
+    "id": "F76",
+    "topic": "How many countries use tactile blocks",
+    "statement": "Japanese researchers Mizuno Tomomi (東京科学大学) and Tokuda Katsumi (アール医療専門職大学), in 実践人間学 16 (2025, pp. 26–37), report that as of February 2026 tactile blocks were installed in 110 countries and regions. Field visits to 130 countries and regions in 2005–2025 confirmed blocks in 83; 17 more were found later through Google Maps and online images; and remote checks of 43 unvisited countries found 10 more. 107 of the 110 (including Japan) use dot warning blocks of the JIS type or similar. Only Switzerland, Liechtenstein and Uruguay use only their own warning designs, and only the Philippines, Uzbekistan, Switzerland, Czechia, Finland and the USA use only their own guidance designs.",
+    "safeWording": "One recent survey found tactile paving in about 110 countries and regions.",
+    "status": "qualified",
+    "notes": "This is a single study mixing field and remote methods, and it gives no adoption years or routes. The authors promote Japan as the origin, though they are independent of Miyake's foundation. Its 'JIS-like' category includes UK blister paving and US truncated domes, which were developed separately, so a similar shape does not show descent. Other totals (The Week citing Mainichi: 150; Toyo Keizai: '150カ国超'; Maidona: 150+) give no method.",
+    "sources": [
+     "https://jissen-kenkyu.la.coocan.jp/img/file164.pdf",
+     "https://theweek.com/100250/google-doodle-what-are-tenji-blocks",
+     "https://toyokeizai.net/articles/photo/836652"
+    ]
+   },
+   {
+    "id": "F77",
+    "topic": "How the idea spread: Japan first, no documented lineage",
+    "statement": "Japan was first: ISO 23599 and IATSS say tactile indicators were invented in Japan in 1965 and are now used worldwide, and the UK's earliest documented blister crossing (1983) came 16 years after Okayama's. But no source found traces how the idea spread from country to country. The UK and US both have documented home-grown research histories. The UK's primary sources never mention Japan. A US Access Board report (2000) says the US dome was recommended partly because similar surfaces were already used in Japan and England, though the 1987 report behind that recommendation does not say so.",
+    "safeWording": "Japan got there first, and the idea spread around the world, with each country developing its own version.",
+    "status": "qualified",
+    "notes": "Avoid 'the world copied Japan' or 'every country adopted Miyake's design'. The only independent text linking Japan to another country's choice is the Access Board's retrospective sentence, which names England alongside Japan. Stories of export through Iwahashi (F64) and Hong Kong in 1986 (F39) rest on the foundation and secondary retellings.",
+    "sources": [
+     "https://cdn.standards.iteh.ai/samples/iso/iso-23599-2019/3c3b3a306da04c53a5f4f58b94bade01/iso-23599-2019.pdf",
+     "https://iatss.or.jp/en/entry_img/iatss40_practice_14.pdf",
+     "https://libraryarchives.metro.net/dpgtl/publications/us-access-board/2000-detectable-warnings-synthesis-of-us-and-international-practice.pdf",
+     "https://rosap.ntl.bts.gov/view/dot/37721",
+     "https://api.parliament.uk/historic-hansard/written-answers/1983/oct/31/pedestrian-crossings",
+     "https://assets.publishing.service.gov.uk/media/5e4d40eb86650c10e7d8e12a/accessible-public-realm-annex-1-tactile-paving.pdf",
+     "https://jissen-kenkyu.la.coocan.jp/img/file164.pdf"
+    ]
+   },
+   {
+    "id": "F78",
+    "topic": "JNR uptake: independent evidence from the mid-1970s",
+    "statement": "Records independent of Miyake's foundation show Japan's railways taking up the blocks by the mid-1970s. In a written answer to the Diet dated 11 June 1976 (内閣衆質七七第二二号, signed by Prime Minister Takeo Miki), the Cabinet said that since 1973 the Transport Ministry's Railway Supervision Bureau had held a panel on rail transport for disabled people, and that it was guiding JNR to install guide blocks (誘導ブロック) for blind passengers. It listed guide blocks at 15 Shinkansen stations among station improvements under way, while admitting that provision was 'by no means sufficient'. Two Architectural Institute of Japan (Tohoku branch) papers dated 26 February 1977 surveyed how visually impaired people used the tactile blocks at an unnamed 'JNR K Station'.",
+    "safeWording": "By the mid-1970s the government was pushing the national railway to lay guide blocks, and they had reached 15 bullet-train stations.",
+    "status": "verified",
+    "notes": "These confirm general uptake, not the first station, the date or the petition at Abikochō (F17), and not a mandate. The government text says 誘導ブロック, not 点字ブロック. Only the bibliographic records of the AIJ papers were read. Their titles differ slightly: その1 says 視覚障害児用 (for visually impaired children) and その2 says 視覚障害者用, and the author lists differ.",
+    "sources": [
+     "https://www.shugiin.go.jp/internet/itdb_shitsumona.nsf/html/shitsumon/b077022.htm",
+     "https://cir.nii.ac.jp/crid/1570291227656867072",
+     "https://cir.nii.ac.jp/crid/1571698602540413312"
+    ]
+   },
+   {
+    "id": "F79",
+    "topic": "The name: 点字ブロック, 'braille block'",
+    "statement": "The everyday Japanese name, 点字ブロック (tenji burokku), means 'braille block'. 点字 (tenji) is the Japanese word for braille, a script of raised dots in six-dot cells (2 columns × 3 rows) read with the fingertips; Ishikawa Kuraji adapted Braille's system to Japanese in 1890. The foundation's history says the 7 × 7 = 49 domes of the final design brought braille to mind, and that names starting with 点字, such as 'braille newspaper' (点字新聞) or 'braille textbook' (点字教科書), tell the public at once that something is meant for blind people. After discussing names, the team called the block 点字ブロック.",
+    "safeWording": "Miyake and his brother called it tenji burokku, 'braille block', because the grid of dots brought braille to mind and the word told everyone it was for blind people.",
+    "status": "verified",
+    "notes": "The foundation history describes a discussion and does not credit one person; Mapple and Japanese Wikipedia credit Seiichi. Say 'Miyake and his brother' or 'Miyake's team', not 'Miyake alone'. The same passage confirms the first blocks stayed cement-coloured. The figure of 63 dot combinations appears only in Nipponica.",
+    "sources": [
+     "http://www.tsrc.or.jp/anzen/history/",
+     "https://articles.mapple.net/bk/13580/",
+     "https://kotobank.jp/word/%E7%82%B9%E5%AD%97",
+     "https://ja.wikipedia.org/wiki/%E8%A6%96%E8%A6%9A%E9%9A%9C%E5%AE%B3%E8%80%85%E8%AA%98%E5%B0%8E%E7%94%A8%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF"
+    ]
+   },
+   {
+    "id": "F80",
+    "topic": "The official name",
+    "statement": "The official generic term used by the government and in the Japanese Industrial Standard is 視覚障害者誘導用ブロック (shikaku shōgaisha yūdō-yō burokku), 'guidance blocks for visually impaired people'; 点字ブロック is the everyday name, used even in station announcements. The Ministry of Construction's guideline of 21 August 1985 uses 視覚障害者誘導用ブロック 29 times and never uses 点字ブロック or even 点字. JIS T 9251 (2001, revised 2014) uses 視覚障害者誘導用ブロック等, given in English as 'tactile walking surface indicators'.",
+    "safeWording": "Officially they're 'guidance blocks for visually impaired people'; everyone calls them tenji blocks.",
+    "status": "verified",
+    "notes": "Small variants exist: Ota City writes 視覚障害者誘導ブロック (no 用), and Hamamatsu City's '視覚障害者誘導用点字ブロック' matches neither the guideline nor JIS. Use 視覚障害者誘導用ブロック. The 1993 Welfare Equipment Act did not define the term (see 'dropped').",
+    "sources": [
+     "https://www.mlit.go.jp/notice/noticedata/sgml/069/79000102/79000102.html",
+     "https://webdesk.jsa.or.jp/preview/pre_jis_t_09251_000_000_2014_j_ed10_ch.pdf",
+     "https://webdesk.jsa.or.jp/books/W11M0090/index/?bunsyo_id=JIS%20T%209251:2014",
+     "https://www.pref.saitama.lg.jp/a0601/kokoronobf/tactilegroundsurfaceindicators.html",
+     "https://www.city.ota.tokyo.jp/seikatsu/fukushi/shougai/mizikana_kaishoho/motto/braile-block.html",
+     "https://www.city.hamamatsu.shizuoka.jp/dourokikaku/traffic/douro_ud/08.html"
+    ]
+   },
+   {
+    "id": "F81",
+    "topic": "Not actually braille",
+    "statement": "Despite the name, the bumps are not braille and spell nothing. Braille is a script of six-dot cells read with the fingertips. JIS T 9251 defines the blocks as groups of raised projections, felt through the sole of a shoe or with a white cane, whose purpose is to warn (for example, of possible danger ahead or a needed change of direction) or to show the walking direction. 'Braille' in the name is a metaphor.",
+    "safeWording": "Despite the name, the bumps aren't braille: they don't spell anything. Dots warn, bars guide.",
+    "status": "verified",
+    "notes": "No authoritative source says in so many words that the blocks 'are not braille'. The point is inferred from the JIS definition, the dictionary definition of braille and the foundation's explanation of the name; only Japanese Wikipedia states it outright, without a citation. English coverage often says 'braille blocks', but subtitles should not shorten the name to 'braille'.",
+    "sources": [
+     "https://webdesk.jsa.or.jp/preview/pre_jis_t_09251_000_000_2014_j_ed10_ch.pdf",
+     "https://www.mlit.go.jp/notice/noticedata/sgml/069/79000102/79000102.html",
+     "https://kotobank.jp/word/%E7%82%B9%E5%AD%97",
+     "http://www.tsrc.or.jp/anzen/history/",
+     "https://ja.wikipedia.org/wiki/%E8%A6%96%E8%A6%9A%E9%9A%9C%E5%AE%B3%E8%80%85%E8%AA%98%E5%B0%8E%E7%94%A8%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF"
+    ]
+   },
+   {
+    "id": "F82",
+    "topic": "The name became a common noun",
+    "statement": "Miyake's foundation says that over some 30 years of spread, the name 点字ブロック came to be used like a common noun, and credits the apt name with helping the blocks spread. Britannica Japan likewise says the term is now widely used as the general name for such blocks. The foundation's website calls itself '点字ブロック[公式]' (official).",
+    "safeWording": "The name stuck: today people in Japan call any such block a 'tenji block'.",
+    "status": "verified",
+    "notes": "Britannica also calls 点字ブロック a trademark, which the registry does not support (F83). The 'general name' part is not disputed.",
+    "sources": [
+     "http://www.tsrc.or.jp/anzen/history/",
+     "https://kotobank.jp/word/%E7%82%B9%E5%AD%97%E3%81%B6%E3%82%8D%E3%81%A4%E3%81%8F-3160045",
+     "http://www.tsrc.or.jp/about/",
+     "http://www.tsrc.or.jp/"
+    ]
+   },
+   {
+    "id": "F83",
+    "topic": "Trademark: the phrase, not the bare word",
+    "statement": "The foundation's registered trademark No. 4569872 (filed 16 March 2000, registered 24 May 2002, class 19) is the whole phrase 財団法人安全交通試験研究センターの点字ブロック ('the 点字ブロック of the Safety Traffic Research Center Foundation'). Its designated goods are themselves described with 点字ブロック as an ordinary product word: concrete, rubber and plastic 点字ブロック. A 2021 registration (No. 6420886) is the slogan 「点字ブロック」は安全・安心の道しるべ １９６７（Ｓ４２）・３・１８敷設第１号. No mark consisting of 点字ブロック alone was found.",
+    "safeWording": "Miyake's foundation still uses the name in its registered trademarks.",
+    "status": "qualified",
+    "notes": "Do not say '点字ブロック is a registered trademark'. Britannica Japan, Hamamatsu City and the Okayama association of the visually impaired say it is, the association citing No. 4569872, but the registry record for that number shows the compound phrase. A patent attorney's search of Miyake's IP via J-PlatPat found 17 marks and concluded that the name and basic structure are not protected. The records were read from a third-party copy of JPO data (Brand Terrace), whose status field did not show renewal, so an old, lapsed bare-word registration cannot be fully ruled out. The foundation's own pages carry no trademark notice or ® mark.",
+    "sources": [
+     "https://patent-i.com/tm/record/T2000036792/",
+     "https://patent-i.com/tm/record/T2020096128/",
+     "https://patent-i.com/tm/mark/%E7%82%B9%E5%AD%97%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF/",
+     "https://patent-i.com/tm/pron/%E3%83%86%E3%83%B3%E3%82%B8%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF/",
+     "https://patent-i.com/tm/applicant/%E4%B8%80%E8%88%AC%E8%B2%A1%E5%9B%A3%E6%B3%95%E4%BA%BA%E5%AE%89%E5%85%A8%E4%BA%A4%E9%80%9A%E8%A9%A6%E9%A8%93%E7%A0%94%E7%A9%B6%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC/",
+     "https://jnotary.com/column/72/",
+     "https://ja.wikipedia.org/wiki/%E8%A6%96%E8%A6%9A%E9%9A%9C%E5%AE%B3%E8%80%85%E8%AA%98%E5%B0%8E%E7%94%A8%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF",
+     "https://kotobank.jp/word/%E7%82%B9%E5%AD%97%E3%81%B6%E3%82%8D%E3%81%A4%E3%81%8F-3160045",
+     "https://www.city.hamamatsu.shizuoka.jp/dourokikaku/traffic/douro_ud/08.html",
+     "https://www.ossk-33.jp/braille_block/"
+    ]
+   }
+  ],
+  "dropped": [
+   {
+    "claim": "No source describes Miyake's appearance, so the film should use a generic stick figure (VISUAL-16).",
+    "reason": "Unverifiable. It is an absence-of-evidence finding plus a production recommendation. The parts that can be checked hold: Wikipedia has a public portrait photo but no written description, and the Nichigai dictionary and Iwahashi's 1983 biography were not checked. Treat the likeness question as a production decision, not a fact."
+   },
+   {
+    "claim": "Miyake was a 'self-taught' inventor.",
+    "reason": "No source says self-taught (独学). The verifier removed the word in the correction. Sources say 'town inventor' (町の発明家)."
+   },
+   {
+    "claim": "Miyake was a professional 'engineer' (English media).",
+    "reason": "Japanese primary sources describe a self-employed businessman and amateur inventor, not an engineer employed by a company or government."
+   },
+   {
+    "claim": "Iwahashi was Miyake's 'childhood friend' (Japan Up Close excerpt).",
+    "reason": "Contradicted by Iwahashi's own book, which dates the bond to 1961 when both were in their mid-30s. The source page could not be read (HTTP 403)."
+   },
+   {
+    "claim": "The Google Doodle honouring Miyake ran in 2021 (brief), or in 2022.",
+    "reason": "Refuted. It ran on 18 March 2019, and no 2021 or 2022 Doodle exists."
+   },
+   {
+    "claim": "The Doodle appeared in Japan, the US, the UK and 'about 25 other countries'.",
+    "reason": "Corrected. It appeared in 26 countries and territories in total, which is 23 besides those three."
+   },
+   {
+    "claim": "Google described the Doodle as marking the '52nd anniversary'.",
+    "reason": "Neither Google nor UPI says this. It is just 2019 − 1967, so narration can say '52 years after' but should not quote it as Google's framing."
+   },
+   {
+    "claim": "230 blocks were set up in March 1965 (Japan Up Close excerpt); tactile surfaces were 'first introduced for pedestrian crossing in 1965' (English Wikipedia).",
+    "reason": "Contradicted by every Japanese primary source (Okayama City, the foundation, JSRPD, the prefectural association), which put the installation on 18 March 1967. 1965 is the year of invention."
+   },
+   {
+    "claim": "The first blocks were installed 'outside' or 'at' the Okayama School for the Blind (Mental Floss, English Wikipedia, brief).",
+    "reason": "Official sources say a crossing near the school, about 0.4–0.6 km away."
+   },
+   {
+    "claim": "The first 1967 blocks were yellow (implied by popular headlines such as trafficnews 'first yellow block').",
+    "reason": "Refuted. The 1967 blocks were cement-grey (the foundation history: 色はセメント色のままであった), and yellow came around 1970 with the 6 × 6 redesign."
+   },
+   {
+    "claim": "Tactile blocks were made 'mandatory' on Japanese National Railways about a decade after 1967, or by 1975, or all platforms were modified in 1975 (Google, Japan Up Close, V&A).",
+    "reason": "Unverified. The documented steps are JNR's 1977 design reference and a 1976 Cabinet answer saying the government was 'guiding' JNR to install guide blocks; no formal mandate was found."
+   },
+   {
+    "claim": "Tactile blocks have spread to more than 150 countries.",
+    "reason": "Hearsay in Maidona News (marked 'という'), with no source named. The Week (citing Mainichi) and Toyo Keizai also give 150 or more without a method. The one documented count, by Mizuno and Tokuda, is 110 countries and regions as of February 2026 (F76)."
+   },
+   {
+    "claim": "Hong Kong in April 1986 was the first tactile paving outside Japan.",
+    "reason": "Refuted. The UK laid its first blister crossing in 1983 (Hansard, Frye), with a formal circular in 1986, and DfT says red blister paving has been established since 1981. The Hong Kong date refers only to the foundation's own tiles."
+   },
+   {
+    "claim": "The 1986 Hong Kong site was the 'Hong Kong Blind Welfare Association'.",
+    "reason": "Corrected. 香港盲人輔導會 is the Hong Kong Society for the Blind."
+   },
+   {
+    "claim": "The January 2011 Mejiro Station death triggered MLIT's August 2011 request for inner-line blocks.",
+    "reason": "Seen only in a paywalled Komei Shimbun snippet. MLIT's documents cite frequent falls in general and never name Mejiro."
+   },
+   {
+    "claim": "The inner-line blocks 'reduce the risk but do not remove it' (DAILY-8).",
+    "reason": "The data has no rate comparison, so it supports neither a risk reduction nor a failure. The verifier removed the sentence."
+   },
+   {
+    "claim": "A blind traveller 'stops exactly at the platform edge' (brief hook).",
+    "reason": "Refuted. On platforms without doors the strip sits about 80–100 cm back from the edge."
+   },
+   {
+    "claim": "The 'same yellow strip' appears in city after city worldwide (brief payoff).",
+    "reason": "Designs and colours differ by country: UK red and buff blisters, US domes set by contrast rules, Australian and Hong Kong contrast-only rules, Brisbane steering away from yellow. Many big-city metros (Seoul, Singapore MRT) are behind screen doors. Yellow is the default in Japan and South Korea, recommended in mainland China, and used by New York's MTA and required in California."
+   },
+   {
+    "claim": "Every station in Japan must have tactile blocks.",
+    "reason": "Overstated. The ordinance allows audio guidance instead, exempts routes between staffed points, and binds new or substantially renovated facilities."
+   },
+   {
+    "claim": "Only about half (46.5%) of Japanese stations have tactile blocks.",
+    "reason": "Misreading. The FY2024 46.5% figure measures compliance with the stricter 2020 standard for a different station set, not whether blocks exist."
+   },
+   {
+    "claim": "Japan's block was 'internationally standardised as ISO 23599' (trafficnews).",
+    "reason": "Overstated. ISO 23599 is a consensus standard with ranges covering several designs; Japan's design shaped it, but it is not a copy."
+   },
+   {
+    "claim": "Osaka's subway was the first in Japan to use inner-line platform blocks.",
+    "reason": "Osaka's 2003 trial is only the earliest dated case found; it is not proven to be the first."
+   },
+   {
+    "claim": "The first platform blocks were at Abiko Station in Chiba (search-tool summary), or a teacher laid the first platform block himself (English travel blog).",
+    "reason": "Both are errors or unreliable. The station is Abikochō (我孫子町駅) in Sumiyoshi-ku, Osaka, and the sources describe a petition from school staff to JNR."
+   },
+   {
+    "claim": "JR East dates the Takadanobaba street installation to 1972 and the station interior to 1973.",
+    "reason": "Attribution overstated. Traicy attributes only the 'first large-scale installation' point to JR East; the dates are the article's own narration."
+   },
+   {
+    "claim": "China required tactile paving on main streets under a 2001 law.",
+    "reason": "Unverified. The law's year looks doubtful and no legal text was checked."
+   },
+   {
+    "claim": "Current 5 mm bumps measurably harm older pedestrians, and designers now limit bump height.",
+    "reason": "The KAKEN study gives only a hypothesis and a proposal of 3.5–4.0 mm; no revised standard has lowered the bumps."
+   },
+   {
+    "claim": "Tactile paving is a problem for strollers.",
+    "reason": "No authoritative source was found."
+   },
+   {
+    "claim": "The birthplace site has three monuments.",
+    "reason": "Seen only in unreadable Yomiuri/inkl and Trip.com snippets, so the number of stones is unverified."
+   },
+   {
+    "claim": "The UK tactile guidance dates from January 1999 (Northern Ireland roads note).",
+    "reason": "Seen only in a search summary and not verified. The DETR document is Crown Copyright 1998."
+   },
+   {
+    "claim": "ISO 23599 was last reviewed and confirmed in 2025.",
+    "reason": "Seen only in a search snippet; iso.org returned 403. Not verified."
+   },
+   {
+    "claim": "Iwahashi's introduction of the blocks abroad (to the World Council for the Welfare of the Blind) led other countries to adopt them.",
+    "reason": "Unverifiable. The presentation itself is reported only by the foundation and Precious.jp, with no year or country, and no source links it to any country's adoption. The UK and US have documented home-grown development histories."
+   },
+   {
+    "claim": "The world copied Japan's tactile blocks, or every country's tactile paving descends from Miyake's design.",
+    "reason": "Not supported. ISO 23599 and IATSS say only 'invented in Japan, now used worldwide, varies by country'. UK primary sources credit TRRL work and never mention Japan. The US ran its own research from 1980. The Mizuno and Tokuda survey records similar shapes but not adoption routes."
+   },
+   {
+    "claim": "UK blister paving was derived from Miyake's blocks.",
+    "reason": "No evidence found. Hansard (1983–1990), TRL (2020) and Ann Frye all credit UK work and do not mention Japan, though absence of evidence cannot rule out that TRRL researchers knew of Japanese blocks."
+   },
+   {
+    "claim": "Tactile paving was 'first introduced in the United Kingdom in 1990' (V&A catalogue), or the UK, Australia and US 'picked up the standard in the early 1990s' (English Wikipedia).",
+    "reason": "Contradicted by the documented 1983 UK installation (Hansard) and the 1986 circular DU 1/86. The Wikipedia line has no citation and does not say whose standard."
+   },
+   {
+    "claim": "No source gives 1981 for UK blister paving, so the date should be dropped (gap-research verifier).",
+    "reason": "Contradicted at merge stage: the DfT's December 2021 'Guidance on the Use of Tactile Paving Surfaces' (still current), PDF page 12, says red is 'the colour that has been established for this application since 1981'. The verifier had checked Hansard, CIHT, V&A and pavingexpert but not this document. 1981 refers to the colour being established, not to a documented first installation (1983)."
+   },
+   {
+    "claim": "The Road Research Laboratory researched the UK surface from 1978 to 1980.",
+    "reason": "Unverifiable. It rests only on Jill Allen-King's own parliamentary submission, seen as a search excerpt (HTTP 403). Her EBU article confirms only that the 'Give Us Back Our Pavements' campaign began on 6 June 1978."
+   },
+   {
+    "claim": "Tactile paving 'became a British Standard in 1983' (Allen-King, EBU 2022).",
+    "reason": "Does not match the official record: formal advice came in Department of Transport circular DU 1/86 in October 1986."
+   },
+   {
+    "claim": "The 1987 Peck and Bentzen report recommended the truncated dome because similar surfaces were used in Japan and England (Japan as 'one of two models' for the US).",
+    "reason": "Corrected. The 1987 report does not mention Japan or England; it argued from detectability and standardisation. The Japan-and-England reason appears only in the Access Board's 2000 synthesis, written in hindsight and co-authored by Bentzen."
+   },
+   {
+    "claim": "US federal law requires platform-edge detectable warnings to be yellow.",
+    "reason": "Refuted. ADA Standards 705.1.3 require only visual contrast (light-on-dark or dark-on-light). Yellow is required by California state code and used by operators such as New York's MTA."
+   },
+   {
+    "claim": "Seoul subway platforms have a bumped yellow safety line (English Wikipedia).",
+    "reason": "Unverifiable: the line is marked as needing citations. Also, every station on Seoul Lines 1–8 has had platform screen doors since the end of 2009."
+   },
+   {
+    "claim": "Washington DC (WMATA) platform-edge strips are yellow.",
+    "reason": "Unverifiable. No source on WMATA tile colour was found."
+   },
+   {
+    "claim": "Beijing and Shanghai metro platform edges have yellow tactile strips.",
+    "reason": "Unverified. No source was found, and many of their platforms have screen doors."
+   },
+   {
+    "claim": "Sydney station platforms have yellow tactile tiles at the edge.",
+    "reason": "Unverified. Transport for NSW describes a painted yellow line about 75 cm from the edge with a 60 cm band of raised tiles behind it, and does not give the tile colour. Only a personal blog says some stations have yellow tactiles."
+   },
+   {
+    "claim": "Singapore MRT platforms have open edges marked by tactile strips.",
+    "reason": "Refuted. Every MRT station has had platform screen doors since 2012; LRT platforms have fixed barriers with gaps."
+   },
+   {
+    "claim": "The 1993 Welfare Equipment Act (福祉用具法) defined the term 視覚障害者誘導用ブロック (Japanese Wikipedia; a patent attorney's column).",
+    "reason": "Refuted. The full law text (Heisei 5, Law No. 38, via e-Gov) contains no occurrence of 誘導用ブロック."
+   },
+   {
+    "claim": "点字ブロック (the bare word) is the foundation's registered trademark, e.g. No. 4569872 (Britannica Japan, Hamamatsu City, Okayama association of the visually impaired).",
+    "reason": "Contradicted by the registry record: No. 4569872 is the compound phrase 財団法人安全交通試験研究センターの点字ブロック, and no bare-word mark was found. A patent attorney's search concluded the name is not protected. An old, lapsed registration cannot be fully ruled out."
+   },
+   {
+    "claim": "The official name is 視覚障害者誘導用点字ブロック (Hamamatsu City).",
+    "reason": "Matches neither the 1985 guideline nor JIS T 9251, which use 視覚障害者誘導用ブロック."
+   },
+   {
+    "claim": "Seiichi Miyake alone chose the name 点字ブロック (Mapple, Japanese Wikipedia).",
+    "reason": "Corrected. The foundation's own history describes a naming discussion during prototyping with his brother and credits no single person."
+   },
+   {
+    "claim": "Tactile blocks are braille, or their bumps spell out braille.",
+    "reason": "Not so. JIS defines them as raised projections that warn or show direction, felt underfoot or by cane; braille is a fingertip-read script of six-dot cells. The name is a metaphor chosen because the dot grid evoked braille."
+   }
+  ],
+  "conflicts": [
+   "Miyake's age at death: Wikipedia says 56; Japanese sources (foundation, Normalization) say 享年57. This comes from Western versus traditional counting, so it is not a real conflict.",
+   "Miyake's birth date (5 Feb 1926) and birthplace (Kurashiki) appear only in Wikipedia, and the birth date has no inline citation.",
+   "Miyake's occupation: the foundation says self-employed (自営業) 'town inventor'; Precious.jp and Japanese Wikipedia say he ran a ryokan; English media (Mental Floss) call him an 'engineer'. No source says 'self-taught'.",
+   "Miyake and Iwahashi: a Japan Up Close excerpt says 'childhood friend'; the foundation and Iwahashi's own book date the bond to 1961, through St Bernard dogs; Precious.jp says they met through Saburo.",
+   "Iwahashi's sight in 1965–67 is undocumented. Kotobank says he went blind around 1969; Nippon Lighthouse says only that he had been told he would go blind.",
+   "Motive: the foundation describes a white-cane near-miss at a crossing (1963–64) followed by Iwahashi's influence; Google, Mental Floss and Ota City say helping a friend whose sight was failing; 乗りものニュース merges the two into seeing a friend with a white cane.",
+   "Year of invention versus installation: invented 1965 (Okayama City, IATSS, Google, ISO, the foundation's 'about' page); first idea 1963–64 (foundation history); English Wikipedia says 'first introduced for pedestrian crossing in 1965'; a Japan Up Close excerpt says 230 blocks set up in March 1965. All Japanese primary sources say installed 18 March 1967.",
+   "Installation date precision: the foundation's history page says only 'March 1967'; the other sources say 18 March 1967.",
+   "Location: Mental Floss, English Wikipedia and the brief say 'outside' or 'at' the school for the blind; official Japanese sources say a crossing near the school, about 0.4–0.6 km away.",
+   "Road name: 'National Route 2' (1967 sources and Normalization) versus 'Route 250' (current prefecture page and foundation). These are the same road under its old and new numbers.",
+   "School location: Nominatim reverse-geocodes the school grounds to Kunitomi 1-chome (703-8236), while the official address is 4-16-53 Haraojima.",
+   "Donor of the 230 blocks: Precious.jp says Miyake paid privately; Normalization and Mapple say the Safety Traffic research centre donated them. These are consistent, but the centre was not yet a foundation in 1967.",
+   "The 230-block count comes only from Miyake's foundation and its director, repeated by secondary outlets. No independent count exists.",
+   "Original block size: 30 cm square (Horioka 2024, citing Tauchi and Sawai 1994) versus 34 cm square (Bizspa, citing unnamed press reports).",
+   "Original dome size of 2.5 cm × 0.5 cm rests on one paper citing one 1967 Mainichi article. Mapple's 3.5 cm dome describes the later yellow 6 × 6 block, not the 1967 block.",
+   "First-block colour: foundation sources (history: 'remained cement colour'), Daily, Mapple and Bizspa say grey. Popular headlines (trafficnews 'first yellow block', japaneserecords) imply yellow but describe today's blocks.",
+   "Year of the yellow 6 × 6 redesign: the foundation ties it to Tokyo's adoption around 1970; Daily gives no year; Japanese Wikipedia (citing RTRI) says from around 1970.",
+   "Tokyo Takadanobaba: the foundation says October 1970 (model district) and AFP says three years after 1967; Traicy's narration says 1972 around the station and 1973 inside it.",
+   "JNR adoption: Google says 'made mandatory' a decade after 1967; Japan Up Close says mandatory by 1975; the V&A says all platforms were modified in 1975; the foundation and RTRI document only a 1977 JNR design reference; 乗りものニュース says nationwide spread took off in the 1980s. Independent records (the 1976 Cabinet answer reporting guide blocks at 15 Shinkansen stations; 1977 AIJ papers surveying blocks at 'JNR K Station') confirm uptake by the mid-1970s but no mandate.",
+   "First platform (Abikochō 1970): the foundation and RTRI (2015) call it the first at any railway station; Japanese Wikipedia says the first at a JNR station; Nikkei (2024) says the first station overall is unclear and that Abikochō 'is said to be' JNR's first. RTRI's photo and only historical reference come from the foundation-published 1983 Iwahashi book, so it is not independent evidence. No JNR or JR West record was found. A search tool wrongly placed it at Abiko, Chiba, and an English travel blog says a teacher laid the block himself.",
+   "Abikochō details: the month (March 1970) comes from a foundation director's 2013 article and Nikkei's hearsay line; RTRI and trafficnews give 1970 only. The 'braille-written petition' (点字書きの陳情書) comes from the foundation history alone; RTRI says only 陳情. The foundation director's article mentions neither the school nor a petition. The gap research wrongly grouped Japanese Wikipedia with the unqualified 'first railway station' framing; its text says 'first at a JNR station'.",
+   "JNR 1977 design reference title: 「身体障害者の利用を考慮した旅客設備設計資料集」 credited to the JNR facilities bureau (foundation) versus 「身体障害者の利用を考慮した旅客駅設備設計資料集」 with no bureau named (RTRI). Neither title appears in NDL Search or CiNii.",
+   "AIJ 1977 papers: part 1's title says 視覚障害児用 (for visually impaired children) and part 2's says 視覚障害者用; the author lists differ. The station is identified only as 'JNR K Station'.",
+   "The government's 1976 Cabinet answer calls the blocks 誘導ブロック, not 点字ブロック.",
+   "Iwahashi's book title: 『白波に向いて』 (IATSS-quoted, NDL) versus 『白浪に向いて』 (RTRI captions and reference list).",
+   "The 3,000 km figure: the research note calls it a speech, but the verifier found it in Iwahashi's 1983 book. It is a cumulative estimate, not a count. The 1974 figure ('several hundred thousand') counts blocks, not length.",
+   "Colour rule: the 1985 guideline and MLIT's 2025 guideline say yellow 'in principle'; the road ordinance says 'yellow or another easily distinguished colour'; the rail ordinance specifies contrast only; design-first non-yellow blocks have spread since the 1980s.",
+   "JIS–ISO relationship: the JIS 2014 foreword says JIS is based on ISO 23599:2012 (MOD); the Japan Federation of the Visually Impaired says ISO 2012 was based on JIS. JIS fixes a 12–13.5 mm dot, while ISO allows 12–25 mm and heights of 4–5 mm.",
+   "JIS currency: the original research could not find any revision after 2014; the verifier found the 2014 edition in force and reconfirmed in 2019 and 2024.",
+   "ISO 23599 2025 reconfirmation was seen only in a snippet (iso.org returned 403).",
+   "Trafficnews says the Japanese block was 'internationally standardised as ISO 23599'; ISO 23599 is a broader consensus standard.",
+   "25-dot minimum: the VISUAL facet said it was stated only for platform-edge blocks; the verifier found that the general JIS rule applies to all dot blocks.",
+   "ISO red/green wording: the research note said 'should be avoided'; the standard says 'shall be avoided'.",
+   "Platform-edge block name: ホーム縁端警告ブロック (2012 white paper and JIS) versus 内方線付き点状ブロック (MLIT from 2016). These name the same design.",
+   "Inner-line origin: Osaka Metro's 2003 trial is the earliest found, but MLIT cites block research from 2001–02 and a December 2002 guideline addendum. The first installation and its inventor are unknown.",
+   "Saburo as second chairman rests on combining the foundation's first-person history (author name not extracted) with Precious.jp naming the brother.",
+   "Mejiro 2011 death as the trigger for the August 2011 MLIT request: a Komei Shimbun snippet says so, but MLIT's documents do not name Mejiro. Japan Press Weekly, which reported JR East's tile replacement, is a party-affiliated outlet.",
+   "The source labelled '2016 MLIT panel interim summary' (001238698.pdf) is actually a 2018 report of the FY2017 committee.",
+   "Hong Kong 1986 'first overseas' (foundation via Maidona) versus UK blister paving: first crossing laid in 1983 (Hansard, Frye), with red 'established since 1981' (DfT 2021). The organisation name also differs: 'Hong Kong Blind Welfare Association' versus the Hong Kong Society for the Blind. No primary source for the Hong Kong installation was found.",
+   "UK guidance date: Crown Copyright 1998 (DETR) versus a reported Northern Ireland note dating it January 1999 (unverified). The DETR text dates the extension to uncontrolled crossings to both '1991' and 'the 1990s'.",
+   "UK guidance currency: the research note suggested the December 2021 guidance might have been replaced by Inclusive Mobility (2022); the verifier found the 2021 PDF is the current document on the Inclusive Mobility page.",
+   "UK blister paving dates: DfT December 2021 guidance (p.12) says red has been 'established for this application since 1981'; Hansard confirms a surface laid and monitored by October 1983; Frye says the first crossing was 1983; the first circular DU 1/86 is dated 13 October 1986; the V&A says 'first introduced in the UK in 1990'; English Wikipedia says 'early 1990s'. A gap-research verifier said no source gives 1981, but did not check the DfT document. The merge-stage check found the sentence on PDF page 12.",
+   "US Access Board 2000 synthesis contradicts itself on UK timing: UK blister paving recommended 'since 1983' (p.17) versus used 'since 1986' and first adopted 1986 (p.52). The research notes' page citations for this report were off by about two pages (e.g. p.17 for p.19).",
+   "First UK crossing location: 'Parliament Square' (Frye, CIHT/EBU), 'outside the House of Commons', launched 18 July 1983 (Allen-King, search excerpt only), and the 'Abingdon Street crossing' (Hansard 1986 trial site). These are probably the same site, but no source links them.",
+   "Who developed UK blister paving: TRRL (Hansard 1983, 1987) versus 'led by Cranfield University' (Frye) versus the Road Research Laboratory (Allen-King). Allen-King's own accounts also mix up stages ('British Standard in 1983').",
+   "UK lineage: UK primary sources (Hansard, TRL 2020, Frye) credit UK work and never mention Japan; the V&A ('similar systems were adopted worldwide') and English Wikipedia ('picked up the standard') imply the UK followed Japan without evidence; TRL says only 'Japan is often considered the home of tactile paving'.",
+   "US lineage: the Access Board's 2000 synthesis says the truncated dome was recommended because similar surfaces were used in Japan and England; the 1987 Peck and Bentzen report that made the recommendation does not mention either country. Bentzen co-wrote both. The 1987 report was searched via OCR of a scan.",
+   "Number of countries: Mizuno and Tokuda count 110 countries and regions (as of February 2026, mixing field and remote checks); The Week (citing Mainichi) says 150; Toyo Keizai says '150カ国超'; Maidona says 150+ as hearsay. The research note called the 110 count a '2025 field survey', but part of it was remote and its data date is February 2026.",
+   "Independence of 'worldwide' sources: the IATSS tactile-block project was led by Katsumi Tokuda, who co-wrote the Mizuno and Tokuda survey, so the two are not independent of each other.",
+   "Mizuno and Tokuda's 'JIS-like dot' category (107 countries) includes the UK and US, whose dome designs were developed separately (TRRL 1983; Peck and Bentzen 1987), so similar shape does not show descent from Japan.",
+   "US colour: federal ADA Standards require only visual contrast; California's code requires yellow (approximating SAE AMS-STD-595A 33538, read from a secondary pocket guide); the existing sheet's 'often safety yellow' describes practice, not federal law.",
+   "New York: MTA documents call it 'the yellow strip', but no MTA design standard sets the colour, and about 350 stations have edge strips (City Limits 2020, NYU Wagner, citing an MTA spokesperson), so not every platform has one.",
+   "South Korea: KS F 4561's yellow rule comes from two peer-reviewed papers (the standard is paywalled); the Enforcement Rule's yellow rule comes from a secondary copy and a Hankyung report (law.go.kr not opened); installed yellow blocks vary widely in shade. Seoul Lines 1–8 have had screen doors since 2009, so open-edge yellow strips are rare there.",
+   "Mainland China: GB 50763-2012 says blind roads 'should' be medium yellow, but Wuhan has yellow, brick red, dark grey and light grey; the researcher reports that Shenzhen's SJG 103-2021 drops the yellow wording (not verifier-checked); whether GB 55019-2021 addresses colour is unknown.",
+   "Hong Kong: the Buildings Department manual requires 70% contrast and names no colour; a Highways Department drawing note uses 'yellow tactile pavers on grey/red footway' as an example (not verifier-checked).",
+   "Australia: AS/NZS 1428.4.1 sets contrast minimums (percentages from a supplier, not the standard itself); Brisbane's council streetscape drawing bars yellow unless directed, while Queensland TMR's register lists yellow among compliant products; DSAPT said 'colour contrasted' (AS1428.4-1992) until the 2026 amendment took effect on 13 October 2026; in Sydney the yellow is a painted line separate from the tiles, though a personal blog says some stations have a yellow line of tactiles.",
+   "Singapore: MRT platforms are fully behind screen doors; LRT platforms have fixed barriers with intermittent gaps, so even LRT edges are not fully open. The BCA accessibility code could not be read, so a colour rule is neither confirmed nor ruled out.",
+   "Who named 点字ブロック: the foundation history describes a naming discussion with no single person credited; Mapple and Japanese Wikipedia (citing RTRI and a 2004 book) credit Seiichi Miyake.",
+   "Official name: 視覚障害者誘導用ブロック (1985 guideline, JIS T 9251, Saitama Prefecture) versus 視覚障害者誘導ブロック (Ota City) versus 視覚障害者誘導用点字ブロック (Hamamatsu City).",
+   "Origin of the official term: Japanese Wikipedia and a patent attorney's column say the 1993 Welfare Equipment Act defined it; the law text does not contain the term.",
+   "Trademark: Britannica Japan, Hamamatsu City and the Okayama association of the visually impaired say 点字ブロック is the foundation's (registered) trademark; the registry record for No. 4569872 shows the compound phrase, a patent attorney says the name is not protected, and the foundation's own site shows no trademark notice. The third-party database used covers about the last 20+ years and showed no renewal status.",
+   "'Not braille': no authoritative source says so explicitly; it is inferred from the JIS definition and the dictionary definition of braille, and stated only in Japanese Wikipedia's uncited lead.",
+   "Station coverage: FY2018 94.7% (presence of blocks) versus FY2024 46.5% (compliance with the 2020 standard, different station set). They are not comparable.",
+   "Platform falls: MLIT 2021 gives about 75 falls a year; Toyo Keizai, citing MLIT, gives 389 accidents in FY2010–2014 (about 78 a year, falls and contacts). These broadly agree, but the window and definitions differ.",
+   "The 22-case 18-fatal/4-injury split is the researchers' count, not a printed MLIT figure, and FY2020 is only partly covered.",
+   "Aoyama-itchome 2016: MLIT press releases say only 'a visually impaired person'; Japan Today and Professor Emeritus Okura's MLIT slide say he was a guide-dog user. Okura is also described as a professor in one note but is a professor emeritus.",
+   "FY2018 target timing: the research note implied 391/394 stations were done by July 2017; in fact July 2017 was the follow-up date and FY2018 the completion target. The 'about 90%' share refers to all users (91.6%) versus 87.5% for visually impaired users.",
+   "Kanto survey: described as a '2018 survey', but fieldwork ran December 2017 to April 2018. The 238 and 93 figures are for local roads only (national roads: 45 and 25).",
+   "'Most effective' platform doors: MLIT's 2021 summary says 最も有効; the 2020 committee statement says only 有効.",
+   "China 1991: China Daily alone gives the 1.6 km length. A 2001 Chinese legal requirement is mentioned by The Paper but is doubtful.",
+   "Australia AS 1428.4-1992 as 'first' national standard rests on there being no listed predecessor.",
+   "Embedded original block at the monument: Normalization (a foundation director) states original blocks are embedded; Okayama tourism hedges with 'said to be' (とされる). The DAILY verifier advised leaving it out, while the ORIGIN verifier confirmed it.",
+   "Number of monument stones: Yomiuri/inkl and Trip.com snippets mention three monuments, which could not be confirmed. The two inscriptions (点字ブロック発祥の地 and ここから世界へ ここから未来へ) may be on different stones.",
+   "Monument coordinates come from community-edited OpenStreetMap (3.16 km from JR Okayama Station), which matches the Yomiuri snippet ('about 3 km east').",
+   "Tactile Paving Day: Okayama City says only 'applied for and accepted'; secondary sites name the Japan Anniversary Association, which is unconfirmed.",
+   "KAKEN study: it says 5 mm bumps 'could' hinder older pedestrians (a hypothesis); the research note framed this as an established trip hazard.",
+   "Iwahashi's export role: the foundation and Precious.jp say he presented the blocks to the WCWB executive committee; no WCWB record or other independent source confirms it, and no source names a country that adopted the blocks as a result.",
+   "Brief versus sources: the brief's '2021 Google Doodle', 'outside a school', 'stops exactly at the platform edge', 'same yellow strip in every city' and 'UK blister paving since 1981' framing all conflict with or overstate the verified sources."
+  ],
+  "visualReferences": [
+   "1967 block prop: a grey, cement-coloured concrete slab, cast in a mould, with 49 hemispherical domes in a 7 × 7 square grid. It is about 30 cm square (34 cm in one source), and each dome is about 2.5 cm across and 0.5 cm high (single source). Sources: dinf.ne.jp Normalization 2013; tsrc.or.jp; Horioka 2024 (kyoritsu.repo.nii.ac.jp); JSCE journal 201904.pdf; daily.co.jp 2023; bizspa.jp.",
+   "Around-1970 block: yellow, 6 × 6 = 36 domes. Mapple describes it as 30 cm square with domes 3.5 cm across and 5 mm high. Sources: tsrc.or.jp; daily.co.jp; articles.mapple.net/bk/13580.",
+   "Modern dot tile: yellow, at least 300 mm square including joints, at least 25 dots (5 × 5) with half-dome cross-section. Each dot is 12 mm across at the top and about 22 mm at the base, 5 mm high, with centres 55–60 mm apart, rows aligned to the walking direction. Sources: JIS T 9251:2014 excerpt in the Tokyo welfare manual; MLIT guideline Sept 2025 (002028273.pdf).",
+   "Modern bar (guiding) tile: at least 4 parallel bars along the walking direction. Each bar is 17 mm wide at the top and 27 mm at the base, 5 mm high and at least 270 mm long, with centres 75 mm apart and drainage gaps of up to 30 mm at the bar ends. Sources: Tokyo manual JIS excerpt; kikakurui JIS text; MLIT 2025 guideline.",
+   "Platform-edge strip (no platform doors): a continuous line of yellow dot blocks parallel to the track, about 80–100 cm back from the edge, with ONE raised bar (the inner line) on the platform side. The bar's centre is 90 mm (±5 mm) from the nearest dots. On island platforms the inner lines on facing sides are at least 60 cm apart (40 cm minimum, otherwise dots only). Sources: MLIT 001197541.pdf; MLIT 2025 guideline; Saitama Prefecture page.",
+   "Platforms WITH platform doors: dot blocks about 60 cm deep at the door openings instead of a continuous edge strip. Source: MLIT 2025 guideline.",
+   "Station floor plan: bar blocks run from the street entrance through the ticket gates to the boarding points. Dot blocks sit at the top and bottom of stairs, escalators and ramps, at every branch, bend and stop in the line, and in front of ticket machines, tactile maps and lifts (30 cm from the call panel). Where a stair line meets the edge strip, dots sit inside the strip. Source: MLIT Barrier-Free Guideline, Passenger Facilities, Sept 2025, pp. 119–123 and 196.",
+   "Colour contrast cues: yellow block against grey paving (luminance ratio of at least 2.0 recommended). Yellow on white or pale-grey floors is hard to see, so it needs borders. Grey floors with silver studs are very hard for low-vision users to see. Some 'design-first' blocks in pavement colours exist. Sources: Tottori guideline; Osaka Prefecture FAQ; nichimou.org.",
+   "1967 scene setting: a pedestrian crossing on a national highway (then Route 2, now Route 250) at the Haraojima intersection in Okayama, not a quiet side street, about 0.4–0.6 km from the Okayama School for the Blind, used by its pupils going to and from school. No source shows the 1967 school building, so do not depict a specific building. No monument appears in 1967. Sources: ossk-33.jp; dinf.ne.jp; pref.okayama.lg.jp 950468 and 263425; OSM way 1300155024.",
+   "1967 installation details: 230 blocks. The foundation says the brothers hand-washed every block with detergent and a scrubbing brush before laying them. Sources: tsrc.or.jp; dinf.ne.jp.",
+   "Origin-story props (foundation account): Miyake's home with the sign 安全交通試験研究センター put up in 1965; the St Bernard puppies through which the Miyake and Iwahashi families met (1961); a blind pedestrian with a white cane at a crossing as a car speeds past (around 1963–64). Source: tsrc.or.jp/anzen/history.",
+   "Modern monument (2010, NOT for 1967 scenes): a stone inscribed 点字ブロック発祥の地 and 「ここから世界へ ここから未来へ」, at Haraojima 4-chome, Naka Ward, Okayama, beside the Route 250 Haraojima intersection and signals named 原尾島. An early-type block, said to be original, is set into the ground. Map position about 34.6692 N, 133.9520 E. Sources: dinf.ne.jp; pref.okayama.lg.jp 263425 and 835418; okayama-kanko.jp/okatabi/835; openstreetmap.org/node/7159818377.",
+   "Okayama City map: the memorial is about 3 km east-north-east of JR Okayama Station (about 34.6654 N, 133.9178 E). Sources: OSM/Nominatim; Yomiuri/inkl snippet.",
+   "Japan map: Okayama Prefecture sits in the middle of the Sanyo side of western Honshu, with Hyogo to the east, Hiroshima to the west, the Seto Inland Sea and Shikoku to the south, and San'in to the north. Okayama City is the capital. By Shinkansen fare distance it is 180.3 km from Shin-Osaka and 161.3 km from Hiroshima. Sources: pref.okayama.lg.jp/page/295714.html; MLIT 2008 fare table.",
+   "Osaka 1970 scene: the platform at Abikochō Station, JNR Hanwa Line, Sumiyoshi-ku, Osaka; the Osaka Prefectural School for the Blind stands just west of the station; the request came as a petition from the school's staff (said to be written in braille, per the foundation only). A reference photo of the first platform installation appears as Figure 4 in RTRI's 2015 article (RRR Vol.72 No.6), credited to Iwahashi's 1983 book. Sources: tsrc.or.jp; dinf.ne.jp; Osaka City abiko_kihon1.pdf; bunken.rtri.or.jp RairacID=0004006291.",
+   "Tokyo early-1970s scene: the area east of Takadanobaba Station, home to the Japan Braille Library, the Japan Blind Welfare Centre and the Tokyo Helen Keller Association. Sources: tsrc.or.jp; traicy.com.",
+   "Okayama Castle lit yellow on 18 March 2025, from sunset to midnight (Tactile Paving Day). Source: Okayama City press release 20250311_tenjinohi.pdf.",
+   "Google Doodle (18 March 2019): animated, with the Google logo as embossed tactile blocks on a yellow background. Source: doodles.google/doodle/celebrating-seiichi-miyake.",
+   "International variants: UK red blister paving at controlled crossings (red 'established since 1981' per DfT; first crossing documented in 1983) and buff at uncontrolled crossings; US raised truncated domes at platform edges, defined by contrast federally (yellow in California and on New York's subway), with no national guiding bars. Sources: DfT 2021 guidance p.12; DETR 1998; archive.ada.gov; access-board.gov/ada.",
+   "UK blister paving detail: TRRL's 1983 laboratory-tested texture of rounded domes 25 mm across, 6 mm high, 67 mm apart on centre; the 1991 spec (DU 1/91) uses truncated domes 5 mm (±0.5) high on a 25 mm base, 64–67 mm apart. Red at controlled crossings; buff or any contrasting non-red colour at uncontrolled crossings. Sources: US Access Board 2000 synthesis p.52 and bibliography; DfT 2021; DETR 1998.",
+   "UK 1983 scene: the first blister-paved crossing, in Westminster beside Parliament (named variously as Parliament Square, outside the House of Commons, or the Abingdon Street crossing). Sources: Hansard 31 Oct 1983 and 10 Apr 1986; Frye (CIHT 2019, EBU 2021).",
+   "US 1987 tile: the 'Pathfinder Warning Tile', a resilient rubber tile with truncated domes 0.197 in (about 5 mm) high, 0.453 in (about 11.5 mm) across and 2.36 in (about 60 mm) apart, already laid at a busy Sacramento intersection; the report recommended a standard yellow warning colour. Source: Peck and Bentzen 1987 (rosap.ntl.bts.gov/view/dot/37721).",
+   "US platform today: a 24-inch (610 mm) band of truncated domes along the full public-use length of unprotected platform edges, contrasting light-on-dark or dark-on-light (federal rule); yellow approximating SAE AMS-STD-595A colour 33538 in California. New York: MTA calls it 'the yellow strip', and at some stations waist-high guardrails now stand in front of it. Sources: access-board.gov/ada; corada.com CBC 11B-705.1.1.3; mta.info policy brief.",
+   "South Korea: yellow blocks, 0.3 m × 0.3 m, by default (white or green where the floor is yellowish), with dotted blocks 0.3 m in front of platforms, stairs and lifts; shades of yellow vary widely. Seoul Lines 1–8 platforms are behind screen doors (since the end of 2009), so avoid open-edge Seoul platform shots. Sources: koreascience.kr papers; easylaw.go.kr; mediahub.seoul.go.kr.",
+   "Mainland China: blind roads (盲道) are recommended in medium yellow (中黄色), but Wuhan has yellow, brick-red, dark-grey and light-grey examples. Hong Kong: tactile warning strips need 70% luminous contrast, with no set colour. Sources: GB 50763-2012 via gf.cabr-fire.com; Changjiang Daily 2019; Buildings Department BFA 2008.",
+   "Sydney train platforms: a 60 cm deep band of raised tiles behind a painted yellow line, which is generally 75 cm from the edge; tile colour undocumented, so do not show a yellow dotted tile as the Sydney edge. Brisbane streets: the council drawing BSD-5218 says yellow TGSIs are not to be used unless directed. Sources: transportnsw.info; docs.brisbane.qld.gov.au.",
+   "Singapore MRT: all platforms are behind full screen doors (since 2012), and tactile guidance leads to the priority-boarding door. LRT: fixed barriers with intermittent gaps. Sources: mot.gov.sg; lta.gov.sg.",
+   "Name graphic: 点字ブロック = 点字 (braille) + ブロック (block). A braille cell has 6 dots (2 columns × 3 rows) read with a fingertip; the 1967 block's 7 × 7 grid of 49 domes only reminded its makers of braille and is felt underfoot. The formal term on official documents is 視覚障害者誘導用ブロック. The foundation's 2021 trademark slogan reads 「点字ブロック」は安全・安心の道しるべ 1967(S42)・3・18敷設第1号. Sources: Kotobank; tsrc.or.jp/anzen/history; JIS T 9251; MLIT 1985 notice; patent-i.com T2020096128.",
+   "Hazard scenes: bicycles, signs, shop goods and luggage left on the blocks; blocks cut off by manholes; worn or broken blocks. Sources: soumu.go.jp Kanto survey; Kagoshima Prefecture page. On a platform, luggage beside the inner-line strip with a crowd of exiting passengers on the inner side can push a cane user toward the track. Source: MLIT 001446657.txt.",
+   "2016 Aoyama-itchome (Tokyo Metro Ginza Line): the victim was a guide-dog user, and the dog stayed on the platform unharmed. Sources: japantoday.com; MLIT 001446657.txt.",
+   "Miyake likeness: Wikipedia holds a public portrait photo (Seiichi_Miyake.png), but no source describes his appearance (glasses, build, clothing) in words. Do not invent details. Source: en.wikipedia.org/wiki/Seiichi_Miyake."
+  ]
+ },
+ "gapsResearched": [
+  {
+   "key": "spread-lineage-japan-to-world",
+   "question": "Is there independent evidence, outside Miyake's foundation and Google's Doodle page, that tactile paving in other countries came from Miyake's Japanese blocks rather than being developed separately? This matters most for the UK blister paving (1981) and the US truncated domes (1991). If there is, which countries adopted the idea from Japan, when, and how?",
+   "why": "The brief's spread beat says 'Japan's railways took them up, then the world'. The sheet shows Japan came first (ISO 23599: invented in Japan in 1965), but the step from Japan to the world rests on the foundation's claim that Iwahashi introduced the blocks abroad (F04), on Google's general line that they are 'now used around the world' (F44), and on one secondary article about Hong Kong in 1986 (F39). The UK had its own red blister paving by 1981, before any documented export. Until this is settled, narration that says 'the world copied Japan' may be wrong. A safe fallback is 'the idea spread worldwide'.",
+   "searchHints": "US Access Board report 'Detectable Warnings: Synthesis of U.S. and International Practice' (Bentzen, Barlow, Tabor, 2000); UK TRRL/TRL research on tactile paving from the late 1970s and 1980s (Gallon et al.); the introduction and history section of ISO 23599; the foundation's book 『点字ブロック50年の記録』; Iwahashi's World Council for the Welfare of the Blind activity in the 1970s and 1980s; Hong Kong Society for the Blind annual reports from 1986"
+  },
+  {
+   "key": "payoff-yellow-platform-cities-abroad",
+   "question": "Which specific cities or rail systems outside Japan actually use yellow dotted tactile strips along their platform edges? Candidates include Seoul, Taipei, Hong Kong MTR, Beijing/Shanghai metro, Singapore MRT, Sydney/Melbourne and New York/Washington DC. For each one, what standard or operator source sets the colour?",
+   "why": "The payoff shows 'the same yellow strip' in city after city, and the returning detail is one yellow dotted tile. The sheet's only verified examples abroad point the other way: the UK uses red or buff tiles, and US colour is set by contrast rules. The F41 note that US platform warnings are 'often safety yellow' has no source. Australia (F42) and China (F43) are covered by date only, not by colour or platform use. Without named, sourced examples, the montage could show places that do not use yellow strips.",
+   "searchHints": "Korea KS F 4561 and Seoul Metro rules on tactile blocks (점자블록) colour; China GB 50763 and GB/T 33660 blind-road (盲道) colour; Hong Kong MTR or Highways Department tactile guide paths; Singapore BCA Code on Accessibility (yellow tactile tiles); AS/NZS 1428.4.1 and Transport for NSW platform TGSIs; Taiwan MOTC tactile tile spec; US DOT ADA Standards 2006 section 810.5.2 and WMATA/MTA safety-yellow platform-edge practice"
+  },
+  {
+   "key": "jnr-adoption-independent-source",
+   "question": "Can Japanese railways' uptake be confirmed from a source independent of the foundation? Specifically: the first platform installation at Abikochō Station (JNR Hanwa Line, March 1970) after a braille petition, and JNR's 1977 design reference 「身体障害者の利用を考慮した旅客設備設計資料集」. Possible independent sources include JNR or JR West records, 1970 newspaper reports, the Osaka school's own history, the NDL catalogue, or academic histories.",
+   "why": "'Japan's railways took them up' is a key turn in the brief. Every account of the step from road to railway (F17, F18) goes back to Miyake's foundation, which is an interested party. No JNR or JR West record was found, and the 1977 document itself was not located. If the film names Abikochō, March 1970 or the braille petition, those claims rest on a single, non-independent source.",
+   "searchHints": "NDL Search for 身体障害者の利用を考慮した旅客設備設計資料集 (国鉄施設局, 1977); the 創立記念誌 (anniversary history) of 大阪府立盲学校 / 大阪府立大阪南視覚支援学校; 我孫子町駅 点字ブロック 1970 in the 朝日 or 毎日 newspaper archives; JR西日本 阪和線 history; IATSS Review 28-1 (Tauchi/Sawai) history of tactile blocks; 鉄道ピクトリアル or 交通技術 articles on barrier-free design in the 1970s"
+  },
+  {
+   "key": "name-tenji-block",
+   "question": "What are the blocks called in Japan, and what does the name mean? Is 点字ブロック ('tenji block', literally 'braille block') a registered trademark of Miyake's foundation, with 視覚障害者誘導用ブロック as the official generic term? Is the 'braille' name misleading, given that the bumps are not braille?",
+   "why": "An explainer about the 'yellow bumps' will almost certainly name them, and the sheet uses 点字ブロック throughout (F46, F49) without explaining it. 'Braille block' is easy to mistranslate or mislabel as 'braille'. If the trademark claim is true, it ties the everyday name directly back to Miyake and would make a strong payoff line. If it is false, it must not be said.",
+   "searchHints": "J-PlatPat trademark search for 点字ブロック; the foundation's site tsrc.or.jp (商標 / 登録商標); the 名称 section of the Japanese Wikipedia article 視覚障害者誘導用ブロック; the terminology section of JIS T 9251; the 1985 Ministry of Construction 設置指針 terminology"
+  }
+ ],
+ "facetErrors": []
+}

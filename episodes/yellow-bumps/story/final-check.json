@@ -1,0 +1,460 @@
+{
+ "fact": {
+  "verdict": "needs-fix",
+  "issues": [
+   {
+    "quote": "In the ten years before 2021, visually impaired people fell from Japanese platforms about seventy-five times a year.",
+    "problem": "The narration gives a firmer time window than the source does. F52 notes that MLIT's 2021 interim report says only 'over the previous ten years' and does not give the exact years. The window could just as well be FY2010–FY2019. The safe wording is 'about 75 falls a year in recent years'. It is also late 2026 now, so tying the number to a dated report reads better than 'recent years'.",
+    "severity": "overclaim",
+    "fix": "A 2021 government report found that, over the previous decade, visually impaired people fell from Japanese platforms about seventy-five times a year.",
+    "factIds": [
+     "F52"
+    ]
+   },
+   {
+    "quote": "That's why many platform edges now carry one extra ridge, on the platform side.",
+    "problem": "The order of events is wrong. 'That's why' comes straight after a statistic for roughly 2011–2020, which suggests those falls caused the extra ridge. But inner-line blocks were already in use in the 2000s: the national guideline addendum came in December 2002, Osaka ran its trial in January 2003, and the 2011 push cited accidents from FY2002–FY2009 (F33, F34). F54 also shows that 14 of the 22 fall-and-contact cases in 2010–2020 happened on platforms that already had the ridge. Falls in general did drive the ridge and its rollout (F34, F56). Falls from this particular ten-year window did not create it.",
+    "severity": "overclaim",
+    "fix": "Falls like these are why, from the 2000s on, Japan began adding one extra ridge to the platform-edge strip, on the platform side. (Or drop the causal link: 'To help, many platform edges now carry one extra ridge, on the platform side.')",
+    "factIds": [
+     "F32",
+     "F33",
+     "F34",
+     "F54",
+     "F56"
+    ]
+   },
+   {
+    "quote": "Reportedly, the railway's first.",
+    "problem": "This fragment doesn't say what was first: the first station, the first installation, or the first platform with blocks. The hedge 'Reportedly' is right, because F17 is qualified: the foundation and RTRI say first at any station, while Japanese Wikipedia and Nikkei limit it to JNR and call even that hearsay. The object of 'first' should still be stated.",
+    "severity": "style",
+    "fix": "Reportedly, the national railway's first platform with the blocks.",
+    "factIds": [
+     "F17"
+    ]
+   },
+   {
+    "quote": "Nineteen years later, Japan made the blocks a national standard.",
+    "problem": "This is accurate: JIS T 9251, 20 September 2001, 1982 + 19 = 2001. One nuance: the JIS fixes only the shape, size and layout of the bumps and sets no colour (F24). National road guidelines had already existed since 1985 (F20). The F23 safe wording says 'the bumps'. This does not block a clean verdict.",
+    "severity": "style",
+    "fix": "Nineteen years later, Japan made the design of the bumps a national standard.",
+    "factIds": [
+     "F23",
+     "F24",
+     "F15",
+     "F20"
+    ]
+   }
+  ],
+  "lineSupport": [
+   {
+    "sentence": "Picture rush hour at a station in Japan.",
+    "factIds": [],
+    "illustrative": true
+   },
+   {
+    "sentence": "Hundreds of shoes cross a strip of yellow tiles.",
+    "factIds": [
+     "F21"
+    ],
+    "illustrative": true
+   },
+   {
+    "sentence": "Nobody looks down.",
+    "factIds": [],
+    "illustrative": true
+   },
+   {
+    "sentence": "It's just bumps.",
+    "factIds": [],
+    "illustrative": true
+   },
+   {
+    "sentence": "Then a white cane finds them.",
+    "factIds": [
+     "F29"
+    ],
+    "illustrative": true
+   },
+   {
+    "sentence": "A foot feels the dots and stops, about a step back from the edge.",
+    "factIds": [
+     "F27",
+     "F29",
+     "F35"
+    ],
+    "illustrative": true
+   },
+   {
+    "sentence": "The train roars in.",
+    "factIds": [],
+    "illustrative": true
+   },
+   {
+    "sentence": "He hasn't moved.",
+    "factIds": [],
+    "illustrative": true
+   },
+   {
+    "sentence": "Those bumps speak a simple language.",
+    "factIds": [
+     "F27",
+     "F28"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "Dots mean stop and take care.",
+    "factIds": [
+     "F27"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "Lines mean go this way.",
+    "factIds": [
+     "F28"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "In Japan, they're called tenji blocks.",
+    "factIds": [
+     "F79",
+     "F80",
+     "F82"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "Braille blocks.",
+    "factIds": [
+     "F79"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "But they don't spell a single word.",
+    "factIds": [
+     "F81"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "So who taught the floor to say stop?",
+    "factIds": [],
+    "illustrative": true
+   },
+   {
+    "sentence": "It started on a road, not a platform.",
+    "factIds": [
+     "F06",
+     "F10"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "Meet Seiichi Miyake, a businessman and amateur inventor in Okayama.",
+    "factIds": [
+     "F01",
+     "F02"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "In the 1960s, he saw a blind pedestrian nearly hit by a car at a crossing.",
+    "factIds": [
+     "F06"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "It shook him.",
+    "factIds": [
+     "F06"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "And it was personal.",
+    "factIds": [
+     "F04",
+     "F06"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "His friend, Hideyuki Iwahashi, was losing his own sight.",
+    "factIds": [
+     "F04",
+     "F05"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "With his younger brother Saburo, Miyake developed a grey concrete slab, studded with forty-nine raised domes.",
+    "factIds": [
+     "F03",
+     "F08",
+     "F12"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "Bumps your feet could read.",
+    "factIds": [
+     "F29",
+     "F81"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "He paid for the first blocks himself.",
+    "factIds": [
+     "F07",
+     "F11"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "On March the eighteenth, 1967, they laid two hundred and thirty of them at a busy crossing near a school for the blind.",
+    "factIds": [
+     "F09",
+     "F10",
+     "F11"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "Its pupils crossed there on their way to school.",
+    "factIds": [
+     "F10"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "Then, silence.",
+    "factIds": [
+     "F15"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "For years the blocks barely sold, and Miyake nearly ran out of money.",
+    "factIds": [
+     "F15",
+     "F07"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "In 1970, staff at a school for the blind in Osaka petitioned the national railway, which laid the blocks at the station next door.",
+    "factIds": [
+     "F17"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "Reportedly, the railway's first.",
+    "factIds": [
+     "F17"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "Around then, the blocks turned yellow, so people with partial sight could spot them too.",
+    "factIds": [
+     "F14",
+     "F22"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "Slowly, the path spread.",
+    "factIds": [
+     "F15"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "To Tokyo.",
+    "factIds": [
+     "F16"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "Along platforms.",
+    "factIds": [
+     "F17",
+     "F18",
+     "F78"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "Across the country.",
+    "factIds": [
+     "F15",
+     "F19"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "Miyake died in 1982.",
+    "factIds": [
+     "F01"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "Nineteen years later, Japan made the blocks a national standard.",
+    "factIds": [
+     "F23",
+     "F15"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "He didn't live to see it.",
+    "factIds": [
+     "F15",
+     "F01"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "In the ten years before 2021, visually impaired people fell from Japanese platforms about seventy-five times a year.",
+    "factIds": [
+     "F52"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "That's why many platform edges now carry one extra ridge, on the platform side.",
+    "factIds": [
+     "F32",
+     "F33",
+     "F34",
+     "F56"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "By 2019, about ninety-five percent of Japan's busier stations had tactile blocks.",
+    "factIds": [
+     "F38"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "The idea began in Japan.",
+    "factIds": [
+     "F08",
+     "F25",
+     "F77"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "Now, versions of it, in many shapes and colours, are found around the world.",
+    "factIds": [
+     "F44",
+     "F76",
+     "F77"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "At that Okayama crossing today, a stone reads, in Japanese: from here to the world, from here to the future.",
+    "factIds": [
+     "F46",
+     "F48"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "Back at rush hour, the crowd still steps over the strip.",
+    "factIds": [],
+    "illustrative": true
+   },
+   {
+    "sentence": "But he reads it.",
+    "factIds": [
+     "F29"
+    ],
+    "illustrative": true
+   },
+   {
+    "sentence": "Dots say stop.",
+    "factIds": [
+     "F27"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "One ridge says, this side is safe.",
+    "factIds": [
+     "F32"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "To everyone else, it's just bumps.",
+    "factIds": [],
+    "illustrative": true
+   },
+   {
+    "sentence": "To him, it's a message that began with a near-miss on a road, two brothers, and a friend who was losing his sight.",
+    "factIds": [
+     "F03",
+     "F05",
+     "F06"
+    ],
+    "illustrative": false
+   },
+   {
+    "sentence": "He waits, a step back from the edge.",
+    "factIds": [
+     "F35"
+    ],
+    "illustrative": true
+   },
+   {
+    "sentence": "The doors open.",
+    "factIds": [],
+    "illustrative": true
+   }
+  ]
+ },
+ "ear": {
+  "verdict": "needs-fix",
+  "issues": [
+   {
+    "quote": "With his younger brother Saburo, Miyake developed a grey concrete slab, studded with forty-nine raised domes.",
+    "problem": "This is a garden-path sentence. The brother's surname is also Miyake, so when the voice reads it the comma pause is short and listeners hear \"his younger brother Saburo Miyake\" as one full name. Then \"developed\" arrives with no subject, and the listener has to go back and re-parse at the moment the invention is introduced.",
+    "fix": "Miyake and his younger brother Saburo developed a grey concrete slab, studded with forty-nine raised domes. (Same 7 words in place of 7; the facts don't change.)"
+   },
+   {
+    "quote": "That's why many platform edges now carry one extra ridge, on the platform side.",
+    "problem": "Two problems in one sentence. (1) \"That's why\" says the falls from 2011 to 2020 led to the ridge. But research.md (F33, F34) dates the inner line to the 2000s, with a national push in 2011 based on falls from 2002 to 2009. F54 also says most fall-and-contact cases happened on platforms that already had the line. So the cause-and-effect runs backwards. (2) \"platforms... platform edges... platform side\" is three uses of \"platform\" in two sentences, and \"platform edges... on the platform side\" sounds circular when heard. That weakens the setup the ending depends on (\"One ridge says, this side is safe\"). The listener needs to know the ridge marks the side away from the trains.",
+    "fix": "To help, many platform edges now carry one extra ridge, away from the tracks. (\"That's why\" becomes \"To help,\" and \"on the platform side\" becomes \"away from the tracks\". Both swaps keep the word count. If you prefer, \"on the inner side\" also works in place of \"away from the tracks\".)"
+   },
+   {
+    "quote": "near a school for the blind. Its pupils crossed there on their way to school.",
+    "problem": "\"school... to school\" repeats within one breath and sounds clunky aloud. \"Its\" also sounds the same as \"It's\". The next paragraph says \"a school for the blind\" yet again, which makes the repetition more noticeable.",
+    "fix": "Its pupils crossed there on their way to class. (\"school\" becomes \"class\", one word for one.)"
+   },
+   {
+    "quote": "Now, versions of it, in many shapes and colours, are found around the world.",
+    "problem": "There are three comma pauses in a short passive sentence. The comma after \"Now\" makes the voice read it as a filler word (\"Now, then...\") rather than meaning \"today\". The line sounds stilted and breaks up the build towards the Okayama stone.",
+    "fix": "Now versions of it, in many shapes and colours, are found around the world. (Drop only the comma after \"Now\"; no word change.)"
+   },
+   {
+    "quote": "His friend, Hideyuki Iwahashi, was losing his own sight.",
+    "problem": "The voice may mispronounce these names. \"Hide-\" is an English word, so the voice may say \"HIDE-yuki\". This line packs four Japanese names into two sentences (Seiichi Miyake, Hideyuki Iwahashi, then Saburo), and the listener hears this name only once.",
+    "fix": "Keep the text. Preview this line. If the voice misreads it, add a pronunciation-dictionary alias (roughly hee-deh-YOO-kee ee-wah-HAH-shee; Seiichi as SAY-ee-chee) instead of respelling the words, so the clean and tagged texts still match."
+   }
+  ]
+ }
+}
