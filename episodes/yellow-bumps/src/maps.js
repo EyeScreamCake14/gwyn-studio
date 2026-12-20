@@ -54,7 +54,7 @@ export function japanCard(x0, y0, w, h, view, k, pins = [], o = {}) {
     if (kk <= 0) continue
     const [X, Y] = P(ll)
     I.circle(X, Y, 6 + 6 * (1 - min(1, kk)), RED, 3)
-    if (label) I.label(label, side ? X + side * 12 + (side > 0 ? 64 : -64) : X, side ? Y - 14 : Y + 22, 150, 17, '#ffffff', 5, K)
+    if (label) I.label(label, side === 2 ? X : side ? X + side * 12 + (side > 0 ? 64 : -64) : X, side === 2 ? Y - 22 : side ? Y - 14 : Y + 22, 150, 17, '#ffffff', 5, K)
   }
   if (o.title) I.label(o.title, x0 + 52, y0 + 26, 90, 20, '#ffffff', 5, K)
   c.restore()
@@ -131,14 +131,7 @@ export function okayamaCard(x0, y0, w, h, view, k, o = {}) {
     L('JR Okayama Station', sx, sy - 26, 190, 17, '#ffffff', 5, K)
     const [cx, cy] = P(PLACES.crossing)
     const [kx2, ky2] = P(PLACES.school)
-    L('School for the Blind', kx2 + (o.schoolDx ?? 0), ky2 + 40, 200, 15, '#ffffff', 5, K)
-    if (o.crossingK > 0) {
-      I.fade(o.crossingK)
-      I.circle(cx, cy, 9 + 8 * (1 - o.crossingK), RED, 3.5)
-      L('Haraojima crossing', cx + (o.crossDx ?? 0), cy + 28, 200, 18, '#ffffff', 5, K)
-      L('then Route 2 · now Route 250', cx + (o.crossDx ?? 0), cy + 50, 230, 13, '#ffffff', 4, K)
-      I.end()
-    }
+    // the dashed distance line goes down first so every label sits on top of it (G2-16)
     if (o.distK > 0) {
       I.fade(o.distK)
       c.setLineDash([8, 8])
@@ -149,12 +142,25 @@ export function okayamaCard(x0, y0, w, h, view, k, o = {}) {
       c.lineTo(sx + (cx - sx) * o.distK, sy + (cy - sy) * o.distK)
       c.stroke()
       c.setLineDash([])
+      I.end()
+    }
+    L('School for the Blind', kx2 + (o.schoolDx ?? 0), ky2 + 40, 200, 15, '#ffffff', 5, K)
+    if (o.crossingK > 0) {
+      I.fade(o.crossingK)
+      I.circle(cx, cy, 9 + 8 * (1 - o.crossingK), RED, 3.5)
+      L('Haraojima crossing', cx + (o.crossDx ?? 0), cy + 28, 200, 18, '#ffffff', 5, K)
+      L('then Route 2 · now Route 250', cx + (o.crossDx ?? 0), cy + 50, 230, 13, '#ffffff', 4, K)
+      I.end()
+    }
+    if (o.distK > 0) {
+      I.fade(o.distK)
       L('about 3 km', (sx + cx) / 2, (sy + cy) / 2 - 18, 120, 17, '#ffffff', 5, K)
       I.end()
     }
   }
-  // scale bar
+  // scale bar on its own white tab, so a route line never runs through it (G2-16)
   const bar = z * (view.km > 3 ? 1 : 0.5)
+  I.box(x0 + 8, y0 + h - 64, bar + 22, 42, '#ffffffee', 2, K, 8)
   I.box(x0 + 18, y0 + h - 34, bar, 8, K, 0, K, 0)
   I.label(view.km > 3 ? '1 km' : '500 m', x0 + 18 + bar / 2, y0 + h - 48, 80, 13, '#ffffff', 3, K)
   c.restore()
@@ -248,6 +254,9 @@ export function worldGlobe(p, glowIso = 'JPN') {
   const gm = new T.MeshBasicMaterial({ color: YELLOW, alphaMap: glowT, transparent: true, opacity: 0, depthWrite: false })
   const glow = new T.Mesh(new T.SphereGeometry(1.004, 96, 64), gm)
   inner.add(glow)
+  // Arctic sea-ice cap: hides the texture pinch where every meridian meets at the pole (G4-15)
+  const capM = new T.MeshStandardMaterial({ color: '#dce6ee', roughness: 0.85, emissive: '#ffffff', emissiveIntensity: 0.18 })
+  inner.add(new T.Mesh(new T.SphereGeometry(1.002, 96, 6, 0, Math.PI * 2, 0, (9 / 180) * Math.PI), capM))
   // soft atmosphere rim
   halo(outer, 0, 0, -0.2, 3.1, '#9fd0ff', 0.35)
   return {

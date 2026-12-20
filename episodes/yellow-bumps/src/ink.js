@@ -178,6 +178,16 @@ function hat(id, j = 0) {
     box(-70, -12, 140, 26, '#fffdf4', 4, K, 13)
     return
   }
+  if (id === 'school') {
+    // a 1960s student's peaked cap (gakubō): dark crown, flat top, black visor, gold badge
+    box(-62, -34, 124, 40, '#1d1c24', 4, K, 10)
+    oval(0, -34, 66, 12, '#2c2a36', 4)
+    box(-62, -4, 124, 9, '#121118', 3)
+    oval(14, 8, 70, 11, '#0d0c12', 3, K, -3)
+    curve(-20, 6, 10, 12, 50, 8, '#5a5870', 2)
+    circle(0, -17, 9, gold, 2)
+    return
+  }
   if (id === 'kid') {
     box(-66, -10, 132, 26, '#24426b', 4, K, 12)
     oval(17, 6, 70, 12, '#193450', 4, K, -3)

@@ -237,7 +237,7 @@ for f in range(1795, 1905, 7): add(sfx, at(f), block(), 0.12)
 for k in range(8): add(sfx, at(1926) + k * 0.42, step(0.7), 0.08)              # pupils
 # silence: a clock, calendar pages, an empty tin
 for f in range(2040, 2168, 30): add(sfx, at(f), tick(), 0.1)
-for f in (2057, 2073, 2090, 2107, 2123): add(sfx, at(f), swish(0.18, 1500, 6000), 0.12)
+for f in (2063, 2085, 2108): add(sfx, at(f), swish(0.18, 1500, 6000), 0.12)   # 1968, 1969, 1970 (FW-05)
 for i in range(10): add(sfx, at(2140) + i * 0.08, bp(noise(0.05), 2000, 6000) * np.exp(-tt(0.05) * 70), 0.1)
 # Osaka 1970: map slide, a stamp on "petitioned", blocks laid, an old horn far off
 add(sfx, at(2170), swish(0.5, 300, 3000), 0.1)
@@ -267,6 +267,7 @@ for f in range(3622, 3760, 20): add(sfx, at(f), chirp(), 0.03)
 # return-ridge: cane taps, a chime for each glow
 for f in (3958, 3986, 4000): add(sfx, at(f), tap(), 0.14)
 add(sfx, at(3956), bell(86, 1.5, 0.7), 0.07); add(sfx, at(4000), bell(90, 1.8, 0.7), 0.08)
+add(sfx, at(4084), step(0.6), 0.1)                                                # one step back behind the ridge
 for f in (4172, 4240, 4266): add(sfx, at(f), blip(600, 1000, 0.14), 0.08)      # memories
 add(sfx, at(4055), rumble(at(4453 - 4055), 40, 140) * 0.6, 0.05)                # the train idling
 # the doors: a two-tone chime and a pneumatic hiss

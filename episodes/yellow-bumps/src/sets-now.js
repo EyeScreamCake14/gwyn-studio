@@ -34,11 +34,19 @@ export function concourse() {
   // walls, roof, columns
   const wallM = pmat('white_plaster_02', { tint: '#ece9e2' })
   for (const sg of [-1, 1]) tbox(solid, wallM, 0, roof / 2, sg * Z, x1 - x0, roof, 0.3, 2)
-  // back wall with two passages to the platforms, dark beyond
-  for (const [zc, w] of [[0, 2.8], [-6.7, 4.6], [6.7, 4.6]]) tbox(solid, wallM, x1, roof / 2, zc, 0.3, roof, w, 2)
+  // back wall with two passages to the platforms: each a short lit corridor with stairs going down.
+  // (The wall pieces used to leave 0.8 m slots open to the sky beside each passage, G4-01.)
+  for (const [zc, w] of [[0, 4.4], [-6.7, 4.6], [6.7, 4.6]]) tbox(solid, wallM, x1, roof / 2, zc, 0.3, roof, w, 2)
+  const corrM = pmat('white_plaster_02', { tint: '#e6e2da' }), endM = mat('#f4efe2', { emissive: '#fff1d6', emissiveIntensity: 0.9 })
   for (const sg of [-1, 1]) {
-    tbox(solid, wallM, x1, roof / 2 + 1.6, sg * 3.3, 0.3, roof - 3.2, 2.2, 2)
-    box(solid, '#1e1d24', x1 + 3, 1.6, sg * 3.3, 6, 3.2, 2.2)
+    const zc = sg * 3.3
+    tbox(solid, wallM, x1, roof / 2 + 1.6, zc, 0.3, roof - 3.2, 2.2, 2)
+    tbox(solid, floorM, x1 + 1.2, -0.05, zc, 2.4, 0.1, 2.2, 1.5)
+    for (let i = 0; i < 10; i++) tbox(solid, stepM, x1 + 2.55 + i * 0.3, -0.17 * (i + 1) + 0.085 - 0.05, zc, 0.3, 0.27, 2.2, 1)
+    for (const e of [-1, 1]) tbox(solid, corrM, x1 + 3, 0.2, zc + e * 1.16, 6, 3.4, 0.12, 2)
+    tbox(solid, corrM, x1 + 3, 3.25, zc, 6, 0.1, 2.44, 2)
+    box(solid, endM, x1 + 5.9, 0.4, zc, 0.06, 3.4, 2.2)
+    box(solid, mat('#fffaf0', { emissive: '#fff4dc', emissiveIntensity: 1.1 }), x1 + 1.5, 3.18, zc, 1.2, 0.03, 0.2)
   }
   const roofM = pmat('white_plaster_02', { tint: '#f4f2ec' }).clone()
   roofM.emissive = C('#e6e2d8')
@@ -100,6 +108,17 @@ export function concourse() {
   list.push({ x: 1.05, z: pathZ, kind: 'dot5' })
   for (let x = 1.35; x < stairX - 0.75; x += 0.3) list.push({ x, z: pathZ, kind: 'line4', rot: PI / 2 })
   for (let z = -stairW + 0.15; z < stairW; z += 0.3) list.push({ x: stairX - 0.45, z, kind: 'dot5' })
+  // branches from a junction at x = 8.25 to the two platform passages, each ending in dot blocks
+  // at the head of its stairs (G4-05)
+  const JX = 8.25
+  const j = list.findIndex((q) => abs(q.x - JX) < 0.01 && abs(q.z - pathZ) < 0.01)
+  list.splice(j, 1, { x: JX, z: pathZ, kind: 'dot5' })
+  for (const sg of [-1, 1]) {
+    for (let z = pathZ + sg * 0.3; sg * z < 3.3 - 0.15; z += sg * 0.3) list.push({ x: JX, z, kind: 'line4' })
+    list.push({ x: JX, z: sg * 3.3, kind: 'dot5' })
+    for (let x = JX + 0.3; x < x1 - 0.6; x += 0.3) list.push({ x, z: sg * 3.3, kind: 'line4', rot: PI / 2 })
+    for (const dz of [-0.75, -0.45, -0.15, 0.15, 0.45, 0.75]) list.push({ x: x1 - 0.45, z: sg * 3.3 + dz, kind: 'dot5' })
+  }
   const tl = tiles(root, list, { near: [-1e9, 1e9, -1e9, 1e9] })
   batch(solid)
   return { root, solid, tiles: tl, list }

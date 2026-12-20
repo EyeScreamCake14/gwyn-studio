@@ -142,20 +142,20 @@ function language() {
   const dots = glowFeatures(scene, pl.tiles, (key, q) => key === 'dot5:dot')
   const bars = glowFeatures(scene, pl.tiles, (key, [x, z]) => key === 'line4:barz' && x > 1.6 && x < 3.4 && abs(z - 3.0) < 0.2)
   return () => {
-    const b = s(640, 676)
-    camera([mix(1.5, 2.9, b), mix(0.42, 0.36, b), mix(3.75, 3.5, b)], [mix(1.5, 2.6, b), 0.0, mix(3.0, 2.95, b)], 42)
+    const b = s(640, 676), push = s(505, 650)
+    camera([mix(1.5, 2.9, b), mix(0.42 - 0.035 * push, 0.36, b), mix(3.75 - 0.09 * push, 3.5, b)], [mix(1.5, 2.6, b), 0.0, mix(3.0, 2.95, b)], 42)
     // cane taps the dot block, then the shoe steps on it
     const tap = abs(sin((F - 520) * 0.16))
-    cane.position.set(mix(1.42, 2.7, b), 0.006 + (F < 640 ? 0.06 * (1 - tap) * (1 - s(560, 590)) : 0.04 * abs(sin(F * 0.2))), mix(2.92, 2.98, b))
+    cane.position.set(mix(1.42, 2.7, b), 0.016 + (F < 640 ? 0.06 * (1 - tap) * (1 - s(560, 590)) : 0.04 * abs(sin(F * 0.2))), mix(2.92, 2.98, b))
     cane.rotation.set(0.25, 0, mix(-0.45, -0.3, b))
     const step = s(586, 606)
-    sh.position.set(mix(1.0, 1.52, step), 0.006 + 0.05 * sin(step * PI), mix(3.12, 3.06, step))
+    sh.position.set(mix(1.05, 1.47, step), 0.011 + 0.05 * sin(step * PI), mix(2.95, 2.86, step))
     sh.visible = F < 650
     dots(span(581, 642, 6))
     bars(s(648, 664) * (1 - s(680, 684)))
     fx.push(() => {
       const k1 = span(584, 646, 8), k2 = span(650, 689, 8)
-      if (k1 > 0) { I.fade(k1); I.label('STOP · TAKE CARE', 270, 330, 300, 30, '#ffd22e', 8, K); I.end() }
+      if (k1 > 0) { I.fade(k1); I.label('STOP · TAKE CARE', 270, 660, 300, 30, '#ffd22e', 8, K); I.end() }
       if (k2 > 0) {
         I.fade(k2)
         I.label('GO THIS WAY', 270, 330, 300, 30, '#ffd22e', 8, K)
@@ -211,13 +211,18 @@ function question() {
   day(0.0028)
   const pl = platform({ near: [-14, 8, 0, 2] })
   const crowdA = busy(9, 14, [-30, 30, 2.2, 8.2], 838, 924)
+  const camX = (f) => mix(6, 3.5, s(838, 924, f))
+  // anyone who would come close to the lens on the near side is left out of the whole shot,
+  // so nobody vanishes mid-frame (G1-02)
+  crowdA.cull(838, 924, (x, z, f) => x > camX(f) - 3.4 && z < 4.2)
   return () => {
     const a = s(838, 924)
-    camera([mix(6, 3.5, a), 0.32, 1.45], [-6, 0.2, 1.0], 48)
-    crowdA(F, (x, z) => x > 0 && z < 4)
-    const k = pop(880, 896)
+    camera([camX(F), 0.32, 1.45], [-6, 0.2, 1.0], 48)
+    crowdA(F)
+    // the question mark rises and grows in over 18 frames (G1-17)
+    const k = s(880, 898)
     fx.push(() => {
-      if (k > 0) I.label('?', 300, 470 - 20 * k, 120, 150, '#ffd22e', 12, K)
+      if (k > 0) { I.fade(k); I.label('?', 300, 520 - 70 * k, 120, 70 + 80 * k, '#ffd22e', 12, K); I.end() }
       // the colour drains toward the 1960s
       const d = s(900, 924)
       if (d > 0) {
@@ -269,6 +274,8 @@ const heldWallet = (c) => {
   I.box(-22, -6, 44, 30, '#4a2e22', 4, K, 4)
   for (let i = 0; i < 3; i++) I.box(-18 + i * 4, -26 - i * 3, 40, 22, '#cfe0c8', 3, K, 2)
 }
+// under the workshop's warm lamps plain GREY read as beige (G2-07): a cooler tint reads neutral there
+const COOL_GREY = '#a3b6cf', COOL_DOME = '#afc2db', COOL = { tint: COOL_DOME, body: COOL_GREY }
 const nameTag = (k, name, role, y = 120) => {
   if (k <= 0) return
   I.fade(k)
@@ -324,8 +331,8 @@ function meetMiyake() {
     fx.push(() => {
       nameTag(span(1010, 1100, 10), 'SEIICHI MIYAKE', 'businessman · amateur inventor', 136)
       const k = span(1098, 1122, 6)
-      japanCard(296, 64, 222, 270, { lon: 133.9, lat: 35.0, w: 6.5 }, k, [
-        [PLACES.okayama, 'Okayama', pop(1100, 1110), 0],
+      japanCard(222, 20, 300, 170, { lon: 134.0, lat: 34.9, w: 6.2 }, k, [
+        [PLACES.okayama, 'Okayama', pop(1100, 1110), 2],
         [PLACES.osaka, 'Osaka', 0.4 * k, 0],
         [PLACES.hiroshima, 'Hiroshima', 0.4 * k, 0],
       ])
@@ -369,7 +376,7 @@ function shaken() {
   return () => {
     camera([mix(-1.75, -1.5, s(1262, 1294)), 1.5, 9.5], [0.95, 1.25, 7.7], 40)
     car.g.position.set(carX(F), 0, -4.55)
-    miy(0.95, 0.14, 7.7, { dir: -1, em: F < 1276 ? 'shock' : 'worry', look: -0.5, hold: heldCase, right: [44, -10, 52, -44] })
+    miy(0.95, 0.14, 7.7, { dir: 1, em: F < 1276 ? 'shock' : 'worry', look: 0.5, hold: heldCase, right: [44, -10, 52, -44] })
     grade()
     return [head(0.95, 0.14, 7.7, 0.75, 40, 'miyake')]
   }
@@ -387,10 +394,10 @@ function friend() {
   const miy = actor('miyake', 0.72)
   return () => {
     const a = s(1294, 1435)
-    camera([mix(0.5, 0.15, a), 1.05, mix(2.9, 2.6, a)], [0, 0.85, -1.2], 46)
+    camera([mix(0.35, 0.1, a), 1.12, mix(4.9, 4.6, a)], [0.02, 0.86, -1.25], 46)
     const blur = s(1360, 1420)
-    iwa(-0.75, 0, -1.25, { dir: 1, sit: true, em: F > 1350 ? 'worry' : 'calm', look: 0.1, down: 0.3, hold: heldBook, right: [40, -96, 52, -54], left: [-20, -92, -48, -50], tilt: -4 + 6 * blur })
-    miy(0.8, 0, -1.35, { dir: -1, sit: true, em: F > 1338 ? 'worry' : 'smile', look: -0.6 })
+    iwa(-0.75, 0, -1.25, { dir: 1, sit: true, em: F > 1350 ? 'worry' : 'calm', look: 0.5, down: 0.45, hold: heldBook, right: [84, -62, 66, -26], left: [52, -50, 4, -30], tilt: -4 + 6 * blur })
+    miy(0.8, 0, -1.35, { dir: -1, sit: true, em: F > 1338 ? 'worry' : 'calm', look: -0.6 })
     fx.push(() => {
       nameTag(span(1340, 1430, 10), 'HIDEYUKI IWAHASHI', 'his friend', 120)
       const k = span(1362, 1435, 10)
@@ -400,17 +407,17 @@ function friend() {
         I.fade(k)
         c.save()
         c.beginPath()
-        c.arc(270, 310, 84, 0, TAU)
+        c.arc(270, 245, 70, 0, TAU)
         c.fillStyle = '#f4efe2'
         c.fill()
         c.clip()
         c.filter = `blur(${(1 + 5 * blur).toFixed(2)}px)`
         for (let i = 0; i < 9; i++) for (let j = 0; j < 5; j++) {
           c.fillStyle = '#3a3640'
-          c.fillRect(192 + j * 32, 240 + i * 16, 22 - 8 * rand(i * 5 + j), 6)
+          c.fillRect(205 + j * 27, 185 + i * 14, 19 - 7 * rand(i * 5 + j), 5)
         }
         c.restore()
-        I.circle(270, 310, 84, null, 5)
+        I.circle(270, 245, 70, null, 5)
         I.end()
       }
     })
@@ -424,21 +431,25 @@ function workshopSet() {
   const bench = workbench(rm.g, 0, 0, -1.6)
   workshopProps(rm.g)
   // a stack of finished blocks by the wall
-  for (let i = 0; i < 6; i++) greyBlock(rm.g, -1.9 + (i % 2) * 0.32, 0.06 * floor(i / 2), -2.5, 0, {})
+  for (let i = 0; i < 6; i++) greyBlock(rm.g, -1.9 + (i % 2) * 0.32, 0.06 * floor(i / 2), -2.5, 0, COOL)
   return { rm, bench }
 }
 function workshop() {
   const { rm, bench } = workshopSet()
   // the slab on the bench, its 49 domes grown one by one
   const slabG = group(scene, 0, 0.9, -1.55)
-  tbox(slabG, pmat('dirty_concrete', { tint: GREY }), 0, 0.03, 0, 0.3, 0.06, 0.3, 0.6)
+  // a plain white work lamp over the bench keeps the grey slab grey in the close-up
+  const lamp = new T.PointLight('#eef3ff', 1.6, 1.6, 1.5)
+  lamp.position.set(0, 1.55, -1.5)
+  scene.add(lamp)
+  tbox(slabG, pmat('dirty_concrete', { tint: COOL_GREY }), 0, 0.03, 0, 0.3, 0.06, 0.3, 0.6)
   const domeGeo = new T.SphereGeometry(0.0125, 12, 6, 0, TAU, 0, PI / 2).scale(1, 0.55, 1)
-  const domes = new T.InstancedMesh(domeGeo, pmat('dirty_concrete', { tint: GREY_DOME }), 49)
+  const domes = new T.InstancedMesh(domeGeo, pmat('dirty_concrete', { tint: COOL_DOME }), 49)
   slabG.add(domes)
   // a mould frame around it
   for (const [x, z, w, d] of [[0, 0.17, 0.38, 0.04], [0, -0.17, 0.38, 0.04], [0.17, 0, 0.04, 0.3], [-0.17, 0, 0.04, 0.3]]) tbox(slabG, pmat('fine_grained_wood', { tint: '#a87a56' }), x, 0.04, z, w, 0.08, d, 1)
   // a floor slab for the shoe test
-  const floorSlab = greyBlock(scene, 1.3, 0, 0.2, 0.1)
+  const floorSlab = greyBlock(scene, 1.3, 0, 0.2, 0.1, COOL)
   const sh = shoe3D(scene, '#3a2e26')
   const sab = actor('saburo', 0.72, 768)
   const miy = actor('miyake', 0.75, 768)
@@ -454,7 +465,7 @@ function workshop() {
     let guards
     if (F < 1540) {
       const a = s(1435, 1540)
-      camera([mix(0.3, 0.2, a), 1.45, mix(3.7, 3.3, a)], [0.05, 0.95, -1.2], 50)
+      camera([mix(0.12, 0.08, a), 1.45, mix(4.25, 4.0, a)], [0.08, 0.95, -1.2], 50)
       sab(-0.7, 0, -1.0, { dir: 1, em: 'smile', look: 0.4, down: 0.3, hold: heldTrowel, right: [56, -20, 50, -50] })
       miy(0.85, 0, -0.95, { dir: -1, em: 'calm', look: -0.5, down: 0.3, pose: 'fold' })
       guards = [head(-0.7, 0, -1.0, 0.72, 22, 'saburo')]
@@ -468,13 +479,13 @@ function workshop() {
       sh.rotation.y = -0.25
       guards = [g2d(1.3, 0.06, 0.2, 30, 'floor slab')]
     } else {
-      camera([1.4, 1.45, 1.6], [0.6, 1.1, -0.95], 44)
+      camera([1.2, 1.42, 1.75], [0.72, 1.1, -0.95], 44)
       sab(-0.7, 0, -1.0, { dir: 1, em: 'calm', look: 0.6 })
       miy(0.85, 0, -0.95, { dir: -1, em: 'smile', look: -0.3, hold: heldWallet, right: [48, -40, 52, -60] })
       guards = [head(0.85, 0, -0.95, 0.75, 22, 'miyake')]
     }
     fx.push(() => {
-      nameTag(span(1450, 1535, 10), 'SABURO MIYAKE', 'younger brother', 136)
+      nameTag(span(1450, 1535, 10), 'SABURO MIYAKE', 'younger brother', 860)
       const k = span(1560, 1615, 6)
       if (k > 0) {
         I.fade(k)
@@ -502,7 +513,7 @@ function okayamaMap() {
       c.fillStyle = `rgba(20,16,30,${0.45 * (1 - s(1780, 1793))})`
       c.fillRect(0, 0, 540, 960)
       okayamaCard(40, 200, 460, 600, view, 1 - s(1782, 1793), { crossingK: pop(1714, 1726), distK: span(1720, 1772, 10) * s(1720, 1750), routeHi: F > 1736, crossDx: -70, schoolDx: -40 })
-      dateTag(span(1708, 1793, 6), '18 March 1967', 270, 150)
+      dateTag(span(1708, 1793, 6), '18 March 1967', 270, 62)
     })
     return [g2d(0, 0, 6, 10, 'crossing')]
   }
@@ -511,9 +522,11 @@ function okayamaMap() {
 // ---------- 12 · the first crossing, 1967 ----------
 // Grey blocks run along the +z pavement to the crossing, then across its kerb.
 const LAY = []
-for (let x = -14.85; x < -1.9; x += 0.3) LAY.push({ x, z: 7.6, kind: 'grey49' })
+// one line along the pavement that turns at x = -1.65 and runs into the patch at the kerb
+// (the connector used to sit one column off and one block short of the patch, G2-09)
+for (let x = -14.85; x < -1.6; x += 0.3) LAY.push({ x, z: 7.6, kind: 'grey49' })
+for (const z of [7.0, 7.3]) LAY.push({ x: -1.65, z, kind: 'grey49' })
 for (let x = -1.65; x <= 1.66; x += 0.3) for (const z of [6.4, 6.7]) LAY.push({ x, z, kind: 'grey49' })
-for (let z = 7.0; z <= 7.65; z += 0.3) LAY.push({ x: -1.95, z, kind: 'grey49' })
 LAY.sort((a, b) => a.x - b.x || b.z - a.z)
 function firstCrossing() {
   const st = street60('1967')
@@ -523,9 +536,13 @@ function firstCrossing() {
   const cars = [car60(scene, '#c9d8cc'), car60(scene, '#8a3a34'), car60(scene, '#e6e0cc')]
   const sab = actor('saburo', 0.72), miy = actor('miyake', 0.75)
   const kids = [0, 1, 2].map((i) => player('kid' + i, 0.52, true, 512))
-  const KID = (i) => ({ off: true, hair: { color: '#1b1722', part: i * 10 - 10 }, suit: ['#1f2c48', '#33456e'], collar: true, j: i })
+  // 1967 pupils in black school uniforms and peaked caps, so they never read as the present-day traveller (FW-12)
+  const KID = (i) => ({ cap: 'school', hair: { color: '#1b1722', part: i * 10 - 10 }, suit: ['#16151b', '#2c2b35'], collar: true, j: i })
   return () => {
-    const n = floor(clamp((F - 1793) / 110) * LAY.length)
+    // laying and the counter share one clock: the last block goes down as the count reaches 230,
+    // just after "two hundred and thirty" (ends 1823)
+    const lay = clamp((F - 1793) / 42)
+    const n = floor(lay * LAY.length)
     // instanced slabs and features: move unlaid ones below ground
     setLaid(laid, n)
     let guards
@@ -556,11 +573,11 @@ function firstCrossing() {
     })
     grade()
     fx.push(() => {
-      dateTag(span(1793, 1915, 8), '18 March 1967', 270, 150)
+      dateTag(span(1793, 1915, 8), '18 March 1967', 270, 62)
       const k = span(1800, 1915, 8)
       if (k > 0) {
         I.fade(k)
-        const shown = floor(230 * s(1800, 1832))
+        const shown = Math.round(230 * lay)
         I.box(40, 700, 150, 90, '#20192acc', 4, K, 14)
         I.label(String(shown), 115, 734, 130, 42, '#ffffff', 8, K)
         I.label('blocks', 115, 772, 130, 18, '#ffd22e', 5, K)
@@ -619,28 +636,34 @@ const calendar = (y) => (calTex[y] ??= texture(256, 320, (d) => {
 function silence() {
   const { rm } = workshopSet()
   scene.children.forEach((o) => { if (o.isPointLight) o.intensity *= 0.55; if (o.isHemisphereLight) o.intensity *= 0.7 })
-  for (let i = 0; i < 48; i++) greyBlock(rm.g, -1.05 + (i % 3) * 0.32, 0.06 * floor(i / 6), -0.7 + (floor(i / 3) % 2) * 0.32, 0, {})
-  for (let i = 0; i < 36; i++) greyBlock(rm.g, 0.75 + (i % 2) * 0.32, 0.06 * floor(i / 4), -0.45 + (floor(i / 2) % 2) * 0.32, 0.1, {})
-  chair(rm.g, 0.1, -1.05, 0)
-  const cal = plate(rm.g, basic('#ffffff', calendar(1967)), -0.6, 1.75, -2.94, 0.42, 0.52)
+  for (let i = 0; i < 48; i++) greyBlock(rm.g, -1.3 + (i % 3) * 0.32, 0.06 * floor(i / 6), -0.7 + (floor(i / 3) % 2) * 0.32, 0, COOL)
+  for (let i = 0; i < 36; i++) greyBlock(rm.g, 0.75 + (i % 2) * 0.32, 0.06 * floor(i / 4), -0.45 + (floor(i / 2) % 2) * 0.32, 0.1, COOL)
+  chair(rm.g, 0.1, -0.68, 0)
+  const cal = plate(rm.g, basic('#ffffff', calendar(1967)), -1.35, 1.55, -2.94, 0.5, 0.62)
   const miy = actor('miyake', 0.75, 768)
+  // a round money tin held open-side up so the empty inside shows (FW-18: the boxy tin read as a camera)
   const heldTin = (c) => {
-    I.box(-18, -10, 36, 30, '#8a8f99', 4, K, 4)
-    I.line(-18, -4, 18, -4, '#5a5f69', 3)
+    I.box(-17, -8, 34, 30, '#c3c8cf', 4, K, 6)
+    I.box(-17, 2, 34, 9, '#c8372f', 0)
+    I.line(-17, 2, 17, 2, K, 2)
+    I.line(-17, 11, 17, 11, K, 2)
+    I.oval(0, -8, 17, 7, '#d9dde2', 4)
+    I.oval(0, -7, 13, 4.5, '#2b2830', 0)
   }
   return () => {
     const a = s(2008, 2168)
     camera([mix(1.3, 0.9, a), 1.5, mix(2.6, 2.0, a)], [-0.2, 1.1, -1.8], 48)
-    const year = 1967 + min(5, floor(clamp((F - 2040) / 100) * 6))
+    // the years pass 1967 → 1970 and stop, so the next shot's 'In 1970' follows in order (FW-05)
+    const year = 1967 + min(3, floor(clamp((F - 2040) / 90) * 4))
     cal.material.map = calendar(year)
     const shake = F > 2140 ? 4 * sin(F * 1.4) : 0
-    miy(0.1, 0, -1.08, { dir: 1, sit: F < 2140, em: F > 2140 ? 'worry' : 'sad', look: 0.3, down: 0.4, ...(F > 2120 ? { hold: heldTin, right: [44 + shake, -40, 50, -60] } : { pose: 'fold' }) })
+    miy(0.1, 0, -0.7, { dir: 1, sit: F < 2140, em: F > 2140 ? 'worry' : 'calm', look: 0.3, down: 0.4, ...(F > 2120 ? { hold: heldTin, right: [44 + shake, -40, 50, -60] } : { pose: 'fold' }) })
     grade(1, 'rgba(120,140,200,0.10)')
     fx.push(() => {
       const k = span(2148, 2168, 4)
       if (k > 0) { I.fade(k); I.label('¥ 0', 400, 360, 120, 34, '#ffffff', 8, K); I.end() }
     })
-    return [head(0.1, 0, -1.2, 0.75, 22, 'miyake')]
+    return [head(0.1, 0, -0.7, 0.75, 22, 'miyake')]
   }
 }
 
@@ -662,9 +685,12 @@ function osakaMap() {
   return () => {
     const a = s(2168, 2310)
     camera([mix(7.2, 6.6, a), 1.5, 5.0], [-2, 0.8, 1.6], 46)
-    const give = s(2256, 2276)
-    staff(mix(0.9, 1.3, give), 0, 3.2, { dir: 1, em: 'smile', look: 0.4, ...(give < 1 ? { hold: heldPaper, right: [mix(44, 70, give), -30, 52, -50] } : {}) })
-    off(2.4, 0, 2.6, { dir: -1, em: give > 0.9 ? 'smile' : 'calm', look: -0.4, ...(give >= 1 ? { hold: heldPaper, right: [50, -30, 52, -50] } : {}) })
+    // the hand-over (G3-03): she raises the petition, he reaches, takes it and reads it
+    const raise = s(2238, 2256), reach = s(2252, 2266), took = F >= 2266, back = s(2266, 2284), drop = s(2266, 2282)
+    const sArm = [mix(44, 84, raise * (1 - drop)), mix(-14, -74, raise * (1 - drop)), mix(52, 62, raise), mix(-44, -66, raise)]
+    const oArm = took ? [mix(86, 58, back), mix(-74, -92, back), mix(62, 40, back), mix(-66, -62, back)] : [mix(44, 86, reach), mix(-14, -74, reach), mix(52, 62, reach), mix(-44, -66, reach)]
+    staff(1.3, 0, 3.2, { dir: 1, em: 'smile', look: 0.4, right: sArm, ...(took ? {} : { hold: heldPaper }) })
+    off(2.4, 0, 2.6, { dir: -1, em: took ? 'smile' : 'calm', look: took ? -0.1 : -0.4, down: took ? 0.4 * back : 0, right: oArm, ...(took ? { hold: heldPaper } : {}) })
     sepia()
     fx.push(() => {
       const card = 1 - s(2240, 2262)
@@ -699,15 +725,16 @@ function osakaPlatform() {
     clipLaid(laid, front, -1)
     const done = F >= 2420
     w1(front - 0.45, 0, 1.5, { dir: -1, em: done ? 'smile' : 'calm', walk: done ? 0 : (1 - front) * strideK(0.72), bend: done ? 24 : 6, down: 0.45, look: done ? 0.3 : -0.2, hold: heldTrowel, right: [56, -10, 50, -40] })
-    st(-6.5, 0, 2.3, { dir: 1, em: 'smile', look: 0.4 })
+    st(-7.5, 0, 2.75, { dir: 1, em: 'smile', look: 0.4 })
     sepia()
     fx.push(() => {
       const k = span(2389, 2456, 8)
       if (k > 0) {
         I.fade(k)
-        I.box(70, 640, 400, 84, '#20192acc', 4, K, 14)
-        I.label('reportedly JNR\u2019s first station', 270, 668, 360, 22, '#ffffff', 6, K)
-        I.label('Abikochō, Osaka · 1970', 270, 700, 360, 18, '#ffd22e', 5, K)
+        // on plain platform to the left of the strip, not over it (G3-06)
+        I.box(14, 804, 322, 80, '#20192acc', 4, K, 14)
+        I.label('reportedly JNR\u2019s first station', 175, 831, 300, 20, '#ffffff', 6, K)
+        I.label('Abikochō, Osaka · 1970', 175, 862, 300, 17, '#ffd22e', 5, K)
         I.end()
       }
     })
@@ -733,8 +760,10 @@ function clipLaid(handle, front, sign = 1) {
 // ---------- 15 · the blocks turn yellow ----------
 function yellowShot() {
   day(0.003)
-  tbox(scene, pmat('dirty_concrete', { tint: '#a9a7a2' }), 0, -0.05, 0, 60, 0.1, 60, 1.2)
-  tbox(scene, pmat('large_grey_tiles', { tint: '#a6a39d' }), 0, -0.048, 0, 60, 0.1, 60, 1.2)
+  // a light concrete pavement close in tone to the grey block, as real pavements were, so the
+  // partial-sight test loses the grey block and keeps the yellow one (G3-07). One layer only:
+  // a second slab 2 mm above the first could z-fight.
+  tbox(scene, pmat('large_grey_tiles', { tint: '#e2dfd8' }), 0, -0.05, 0, 60, 0.1, 60, 1.2)
   // the street around the close-up, out of focus at this distance
   for (let i = 0; i < 16; i++) building(scene, -40 + i * 6, -30, 5, 6, 8 + rand(i) * 12, i % 5, i, 0.1)
   // stacked for the portrait frame: the 1967 grey block above, the c.1970 yellow block below
@@ -751,7 +780,7 @@ function yellowShot() {
       fx.unshift(() => {
         const c = I.ctx()
         c.save()
-        c.filter = `blur(${(9 * blur).toFixed(1)}px)`
+        c.filter = `blur(${(9 * blur).toFixed(1)}px) contrast(${(1 - 0.25 * blur).toFixed(3)})`
         c.drawImage(c.canvas, 0, 0, c.canvas.width, c.canvas.height, 0, 0, 540, 960)
         c.restore()
       })
@@ -820,23 +849,29 @@ function spread() {
   }
   const wide = new T.InstancedMesh(new T.SphereGeometry(0.07, 10, 6), dotM, spots.length)
   scene.add(wide)
-  const plats = new T.InstancedMesh(new T.BoxGeometry(0.34, 0.05, 0.08), dotM, CORRIDOR.length)
-  CORRIDOR.forEach(([lo, la], i) => { const [x, z] = jp(lo, la); plats.setMatrixAt(i, new T.Matrix4().setPosition(x, 0.16, z)) })
+  // platform marks on land only, and none under the Tokyo pin and label (G3-11)
+  const marks = CORRIDOR.slice(0, -2).filter(([lo, la]) => inJapan(lo, la))
+  const plats = new T.InstancedMesh(new T.BoxGeometry(0.22, 0.05, 0.07), dotM, marks.length)
+  marks.forEach(([lo, la], i) => { const [x, z] = jp(lo, la); plats.setMatrixAt(i, new T.Matrix4().setPosition(x, 0.16, z)) })
   scene.add(plats)
+  // these counts grow over time: three sizes an InstancedMesh's culling sphere from the instances alive at its
+  // first render (only the Okayama dot), so the whole path would vanish once Okayama leaves the frame
+  for (const im of [path, wide, plats]) im.frustumCulled = false
   return () => {
     const n = floor(clamp((F - 2578) / 50) * pts.length)
     path.count = max(1, n)
-    const pk = span(2664, 2700, 6)
-    plats.visible = pk > 0
+    // the marks stay once laid: the nationwide dots join them rather than replacing them (G3-10)
+    plats.visible = F >= 2664
     const sk = s(2693, 2735)
     wide.count = max(1, floor(sk * spots.length))
     wide.visible = sk > 0
     spots.forEach(([lo, la], i) => { const [x, z] = jp(lo, la); wide.setMatrixAt(i, new T.Matrix4().makeScale(1, 1, 1).setPosition(x, 0.16, z)) })
     wide.instanceMatrix.needsUpdate = true
     const fly = s(2575, 2640), back = s(2680, 2735)
-    const o = jp(133.9, 34.6), tk = jp(139.7, 35.7), all = jp(137.5, 37.5)
+    // the last pull-back frames all four main islands (it used to crop Kyushu, G3-12)
+    const o = jp(133.9, 34.6), tk = jp(139.7, 35.7), all = jp(136.9, 37.4)
     const tx = mix(mix(o[0], tk[0], fly), all[0], back), tz = mix(mix(o[1], tk[1], fly), all[1], back)
-    camera([tx - 0.6 * (1 - back), mix(4.5, 22, back), tz + mix(4.2, 9, back)], [tx, 0, tz], 46)
+    camera([tx - 0.6 * (1 - back), mix(4.5, 30, back), tz + mix(4.2, 12, back)], [tx, 0, tz], 46)
     fx.push(() => {
       const [X, Y] = screen(...[tk[0], 0.2, tk[1]])
       const kt = span(2624, 2680, 6)
@@ -866,10 +901,18 @@ function chair(p, x, z, ry = 0) {
 function miyakeDies() {
   const { rm } = workshopSet()
   scene.children.forEach((o) => { if (o.isPointLight) o.intensity *= 0.8 })
-  const ch = chair(rm.g, 0.9, -0.6, -0.4)
-  const jacket = tbox(ch, pmat('grey_plaster', { tint: '#6b4a33', bump: 0.6 }), 0, 0.78, -0.21, 0.5, 0.56, 0.06, 0.5)
+  // the chair stands clear of the bench's low shelf (they merged into one board, G3-13), with his
+  // brown jacket draped over the backrest where the camera sees it (G3-14)
+  // pushed back from the bench, facing it: the camera sees the jacket hanging on its back
+  const ch = chair(rm.g, 0.75, -0.2, PI + 0.2)
+  const cloth = pmat('grey_plaster', { tint: '#6b4a33', bump: 0.8 })
+  const jacket = tbox(ch, cloth, 0, 0.72, -0.235, 0.46, 0.52, 0.04, 0.5)
   outline(jacket, 0.03)
-  greyBlock(scene, -0.3, 0.9, -1.55, 0.2)
+  outline(tbox(ch, cloth, 0, 1.0, -0.19, 0.5, 0.06, 0.14, 0.5), 0.03)
+  for (const a of [-1, 1]) outline(tbox(ch, cloth, a * 0.26, 0.66, -0.2, 0.07, 0.56, 0.08, 0.5), 0.04)
+  box(ch, '#3a2618', 0, 0.72, -0.257, 0.012, 0.5, 0.004)
+  // his 1967 grey block stays on the bench; the 2001 standard slides in beside it
+  greyBlock(scene, -0.2, 0.9, -1.55, 0.2)
   const doc = group(scene, 0, 0.905, -1.5)
   plate(doc, basic('#ffffff', texture(256, 360, (d) => {
     d.fillStyle = '#fbf8f0'; d.fillRect(0, 0, 256, 360)
@@ -883,16 +926,16 @@ function miyakeDies() {
   })), 0, 0, 0, 0.21, 0.297, true)
   return () => {
     const a = s(2743, 2946)
-    const docIn = s(2812, 2832)
-    doc.position.set(mix(0.6, 0.12, docIn), 0.905, -1.45)
+    const docIn = s(2806, 2828)
+    doc.position.set(mix(0.6, 0.14, docIn), 0.905, -1.45)
     doc.visible = docIn > 0
     let guards
     if (F < 2806 || F > 2908) {
-      camera([mix(2.2, 1.9, a), 1.25, mix(1.6, 1.3, a)], [0.6, 0.7, -0.8], 44)
-      guards = [g2d(0.9, 0.7, -0.6, 30, 'chair')]
+      camera([mix(2.3, 2.05, a), 1.3, mix(2.0, 1.75, a)], [0.55, 0.62, -0.55], 44)
+      guards = [g2d(0.75, 0.7, -0.2, 30, 'chair')]
     } else {
-      camera([0.25, 1.45, -0.95], [0.05, 0.9, -1.55], 40)
-      guards = [g2d(0.12, 0.9, -1.45, 30, 'standard')]
+      camera([-0.05, mix(2.1, 2.02, s(2806, 2908)), -0.62], [-0.05, 0.9, -1.5], 44)
+      guards = [g2d(0.14, 0.9, -1.45, 30, 'standard'), g2d(-0.2, 0.96, -1.55, 26, '1967 block')]
     }
     grade(1, 'rgba(200,200,220,0.08)')
     fx.push(() => {
@@ -908,10 +951,15 @@ function miyakeDies() {
 // ---------- placeholder for shots still to be built ----------
 // ---------- 20 · platform falls (statistic, nobody is shown falling) ----------
 // 75 small neutral figures fill in on "about seventy-five" (F52: MLIT 2021, ten-year average).
-function figureIcon(x, y, col, r = 4.2) {
-  I.circle(x, y - 7, r, col, 0)
-  I.line(x, y - 2, x, y + 8, col, 3)
-  I.line(x - 5, y + 2, x + 5, y + 2, col, 2.5)
+// a full standing person (head, body, arms, legs): the old head-and-cross glyph read as
+// grave crosses, and the statistic is falls, not deaths (G3-17)
+function figureIcon(x, y, col, r = 3.4) {
+  I.circle(x, y - 10, r, col, 0)
+  I.line(x, y - 5, x, y + 3, col, 3.6)
+  I.line(x - 4.5, y - 3, x - 2, y + 2, col, 2.2)
+  I.line(x + 4.5, y - 3, x + 2, y + 2, col, 2.2)
+  I.line(x, y + 3, x - 3.2, y + 11, col, 2.4)
+  I.line(x, y + 3, x + 3.2, y + 11, col, 2.4)
 }
 function falls() {
   day(0.0028)
@@ -934,10 +982,10 @@ function falls() {
       const k2 = span(3092, 3155, 8)
       if (k2 > 0) {
         I.fade(k2)
-        I.box(60, 176, 420, 176, '#20192acc', 4, K, 14)
+        I.box(60, 176, 420, 200, '#20192acc', 4, K, 14)
         const n = floor(75 * s(3095, 3127))
-        for (let i = 0; i < 75; i++) figureIcon(110 + (i % 15) * 23, 206 + floor(i / 15) * 22, i < n ? '#ffffff' : '#ffffff30')
-        I.label('about 75 falls a year', 270, 330, 380, 22, '#ffd22e', 6, K)
+        for (let i = 0; i < 75; i++) figureIcon(110 + (i % 15) * 23, 208 + floor(i / 15) * 28, i < n ? '#ffffff' : '#ffffff30')
+        I.label('about 75 falls a year', 270, 354, 380, 22, '#ffd22e', 6, K)
         I.end()
       }
     })
@@ -980,7 +1028,10 @@ function ridge() {
 // ---------- 22 · stations covered (F36, F38) ----------
 // The route reveals from the entrance to the stair head, then its dot blocks glow.
 function routeD(x, z) {
-  return abs(z - HALL.pathZ) < 0.2 && x < HALL.stairX - 0.6 ? x - HALL.x0 : HALL.stairX - HALL.x0 + abs(z - HALL.pathZ)
+  // distance along the route: the main line, the stair-head dots, then the two branches from x = 8.25
+  if (abs(z - HALL.pathZ) < 0.2 && x < HALL.stairX - 0.6) return x - HALL.x0
+  if (abs(z) > 2.6 || (abs(x - 8.25) < 0.1 && abs(z - HALL.pathZ) >= 0.2)) return 8.25 - HALL.x0 + abs(z - HALL.pathZ) + max(0, x - 8.25)
+  return HALL.stairX - HALL.x0 + abs(z - HALL.pathZ)
 }
 function revealBy(handle, keepFn) {
   for (const im of handle.group.children) {
@@ -998,7 +1049,7 @@ function revealBy(handle, keepFn) {
   }
 }
 // commuters walk lanes through the gates; those in the middle lanes go down the stairs
-function hallCrowd(seed, n, f0, f1) {
+function hallCrowd(seed, n, f0, f1, nearX = -1e9) {
   // (the route's own lane at z = 0.7 is left clear so it reads)
   const lanes = [-3.5, -2.5, -1.5, -0.5, 1.9, 2.9, 3.9]
   const people = []
@@ -1008,7 +1059,17 @@ function hallCrowd(seed, n, f0, f1) {
     const out = r(3) < 0.6, stairs = abs(lane) < 2.2
     const far = stairs ? 15.6 : 18.2
     const scale = 0.7 + r(4) * 0.1
-    people.push({ lane, xa: out ? -19 : far, xb: out ? far : -19, f0: mix(f0 - 700, f1, r(5)), v: 1.25 + r(6) * 0.3, scale, j: floor(r(7) * 40), stairs, show: player('h' + seed + '_' + i, scale, true, 512) })
+    const p = { lane, xa: out ? -19 : far, xb: out ? far : -19, f0: mix(f0 - 700, f1, r(5)), v: 1.25 + r(6) * 0.3, scale, j: floor(r(7) * 40), stairs }
+    // leave out anyone who comes nearer the lens than nearX during the shot: a walker heading at
+    // the high camera ended the shot as a giant cropped head under the caption (G4-04)
+    let near = false
+    for (let f = f0; f <= f1 && !near; f++) {
+      const d = (p.v * (f - p.f0)) / 30
+      if (d >= 0 && d <= abs(p.xb - p.xa) && p.xa + Math.sign(p.xb - p.xa) * d < nearX) near = true
+    }
+    if (near) continue
+    p.show = player('h' + seed + '_' + i, scale, true, 512)
+    people.push(p)
   }
   return (f) => {
     const right = V(1, 0, 0).applyQuaternion(cam.quaternion)
@@ -1025,12 +1086,12 @@ function hallCrowd(seed, n, f0, f1) {
 }
 function coverage() {
   const hall = concourse()
-  const crowd = hallCrowd(41, 34, 3289, 3425)
+  const crowd = hallCrowd(41, 34, 3289, 3425, -7.5)
   const dots = glowFeatures(scene, hall.tiles, (key) => key === 'dot5:dot')
   return () => {
     const a = s(3289, 3425)
     camera(lerp([-15.8, 6.8, 0.7], [-13.2, 4.2, 0.7], a), lerp([4, 0, 0.7], [3, 0.3, 0.7], a), 50)
-    const front = mix(-1, 30, s(3293, 3348))
+    const front = mix(-1, 37, s(3293, 3352))
     revealBy(hall.tiles, (x, z) => routeD(x, z) < front)
     dots(span(3346, 3405, 8))
     crowd(F)
@@ -1083,6 +1144,18 @@ const backdrop = () =>
     d.fillStyle = gr
     d.fillRect(0, 0, w, h)
   }))
+// a flat 2D swatch of each country's tile for the comparison row
+function swatch(kind, cx, cy, w) {
+  const col = kind === 'gbr' ? '#c0453c' : kind === 'usa' ? '#f2c400' : YELLOW
+  I.box(cx - w / 2, cy - w / 2, w, w, col, 3, K, 3)
+  const n = kind === 'kor' ? 5 : kind === 'gbr' ? 6 : 7
+  const p = w / n
+  for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) {
+    const x = cx - w / 2 + p / 2 + i * p, y = cy - w / 2 + p / 2 + j * p
+    if (kind === 'gbr') I.box(x - p * 0.3, y - p * 0.3, p * 0.6, p * 0.6, '#d9645a', 1.5, '#7a2a24', 2)
+    else I.circle(x, y, p * (kind === 'usa' ? 0.3 : 0.34), kind === 'usa' ? '#ffd84a' : '#ffe066', 1.5, '#8a6a00')
+  }
+}
 function worldShot() {
   world(false, 0)
   scene.fog = null
@@ -1095,11 +1168,13 @@ function worldShot() {
     { kind: 'gbr', lon: -1.6, lat: 52.6, name: 'United Kingdom', sub: 'red blister paving', f: 3550 },
     { kind: 'usa', lon: -98, lat: 39, name: 'United States', sub: 'truncated domes', f: 3590 },
   ].map((o) => ({ ...o, g: sampleTile(o.kind) }))
-  const lonC = () => 138 + (128 - 138) * s(3488, 3512) + (5 - 128) * s(3518, 3554) + (-96 - 5) * s(3558, 3594)
+  const lonC = () => 138 + (128 - 138) * s(3488, 3512) + (5 - 128) * s(3518, 3554) + (-96 - 5) * s(3558, 3594) - 6 * s(3590, 3632)
   const latC = () => mix(36, 30, s(3470, 3512)) + (46 - 30) * s(3518, 3554) + (36 - 46) * s(3558, 3594)
   return () => {
-    const D = mix(2.3, 4.9, s(3468, 3530))
-    camera([0, -0.32, D], [0, -0.32, 0], 40)
+    const D = mix(2.3 + 0.2 * s(3418, 3476), 4.9, s(3468, 3530)) + 0.15 * s(3590, 3632)
+    // close on Japan, centred, then lift the globe to leave room for the labels and comparison row (G4-11)
+    const cy = mix(0, -0.32, s(3468, 3530))
+    camera([0, cy, D], [0, cy, 0], 40)
     gl.face(lonC(), latC())
     gl.glow(s(3431, 3446))
     const marks = []
@@ -1121,7 +1196,8 @@ function worldShot() {
       if (kj > 0) {
         const [x, y] = screen(jp0.x, jp0.y, jp0.z)
         I.fade(kj)
-        I.label('Japan · 1967', x, y - 70, 220, 26, '#ffd22e', 7, K)
+        // over the Pacific, south-east of the islands, not on them (G4-11)
+        I.label('Japan · 1967', min(420, x + 110), y + 150, 220, 26, '#ffd22e', 7, K)
         I.end()
       }
       for (const [o, p, k] of marks) {
@@ -1131,6 +1207,17 @@ function worldShot() {
         I.label(o.sub, max(110, min(430, x)), y + 44, 260, 16, '#ffd22e', 5, K)
         I.end()
       }
+      // a comparison row fills in as each sample appears, so the shot ends on all three side by side (G4-16)
+      S.forEach((o, i) => {
+        const k = pop(o.f, o.f + 10)
+        if (k <= 0) return
+        const cx = 100 + i * 170, cy = 742
+        I.fade(min(1, k))
+        I.box(cx - 74, cy - 58, 148, 112, '#ffffffee', 3, K, 10)
+        swatch(o.kind, cx, cy - 14, 64)
+        I.label({ kor: 'South Korea', gbr: 'United Kingdom', usa: 'United States' }[o.kind], cx, cy + 38, 140, 15, '#2a2630', 0, K)
+        I.end()
+      })
       const kc = span(3425, 3618, 6)
       I.fade(kc)
       I.label('Map data: Natural Earth', 450, 940, 170, 12, '#ffffff', 3, K)
@@ -1201,18 +1288,28 @@ function stopped(tr) {
   tr.open(0)
 }
 // the traveller as he stood at the end of cane-stop: on the dots, cane tip just ahead of his feet
-function standing(trav, opt = {}) {
+// z: where he stands; tipZ: where the cane tip rests (0.82 = on the dots ahead of him, 1.21 = the ridge)
+function standing(trav, opt = {}, z = 1.0, tipZ = 0.82) {
   const right = V(1, 0, 0).applyQuaternion(cam.quaternion)
   const k = 0.74 * 0.0076
-  const dz = (0.82 - 1.0) * right.z
-  trav(TX, 0, 1.0, { dir: 1, em: 'calm', look: 0.15, down: 0.25, ...caneOpt(dz / k, 0), ...opt })
+  const dz = (tipZ - z) * right.z
+  trav(TX, 0, z, { dir: 1, em: 'calm', look: 0.15, down: 0.25, ...caneOpt(dz / k, 0), ...opt })
 }
+// After finding the ridge he takes one step back behind it, onto the safe side, and waits there (G4-10)
+const BEHIND = 1.5, RIDGE = 1.21
+const stepBack = () => s(4066, 4096)
 function returnShot() {
   day(0.0028)
   const pl = platform()
   const tr = train(scene)
   const crowdA = busy(23, 30, [-26, 26, 3.8, 8.2], 3824, 3913)
-  const crossers = walkers(CROSS.map((c) => ({ ...c, f0: c.f0 + 3734, v: 1.35, res: 768, d1: 6 })), 29)
+  // commuters cut diagonally across the strip in the mid-ground, away from him (G4-12)
+  const XC = [-2.4, -3.3, -4.1, -5.0, -5.8, -6.9, -7.7, -8.8, -9.6]
+  const crossers = walkers(XC.map((xc, i) => {
+    const fc = 3830 + ((i * 37) % 80), a = PI - 0.35, dS = 0.6 / sin(0.35)
+    return { x: xc - cos(a) * dS, z: 0.45, a, f0: fc - (dS / 1.3) * 30, v: 1.3, res: 640 }
+  }), 29)
+  crossers.cull(3824, 3913, (x, z) => Math.hypot(x - TX, z - 1.0) < 1.1 || x > TX - 0.8)
   const trav = actor('traveller', 0.74, 768)
   return () => {
     camera([5.6, 0.34, 1.62], [-4, 0.42, 0.95], 50)
@@ -1228,10 +1325,8 @@ function returnRidge() {
   const pl = platform({ near: [-3, 6, -1, 4] })
   const tr = train(scene)
   const cane = cane3D(scene)
-  const shoes = [shoe3D(scene), shoe3D(scene)]
-  const legM = mat('#26365e')
-  const legs = [0, 1].map(() => cyl(scene, legM, 0, 0, 0, 0.055, 1.0, 'y', 14, 1.12))
-  legs.forEach((l) => outline(l, 0.06))
+  // inked stick legs like the 2D rig's (a navy trouser cylinder did not match him, G1-15)
+  const shoes = [shoe3D(scene, undefined, 1.2), shoe3D(scene, undefined, 1.2)]
   const dots = glowFeatures(scene, pl.tiles, (key, [x, z]) => key === 'edge:dot' && abs(x - 1.5) < 0.46 && z < 1.3)
   const bars = glowFeatures(scene, pl.tiles, (key, [x, z]) => key === 'edge:barx' && x > 0.3 && x < 2.7 && z < 1.4)
   const hand = V(1.3, 0.86, 1.32)
@@ -1242,12 +1337,13 @@ function returnRidge() {
     ;[1.38, 1.62].forEach((x, i) => {
       shoes[i].position.set(x, 0.0065, 1.02)
       shoes[i].rotation.set(0, PI / 2, 0)
-      legs[i].position.set(x, 0.13 + 0.5, 1.08)
     })
     // the tip rests on the dots, taps once, then sweeps back onto the single bar
     const sweep = s(3986, 4000)
     const tap = F > 3958 && F < 3972 ? 0.025 * sin(((F - 3958) / 14) * PI) : F > 3986 && F < 4000 ? 0.03 * sin(sweep * PI) : 0
-    const tip = V(mix(1.17, 1.15, sweep), 0.0065 + tap, mix(0.9, 1.21, sweep))
+    // the tip rests on the dots just right of his right shoe, where neither leg hides it from the
+    // lens (G4-06), then sweeps back onto the single bar
+    const tip = V(mix(1.76, 1.15, sweep), 0.0065 + tap, mix(0.92, RIDGE, sweep))
     cane.position.copy(tip)
     cane.quaternion.setFromUnitVectors(V(0, 1, 0), hand.clone().sub(tip).normalize())
     dots(span(3956, 3992, 6))
@@ -1307,7 +1403,8 @@ function memory(i, k, cx, cy) {
     I.line(cx, cy - 11, cx, cy + 14, '#4b7d6a', 7)
     I.line(cx, cy + 14, cx - 7, cy + 34, K, 3.5)
     I.line(cx, cy + 14, cx + 7, cy + 34, K, 3.5)
-    I.box(cx + 8, cy - 8, 20, 16, '#b23a3a', 3, K, 2)
+    I.box(cx + 8, cy - 8, 20, 16, '#f4efe2', 3, K, 2)
+    I.line(cx + 18, cy - 8, cx + 18, cy + 8, K, 2)
   }
   I.end()
 }
@@ -1316,49 +1413,121 @@ function returnMessage() {
   const pl = platform()
   const tr = train(scene)
   const trav = actor('traveller', 0.74, 768)
-  const crowd = busy(31, 34, [-30, 30, 2.1, 7.8], 4055, 4311)
+  // the crowd streams past along the platform side, clear of him (G4-07); at z ≥ 2.5 anyone near
+  // the lens is already outside the frame, so no one needs a keep-out
+  // Straight, level paths: busy()'s slight heading jitter drifted walkers across z into the lens.
+  const specs = []
+  for (let i = 0; i < 48; i++) {
+    const r = (q) => rand(31 * 17 + i * 13 + q), back = r(1) < 0.5
+    specs.push({ x: back ? 14 : -40, z: mix(2.5, 3.9, r(2)), a: back ? PI : 0, f0: mix(4055 - 900, 4311, r(4)), v: 1.2 + r(5) * 0.35 })
+  }
+  const crowd = walkers(specs, 31)
+  // and, for the whole shot, drop anyone who would come into frame closer than 3.8 m
+  crowd.cull(4055, 4311, (x, z, f) => {
+    const cx = mix(6.4, 5.3, s(4055, 4240, f)), tz = mix(1.0, 1.25, s(4066, 4096, f))
+    const fx = TX - cx, fz = tz - 1.4, n = Math.hypot(fx, fz)
+    const depth = ((x - cx) * fx + (z - 1.4) * fz) / n, lat = abs((x - cx) * -fz + (z - 1.4) * fx) / n
+    return depth > 0 && depth < 3.8 && lat < depth * 0.216 + 0.45
+  })
   return () => {
-    const a = s(4055, 4311)
-    camera([mix(6.4, 4.8, a), 1.2, 1.4], [TX, 0.95, 1.0], 42)
+    // the push-in stops early so his feet and the cane tip stay above the caption (G4-08)
+    const a = s(4055, 4240), back = stepBack(), z = mix(1.0, BEHIND, back)
+    camera([mix(6.4, 5.3, a), 1.2, 1.4], [TX, 0.95, mix(1.0, 1.25, back)], 42)
     stopped(tr)
-    crowd(F, (x, z) => abs(x - cam.position.x) < 1.8 && z < 2.8)
-    standing(trav, { em: F > 4140 ? 'smile' : 'calm' })
+    crowd(F)
+    standing(trav, { em: F > 4140 ? 'smile' : 'calm', walk: (z - 1.0) * strideK(0.74) }, z, RIDGE)
     fx.push(() => {
-      const [hx, hy] = screen(TX, 1.45, 1.0)
-      const slots = [[110, 190, 4172], [270, 170, 4240], [430, 190, 4266]]
+      // the trail starts above his head, never across his hair (G4-08)
+      const [hx, hy] = screen(TX, 1.78, z)
+      const slots = [[110, 108, 4172], [270, 92, 4240], [430, 108, 4266]]
       const out = 1 - s(4296, 4311)
       slots.forEach(([x, y, f0], i) => {
         const k = pop(f0, f0 + 12) * out
         if (k <= 0) return
         // a dotted trail from his head
         I.fade(min(1, k) * 0.8)
-        for (let j = 1; j <= 4; j++) I.circle(mix(hx, x, j / 5), mix(hy - 20, y + 70, j / 5), 3 + j, '#fff8e8', 2)
+        for (let j = 1; j <= 4; j++) I.circle(mix(hx, x, j / 5), mix(hy, y + 70, j / 5), 3 + j, '#fff8e8', 2)
         I.end()
         memory(i, k, x, y)
       })
     })
-    return [head(TX, 0, 1.0, 0.74, 26, 'traveller')]
+    return [head(TX, 0, z, 0.74, 26, 'traveller')]
   }
+}
+// Hollow out the first car around one door so the open doorway shows a lit interior, not a solid shell.
+// Car-local axes: x along the car, z = +1.475 is the platform face, the shell spans y -0.9..2.6.
+function trainInterior(tr, dx) {
+  const car = tr.g.children[0]
+  const shell = car.children[0]
+  shell.visible = false
+  const body = shell.material
+  const x0 = -10, x1 = 10, h0 = -0.9, h1 = 2.6, zo = 1.475, a = dx - 2.4, b = dx + 2.4
+  const slab = (m, xa, xb, ya, yb, za, zb) => box(car, m, (xa + xb) / 2, (ya + yb) / 2, (za + zb) / 2, xb - xa, yb - ya, zb - za)
+  // solid shell either side of the hollow section
+  slab(body, x0, a, h0, h1, -zo, zo)
+  slab(body, b, x1, h0, h1, -zo, zo)
+  // the platform-side wall with the door hole (1.3 m × 1.85 m)
+  slab(body, a, dx - 0.65, h0, h1, zo - 0.06, zo)
+  slab(body, dx + 0.65, b, h0, h1, zo - 0.06, zo)
+  slab(body, dx - 0.65, dx + 0.65, 1.875, h1, zo - 0.06, zo)
+  slab(body, dx - 0.65, dx + 0.65, h0, 0.025, zo - 0.06, zo)
+  // far wall, floor, ceiling and end bulkheads, seen from inside
+  const wall = mat('#e7e3da', { emissive: '#3a352c', emissiveIntensity: 0.35 })
+  slab(wall, a, b, h0, h1, -zo, -zo + 0.06)
+  slab(wall, a - 0.02, a, h0, h1, -zo, zo)
+  slab(wall, b, b + 0.02, h0, h1, -zo, zo)
+  slab(body, a, b, h0, 0.02, -zo + 0.06, zo - 0.06)
+  tbox(car, pmat('large_grey_tiles', { tint: '#8f9096' }), dx, 0.03, 0, b - a, 0.02, 2 * zo - 0.14, 0.6)
+  slab(mat('#f3f1ea', { emissive: '#fff4dc', emissiveIntensity: 0.55 }), a, b, 2.2, h1, -zo + 0.06, zo - 0.06)
+  for (const zz of [-0.55, 0.55]) slab(basic('#fffbea'), a + 0.2, b - 0.2, 2.17, 2.2, zz - 0.07, zz + 0.07)
+  // far-side windows with the city beyond, longitudinal seats, grab poles and straps
+  const pane = mat('#47566a', { emissive: '#6f86a6', emissiveIntensity: 0.5 })
+  for (const wx of [dx - 1.55, dx + 1.55]) slab(pane, wx - 0.75, wx + 0.75, 0.95, 1.8, -zo + 0.06, -zo + 0.08)
+  const seat = mat('#38589c'), seatBack = mat('#2f4a85')
+  for (const [sa, sb] of [[a + 0.1, dx - 0.75], [dx + 0.75, b - 0.1]]) {
+    slab(seat, sa, sb, 0.38, 0.5, -zo + 0.06, -zo + 0.56)
+    slab(seatBack, sa, sb, 0.5, 0.95, -zo + 0.06, -zo + 0.18)
+    slab(mat('#8a8f98'), sa, sb, 0.03, 0.38, -zo + 0.12, -zo + 0.5)
+  }
+  const steel = new T.MeshStandardMaterial({ color: '#d9dde3', metalness: 0.8, roughness: 0.25 })
+  for (const px of [dx - 0.72, dx + 0.72]) cyl(car, steel, px, 1.1, zo - 0.35, 0.02, 2.2)
+  cyl(car, steel, dx, 1.95, -0.2, 0.015, 4.6, 'x')
+  for (let i = -6; i <= 6; i++) if (abs(i) > 1) {
+    cyl(car, mat('#cfd3d8'), dx + i * 0.35, 1.84, -0.2, 0.006, 0.2)
+    const ring = new T.Mesh(new T.TorusGeometry(0.05, 0.008, 6, 16), mat('#e9e2c8'))
+    ring.position.set(dx + i * 0.35, 1.69, -0.2)
+    car.add(ring)
+  }
+  // the old flat "opening" plate at this door is no longer needed
+  for (const o of car.children) if (abs(o.position.x - dx) < 0.01 && abs(o.position.z - 1.43) < 0.01) o.visible = false
 }
 function doorsOpen() {
   day(0.0028)
   const pl = platform()
   const tr = train(scene)
+  // the door in front of him: car 0, door at car-local x 2.55 (world x 1.5 when the front stops at 8.95)
+  trainInterior(tr, 2.55)
   const trav = actor('traveller', 0.74, 768)
   const crowdA = busy(5, 18, [-30, 30, 3.2, 8.4], 4311, 4453)
-  const spill = new T.PointLight('#ffe9c8', 0, 6, 1.6)
-  spill.position.set(TX, 1.1, -0.2)
+  // warm light inside the car, plus a soft spill through the doorway onto the strip
+  const inside = new T.PointLight('#fff1d8', 0, 7, 1.4)
+  inside.position.set(TX, 1.9, -1.75)
+  scene.add(inside)
+  const spill = new T.PointLight('#ffe9c8', 0, 4, 1.8)
+  spill.position.set(TX, 1.2, -0.5)
   scene.add(spill)
   return () => {
     // three-quarter view: him and the door in front of him both in frame
-    camera([4.6, 1.3, 3.4], [1.3, 0.9, 0.4], 44)
+    // pulled back along the same three-quarter line so he (now behind the ridge) and the door both fit
+    camera([6.0, 1.5, 4.6], [1.5, 0.9, 0.65], 44)
     tr.at(8.95)
     const k = s(4418, 4433)
     tr.open(k)
-    spill.intensity = 9 * k
+    inside.intensity = 2.5 + 3 * k
+    spill.intensity = 2.2 * k
     crowdA(F)
-    standing(trav, { em: F > 4436 ? 'smile' : 'calm', look: F > 4430 ? 0.05 : 0.15 })
-    return [head(TX, 0, 1.0, 0.74, 26, 'traveller'), sightline(cam, 'traveller', V(TX, 1.0, 1.0), 40, [pl.solid])]
+    standing(trav, { em: F > 4436 ? 'smile' : 'calm', look: F > 4430 ? 0.05 : 0.15 }, BEHIND, RIDGE)
+    return [head(TX, 0, BEHIND, 0.74, 26, 'traveller'), sightline(cam, 'traveller', V(TX, 1.0, BEHIND), 40, [pl.solid])]
   }
 }
 

@@ -100,8 +100,14 @@ for k, p in enumerate(phr):
     if k + 1 < len(phr): end = min(end, round(times[phr[k + 1][0]][0] * FPS))
     end = min(end, DUR)
     phrases.append({'start': start, 'end': end, 'text': ' '.join(clean[i] for i in p)})
-for a, b in zip(phrases, phrases[1:]): assert a['end'] <= b['start'], (a, b)
 plan = json.load(open('story/shots.json'))
+# a phrase that runs a few frames past a cut would jump to the next shot's caption band for a
+# frame or two (G1-12, G2-13): end it on the cut instead
+cuts = [s['cut'] for s in plan.get('scenes', plan.get('shots', []))][1:]
+for q in phrases:
+    for c in cuts:
+        if q['start'] < c < q['end'] and q['end'] - c <= 10: q['end'] = c
+for a, b in zip(phrases, phrases[1:]): assert a['end'] <= b['start'], (a, b)
 plan['phrases'] = phrases
 plan['durationInFrames'] = DUR
 json.dump(plan, open('assets/timing.json', 'w'), indent=1, ensure_ascii=False)

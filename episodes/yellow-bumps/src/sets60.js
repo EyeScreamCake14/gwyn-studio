@@ -3,7 +3,7 @@
 import {
   T, I, scene, PI, TAU, V, C, sin, cos, abs, min, max, floor, group, box, cyl, ball, plate, mesh, mat, basic, texture, halo, batch, rand, clamp, mix, keep, beam,
 } from './world.js'
-import { pmat, tbox, tplane, building, cityRing, mountains, tex, metricBox } from './photo.js'
+import { pmat, tbox, tslab, tplane, building, cityRing, mountains, tex, metricBox, photos } from './photo.js'
 import { K, YELLOW, GREY, soft, outline, tiles, signTex, room, day } from './kit.js'
 
 // ---------- daylight views through windows ----------
@@ -96,7 +96,7 @@ export function greyBlock(p, x, y, z, rot = 0, o = {}) {
   g.rotation.set(o.rx ?? 0, rot, o.rz ?? 0)
   const h = tiles(g, [{ x: 0, z: 0, kind: o.kind ?? 'grey49', tint: o.tint }], { top: 0.06 })
   // the block is 6 cm thick
-  tbox(g, pmat(o.kind === 'y36' ? 'concrete_floor' : 'dirty_concrete', { tint: o.kind === 'y36' ? YELLOW : GREY }), 0, 0.02, 0, 0.296, 0.06, 0.296, 0.6)
+  tbox(g, pmat(o.kind === 'y36' ? 'concrete_floor' : 'dirty_concrete', { tint: o.body ?? (o.kind === 'y36' ? YELLOW : GREY) }), 0, 0.02, 0, 0.296, 0.06, 0.296, 0.6)
   return { g, h }
 }
 
@@ -104,32 +104,35 @@ export function greyBlock(p, x, y, z, rot = 0, o = {}) {
 // A national highway along x (z = -6..6), pavements beyond, wooden shophouses, poles and
 // wires, and green hills closing every view. era: '1960s', '1967' or 'today'.
 export function street60(era = '1960s', o = {}) {
-  day(era === 'today' ? 0.004 : 0.0045, 1)
+  // light haze only: heavy fog turned the ground at the foot of the hills into a sky-coloured band
+  day(0.0021, 1)
   const root = group()
   const solid = group(root)
   const now = era === 'today'
   const road = pmat(now ? 'asphalt_02' : 'worn_asphalt', { tint: now ? '#9a9ca4' : '#a7a49c', rough: 0.9 })
-  tbox(solid, road, 0, -0.05, 0, 900, 0.1, 12, 3)
+  tslab(solid, road, 0, -0.05, 0, 900, 0.1, 12, 3)
   const pave = pmat(now ? 'large_grey_tiles' : 'dirty_concrete', { tint: now ? '#cfcac0' : '#a89e8f' })
   for (const zc of [7.5, -7.5]) {
-    tbox(solid, pave, 0, 0.07, zc, 900, 0.14, 3, now ? 1.2 : 2)
-    tbox(solid, pmat('grey_plaster', { tint: '#c9c6be' }), 0, 0.08, zc - Math.sign(zc) * 1.45, 900, 0.16, 0.14, 1)
+    tslab(solid, pave, 0, 0.07, zc, 900, 0.14, 3, now ? 1.2 : 2)
+    tslab(solid, pmat('grey_plaster', { tint: '#c9c6be' }), 0, 0.08, zc - Math.sign(zc) * 1.45, 900, 0.16, 0.14, 1)
   }
   // verge, side lanes and fields beyond the houses
-  tbox(solid, pmat('sparse_grass', { tint: '#9fb37a' }), 0, -0.06, 0, 1400, 0.1, 1400, 4)
-  for (const zc of [12.5, -12.5]) tbox(solid, pmat('dirt', { tint: '#b8a68a' }), 0, -0.04, zc, 900, 0.1, 7, 2)
+  // grass only beyond the road: a layer hidden 1 cm under the asphalt z-fought through it (G2-05)
+  for (const sd of [1, -1]) tslab(solid, pmat('sparse_grass', { tint: '#9fb37a' }), 0, -0.08, sd * 356, 1400, 0.1, 700, 4)
+  for (const zc of [12.5, -12.5]) tslab(solid, pmat('dirt', { tint: '#b8a68a' }), 0, -0.03, zc, 900, 0.1, 7, 2)
   // lane markings and the zebra crossing
   const paint = mat('#f1efe6')
   for (let i = -40; i < 40; i++) if (abs(i * 6) > 6) box(solid, paint, i * 6, 0.003, 0, 3, 0.006, 0.14)
   for (let k = -5; k <= 5; k++) box(solid, paint, 0, 0.004, k * 1.0 + 0.0, 3.2, 0.006, 0.5)
   // houses and shops along both sides
   for (let side of [1, -1])
-    for (let i = -14; i < 14; i++) {
+    for (let i = -28; i < 28; i++) {
       if (abs(i) < 1 && side > 0 && o.gap) continue
       const x = i * 9 + rand(i * 3 + side) * 2,
         w = 7 + rand(i + side * 5) * 1.6,
         h = 5.6 + rand(i * 7 + side) * 1.4
-      if (now && rand(i * 11 + side) < 0.55) building(root, x, side * 14, w, 8, 8 + rand(i) * 16, floor(rand(i * 5) * 5), i + 20, 0.08)
+      // present-day Okayama: modern facades only, no 1960s wooden shophouses (FW-03)
+      if (now) building(root, x, side * 14, w, 8, 7 + rand(i * 13 + side) * 17, floor(rand(i * 5 + side) * 5), i + 20, 0.08)
       else shophouse(root, x, side * 13, w, 6, h, i * 3 + side, side)
     }
   // utility poles and wires
@@ -144,7 +147,7 @@ export function street60(era = '1960s', o = {}) {
       }
     }
   // green hills ring the town (Okayama sits on a plain ringed by low hills)
-  mountains(root, 0, 0, 260, 3, 35, 120, { depth: 220, haze: 0.0026, hazeColor: '#b4c8dc', moon: 0.55, cover: 'sparse_grass', coverTint: '#7fae62', rockTex: 'dirt', rock: '#a79c84', tile: 40 })
+  mountains(root, 0, 0, 290, 3, 35, 120, { depth: 220, haze: 0.0016, hazeColor: '#b9cde3', moon: 0.55, cover: 'sparse_grass', coverTint: '#7fae62', rockTex: 'dirt', rock: '#a79c84', tile: 40 })
   batch(solid)
   return { root, solid }
 }
@@ -181,9 +184,20 @@ export function shophouse(p, x, z, w, d, h, seed = 0, side = 1) {
   return g
 }
 // A generic rounded 1960s saloon (no make or badge). Faces +x.
+// glossy paint: a canvas gradient with a horizon reflection line stands in for an environment map
+const paints = {}
+function paintTex(col) {
+  return (paints[col] ??= texture(16, 256, (d, w, h) => {
+    const c = C(col), hi = '#' + c.clone().lerp(C('#ffffff'), 0.45).getHexString(), lo = '#' + c.clone().multiplyScalar(0.62).getHexString()
+    const gr = d.createLinearGradient(0, 0, 0, h)
+    gr.addColorStop(0, hi); gr.addColorStop(0.42, '#' + c.getHexString()); gr.addColorStop(0.47, hi)
+    gr.addColorStop(0.5, '#' + c.clone().multiplyScalar(0.8).getHexString()); gr.addColorStop(1, lo)
+    d.fillStyle = gr; d.fillRect(0, 0, w, h)
+  }))
+}
 export function car60(p, col = '#b8cfc4') {
   const g = group(p)
-  const paint = new T.MeshStandardMaterial({ color: col, roughness: 0.35, metalness: 0.15 })
+  const paint = new T.MeshStandardMaterial({ color: '#ffffff', map: paintTex(col), roughness: 0.3, metalness: 0.1 })
   const lower = box(g, paint, 0, 0.55, 0, 4.1, 0.55, 1.5)
   outline(lower, 0.012)
   const cab = box(g, paint, -0.2, 1.05, 0, 2.1, 0.5, 1.36)
@@ -196,10 +210,26 @@ export function car60(p, col = '#b8cfc4') {
   box(g, chrome, -2.08, 0.38, 0, 0.1, 0.12, 1.56)
   const lamp = mat('#fffbe0', { emissive: '#fff4c0', emissiveIntensity: 0.8 })
   for (const s of [-1, 1]) ball(g, lamp, 2.06, 0.62, s * 0.55, 0.03, 0.09, 0.09)
+  // period detail: grille, side chrome strip, door seams and handles, window pillars, plain plates, tail lamps
+  const seam = mat('#1e1c22')
+  box(g, new T.MeshStandardMaterial({ color: '#2a2c32', metalness: 0.6, roughness: 0.3 }), 2.06, 0.55, 0, 0.02, 0.18, 0.78)
+  for (let i = 0; i < 5; i++) box(g, chrome, 2.075, 0.48 + i * 0.035, 0, 0.01, 0.012, 0.78)
+  for (const sd of [-1, 1]) {
+    box(g, chrome, 0, 0.7, sd * 0.756, 4.0, 0.03, 0.006)
+    for (const dx of [-1.05, 0.25]) box(g, seam, dx, 0.82, sd * 0.757, 0.012, 1.0, 0.004)
+    for (const dx of [-0.85, 0.45]) box(g, chrome, dx, 0.74, sd * 0.762, 0.12, 0.025, 0.012)
+    box(g, paint, -0.4, 1.06, sd * 0.692, 0.06, 0.42, 0.012)
+    box(g, mat('#c0262a', { emissive: '#ff3030', emissiveIntensity: 0.4 }), -2.06, 0.64, sd * 0.58, 0.02, 0.1, 0.16)
+  }
+  for (const sx of [-1, 1]) {
+    box(g, '#f2efe6', sx * 2.12, 0.42, 0, 0.012, 0.11, 0.3)
+    box(g, '#3a3f48', sx * 2.125, 0.42, 0, 0.004, 0.07, 0.24)
+  }
+  box(g, '#121116', 0, 0.2, 0, 3.6, 0.16, 1.3)
   const wheels = []
   for (const a of [-1.35, 1.35]) for (const s of [-1, 1]) {
-    const wh = cyl(g, '#1c1a20', a, 0.3, s * 0.72, 0.3, 0.2, 'z', 16)
-    cyl(g, chrome, a, 0.3, s * 0.83, 0.14, 0.02, 'z', 12)
+    const wh = cyl(g, '#1c1a20', a, 0.3, s * 0.72, 0.3, 0.2, 'z', 32)
+    cyl(g, chrome, a, 0.3, s * 0.83, 0.14, 0.02, 'z', 24)
     wheels.push(wh)
   }
   return { g, wheels, spin(d) { for (const w of wheels) w.rotation.y = d / 0.3 } }
@@ -207,19 +237,19 @@ export function car60(p, col = '#b8cfc4') {
 
 // ---------- 1970 platform (Abikochō, Osaka; shown in a sepia archival grade) ----------
 export function platform70() {
-  day(0.004)
+  day(0.003)
   const root = group()
   const solid = group(root)
-  tbox(solid, pmat('dirty_concrete', { tint: '#9d9588' }), 0, -0.05, 3.5, 160, 0.1, 7, 2)
-  tbox(solid, pmat('concrete_floor', { tint: '#b9b2a4' }), 0, -0.05 + 0.002, 0.15, 160, 0.1, 0.3, 1)
-  tbox(solid, pmat('dirty_concrete', { tint: '#8f897d' }), 0, -0.6, -0.12, 160, 1.1, 0.24, 1)
+  tslab(solid, pmat('dirty_concrete', { tint: '#9d9588' }), 0, -0.05, 3.5, 160, 0.1, 7, 2)
+  tslab(solid, pmat('concrete_floor', { tint: '#b9b2a4' }), 0, -0.05 + 0.002, 0.15, 160, 0.1, 0.3, 1)
+  tslab(solid, pmat('dirty_concrete', { tint: '#8f897d' }), 0, -0.6, -0.12, 160, 1.1, 0.24, 1)
   // track
-  tbox(solid, pmat('rocky_gravel', { tint: '#9a948a' }), 0, -1.32, -1.75, 800, 0.2, 3.5, 1.2)
+  tslab(solid, pmat('rocky_gravel', { tint: '#9a948a' }), 0, -1.32, -1.75, 800, 0.2, 3.5, 1.2)
   const n = 400
   const sl = new T.InstancedMesh(metricBox(0.24, 0.14, 2.1, 1), pmat('japanese_cedar_planks', { tint: '#6a5848' }), n)
   for (let i = 0; i < n; i++) sl.setMatrixAt(i, new T.Matrix4().setPosition(-120 + i * 0.6, -1.2, -1.75))
   root.add(sl)
-  for (const dz of [-0.5335, 0.5335]) box(solid, '#7a746e', 0, -1.13, -1.75 + dz, 800, 0.14, 0.07)
+  for (const dz of [-0.5335, 0.5335]) for (let x0 = -400; x0 < 400; x0 += 25) box(solid, '#7a746e', x0 + 12.5, -1.13, -1.75 + dz, 25, 0.14, 0.07)
   // wooden canopy on posts, benches and a station name board in Japanese (the real station name)
   const wood = pmat('japanese_cedar_planks', { tint: '#8a6a4e' })
   tbox(solid, roofM(), 0, 3.7, 3.5, 60, 0.12, 6, 1)
@@ -243,8 +273,23 @@ export function platform70() {
     d.fillRect(20, 168, W - 40, 6)
   })), 0, 1.6, -0.06, 1.9, 0.72)
   board.rotation.y = PI
+  // ground all round, so the town stands on something and no view finds the sky under it (G3-01, G3-02):
+  // a retaining wall and yard beyond the track, the street behind, and ground past the platform ends
+  const yard = pmat('dirt', { tint: '#a99c86' })
+  tslab(solid, pmat('dirty_concrete', { tint: '#8f897d' }), 0, -0.71, -3.62, 800, 1.42, 0.24, 1)
+  tslab(solid, yard, 0, -0.05, -3.74 - 200, 800, 0.1, 400, 2)
+  tslab(solid, pmat('worn_asphalt', { tint: '#a7a49c' }), 0, -0.05, 7 + 200, 800, 0.1, 400, 3)
+  for (const sx of [-1, 1]) {
+    tslab(solid, yard, sx * (80 + 160), -0.05, 3.5, 320, 0.1, 7, 2)
+    tslab(solid, pmat('dirty_concrete', { tint: '#8f897d' }), sx * (80 + 160), -0.6, -0.12, 320, 1.1, 0.24, 1)
+  }
+  // houses across both ends of the line close the view down the platform
+  for (const sx of [-1, 1]) for (const zc of [-14, -7, 3.5, 10.5, 17.5]) {
+    const h = shophouse(root, sx * (98 + rand(zc + 40) * 4), zc, 7, 6, 6 + rand(zc) * 2, zc + 120 + sx, 1)
+    h.rotation.y = sx * PI / 2
+  }
   // low-rise town beyond the tracks and behind the platform
-  for (let i = -10; i < 10; i++) {
+  for (let i = -24; i < 24; i++) {
     shophouse(root, i * 9, -9, 7, 6, 6 + rand(i) * 2, i + 50, 1)
     shophouse(root, i * 9 + 4, 15, 7, 6, 6 + rand(i + 3) * 2, i + 80, -1)
   }
@@ -260,17 +305,30 @@ export function monument(p, x, z, ry = 0) {
   const base = tbox(g, pmat('granite_tile', { tint: '#8a8a8e' }), 0, 0.15, 0, 1.5, 0.3, 0.9, 0.6)
   const stone = tbox(g, pmat('granite_tile', { tint: '#5a5c64', rough: 0.4 }), 0, 0.95, 0, 1.15, 1.3, 0.32, 0.6)
   outline(stone, 0.01)
+  // polished granite face with incised lettering: a photo of granite, darkened, then each line
+  // cut in with a shadow above and a light edge below (G4-17)
   plate(g, basic('#ffffff', signTex('stone', 512, 576, (d, W, H) => {
-    d.fillStyle = '#4c4e56'
+    const ph = photos.granite_tile_diff
+    if (ph) for (let y = 0; y < H; y += 256) for (let x = 0; x < W; x += 256) d.drawImage(ph, 0, 0, ph.width / 2, ph.height / 2, x, y, 256, 256)
+    d.globalCompositeOperation = 'multiply'
+    d.fillStyle = '#5b5e68'
     d.fillRect(0, 0, W, H)
-    d.fillStyle = '#e9e4d6'
+    d.globalCompositeOperation = 'source-over'
+    const gl = d.createLinearGradient(0, 0, W, H)
+    gl.addColorStop(0, '#ffffff22'); gl.addColorStop(0.45, '#ffffff00'); gl.addColorStop(1, '#00000033')
+    d.fillStyle = gl
+    d.fillRect(0, 0, W, H)
     d.textAlign = 'center'
-    d.font = '900 66px "WenQuanYi Zen Hei", sans-serif'
-    d.fillText('点字ブロック', W / 2, 150)
-    d.fillText('発祥の地', W / 2, 236)
-    d.font = '700 36px "WenQuanYi Zen Hei", sans-serif'
-    d.fillText('ここから世界へ', W / 2, 380)
-    d.fillText('ここから未来へ', W / 2, 432)
+    const cut = (t, y, font) => {
+      d.font = font
+      d.fillStyle = '#16171c'; d.fillText(t, W / 2 - 1, y - 2)
+      d.fillStyle = '#c9c4b8'; d.fillText(t, W / 2 + 1, y + 2)
+      d.fillStyle = '#ece6d6'; d.fillText(t, W / 2, y)
+    }
+    cut('点字ブロック', 150, '900 66px "WenQuanYi Zen Hei", sans-serif')
+    cut('発祥の地', 236, '900 66px "WenQuanYi Zen Hei", sans-serif')
+    cut('ここから世界へ', 380, '700 36px "WenQuanYi Zen Hei", sans-serif')
+    cut('ここから未来へ', 432, '700 36px "WenQuanYi Zen Hei", sans-serif')
   }), { transparent: false }), 0, 0.95, 0.165, 1.05, 1.18)
   // an early grey block set into the ground in front (described as original by one source)
   tiles(g, [{ x: 0, z: 0.75, kind: 'grey49' }], { top: 0.006 })

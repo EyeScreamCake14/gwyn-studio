@@ -2,15 +2,15 @@
 
 A yellow strip that rush-hour crowds walk over without looking turns out to be a message, invented by an Okayama businessman for people who read the ground.
 
-The traveller (illustrative): short black hair, navy coat, white cane always in his right hand, walks toward the edge from the platform side. The modern platform: an island platform under a long canopy in morning light, grey large-tile floor, edge coping, the yellow dot strip 80–100 cm from the edge with one inner-line bar on the platform side, silver train with a blue stripe, city skyline beyond. Seiichi Miyake: brown suit, short black hair. Saburo Miyake: younger, grey work jacket. Hideyuki Iwahashi: glasses, green jacket. All three are ordinary stick figures, not likenesses. 1960s scenes: worn asphalt, wooden shophouses with grey tiled roofs, utility poles, hills beyond; blocks before 1970 are grey with 7 × 7 domes. 1970 Osaka is shown in a sepia archival grade so block colour is not asserted; from the "yellow" shot on, blocks are yellow (6 × 6 for c.1970, 5 × 5 modern). Maps: Natural Earth for Japan and the world, OpenStreetMap for Okayama, north up. Every surface uses CC0 photo textures at true scale; no edge of the world is ever in view (city rings, hills, ceilings and walls close every view).
+The traveller (illustrative): short black hair, navy coat, white cane always in his left hand (screen right when he faces us), walks toward the edge from the platform side. The modern platform: an island platform under a long canopy in morning light, grey large-tile floor, edge coping, the yellow dot strip 80–100 cm from the edge with one inner-line bar on the platform side, silver train with a blue stripe, city skyline beyond. Seiichi Miyake: brown suit, short black hair. Saburo Miyake: younger, grey work jacket. Hideyuki Iwahashi: glasses, green jacket. All three are ordinary stick figures, not likenesses. 1960s scenes: worn asphalt, wooden shophouses with grey tiled roofs, utility poles, hills beyond; blocks before 1970 are grey with 7 × 7 domes. 1970 Osaka is shown in a sepia archival grade so block colour is not asserted; from the "yellow" shot on, blocks are yellow (6 × 6 for c.1970, 5 × 5 modern). Maps: Natural Earth for Japan and the world, OpenStreetMap for Okayama, north up. Every surface uses CC0 photo textures at true scale; no edge of the world is ever in view (city rings, hills, ceilings and walls close every view).
 
 ## 00:00:00,000 · rush-hour
 
-Morning rush hour on a modern island platform (illustrative, unnamed station). A crowd of commuters strides along and across a yellow dotted strip that runs parallel to the platform edge, 80–100 cm back, with the single inner-line bar on the platform side. Nobody looks down. A Natural Earth locator marks Japan as the word lands. Starts high and wide along the platform under the canopy, city beyond; cranes down to shoe height beside the strip by frame 120 and holds low while feet cross. Platform ambience and footsteps from frame 0; a distant departure melody; footstep hits matched to planted feet near the lens. Japan locator legible by frame 70 and clear of the caption; feet visibly land on and lift off the strip; the strip reads yellow with dots at phone size.
+Morning rush hour on a modern island platform (illustrative, unnamed station). A crowd of commuters strides along and across a yellow dotted strip that runs parallel to the platform edge, 80–100 cm back, with the single inner-line bar on the platform side. Nobody looks down. A Natural Earth locator marks Japan as the word lands. Starts high and wide along the platform under the canopy, city beyond; cranes down to shoe height beside the strip by frame 120 and holds low while feet cross. Commuters passing the lens may fill the frame edges for a moment: intentional, nobody looks down. Platform ambience and footsteps from frame 0; a distant departure melody; footstep hits matched to planted feet near the lens. Japan locator legible by frame 70 and clear of the caption; feet visibly land on and lift off the strip; the strip reads yellow with dots at phone size.
 
 ## 00:00:07,933 · cane-stop
 
-The traveller (navy coat, black hair, white cane in his right hand) walks a line-block path toward the edge. At "finds" the cane tip touches the dot strip; at "stops" his foot lands on the dots and he stops, a step back from the edge. A silver commuter train roars in behind him from the right and brakes to a stop; he does not move. Side view at hip height from the platform, edge and track in frame; gentle push in as he stops; holds steady while the train enters. Cane tap at the contact frame (about 268); footstep on dots at 343; train rumble rising from 405, brake squeal tail; the platform melody stops. Cane tip touches the strip within 2 frames of the tap; the foot is on the dots, not past them; the train never crosses the platform and its body stays behind him.
+The traveller (navy coat, black hair, white cane in his left hand) walks a line-block path toward the edge. At "finds" the cane tip touches the dot strip; at "stops" his foot lands on the dots and he stops, a step back from the edge. A silver commuter train roars in behind him from the right and brakes to a stop; he does not move. Side view at hip height from the platform, edge and track in frame; gentle push in as he stops; holds steady while the train enters. Cane tap at the contact frame (about 268); footstep on dots at 343; train rumble rising from 405, brake squeal tail; the platform melody stops. Cane tip touches the strip within 2 frames of the tap; the foot is on the dots, not past them; the train never crosses the platform and its body stays behind him.
 
 ## 00:00:16,833 · language
 
@@ -54,11 +54,11 @@ A map card (OpenStreetMap, present-day roads, north up) zooms from JR Okayama St
 
 ## 00:00:59,767 · first-crossing
 
-The 1967 crossing on a busy national highway, hills beyond. The brothers lay grey 49-dome blocks along the pavement to the kerb; a counter climbs to 230. Pupils from the school for the blind (one with a cane, one guided) follow the blocks to the crossing. No school building is shown. High view down the pavement while the row of blocks grows (time-lapse), then low beside the blocks as the pupils arrive. Traffic, block thuds as they are set, a warm swell when the pupils cross. Blocks are grey and dotted; the counter reaches 230 on the word; pupils follow the line of blocks.
+The 1967 crossing on a busy national highway, hills beyond. The brothers lay grey 49-dome blocks along the pavement to the kerb; a counter climbs to 230. Pupils from the school for the blind (black 1960s school uniforms and peaked caps; one with a cane, one guided) follow the blocks to the crossing. No school building is shown. High view down the pavement while the row of blocks grows (time-lapse), then low beside the blocks as the pupils arrive. Traffic, block thuds as they are set, a warm swell when the pupils cross. Blocks are grey and dotted; the counter reaches 230 on the word; pupils follow the line of blocks.
 
 ## 00:01:06,933 · silence
 
-The workshop at dusk. Unsold grey blocks stacked high; a wall calendar flips 1967 to 1972; Miyake shakes an empty coin tin. Static wide, slow creep toward Miyake. All music stops on "silence"; only a clock tick and the calendar flips; the tin rattles empty. The music drop is audible; the calendar years read in order.
+The workshop at dusk. Unsold grey blocks stacked high; a wall calendar flips 1967 to 1970 and stops; Miyake shakes an empty round money tin, open side up. Static wide, slow creep toward Miyake. All music stops on "silence"; only a clock tick and the calendar flips; the tin rattles empty. The music drop is audible; the calendar years read in order.
 
 ## 00:01:12,267 · osaka-map
 
@@ -94,11 +94,11 @@ A modern station concourse: yellow line paths lead from the entrance through the
 
 ## 00:01:54,167 · world
 
-A 3D Natural Earth world map. Japan glows yellow on "began in Japan"; then sample tiles rise on the UK (red blister paving at a controlled crossing), the USA (yellow truncated domes) and South Korea (yellow dot blocks). Starts close on Japan and pulls back west to frame the three countries. Three pops for the three samples, a widening chord. Variants differ in shape and colour (not identical copies); labels name the countries.
+A 3D Natural Earth world map. Japan glows yellow on "began in Japan"; then sample tiles rise on the UK (red blister paving at a controlled crossing), the USA (yellow truncated domes) and South Korea (yellow dot blocks). A comparison row of the three tiles fills in at the bottom as each appears, so the shot ends on all three side by side. An Arctic ice cap covers the pole. Starts close on Japan, centred, and pulls back west to frame the three countries. Three pops for the three samples, a widening chord. Variants differ in shape and colour (not identical copies); labels name the countries.
 
 ## 00:02:00,600 · monument
 
-Present day at the Haraojima crossing in Okayama: a wide road with signals and yellow blocks, and the 2010 stone (reconstruction) inscribed 点字ブロック発祥の地 and ここから世界へ ここから未来へ, with an early block set in the ground before it. Slow arc around the stone to read the inscription. Present-day traffic, crossing signal chirp, a warm full theme statement. Japanese text is correct and legible; small locator says Okayama.
+Present day at the Haraojima crossing in Okayama: a wide road lined with modern buildings, signals and yellow blocks, and the 2010 stone (reconstruction) inscribed 点字ブロック発祥の地 and ここから世界へ ここから未来へ (polished granite, incised lettering), with an early block set in the ground before it. Slow arc around the stone to read the inscription. Present-day traffic, crossing signal chirp, a warm full theme statement. Japanese text is correct and legible; small locator says Okayama.
 
 ## 00:02:07,467 · return
 
@@ -106,15 +106,15 @@ Rush hour again, the same low framing as the opening: the crowd still steps over
 
 ## 00:02:10,433 · return-ridge
 
-Close on the traveller: his shoe rests on the dots (they glow on "Dots say stop"); his cane sweeps back and finds the single ridge (it glows on "One ridge"): this side is safe. Low close on the feet and cane tip, then a slight tilt toward the ridge. Cane taps on each contact; a soft chime for each glow. Cane tip on the dots, then on the bar; shoe stays on the dots.
+Close on the traveller: his shoe rests on the dots; his cane tip rests on the dots beside his right shoe (they glow on "Dots say stop"); his cane sweeps back and finds the single ridge (it glows on "One ridge"): this side is safe. Low close on the feet and cane tip, then a slight tilt toward the ridge. Cane taps on each contact; a soft chime for each glow. Cane tip on the dots, then on the bar; shoe stays on the dots.
 
 ## 00:02:15,167 · return-message
 
-He stands still as the crowd streams past. Three small ink memories rise from the strip on their words: a car and a cane (near-miss), two brothers, a friend with a book. The train stands at the platform behind him. Medium shot, slow push in. Crowd murmur fades under the theme; the stopped train idles; a soft blip on each memory. Each memory appears on its word; his figure stays clear of the crowd.
+He takes one step back behind the ridge, onto the safe side, then stands still as the crowd streams past on the platform side. Three small ink memories rise from the strip on their words: a car and a cane (near-miss), two brothers, a friend with a book. The train stands at the platform behind him. Medium shot, slow push in. Crowd murmur fades under the theme; the stopped train idles; a soft blip on each memory. Each memory appears on its word; his figure stays clear of the crowd; the memory trail never crosses his head.
 
 ## 00:02:23,700 · doors-open
 
-The train has stopped. He waits a step back from the edge. On "The doors open" the doors slide open in front of him from 4418 and light spills out. Hold. Three-quarter view from the platform so the door in front of him is in frame, holding still. Door chime at 4412, pneumatic hiss as the doors open at 4418, final chord from 4433. Doors open on the word and he is still behind the strip; the final frame holds for at least 20 frames.
+The train has stopped. He waits behind the ridge, a step back from the edge. On "The doors open" the doors slide open in front of him from 4418 and light spills out. Hold. Three-quarter view from the platform so the door in front of him is in frame, holding still. Door chime at 4412, pneumatic hiss as the doors open at 4418, final chord from 4433. Doors open on the word and he is still behind the strip; the final frame holds for at least 20 frames.
 
 ### Review · 00:00:00,000 – 00:00:07,933 (exclusive)
 

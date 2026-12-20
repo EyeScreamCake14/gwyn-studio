@@ -80,6 +80,27 @@ export function tbox(p, m, x, y, z, w, h, l, tile = 1) {
   p.add(o)
   return o
 }
+// A long slab built from pieces at most `seg` metres long. The software renderer gave very long
+// boxes wrong depth: a 650 m rail head showed through the platform and a 1400 m grass layer
+// flickered through the road (G1-20, G2-05). Pieces are whole multiples of the tile so the
+// texture runs on without seams; the slab may come out a little longer than asked.
+export function tslab(p, m, x, y, z, w, h, l, tile = 1, seg = 50) {
+  // pieces are whole tiles (so the photo runs on across seams) and the last one takes the
+  // remainder, so the slab is exactly w × l. Rounding every piece up made a 400 m slab 408 m
+  // long; the extra 4 m slid under the next surface at the same height and flickered (Y-tslab).
+  const cut = (len) => {
+    if (len <= seg) return [len]
+    const piece = Math.ceil(len / Math.ceil(len / seg) / tile) * tile, out = []
+    for (let left = len; left > 1e-6; left -= piece) out.push(Math.min(piece, left))
+    return out
+  }
+  let x0 = x - w / 2
+  for (const a of cut(w)) {
+    let z0 = z - l / 2
+    for (const b of cut(l)) { tbox(p, m, x0 + a / 2, y, z0 + b / 2, a, h, b, tile); z0 += b }
+    x0 += a
+  }
+}
 export function tplane(p, m, x, y, z, w, h, tile = 1, flat = false) {
   const o = new T.Mesh(metricPlane(w, h, tile), m)
   o.position.set(x, y, z)
@@ -339,7 +360,7 @@ export function mountains(p, cx, cz, r0, seed = 2, hMin = 18, hMax = 60, o = {})
     snow.push(clamp(flat * (0.45 + high) + high * 0.5 + jit))
   }
   g.setAttribute('snow', new T.Float32BufferAttribute(snow, 1))
-  const m = new T.MeshStandardMaterial({ map: tex(o.rockTex ?? 'dark_rock'), normalMap: tex(o.rockTex ?? 'dark_rock', 'nor'), roughness: 1, color: o.rock ?? '#8e93a6', emissive: '#ffffff', emissiveIntensity: 1, fog: false })
+  const m = new T.MeshStandardMaterial({ side: T.DoubleSide, map: tex(o.rockTex ?? 'dark_rock'), normalMap: tex(o.rockTex ?? 'dark_rock', 'nor'), roughness: 1, color: o.rock ?? '#8e93a6', emissive: '#ffffff', emissiveIntensity: 1, fog: false })
   m.onBeforeCompile = (sh) => {
     sh.uniforms.snowMap = { value: tex(o.cover ?? 'snow_02') }
     sh.uniforms.coverTint = { value: C3(o.coverTint ?? '#e6f0ff') }
