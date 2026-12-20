@@ -1,0 +1,364 @@
+{
+ "maps": [
+  {
+   "id": "japan-locator",
+   "subject": "Japan locator card (opening and at the monument, with an Okayama pin)",
+   "period": "Present-day coastline",
+   "asset": "src/geo-data.js (Natural Earth 1:110m) drawn by maps.js japanCard()",
+   "rights": "Natural Earth is public domain",
+   "details": "North up, equirectangular with cos(36°) longitude scaling. The opening station is unnamed, so no pin is shown there. Okayama pin at 133.92E 34.66N in the monument shot.",
+   "verification": "Frames 46–110 and 3640–3740: Japan reads north up, not mirrored, card clear of the caption; Okayama pin sits on the Seto Inland Sea coast of western Honshu.",
+   "sources": [
+    "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_admin_0_countries.geojson"
+   ],
+   "shots": [
+    "rush-hour",
+    "monument"
+   ],
+   "intro": "rush-hour",
+   "anchors": [
+    [
+     137.2,
+     37.6
+    ],
+    [
+     133.92,
+     34.66
+    ]
+   ]
+  },
+  {
+   "id": "west-japan-card",
+   "subject": "Western Japan card introducing Okayama beside Osaka and Hiroshima",
+   "period": "Present-day coastline, used for the 1960s",
+   "asset": "maps.js japanCard() view 133.9E 35.0N, 6.5° wide",
+   "rights": "Natural Earth is public domain",
+   "details": "Okayama 133.92E 34.66N; Osaka 135.50E 34.69N; Hiroshima 132.46E 34.39N. Osaka and Hiroshima are faint context pins only.",
+   "verification": "Frames 1100–1122: Okayama lies between Hiroshima (west) and Osaka (east) on the Inland Sea coast.",
+   "sources": [
+    "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_admin_0_countries.geojson"
+   ],
+   "shots": [
+    "meet-miyake"
+   ],
+   "intro": "meet-miyake",
+   "anchors": [
+    [
+     133.92,
+     34.66
+    ],
+    [
+     135.5,
+     34.69
+    ],
+    [
+     132.46,
+     34.39
+    ]
+   ]
+  },
+  {
+   "id": "okayama-osm",
+   "subject": "Okayama street map: station, school for the blind, and the 1967 crossing / monument",
+   "period": "Present-day street network (OpenStreetMap extract); the 1967 street layout is not asserted",
+   "asset": "tools/osm_okayama.py -> okayama.json -> src/geo-data.js, drawn by maps.js okayamaCard()",
+   "rights": "© OpenStreetMap contributors, ODbL; credited on the card",
+   "details": "Okayama Station 133.91783E 34.66541N; birthplace monument (OSM node 7159818377) 133.95204E 34.66916N; school for the blind 133.95691E 34.66586N; crossing at 133.9524E 34.6695N. Station to monument about 3.2 km, school to monument about 0.58 km.",
+   "verification": "Frames 1704–1793: north up; the crossing sits about 3 km east of the station on the main road and about 0.6 km from the school, matching F48 and F10.",
+   "sources": [
+    "https://www.openstreetmap.org/node/7159818377",
+    "https://www.openstreetmap.org/copyright",
+    "https://www.ossk-33.jp/tenji-block.html"
+   ],
+   "shots": [
+    "okayama-map"
+   ],
+   "intro": "okayama-map",
+   "anchors": [
+    [
+     133.91783,
+     34.66541
+    ],
+    [
+     133.95204,
+     34.66916
+    ],
+    [
+     133.95691,
+     34.66586
+    ]
+   ]
+  },
+  {
+   "id": "osaka-abikocho",
+   "subject": "Map card moving from Okayama to Abikochō Station (JNR Hanwa Line), Osaka",
+   "period": "Present-day coastline and station position, used for 1970",
+   "asset": "maps.js japanCard() zooming to 135.47E 34.63N",
+   "rights": "Natural Earth is public domain; station position from OpenStreetMap (© OpenStreetMap contributors)",
+   "details": "Abikochō Station 135.50657E 34.60202N in Sumiyoshi-ku, Osaka; not Abiko in Chiba.",
+   "verification": "Frames 2168–2262: the pin lands in southern Osaka city east of Osaka Bay, labelled Abikochō Station.",
+   "sources": [
+    "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_admin_0_countries.geojson",
+    "https://www.openstreetmap.org/copyright",
+    "https://www.city.osaka.lg.jp/toshikeikaku/cmsfiles/contents/0000207/207372/abiko_kihon1.pdf"
+   ],
+   "shots": [
+    "osaka-map"
+   ],
+   "intro": "osaka-map",
+   "anchors": [
+    [
+     133.92,
+     34.66
+    ],
+    [
+     135.50657,
+     34.60202
+    ]
+   ]
+  },
+  {
+   "id": "japan-spread",
+   "subject": "3D relief of Japan with the yellow path spreading from Okayama to Osaka and Tokyo along the rail corridor",
+   "period": "Illustrative, 1970s–1980s; not a survey of installations",
+   "asset": "shots.js spread(): CORRIDOR polyline over the Natural Earth Japan relief",
+   "rights": "Natural Earth is public domain",
+   "details": "Corridor waypoints from Okayama (133.92E 34.66N) via Kobe, Osaka, Kyoto, Nagoya and Shizuoka to Tokyo (139.69E 35.69N). Scattered dots are illustrative of spread, not locations.",
+   "verification": "Frames 2570–2700: path runs west to east along the Pacific/Inland Sea side; Tokyo is at the head of Tokyo Bay.",
+   "sources": [
+    "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_admin_0_countries.geojson",
+    "http://www.tsrc.or.jp/anzen/history/"
+   ],
+   "shots": [
+    "spread"
+   ],
+   "intro": "spread",
+   "anchors": [
+    [
+     133.92,
+     34.66
+    ],
+    [
+     135.5,
+     34.69
+    ],
+    [
+     139.69,
+     35.69
+    ]
+   ]
+  },
+  {
+   "id": "world-globe",
+   "subject": "Globe turning from Japan to South Korea, the United Kingdom and the United States",
+   "period": "Present-day borders",
+   "asset": "maps.js worldGlobe(): 4096×2048 Natural Earth texture with graticule",
+   "rights": "Natural Earth is public domain; credited on screen",
+   "details": "Face centres: Japan 138E 36N; South Korea 127.8E 36.4N; UK 1.6W 52.6N; USA 98W 39N. Japan glows yellow as the origin.",
+   "verification": "Frames 3431–3620: each sample tile appears over its own country; the globe is not mirrored (Korea west of Japan, UK east of the Atlantic).",
+   "sources": [
+    "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_admin_0_countries.geojson"
+   ],
+   "shots": [
+    "world"
+   ],
+   "intro": "world",
+   "anchors": [
+    [
+     138,
+     36
+    ],
+    [
+     127.8,
+     36.4
+    ],
+    [
+     -1.6,
+     52.6
+    ],
+    [
+     -98,
+     39
+    ]
+   ]
+  }
+ ],
+ "models": [
+  {
+   "id": "block-1967-grey49",
+   "subject": "The original 1967 block: grey concrete slab, about 30 cm square, 49 raised domes (7 × 7)",
+   "period": "1965–1967",
+   "asset": "kit.js tiles kind grey49 and sets60.js greyBlock()",
+   "method": "reconstructed",
+   "rights": "Own reconstruction from published descriptions",
+   "details": "Grey concrete, never yellow; 7 × 7 domes; size about 30 cm (F12, F13). Dome size and spacing are estimated.",
+   "verification": "Frames 1560–1615 and 2462–2496: count reads 49, slab is grey concrete.",
+   "sources": [
+    "https://www.dinf.ne.jp/doc/japanese/prdl/jsrd/norma/n383/n383001.html",
+    "http://www.tsrc.or.jp/anzen/history/"
+   ],
+   "shots": [
+    "workshop",
+    "first-crossing",
+    "silence",
+    "osaka-platform",
+    "yellow",
+    "miyake-dies"
+   ]
+  },
+  {
+   "id": "block-1970-y36",
+   "subject": "The yellow block of about 1970: 36 domes (6 × 6)",
+   "period": "c. 1970",
+   "asset": "kit.js tiles kind y36",
+   "method": "reconstructed",
+   "rights": "Own reconstruction from published descriptions",
+   "details": "Yellow, 6 × 6 domes, about 30 cm (F14). Exact year approximate (\"around 1970\").",
+   "verification": "Frames 2478–2570: count reads 36; yellow survives the partial-sight blur while grey fades.",
+   "sources": [
+    "http://www.tsrc.or.jp/anzen/history/",
+    "https://www.daily.co.jp/society/life/2023/09/29/0016863159.shtml"
+   ],
+   "shots": [
+    "yellow"
+   ]
+  },
+  {
+   "id": "jis-dot-line",
+   "subject": "Modern JIS T 9251 dot (warning) and line (guiding) blocks",
+   "period": "Present day (JIS T 9251:2014)",
+   "asset": "kit.js tiles kinds dot5 (5 × 5 domes) and line4 (4 bars), photo-textured",
+   "method": "reconstructed",
+   "rights": "Own reconstruction from the published standard",
+   "details": "About 30 cm square, bumps about 5 mm high; dots mean stop, lines mean go this way (F27, F28, F30, F31). Usually yellow (F21).",
+   "verification": "Frames 560–690 (language): 25 dots and 4 bars read at phone size; cane and shoe touch them.",
+   "sources": [
+    "https://kikakurui.com/t9/T9251-2014-01.html",
+    "https://www.fukushi.metro.tokyo.lg.jp/documents/d/fukushi/10_siryouhennjis"
+   ],
+   "shots": [
+    "rush-hour",
+    "cane-stop",
+    "language",
+    "name",
+    "question",
+    "falls",
+    "ridge",
+    "return",
+    "return-ridge",
+    "return-message",
+    "doors-open",
+    "coverage",
+    "monument"
+   ]
+  },
+  {
+   "id": "platform-edge-inner-line",
+   "subject": "Platform-edge dotted strip with the inner line (one ridge on the platform side)",
+   "period": "2000s to present",
+   "asset": "kit.js tiles kind edge: dot rows plus an inner bar 90 mm from the last dot row",
+   "method": "reconstructed",
+   "rights": "Own reconstruction from published guidance",
+   "details": "Single raised line on the platform (safe) side of the dot strip (F32, F33). Strip 80–100 cm back from the edge.",
+   "verification": "Frames 3218–3289 and 3986–4024: the ridge is on the platform side, not the track side.",
+   "sources": [
+    "http://nichimou.org/impaired-vision/barrier-free/induction-block/",
+    "https://subway.osakametro.co.jp/barriafree/page/naihou-jikkenn.php"
+   ],
+   "shots": [
+    "rush-hour",
+    "cane-stop",
+    "falls",
+    "ridge",
+    "return",
+    "return-ridge",
+    "return-message",
+    "doors-open"
+   ]
+  },
+  {
+   "id": "birthplace-monument",
+   "subject": "The birthplace stone at the 1967 crossing in Okayama: 点字ブロック発祥の地 / ここから世界へ ここから未来へ",
+   "period": "Present day",
+   "asset": "shots.js monument() at MON",
+   "method": "reconstructed",
+   "rights": "Own reconstruction; inscription text quoted",
+   "details": "Inscription wording from F46; stone shape, size and line layout are not verified and are reconstructed. An original block said to be set into the ground there is not modelled (F47).",
+   "verification": "Frames 3640–3824: Japanese lines legible; underlines land on the spoken translation.",
+   "sources": [
+    "https://www.dinf.ne.jp/doc/japanese/prdl/jsrd/norma/n383/n383001.html",
+    "https://www.pref.okayama.lg.jp/site/182/835418.html",
+    "https://www.openstreetmap.org/node/7159818377"
+   ],
+   "shots": [
+    "monument"
+   ]
+  },
+  {
+   "id": "samples-abroad",
+   "subject": "Sample tiles abroad: South Korea yellow dot block, UK red blister paving, US truncated domes",
+   "period": "Present day",
+   "asset": "shots.js sampleTile() kinds kor, gbr, usa",
+   "method": "schematic",
+   "rights": "Own schematic drawings",
+   "details": "Korea: yellow by default, about 30 cm (F73). UK: red blister at controlled crossings (F40). US: truncated domes, colour chosen for contrast, often yellow (F41, F68). Not copies of the Japanese tile.",
+   "verification": "Frames 3510–3620: each tile shows its own design over its own country.",
+   "sources": [
+    "https://koreascience.kr/article/JAKO201610254116802.pdf",
+    "https://assets.publishing.service.gov.uk/media/61df0c91e90e07037794fe90/guidance-on-the-use-of-tactile-paving-surfaces.pdf",
+    "https://www.access-board.gov/ada/"
+   ],
+   "shots": [
+    "world"
+   ]
+  },
+  {
+   "id": "people-non-likeness",
+   "subject": "Seiichi Miyake, Saburo Miyake and Hideyuki Iwahashi",
+   "period": "1960s–1982",
+   "asset": "ink.js actor rig: miyake, saburo, iwahashi",
+   "method": "schematic",
+   "rights": "Generic stick figures; no likeness is claimed",
+   "details": "Ordinary GWYN stick figures with name labels; no portrait features copied. Ages and dress are period-plausible only.",
+   "verification": "Name tags appear on first appearance; no photo likeness.",
+   "sources": [
+    "https://kotobank.jp/word/%E5%B2%A9%E6%A9%8B%E8%8B%B1%E8%A1%8C-1639383",
+    "http://www.tsrc.or.jp/anzen/history/"
+   ],
+   "shots": [
+    "meet-miyake",
+    "shaken",
+    "friend",
+    "workshop",
+    "first-crossing",
+    "silence",
+    "miyake-dies"
+   ]
+  },
+  {
+   "id": "vehicles-generic",
+   "subject": "Generic 1960s car, modern cars and an unnamed commuter train",
+   "period": "1960s and present",
+   "asset": "kit.js car60(), sets-now.js modernCar(), kit.js train()",
+   "method": "schematic",
+   "rights": "Own generic models; no make, operator or livery copied",
+   "details": "No real model or railway operator is depicted; the stations are illustrative and unnamed.",
+   "verification": "No logos or operator liveries visible.",
+   "sources": [
+    "http://www.tsrc.or.jp/anzen/history/"
+   ],
+   "shots": [
+    "road",
+    "meet-miyake",
+    "near-miss",
+    "first-crossing",
+    "monument",
+    "cane-stop",
+    "return",
+    "return-ridge",
+    "return-message",
+    "doors-open"
+   ]
+  }
+ ]
+}

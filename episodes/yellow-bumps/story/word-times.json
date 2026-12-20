@@ -1,0 +1,2212 @@
+[
+{
+"word": "Picture",
+"start": 0.0,
+"end": 0.38
+},
+{
+"word": "rush",
+"start": 0.64,
+"end": 0.8
+},
+{
+"word": "hour",
+"start": 0.8,
+"end": 1.02
+},
+{
+"word": "at",
+"start": 1.02,
+"end": 1.24
+},
+{
+"word": "a",
+"start": 1.24,
+"end": 1.38
+},
+{
+"word": "station",
+"start": 1.38,
+"end": 1.64
+},
+{
+"word": "in",
+"start": 1.64,
+"end": 1.86
+},
+{
+"word": "Japan.",
+"start": 1.86,
+"end": 2.24
+},
+{
+"word": "Hundreds",
+"start": 2.86,
+"end": 3.04
+},
+{
+"word": "of",
+"start": 3.04,
+"end": 3.36
+},
+{
+"word": "shoes",
+"start": 3.36,
+"end": 3.68
+},
+{
+"word": "cross",
+"start": 3.68,
+"end": 3.94
+},
+{
+"word": "a",
+"start": 3.94,
+"end": 4.14
+},
+{
+"word": "strip",
+"start": 4.14,
+"end": 4.34
+},
+{
+"word": "of",
+"start": 4.34,
+"end": 4.54
+},
+{
+"word": "yellow",
+"start": 4.54,
+"end": 4.68
+},
+{
+"word": "tiles.",
+"start": 4.68,
+"end": 5.2
+},
+{
+"word": "Nobody",
+"start": 5.68,
+"end": 5.94
+},
+{
+"word": "looks",
+"start": 5.94,
+"end": 6.18
+},
+{
+"word": "down.",
+"start": 6.18,
+"end": 6.54
+},
+{
+"word": "It's",
+"start": 6.9,
+"end": 7.1
+},
+{
+"word": "just",
+"start": 7.1,
+"end": 7.24
+},
+{
+"word": "bumps.",
+"start": 7.24,
+"end": 7.6
+},
+{
+"word": "Then",
+"start": 8.2,
+"end": 8.34
+},
+{
+"word": "a",
+"start": 8.34,
+"end": 8.5
+},
+{
+"word": "white",
+"start": 8.5,
+"end": 8.68
+},
+{
+"word": "cane",
+"start": 8.68,
+"end": 8.92
+},
+{
+"word": "finds",
+"start": 8.92,
+"end": 9.28
+},
+{
+"word": "them.",
+"start": 9.28,
+"end": 9.6
+},
+{
+"word": "A",
+"start": 10.12,
+"end": 10.18
+},
+{
+"word": "foot",
+"start": 10.18,
+"end": 10.38
+},
+{
+"word": "feels",
+"start": 10.38,
+"end": 10.66
+},
+{
+"word": "the",
+"start": 10.66,
+"end": 10.86
+},
+{
+"word": "dots",
+"start": 10.86,
+"end": 11.12
+},
+{
+"word": "and",
+"start": 11.12,
+"end": 11.44
+},
+{
+"word": "stops,",
+"start": 11.44,
+"end": 11.82
+},
+{
+"word": "about",
+"start": 12.26,
+"end": 12.48
+},
+{
+"word": "a",
+"start": 12.48,
+"end": 12.62
+},
+{
+"word": "step",
+"start": 12.62,
+"end": 12.8
+},
+{
+"word": "back",
+"start": 12.8,
+"end": 13.08
+},
+{
+"word": "from",
+"start": 13.08,
+"end": 13.28
+},
+{
+"word": "the",
+"start": 13.28,
+"end": 13.42
+},
+{
+"word": "edge.",
+"start": 13.42,
+"end": 13.64
+},
+{
+"word": "The",
+"start": 14.1,
+"end": 14.26
+},
+{
+"word": "train",
+"start": 14.26,
+"end": 14.56
+},
+{
+"word": "roars",
+"start": 14.56,
+"end": 15.02
+},
+{
+"word": "in.",
+"start": 15.02,
+"end": 15.26
+},
+{
+"word": "He",
+"start": 15.68,
+"end": 15.88
+},
+{
+"word": "hasn't",
+"start": 15.88,
+"end": 16.14
+},
+{
+"word": "moved.",
+"start": 16.14,
+"end": 16.42
+},
+{
+"word": "Those",
+"start": 17.04,
+"end": 17.2
+},
+{
+"word": "bumps",
+"start": 17.2,
+"end": 17.52
+},
+{
+"word": "speak",
+"start": 17.52,
+"end": 17.86
+},
+{
+"word": "a",
+"start": 17.86,
+"end": 18.0
+},
+{
+"word": "simple",
+"start": 18.0,
+"end": 18.28
+},
+{
+"word": "language.",
+"start": 18.28,
+"end": 18.76
+},
+{
+"word": "Dots",
+"start": 19.38,
+"end": 19.52
+},
+{
+"word": "mean",
+"start": 19.52,
+"end": 19.74
+},
+{
+"word": "stop",
+"start": 19.74,
+"end": 20.1
+},
+{
+"word": "and",
+"start": 20.1,
+"end": 20.44
+},
+{
+"word": "take",
+"start": 20.44,
+"end": 20.64
+},
+{
+"word": "care.",
+"start": 20.64,
+"end": 20.96
+},
+{
+"word": "Lines",
+"start": 21.54,
+"end": 21.58
+},
+{
+"word": "mean",
+"start": 21.58,
+"end": 21.94
+},
+{
+"word": "go",
+"start": 21.94,
+"end": 22.2
+},
+{
+"word": "this",
+"start": 22.2,
+"end": 22.36
+},
+{
+"word": "way.",
+"start": 22.36,
+"end": 22.62
+},
+{
+"word": "In",
+"start": 22.98,
+"end": 23.12
+},
+{
+"word": "Japan,",
+"start": 23.12,
+"end": 23.44
+},
+{
+"word": "they're",
+"start": 23.78,
+"end": 23.88
+},
+{
+"word": "called",
+"start": 23.88,
+"end": 24.06
+},
+{
+"word": "tenji",
+"start": 24.06,
+"end": 24.46
+},
+{
+"word": "blocks.",
+"start": 24.46,
+"end": 24.76
+},
+{
+"word": "Braille",
+"start": 25.38,
+"end": 25.52
+},
+{
+"word": "blocks.",
+"start": 25.52,
+"end": 25.76
+},
+{
+"word": "But",
+"start": 26.28,
+"end": 26.44
+},
+{
+"word": "they",
+"start": 26.44,
+"end": 26.6
+},
+{
+"word": "don't",
+"start": 26.6,
+"end": 26.98
+},
+{
+"word": "spell",
+"start": 26.98,
+"end": 27.22
+},
+{
+"word": "a",
+"start": 27.22,
+"end": 27.48
+},
+{
+"word": "single",
+"start": 27.48,
+"end": 27.72
+},
+{
+"word": "word.",
+"start": 27.72,
+"end": 28.16
+},
+{
+"word": "So",
+"start": 28.16,
+"end": 28.72
+},
+{
+"word": "who",
+"start": 28.72,
+"end": 28.92
+},
+{
+"word": "taught",
+"start": 28.92,
+"end": 29.14
+},
+{
+"word": "the",
+"start": 29.14,
+"end": 29.3
+},
+{
+"word": "floor",
+"start": 29.3,
+"end": 29.56
+},
+{
+"word": "to",
+"start": 29.56,
+"end": 29.76
+},
+{
+"word": "say",
+"start": 29.76,
+"end": 29.94
+},
+{
+"word": "stop?",
+"start": 29.94,
+"end": 30.34
+},
+{
+"word": "It",
+"start": 31.02,
+"end": 31.02
+},
+{
+"word": "started",
+"start": 31.02,
+"end": 31.26
+},
+{
+"word": "on",
+"start": 31.26,
+"end": 31.52
+},
+{
+"word": "a",
+"start": 31.52,
+"end": 31.68
+},
+{
+"word": "road,",
+"start": 31.68,
+"end": 31.96
+},
+{
+"word": "not",
+"start": 32.26,
+"end": 32.34
+},
+{
+"word": "a",
+"start": 32.34,
+"end": 32.5
+},
+{
+"word": "platform.",
+"start": 32.5,
+"end": 32.9
+},
+{
+"word": "Meet",
+"start": 33.52,
+"end": 33.52
+},
+{
+"word": "Seiichi",
+"start": 33.52,
+"end": 34.04
+},
+{
+"word": "Miyake,",
+"start": 34.04,
+"end": 34.44
+},
+{
+"word": "a",
+"start": 34.74,
+"end": 34.88
+},
+{
+"word": "businessman",
+"start": 34.88,
+"end": 35.24
+},
+{
+"word": "and",
+"start": 35.24,
+"end": 35.62
+},
+{
+"word": "amateur",
+"start": 35.62,
+"end": 36.04
+},
+{
+"word": "inventor",
+"start": 36.04,
+"end": 36.4
+},
+{
+"word": "in",
+"start": 36.4,
+"end": 36.74
+},
+{
+"word": "Okayama.",
+"start": 36.74,
+"end": 37.16
+},
+{
+"word": "In",
+"start": 37.6,
+"end": 37.68
+},
+{
+"word": "the",
+"start": 37.68,
+"end": 37.8
+},
+{
+"word": "1960s,",
+"start": 37.8,
+"end": 38.66
+},
+{
+"word": "he",
+"start": 38.76,
+"end": 38.9
+},
+{
+"word": "saw",
+"start": 38.9,
+"end": 39.08
+},
+{
+"word": "a",
+"start": 39.08,
+"end": 39.24
+},
+{
+"word": "blind",
+"start": 39.24,
+"end": 39.42
+},
+{
+"word": "pedestrian",
+"start": 39.42,
+"end": 39.9
+},
+{
+"word": "nearly",
+"start": 39.9,
+"end": 40.32
+},
+{
+"word": "hit",
+"start": 40.32,
+"end": 40.68
+},
+{
+"word": "by",
+"start": 40.68,
+"end": 40.88
+},
+{
+"word": "a",
+"start": 40.88,
+"end": 41.0
+},
+{
+"word": "car",
+"start": 41.0,
+"end": 41.22
+},
+{
+"word": "at",
+"start": 41.22,
+"end": 41.36
+},
+{
+"word": "a",
+"start": 41.36,
+"end": 41.5
+},
+{
+"word": "crossing.",
+"start": 41.5,
+"end": 41.82
+},
+{
+"word": "It",
+"start": 42.28,
+"end": 42.4
+},
+{
+"word": "shook",
+"start": 42.4,
+"end": 42.64
+},
+{
+"word": "him.",
+"start": 42.64,
+"end": 42.92
+},
+{
+"word": "And",
+"start": 43.34,
+"end": 43.44
+},
+{
+"word": "it",
+"start": 43.44,
+"end": 43.54
+},
+{
+"word": "was",
+"start": 43.54,
+"end": 43.68
+},
+{
+"word": "personal.",
+"start": 43.68,
+"end": 44.12
+},
+{
+"word": "His",
+"start": 44.6,
+"end": 44.7
+},
+{
+"word": "friend,",
+"start": 44.7,
+"end": 45.04
+},
+{
+"word": "Hideyuki",
+"start": 45.04,
+"end": 45.74
+},
+{
+"word": "Iwahashi,",
+"start": 45.74,
+"end": 46.26
+},
+{
+"word": "was",
+"start": 46.26,
+"end": 46.58
+},
+{
+"word": "losing",
+"start": 46.58,
+"end": 46.82
+},
+{
+"word": "his",
+"start": 46.82,
+"end": 47.04
+},
+{
+"word": "own",
+"start": 47.04,
+"end": 47.2
+},
+{
+"word": "sight.",
+"start": 47.2,
+"end": 47.54
+},
+{
+"word": "Miyake",
+"start": 48.04,
+"end": 48.24
+},
+{
+"word": "and",
+"start": 48.24,
+"end": 48.46
+},
+{
+"word": "his",
+"start": 48.46,
+"end": 48.58
+},
+{
+"word": "younger",
+"start": 48.58,
+"end": 48.8
+},
+{
+"word": "brother",
+"start": 48.8,
+"end": 49.08
+},
+{
+"word": "Saburo",
+"start": 49.08,
+"end": 49.5
+},
+{
+"word": "developed",
+"start": 49.5,
+"end": 50.02
+},
+{
+"word": "a",
+"start": 50.02,
+"end": 50.28
+},
+{
+"word": "grey",
+"start": 50.28,
+"end": 50.52
+},
+{
+"word": "concrete",
+"start": 50.52,
+"end": 51.0
+},
+{
+"word": "slab,",
+"start": 51.0,
+"end": 51.38
+},
+{
+"word": "studded",
+"start": 51.38,
+"end": 51.96
+},
+{
+"word": "with",
+"start": 51.96,
+"end": 52.12
+},
+{
+"word": "forty-nine",
+"start": 52.12,
+"end": 52.66
+},
+{
+"word": "raised",
+"start": 52.66,
+"end": 53.04
+},
+{
+"word": "domes.",
+"start": 53.04,
+"end": 53.62
+},
+{
+"word": "Bumps",
+"start": 53.94,
+"end": 54.12
+},
+{
+"word": "your",
+"start": 54.12,
+"end": 54.34
+},
+{
+"word": "feet",
+"start": 54.34,
+"end": 54.54
+},
+{
+"word": "could",
+"start": 54.54,
+"end": 54.74
+},
+{
+"word": "read.",
+"start": 54.74,
+"end": 55.0
+},
+{
+"word": "He",
+"start": 55.42,
+"end": 55.56
+},
+{
+"word": "paid",
+"start": 55.56,
+"end": 55.74
+},
+{
+"word": "for",
+"start": 55.74,
+"end": 55.92
+},
+{
+"word": "the",
+"start": 55.92,
+"end": 56.04
+},
+{
+"word": "first",
+"start": 56.04,
+"end": 56.26
+},
+{
+"word": "blocks",
+"start": 56.26,
+"end": 56.56
+},
+{
+"word": "himself.",
+"start": 56.56,
+"end": 57.0
+},
+{
+"word": "On",
+"start": 57.0,
+"end": 57.68
+},
+{
+"word": "March",
+"start": 57.68,
+"end": 57.9
+},
+{
+"word": "the",
+"start": 57.9,
+"end": 58.1
+},
+{
+"word": "eighteenth,",
+"start": 58.1,
+"end": 58.68
+},
+{
+"word": "1967,",
+"start": 58.78,
+"end": 59.36
+},
+{
+"word": "they",
+"start": 59.98,
+"end": 59.98
+},
+{
+"word": "laid",
+"start": 59.98,
+"end": 60.2
+},
+{
+"word": "two",
+"start": 60.2,
+"end": 60.34
+},
+{
+"word": "hundred",
+"start": 60.34,
+"end": 60.48
+},
+{
+"word": "and",
+"start": 60.48,
+"end": 60.62
+},
+{
+"word": "thirty",
+"start": 60.62,
+"end": 60.76
+},
+{
+"word": "of",
+"start": 60.76,
+"end": 61.36
+},
+{
+"word": "them",
+"start": 61.36,
+"end": 61.52
+},
+{
+"word": "at",
+"start": 61.52,
+"end": 61.68
+},
+{
+"word": "a",
+"start": 61.68,
+"end": 61.82
+},
+{
+"word": "busy",
+"start": 61.82,
+"end": 62.06
+},
+{
+"word": "crossing",
+"start": 62.06,
+"end": 62.44
+},
+{
+"word": "near",
+"start": 62.44,
+"end": 62.7
+},
+{
+"word": "a",
+"start": 62.7,
+"end": 62.84
+},
+{
+"word": "school",
+"start": 62.84,
+"end": 63.04
+},
+{
+"word": "for",
+"start": 63.04,
+"end": 63.22
+},
+{
+"word": "the",
+"start": 63.22,
+"end": 63.36
+},
+{
+"word": "blind.",
+"start": 63.36,
+"end": 63.62
+},
+{
+"word": "Its",
+"start": 64.06,
+"end": 64.18
+},
+{
+"word": "pupils",
+"start": 64.18,
+"end": 64.46
+},
+{
+"word": "crossed",
+"start": 64.46,
+"end": 64.8
+},
+{
+"word": "there",
+"start": 64.8,
+"end": 65.08
+},
+{
+"word": "on",
+"start": 65.08,
+"end": 65.18
+},
+{
+"word": "their",
+"start": 65.18,
+"end": 65.3
+},
+{
+"word": "way",
+"start": 65.3,
+"end": 65.42
+},
+{
+"word": "to",
+"start": 65.42,
+"end": 65.56
+},
+{
+"word": "class.",
+"start": 65.56,
+"end": 65.88
+},
+{
+"word": "Then,",
+"start": 67.14,
+"end": 67.14
+},
+{
+"word": "silence.",
+"start": 67.74,
+"end": 67.98
+},
+{
+"word": "For",
+"start": 68.66,
+"end": 68.78
+},
+{
+"word": "years",
+"start": 68.78,
+"end": 69.14
+},
+{
+"word": "the",
+"start": 69.32,
+"end": 69.4
+},
+{
+"word": "blocks",
+"start": 69.4,
+"end": 69.6
+},
+{
+"word": "barely",
+"start": 69.6,
+"end": 70.0
+},
+{
+"word": "sold,",
+"start": 70.0,
+"end": 70.38
+},
+{
+"word": "and",
+"start": 70.38,
+"end": 70.72
+},
+{
+"word": "Miyake",
+"start": 70.72,
+"end": 71.0
+},
+{
+"word": "nearly",
+"start": 71.0,
+"end": 71.3
+},
+{
+"word": "ran",
+"start": 71.3,
+"end": 71.58
+},
+{
+"word": "out",
+"start": 71.58,
+"end": 71.74
+},
+{
+"word": "of",
+"start": 71.74,
+"end": 71.86
+},
+{
+"word": "money.",
+"start": 71.86,
+"end": 72.08
+},
+{
+"word": "In",
+"start": 72.48,
+"end": 72.58
+},
+{
+"word": "1970,",
+"start": 72.58,
+"end": 73.18
+},
+{
+"word": "staff",
+"start": 73.74,
+"end": 73.84
+},
+{
+"word": "at",
+"start": 73.84,
+"end": 74.04
+},
+{
+"word": "a",
+"start": 74.04,
+"end": 74.16
+},
+{
+"word": "school",
+"start": 74.16,
+"end": 74.32
+},
+{
+"word": "for",
+"start": 74.32,
+"end": 74.52
+},
+{
+"word": "the",
+"start": 74.52,
+"end": 74.64
+},
+{
+"word": "blind",
+"start": 74.64,
+"end": 74.88
+},
+{
+"word": "in",
+"start": 74.88,
+"end": 75.02
+},
+{
+"word": "Osaka",
+"start": 75.02,
+"end": 75.36
+},
+{
+"word": "petitioned",
+"start": 75.36,
+"end": 76.1
+},
+{
+"word": "the",
+"start": 76.1,
+"end": 76.2
+},
+{
+"word": "national",
+"start": 76.2,
+"end": 76.54
+},
+{
+"word": "railway,",
+"start": 76.54,
+"end": 76.98
+},
+{
+"word": "which",
+"start": 77.24,
+"end": 77.34
+},
+{
+"word": "laid",
+"start": 77.34,
+"end": 77.54
+},
+{
+"word": "the",
+"start": 77.54,
+"end": 77.7
+},
+{
+"word": "blocks",
+"start": 77.7,
+"end": 77.9
+},
+{
+"word": "at",
+"start": 77.9,
+"end": 78.06
+},
+{
+"word": "the",
+"start": 78.06,
+"end": 78.2
+},
+{
+"word": "station",
+"start": 78.2,
+"end": 78.48
+},
+{
+"word": "next",
+"start": 78.48,
+"end": 78.66
+},
+{
+"word": "door.",
+"start": 78.66,
+"end": 79.02
+},
+{
+"word": "Reportedly,",
+"start": 79.64,
+"end": 79.94
+},
+{
+"word": "the",
+"start": 80.08,
+"end": 80.14
+},
+{
+"word": "railway's",
+"start": 80.14,
+"end": 80.54
+},
+{
+"word": "first",
+"start": 80.54,
+"end": 80.8
+},
+{
+"word": "station",
+"start": 80.8,
+"end": 81.12
+},
+{
+"word": "to",
+"start": 81.12,
+"end": 81.34
+},
+{
+"word": "get",
+"start": 81.34,
+"end": 81.48
+},
+{
+"word": "them.",
+"start": 81.48,
+"end": 81.72
+},
+{
+"word": "Around",
+"start": 82.08,
+"end": 82.28
+},
+{
+"word": "then,",
+"start": 82.28,
+"end": 82.6
+},
+{
+"word": "the",
+"start": 82.78,
+"end": 82.84
+},
+{
+"word": "blocks",
+"start": 82.84,
+"end": 83.06
+},
+{
+"word": "turned",
+"start": 83.06,
+"end": 83.32
+},
+{
+"word": "yellow,",
+"start": 83.32,
+"end": 83.64
+},
+{
+"word": "so",
+"start": 83.86,
+"end": 84.02
+},
+{
+"word": "people",
+"start": 84.02,
+"end": 84.22
+},
+{
+"word": "with",
+"start": 84.22,
+"end": 84.44
+},
+{
+"word": "partial",
+"start": 84.44,
+"end": 84.74
+},
+{
+"word": "sight",
+"start": 84.74,
+"end": 85.04
+},
+{
+"word": "could",
+"start": 85.04,
+"end": 85.2
+},
+{
+"word": "spot",
+"start": 85.2,
+"end": 85.42
+},
+{
+"word": "them",
+"start": 85.42,
+"end": 85.6
+},
+{
+"word": "too.",
+"start": 85.6,
+"end": 85.82
+},
+{
+"word": "Slowly,",
+"start": 85.82,
+"end": 86.46
+},
+{
+"word": "the",
+"start": 86.88,
+"end": 86.9
+},
+{
+"word": "path",
+"start": 86.9,
+"end": 87.14
+},
+{
+"word": "spread.",
+"start": 87.14,
+"end": 87.56
+},
+{
+"word": "To",
+"start": 87.56,
+"end": 88.08
+},
+{
+"word": "Tokyo.",
+"start": 88.08,
+"end": 88.52
+},
+{
+"word": "Along",
+"start": 88.88,
+"end": 89.14
+},
+{
+"word": "platforms.",
+"start": 89.14,
+"end": 89.78
+},
+{
+"word": "Across",
+"start": 89.78,
+"end": 90.54
+},
+{
+"word": "the",
+"start": 90.54,
+"end": 90.74
+},
+{
+"word": "country.",
+"start": 90.74,
+"end": 91.12
+},
+{
+"word": "Miyake",
+"start": 91.62,
+"end": 91.82
+},
+{
+"word": "died",
+"start": 91.82,
+"end": 92.14
+},
+{
+"word": "in",
+"start": 92.14,
+"end": 92.36
+},
+{
+"word": "1982.",
+"start": 92.36,
+"end": 93.04
+},
+{
+"word": "Nineteen",
+"start": 93.66,
+"end": 93.98
+},
+{
+"word": "years",
+"start": 93.98,
+"end": 94.2
+},
+{
+"word": "later,",
+"start": 94.2,
+"end": 94.52
+},
+{
+"word": "Japan",
+"start": 94.78,
+"end": 95.02
+},
+{
+"word": "made",
+"start": 95.02,
+"end": 95.24
+},
+{
+"word": "the",
+"start": 95.24,
+"end": 95.42
+},
+{
+"word": "bumps",
+"start": 95.42,
+"end": 95.62
+},
+{
+"word": "a",
+"start": 95.62,
+"end": 95.84
+},
+{
+"word": "national",
+"start": 95.84,
+"end": 96.22
+},
+{
+"word": "standard.",
+"start": 96.22,
+"end": 96.72
+},
+{
+"word": "He",
+"start": 97.12,
+"end": 97.22
+},
+{
+"word": "didn't",
+"start": 97.22,
+"end": 97.4
+},
+{
+"word": "live",
+"start": 97.4,
+"end": 97.54
+},
+{
+"word": "to",
+"start": 97.54,
+"end": 97.72
+},
+{
+"word": "see",
+"start": 97.72,
+"end": 97.9
+},
+{
+"word": "it.",
+"start": 97.9,
+"end": 98.1
+},
+{
+"word": "A",
+"start": 98.4,
+"end": 98.42
+},
+{
+"word": "2021",
+"start": 98.42,
+"end": 98.88
+},
+{
+"word": "government",
+"start": 98.88,
+"end": 99.34
+},
+{
+"word": "report",
+"start": 99.34,
+"end": 99.88
+},
+{
+"word": "found",
+"start": 99.88,
+"end": 100.2
+},
+{
+"word": "that",
+"start": 100.2,
+"end": 100.38
+},
+{
+"word": "visually",
+"start": 100.38,
+"end": 100.68
+},
+{
+"word": "impaired",
+"start": 100.68,
+"end": 101.12
+},
+{
+"word": "people",
+"start": 101.12,
+"end": 101.48
+},
+{
+"word": "were",
+"start": 101.48,
+"end": 101.66
+},
+{
+"word": "falling",
+"start": 101.66,
+"end": 102.02
+},
+{
+"word": "from",
+"start": 102.02,
+"end": 102.26
+},
+{
+"word": "Japanese",
+"start": 102.26,
+"end": 102.62
+},
+{
+"word": "platforms",
+"start": 102.62,
+"end": 103.16
+},
+{
+"word": "about",
+"start": 103.16,
+"end": 103.5
+},
+{
+"word": "seventy-five",
+"start": 103.5,
+"end": 104.22
+},
+{
+"word": "times",
+"start": 104.22,
+"end": 104.62
+},
+{
+"word": "a",
+"start": 104.62,
+"end": 104.8
+},
+{
+"word": "year.",
+"start": 104.8,
+"end": 105.02
+},
+{
+"word": "To",
+"start": 105.38,
+"end": 105.5
+},
+{
+"word": "help,",
+"start": 105.5,
+"end": 105.78
+},
+{
+"word": "many",
+"start": 106.1,
+"end": 106.22
+},
+{
+"word": "platform",
+"start": 106.22,
+"end": 106.62
+},
+{
+"word": "edges",
+"start": 106.62,
+"end": 106.88
+},
+{
+"word": "now",
+"start": 106.88,
+"end": 107.16
+},
+{
+"word": "carry",
+"start": 107.16,
+"end": 107.4
+},
+{
+"word": "one",
+"start": 107.4,
+"end": 107.74
+},
+{
+"word": "extra",
+"start": 107.74,
+"end": 108.14
+},
+{
+"word": "ridge,",
+"start": 108.14,
+"end": 108.44
+},
+{
+"word": "on",
+"start": 108.44,
+"end": 108.74
+},
+{
+"word": "the",
+"start": 108.74,
+"end": 108.86
+},
+{
+"word": "platform",
+"start": 108.86,
+"end": 109.1
+},
+{
+"word": "side.",
+"start": 109.1,
+"end": 109.48
+},
+{
+"word": "By",
+"start": 109.82,
+"end": 109.92
+},
+{
+"word": "2019,",
+"start": 109.92,
+"end": 110.46
+},
+{
+"word": "about",
+"start": 110.92,
+"end": 111.02
+},
+{
+"word": "ninety-five",
+"start": 111.02,
+"end": 111.42
+},
+{
+"word": "percent",
+"start": 111.42,
+"end": 111.82
+},
+{
+"word": "of",
+"start": 111.82,
+"end": 112.14
+},
+{
+"word": "Japan's",
+"start": 112.14,
+"end": 112.58
+},
+{
+"word": "busier",
+"start": 112.58,
+"end": 112.92
+},
+{
+"word": "stations",
+"start": 112.92,
+"end": 113.32
+},
+{
+"word": "had",
+"start": 113.32,
+"end": 113.62
+},
+{
+"word": "tactile",
+"start": 113.62,
+"end": 114.02
+},
+{
+"word": "blocks.",
+"start": 114.02,
+"end": 114.38
+},
+{
+"word": "The",
+"start": 114.38,
+"end": 114.94
+},
+{
+"word": "idea",
+"start": 114.94,
+"end": 115.24
+},
+{
+"word": "began",
+"start": 115.24,
+"end": 115.68
+},
+{
+"word": "in",
+"start": 115.68,
+"end": 115.9
+},
+{
+"word": "Japan.",
+"start": 115.9,
+"end": 116.2
+},
+{
+"word": "Now",
+"start": 116.9,
+"end": 116.96
+},
+{
+"word": "versions",
+"start": 117.16,
+"end": 117.34
+},
+{
+"word": "of",
+"start": 117.34,
+"end": 117.64
+},
+{
+"word": "it,",
+"start": 117.64,
+"end": 117.8
+},
+{
+"word": "in",
+"start": 117.86,
+"end": 118.04
+},
+{
+"word": "many",
+"start": 118.04,
+"end": 118.28
+},
+{
+"word": "shapes",
+"start": 118.28,
+"end": 118.56
+},
+{
+"word": "and",
+"start": 118.56,
+"end": 118.74
+},
+{
+"word": "colours,",
+"start": 118.74,
+"end": 118.98
+},
+{
+"word": "are",
+"start": 118.98,
+"end": 119.38
+},
+{
+"word": "found",
+"start": 119.38,
+"end": 119.64
+},
+{
+"word": "around",
+"start": 119.64,
+"end": 119.94
+},
+{
+"word": "the",
+"start": 119.94,
+"end": 120.12
+},
+{
+"word": "world.",
+"start": 120.12,
+"end": 120.38
+},
+{
+"word": "At",
+"start": 120.8,
+"end": 120.92
+},
+{
+"word": "that",
+"start": 120.92,
+"end": 121.1
+},
+{
+"word": "Okayama",
+"start": 121.1,
+"end": 121.5
+},
+{
+"word": "crossing",
+"start": 121.5,
+"end": 121.82
+},
+{
+"word": "today,",
+"start": 121.82,
+"end": 122.26
+},
+{
+"word": "a",
+"start": 122.56,
+"end": 122.68
+},
+{
+"word": "stone",
+"start": 122.68,
+"end": 122.9
+},
+{
+"word": "reads,",
+"start": 122.9,
+"end": 123.22
+},
+{
+"word": "in",
+"start": 123.3,
+"end": 123.54
+},
+{
+"word": "Japanese:",
+"start": 123.54,
+"end": 123.94
+},
+{
+"word": "from",
+"start": 124.58,
+"end": 124.68
+},
+{
+"word": "here",
+"start": 124.68,
+"end": 124.96
+},
+{
+"word": "to",
+"start": 124.96,
+"end": 125.18
+},
+{
+"word": "the",
+"start": 125.18,
+"end": 125.3
+},
+{
+"word": "world,",
+"start": 125.3,
+"end": 125.6
+},
+{
+"word": "from",
+"start": 126.08,
+"end": 126.2
+},
+{
+"word": "here",
+"start": 126.2,
+"end": 126.5
+},
+{
+"word": "to",
+"start": 126.5,
+"end": 126.78
+},
+{
+"word": "the",
+"start": 126.78,
+"end": 126.9
+},
+{
+"word": "future.",
+"start": 126.9,
+"end": 127.24
+},
+{
+"word": "Back",
+"start": 127.66,
+"end": 127.82
+},
+{
+"word": "at",
+"start": 127.82,
+"end": 127.98
+},
+{
+"word": "rush",
+"start": 127.98,
+"end": 128.16
+},
+{
+"word": "hour,",
+"start": 128.16,
+"end": 128.4
+},
+{
+"word": "the",
+"start": 128.68,
+"end": 128.82
+},
+{
+"word": "crowd",
+"start": 128.82,
+"end": 129.0
+},
+{
+"word": "still",
+"start": 129.0,
+"end": 129.34
+},
+{
+"word": "steps",
+"start": 129.34,
+"end": 129.64
+},
+{
+"word": "over",
+"start": 129.64,
+"end": 129.9
+},
+{
+"word": "the",
+"start": 129.9,
+"end": 130.04
+},
+{
+"word": "strip.",
+"start": 130.04,
+"end": 130.32
+},
+{
+"word": "But",
+"start": 130.62,
+"end": 130.84
+},
+{
+"word": "he",
+"start": 130.84,
+"end": 131.0
+},
+{
+"word": "reads",
+"start": 131.0,
+"end": 131.24
+},
+{
+"word": "it.",
+"start": 131.24,
+"end": 131.56
+},
+{
+"word": "Dots",
+"start": 131.88,
+"end": 132.0
+},
+{
+"word": "say",
+"start": 132.0,
+"end": 132.28
+},
+{
+"word": "stop.",
+"start": 132.28,
+"end": 132.62
+},
+{
+"word": "One",
+"start": 133.1,
+"end": 133.24
+},
+{
+"word": "ridge",
+"start": 133.24,
+"end": 133.44
+},
+{
+"word": "says,",
+"start": 133.44,
+"end": 133.76
+},
+{
+"word": "this",
+"start": 134.02,
+"end": 134.3
+},
+{
+"word": "side",
+"start": 134.3,
+"end": 134.54
+},
+{
+"word": "is",
+"start": 134.54,
+"end": 134.72
+},
+{
+"word": "safe.",
+"start": 134.72,
+"end": 134.96
+},
+{
+"word": "To",
+"start": 135.36,
+"end": 135.46
+},
+{
+"word": "everyone",
+"start": 135.46,
+"end": 135.78
+},
+{
+"word": "else,",
+"start": 135.78,
+"end": 136.14
+},
+{
+"word": "it's",
+"start": 136.34,
+"end": 136.68
+},
+{
+"word": "just",
+"start": 136.68,
+"end": 136.8
+},
+{
+"word": "bumps.",
+"start": 136.8,
+"end": 137.14
+},
+{
+"word": "To",
+"start": 137.72,
+"end": 137.88
+},
+{
+"word": "him,",
+"start": 137.88,
+"end": 138.18
+},
+{
+"word": "it's",
+"start": 138.48,
+"end": 138.7
+},
+{
+"word": "a",
+"start": 138.7,
+"end": 138.82
+},
+{
+"word": "message",
+"start": 138.82,
+"end": 139.06
+},
+{
+"word": "that",
+"start": 139.06,
+"end": 139.32
+},
+{
+"word": "began",
+"start": 139.32,
+"end": 139.62
+},
+{
+"word": "with",
+"start": 139.62,
+"end": 139.86
+},
+{
+"word": "a",
+"start": 139.86,
+"end": 140.02
+},
+{
+"word": "near-miss",
+"start": 140.02,
+"end": 140.38
+},
+{
+"word": "on",
+"start": 140.38,
+"end": 140.56
+},
+{
+"word": "a",
+"start": 140.56,
+"end": 140.72
+},
+{
+"word": "road,",
+"start": 140.72,
+"end": 140.96
+},
+{
+"word": "two",
+"start": 141.34,
+"end": 141.54
+},
+{
+"word": "brothers,",
+"start": 141.54,
+"end": 141.82
+},
+{
+"word": "and",
+"start": 142.2,
+"end": 142.38
+},
+{
+"word": "a",
+"start": 142.38,
+"end": 142.52
+},
+{
+"word": "friend",
+"start": 142.52,
+"end": 142.78
+},
+{
+"word": "who",
+"start": 142.78,
+"end": 143.02
+},
+{
+"word": "was",
+"start": 143.02,
+"end": 143.12
+},
+{
+"word": "losing",
+"start": 143.12,
+"end": 143.36
+},
+{
+"word": "his",
+"start": 143.36,
+"end": 143.64
+},
+{
+"word": "sight.",
+"start": 143.64,
+"end": 143.9
+},
+{
+"word": "He",
+"start": 143.9,
+"end": 144.52
+},
+{
+"word": "waits,",
+"start": 144.52,
+"end": 144.8
+},
+{
+"word": "a",
+"start": 145.32,
+"end": 145.44
+},
+{
+"word": "step",
+"start": 145.44,
+"end": 145.68
+},
+{
+"word": "back",
+"start": 145.68,
+"end": 145.9
+},
+{
+"word": "from",
+"start": 145.9,
+"end": 146.12
+},
+{
+"word": "the",
+"start": 146.12,
+"end": 146.26
+},
+{
+"word": "edge.",
+"start": 146.26,
+"end": 146.54
+},
+{
+"word": "The",
+"start": 147.36,
+"end": 147.56
+},
+{
+"word": "doors",
+"start": 147.56,
+"end": 147.76
+},
+{
+"word": "open.",
+"start": 147.76,
+"end": 148.16
+}
+]
