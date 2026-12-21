@@ -1,6 +1,6 @@
 # A CLYDE factual Short, from a clue to an explanation
 
-The default new production is a 65-second vertical film. Allow 60–70 seconds for a natural read. A different requested length, selected format, existing edit or locked take takes precedence. Use the [Ricks Clips study](ricksclips-measured.md) as the primary guide for framing, movement, speech-led edits, caption rhythm and sound. All scripts, scenes, models, camera paths, characters and sounds should be original or cleared for use.
+For each new vertical story, recommend a runtime of **40–120 whole seconds** based on what the viewer needs to see and hear. A different requested length, selected format, existing edit or locked take takes precedence. Use the [Ricks Clips study](ricksclips-measured.md) as the primary guide for framing, movement, speech-led edits, caption rhythm and sound. All scripts, scenes, models, camera paths, characters and sounds should be original or cleared for use.
 
 ## 1 · Give the viewer a reason to look again
 
@@ -12,9 +12,20 @@ For each candidate, locate the specific observation or event in a primary record
 
 Use [the board commands](facts-cli.md) and keep the validated board with the episode. Give the audience exactly ten numbered choices. Make every title a useful link to the source or the detailed entry. Include the opening visual, mystery, three timed actions with durations, explanation, animation idea, clue to revisit and direct source links. Label each documented event or illustrated explanation and flag any staged depiction inside an event. Rank three IDs by the clarity of the first image, the visible stakes, strength of evidence and whether the reveal changes the meaning of a detail. Give a reason for each. Wait for selection. A direct, already selected premise needs the same research and no invented alternatives.
 
+**Time each idea independently.** Sketch the hook, the complication and its visible test, then the payoff and reaction. Estimate how long each takes to show and explain at a natural pace. Count overlapping speech and action once. Leave room for a silent comparison or a difficult name. Add the three durations, show the total as m:ss beside the title and explain which part determines the length. Apply the same method to a directly requested premise.
+
+| Illustrative pitch | Hook | Complication and test | Payoff | Total | Why it fits |
+|---|---:|---:|---:|---:|---|
+| Can you tell two coins apart by touch? | 5 s | 24 s | 11 s | 0:40 | A fingertip traces one rim. The viewer can check the difference on the other coin. |
+| Where does the water go when this street floods? | 7 s | 70 s | 19 s | 1:36 | A map locates the inlet, a cutaway traces the route and a return to the street shows the result. |
+
+These examples illustrate pacing only. If a pitch feels thin at 40 seconds, find a useful visual test or replace the pitch. If it needs more than two minutes, narrow the question and preserve the evidence. Stories can share a runtime when their actions take the same time.
+
 ## 2 · Turn the selected evidence into a scene
 
 Run the selection command only on the chosen idea. Fill the source review in the plan before sign-off. If the user chose a premise directly, build the same records from scratch. Preserve the original verified observation, the alternative explanation, and the thing the viewer can see that distinguishes them. Write the final answer to the mystery in one plain sentence first. Then decide what the viewer needs to notice to get there.
+
+Carry the chosen runtime and three beat boundaries into the draft. This worked example breaks a 1:05 story into shots. Plan around the selected story’s own evidence and holds.
 
 | Illustrative time | Direct the eye | Direct the words |
 |---|---|---|
@@ -30,13 +41,13 @@ Collapse or move these boundaries as needed. A real event may need a timeline, a
 
 ## 3 · Record a clear point of view
 
-Joel speaks as an off-camera, third-person narrator. Keep the main track conversational. Start curious, become matter-of-fact with the comparison, pause for the clue and let the last sentence resolve the question. Roughly 145–170 spoken words is a starting range for a 65-second read with room for pauses. Read aloud and shorten before increasing pace. Keep figures speakable. Save the clean and [performance](tagged-narration.md) texts separately. Never put tags in captions or mouth the narrator's words on a silent witness.
+Joel speaks as an off-camera, third-person narrator. Keep the main track conversational. Start curious, become matter-of-fact with the comparison, pause for the clue and let the last sentence resolve the question. Estimate the word budget from the selected runtime minus silent action and pauses, multiplied by the narrator’s natural words per second. For a 40-second story with six silent seconds, a pace of 150 words per minute allows about 85 words. Read aloud and shorten before increasing pace. Keep figures speakable. Save the clean and [performance](tagged-narration.md) texts separately. Never put tags in captions or mouth the narrator's words on a silent witness.
 
 Use separate named ElevenLabs takes for necessary dialogue. Preserve approved casting, including Joel for Ren and Bella for his sister in that series. Attribute supported quotes accurately. Avoid invented dialogue in documentary scenes. For an illustration, make any imagined speech and speaker clear. Do not borrow lines or voices from unrelated recordings. A local test read is only for an identified technical demo or requested audition. Production uses the approved recording and word or phrase onsets. Voice branding is a preference, never permission to clone a voice.
 
 ## 4 · Generate the world
 
-From the episode directory, set S to the skill directory. The following uses the selected draft. Omit the last argument for a directly requested factual premise.
+From the episode directory, set S to the skill directory. The following uses the selected draft.
 
 ```sh
 node "$S/scripts/three.mjs" init film --factual selection.json
@@ -44,7 +55,7 @@ cd film
 npm ci
 ```
 
-The initializer imports fields into assets/timing.json and saves direction.json for the writer. The draft is intentionally incomplete. It also opens an empty photoreal `world` record. Follow [world generation](world.md): set the real place, period and sun for the documented date and time, gather licensed skies, surfaces and models with checksums, and build one physically lit set in metres. Check world plates against the reference photographs before planning shots. Keep all factual work on this path. The plain initializer retains the harbor smoke test, now in a photoreal world, and supports fiction. Existing projects stay in their own format.
+For a directly requested premise, omit `selection.json` and replace the blank project’s `durationInFrames` in `assets/timing.json` with the planned seconds × 30. For a board selection, the initializer imports the chosen timing into `assets/timing.json` and saves `direction.json` for the writer. The draft is intentionally incomplete. It also opens an empty photoreal `world` record. Follow [world generation](world.md): set the real place, period and sun for the documented date and time, gather licensed skies, surfaces and models with checksums, and build one physically lit set in metres. Check world plates against the reference photographs before planning shots. Keep all factual work on this path. The plain initializer retains the harbor smoke test, now in a photoreal world, and supports fiction. Existing projects stay in their own format.
 
 ## 5–8 · One timecoded, testable production plan
 
@@ -58,4 +69,4 @@ Finish the scenes, replace src/shots.js, and set integer frame boundaries from t
 
 ## 9 · Learn from evidence
 
-Use the [production review](step8.md) for every final and revision. Record any simulated conditions, unresolved factual uncertainties, correction and recheck. Keep the learning report separate from public-facing captions. Track [average percentage viewed](https://support.google.com/youtube/answer/12220281?hl=en) as a test objective of 80–120%. For 65 seconds, this corresponds to 52–78 seconds of average viewing among those who stayed. Track “Stayed to watch” separately. Only use actual channel data for outcomes. With user-provided analytics, record the exact cut and reporting window, inspect drop-offs at specific frames, and try one measured change per revision. A spike can also indicate confusion. Never claim guaranteed performance.
+Use the [production review](step8.md) for every final and revision. Record any simulated conditions, unresolved factual uncertainties, correction and recheck. Keep the learning report separate from public-facing captions. Track [average percentage viewed](https://support.google.com/youtube/answer/12220281?hl=en) as a test objective of 80–120%. Multiply the delivered runtime by 0.8 and 1.2 to get the corresponding average viewing times among those who stayed. Track “Stayed to watch” separately. Only use actual channel data for outcomes. With user-provided analytics, record the exact cut and reporting window, inspect drop-offs at specific frames, and try one measured change per revision. A spike can also indicate confusion. Never claim guaranteed performance.

@@ -31,4 +31,6 @@ Discard weakly sourced leads before ranking. Apply the [Ricks Clips study](ricks
 
 Use the [board commands](facts-cli.md) for ten numbered pitches with three timed beats each. Put the best direct local record behind the clickable title. Show the scope and date alongside the claim. Link the explanation separately. Label a staged demonstration as an illustration.
 
+Choose **40–120 seconds per story** unless the user specifies a length. Estimate the hook, test and payoff at a natural pace, including the time to locate a place on a map, pronounce names and see the result. Show the total as m:ss beside each title and in the top three. Give a short reason for the timing based on what the viewer needs to see or hear.
+
 Rank three by strength of evidence, clarity of the opening image, stakes for a person or place, and how the reveal changes the meaning of a visible clue. Break ties in favor of the story that can demonstrate its answer most clearly in the requested runtime. Explain each recommendation using a concrete shot and the fact it proves. Keep the original numbers and wait for the user's choice before scripting.

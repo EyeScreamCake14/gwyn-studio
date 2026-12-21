@@ -49,7 +49,8 @@ function sample(focus = 'japan') {
 
 test('Japan is the default for ten independent pitches with a local source and a second page', () => {
   const board = newBoard()
-  assert.deepEqual(board, newBoard(65, 'japan'))
+  assert.deepEqual(board, newBoard(undefined, 'japan'))
+  assert.equal(board.duration, 'per-story')
   assert.equal(board.focus, 'japan')
   assert.deepEqual(
     board.ideas.map((r) => r.id),
@@ -199,10 +200,22 @@ test('New selections use the Ricks Clips study while keeping the chosen action a
   }
 })
 
-test('A factual project keeps the directing study separate from the two source records', (t) => {
+test('Japan stories can share a runtime, and a longer selection reaches Three.js with its own timing', (t) => {
   const root = mkdtempSync(join(tmpdir(), 'clyde-direction-'))
   t.after(() => rmSync(root, { recursive: true, force: true }))
   const board = sample()
+  board.duration = 'per-story'
+  for (const row of board.ideas) {
+    row.duration = 53
+    row.timingReason = '第' + row.id + '案では最後に図形を見比べる時間を取る。'
+  }
+  checkBoard(board)
+  const story = board.ideas.find((r) => r.id === 9)
+  story.duration = story.beats[2].end = 97
+  story.beats[1].end = story.beats[2].start = 82
+  const md = renderBoard(board)
+  assert.match(md, /^1\. .*#story-9.*1:37|^1\. .*1:37.*#story-9/m)
+  assert.ok(md.includes(story.timingReason))
   const draft = selectIdea(board, 9)
   const file = join(root, 'draft.json')
   const film = join(root, 'film')
@@ -211,7 +224,13 @@ test('A factual project keeps the directing study separate from the two source r
   execFileSync(process.execPath, [cli, 'init', film, '--factual', file])
   const read = (path) => JSON.parse(readFileSync(join(film, path), 'utf8'))
   const timing = read('assets/timing.json')
-  assert.deepEqual(read('direction.json').directionReference, draft.directionReference)
+  const direction = read('direction.json')
+  assert.deepEqual(direction.directionReference, draft.directionReference)
+  assert.equal(direction.timingReason, story.timingReason)
+  assert.equal(direction.duration, 97)
+  assert.equal(timing.durationInFrames, 97 * 30)
+  assert.equal(timing.scenes[2].cut, 82 * 30)
+  assert.equal(timing.review[2].end, 97 * 30)
   assert.deepEqual(timing.proof.sources, draft.evidence)
   assert.equal(timing.proof.sources.length, 2)
   assert.equal(timing.world.look, 'photoreal')
@@ -251,9 +270,9 @@ test('CLI init handles each runtime and focus combination and rejects unknown or
   t.after(() => rmSync(dir, { recursive: true, force: true }))
   const init = (file, args) => runFacts(['init', file, ...args], () => {})
   for (const [seconds, focus, args] of [
-    [65, 'japan', []],
+    [undefined, 'japan', []],
     [42, 'japan', ['42']],
-    [65, 'general', ['--general']],
+    [undefined, 'general', ['--general']],
     [42, 'general', ['42', '--general']],
   ]) {
     const path = join(dir, focus + seconds + '.json')

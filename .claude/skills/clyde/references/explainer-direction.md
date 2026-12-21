@@ -6,7 +6,7 @@ Use the techniques that fit the story. Keep the cast, runtime, production format
 
 Before writing a scene, finish this thought privately. “At first ___ looks like a mistake because ___. When ___ changes, that same detail ___.” The audience should be able to point to the thing that changed. Reuse one memorable shape, gesture or sound. A choice with consequences can replace a rival in a personal story.
 
-For the default 65-second film follow [the factual guide](factual-shorts.md) and [Ricks Clips study](ricksclips-measured.md). Here is an alternate schedule for a selected 150-second story. In Step 1 keep the original three timed beats per idea. Use the finer breakdown internally in Step 2, then move boundaries to the actual take in Steps 5–8.
+For a new factual film, follow [the factual guide](factual-shorts.md) and [Ricks Clips study](ricksclips-measured.md) at the selected runtime. The alternate schedule below applies to a specifically requested 150-second story. In Step 1 keep the original three timed beats per idea. Use the finer breakdown internally in Step 2, then move boundaries to the actual take in Steps 5–8.
 
 | Step 1 beat | Film time | What the viewer discovers |
 |---|---|---|

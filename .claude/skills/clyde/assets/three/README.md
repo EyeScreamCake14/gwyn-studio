@@ -178,7 +178,7 @@ After both files pass verification, use both report.json files for the CLYDE Ste
 
 ## Factual films
 
-Use the factual initializer for a new explainer. The project starts with the selected board entry or a 65-second blank clock. Set the following on the timing plan’s `proof` object before check and preflight. The default two-shot demo remains separate.
+Use the factual initializer for a new explainer. Import the selected board entry to keep its runtime and cuts. For a directly chosen premise without a board, replace the blank template’s example frame count in `assets/timing.json` with the planned seconds × 30. Set the following on the timing plan’s `proof` object before check and preflight. The default two-shot demo remains separate.
 
 | Field | Required decision |
 |---|---|

@@ -21,7 +21,8 @@ test('Step 1 creates a Japan facts board through the Codex skill link', (t) => {
   const board = JSON.parse(readFileSync(file, 'utf8'))
   assert.equal(board.focus, 'japan')
   assert.equal(board.ideas.length, 10)
-  assert.equal(board.duration, 65)
+  assert.equal(board.duration, 'per-story')
+  assert.ok(board.ideas.every((row) => row.duration === null && row.timingReason === ''))
 })
 
 test('Missing arguments on linked commands cannot silently succeed', (t) => {

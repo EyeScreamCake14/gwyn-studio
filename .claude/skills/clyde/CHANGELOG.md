@@ -1,5 +1,11 @@
 # CLYDE release history
 
+## 3.6.3 · 21 December 2026 · Story length in Step 1
+
+Each new pitch gets its own runtime of 40–120 seconds based on the action, explanation and payoff. The [story board](references/facts-cli.md) shows the estimate beside each title and in the top three. Each pitch explains why the time fits.
+
+The board helper validates the total against that story’s three beats. Selecting an idea carries its runtime, reasoning, scene cuts and review ranges into the production plan. Fixed briefs, saved boards, existing episodes and approved recordings keep their timing.
+
 ## 3.6.2 · 21 December 2026 · Ricks Clips directing study
 
 The repository exposes Clyde to Codex through a link to the same folder used by Claude Code. The skill commands work through both paths. Project-specific originality terms can be supplied through a local file using `CLYDE_ORIGINALITY_TERMS_FILE`. Keep it outside the shared skill.

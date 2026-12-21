@@ -43,6 +43,6 @@ In the kingfisher story the listener touches a rattling window, races a train ag
 
 ## Check the read and handoff
 
-Estimate speaking time from the clean words and the intended pace. Reserve space for the opening reaction, pauses, unfamiliar names and the final hold. As a reference, 322 words at 145 words per minute take about 133 seconds before extra pauses. The kingfisher draft had 12 cues across a planned 150 seconds. Neither count is a quota. If a rewrite feels rushed, trim repeated explanation first. Flag tight timing on locked text.
+Check the read against the selected story’s runtime. Estimate speaking time from the clean words and the intended pace. Reserve space for the opening reaction, pauses, unfamiliar names and the final hold. As a reference, 322 words at 145 words per minute take about 133 seconds before extra pauses. The kingfisher draft had 12 cues across a planned 150 seconds. Neither count is a quota. If a rewrite feels rushed, trim repeated explanation first. Flag tight timing on locked text.
 
 Check the clean story against the final performance TXT with the Step 3 command. The optional `--report` counts whitespace-separated spoken words, lists cue frequencies and flags placements worth reviewing. A match verifies text fidelity only. Read it once without cues for sense and again for emotional changes. Confirm the downloadable text matches the copyable block. Keep any emotional progression, provisional ranges, counts and recording instructions outside the spoken copy. Keep synthesis separate from script preparation.

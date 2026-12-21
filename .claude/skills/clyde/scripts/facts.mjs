@@ -4,6 +4,7 @@ import { readFileSync, writeFileSync } from 'node:fs'
 import { isMain } from './is-main.mjs'
 
 const fps = 30
+const perStory = 'per-story'
 const labels = ['Hook', 'Complication', 'Payoff']
 const beatNames = ['opening', 'test', 'result']
 const types = { event: 'Documented event', explanation: 'Illustrated explanation' }
@@ -57,13 +58,21 @@ function checkFocus(focus) {
   requireThat(focus === 'japan' || focus === 'general', 'Board focus must be japan or general')
 }
 
-export function newBoard(duration = 65, focus = 'japan') {
-  durationCheck(duration)
+export function newBoard(duration = perStory, focus = 'japan') {
+  const adaptive = duration === perStory
+  if (!adaptive) durationCheck(duration)
   checkFocus(focus)
   const japan = focus === 'japan'
   const ideas = Array.from({ length: 10 }, (_, i) => {
-    const a = Math.max(1, Math.round((duration * (4 + (i % 4))) / 65))
-    const b = Math.min(duration - 1, Math.round((duration * (47 + (i % 6))) / 65))
+    // A blank idea has no timing yet. Keep the original starter splits for fixed briefs.
+    const cuts = adaptive
+      ? [0, null, null, null]
+      : [
+          0,
+          Math.max(1, Math.round((duration * (4 + (i % 4))) / 65)),
+          Math.min(duration - 1, Math.round((duration * (47 + (i % 6))) / 65)),
+          duration,
+        ]
     const source = () => ({
       publisher: '',
       url: '',
@@ -75,10 +84,11 @@ export function newBoard(duration = 65, focus = 'japan') {
       id: i + 1,
       title: '',
       kind: 'explanation',
+      ...(adaptive ? { duration: null, timingReason: '' } : {}),
       ...(japan ? { japan: { scope: '', period: '' }, recommendation: '' } : {}),
       opening: '',
       mystery: '',
-      beats: [0, a, b].map((start, j) => ({ start, end: [a, b, duration][j], action: '' })),
+      beats: labels.map((_, j) => ({ start: cuts[j], end: cuts[j + 1], action: '' })),
       reveal: '',
       animation: '',
       replay: '',
@@ -90,8 +100,9 @@ export function newBoard(duration = 65, focus = 'japan') {
 
 export function checkBoard(board) {
   // Saved boards from before 3.6.1 have no focus field.
-  const { duration, top, ideas, focus = 'general' } = board ?? {}
-  durationCheck(duration)
+  const { duration: shared, top, ideas, focus = 'general' } = board ?? {}
+  const adaptive = shared === perStory
+  if (!adaptive) durationCheck(shared)
   checkFocus(focus)
   const japan = focus === 'japan'
   requireThat(Array.isArray(ideas) && ideas.length === 10, 'Supply exactly 10 ideas')
@@ -122,6 +133,14 @@ export function checkBoard(board) {
         where + 'scope needs a specific place, institution or national rule',
       )
       text(idea.japan?.period, where + 'Japan period')
+    }
+    const duration = adaptive ? idea.duration : shared
+    if (adaptive) {
+      requireThat(
+        Number.isInteger(duration) && duration >= 40 && duration <= 120,
+        where + 'duration must be 40–120 whole seconds',
+      )
+      text(idea.timingReason, where + 'timingReason')
     }
     requireThat(Array.isArray(beats) && beats.length === 3, where + 'needs exactly 3 beats')
     let last = 0
@@ -192,16 +211,21 @@ const md = (s) =>
 export function renderBoard(input) {
   const { duration, top, ideas, focus } = checkBoard(input)
   const japan = focus === 'japan'
+  const adaptive = duration === perStory
+  const runtime = (row) => (adaptive ? ' · ' + stamp(row.duration) : '')
   const lines = [
     japan ? '# CLYDE · Ten facts about Japan' : '# CLYDE · Ten factual stories',
     '',
-    'Each outline runs ' + stamp(duration) + '.',
+    adaptive
+      ? 'Each title shows the estimated runtime for that story.'
+      : 'Each outline runs ' + stamp(duration) + '.',
     '',
     '## Top three',
     '',
   ]
   for (const [i, id] of top.entries()) {
-    const { title, recommendation } = ideas.find((row) => row.id === id)
+    const row = ideas.find((item) => item.id === id)
+    const { title, recommendation } = row
     lines.push(
       i +
         1 +
@@ -212,6 +236,7 @@ export function renderBoard(input) {
         '](#story-' +
         id +
         ')' +
+        runtime(row) +
         (japan ? ' — ' + md(recommendation) : ''),
     )
   }
@@ -220,10 +245,11 @@ export function renderBoard(input) {
       '',
       '<a id="story-' + row.id + '"></a>',
       '',
-      '## ' + row.id + '. [' + md(row.title) + '](<' + new URL(row.sources[0].url).href + '>)',
+      '## ' + row.id + '. [' + md(row.title) + '](<' + new URL(row.sources[0].url).href + '>)' + runtime(row),
       '',
       '*' + types[row.kind] + '*',
       '',
+      ...(adaptive ? ['**Why this length**  ' + md(row.timingReason), ''] : []),
       ...(japan ? ['**Scope**  ' + md(row.japan.scope) + ' · ' + md(row.japan.period), ''] : []),
       '**Opening shot**  ' + md(row.opening),
       '',
@@ -274,9 +300,10 @@ export function renderBoard(input) {
 }
 
 export function selectIdea(input, id) {
-  const { duration, ideas } = checkBoard(input)
+  const { duration: shared, ideas } = checkBoard(input)
   const row = ideas.find((item) => item.id === id)
   requireThat(row, 'Choose a listed integer ID 1–10')
+  const duration = shared === perStory ? row.duration : shared
   const delivery = [
     'Curious and direct. Start on the odd detail.',
     'Let the audience predict the outcome. Pause for the test.',
@@ -301,6 +328,7 @@ export function selectIdea(input, id) {
     status:
       'Provisional. Recheck the evidence, write the narration and retime every cue to the approved take.',
     id,
+    ...(shared === perStory ? { duration, timingReason: row.timingReason } : {}),
     ...(input.focus === 'japan' ? { focus: 'japan', japan: { ...row.japan } } : {}),
     // Editorial guidance travels in direction.json, outside the factual proof and the spoken copy.
     directionReference: {
@@ -390,15 +418,22 @@ export function runFacts([op, file, ...args], log = console.log) {
     log('Created', path)
   }
   if (op === 'init')
-    return save(file, newBoard(args.length ? Number(args[0]) : 65, general ? 'general' : 'japan'))
+    return save(file, newBoard(args.length ? Number(args[0]) : undefined, general ? 'general' : 'japan'))
   const board = JSON.parse(readFileSync(file, 'utf8'))
   if (op === 'board') return save(args[0], renderBoard(board))
   if (op === 'select') return save(args[1], selectIdea(board, Number(args[0])))
   checkBoard(board)
+  let range = board.duration + ' seconds'
+  if (board.duration === perStory) {
+    const times = board.ideas.map((idea) => idea.duration)
+    const min = Math.min(...times)
+    const max = Math.max(...times)
+    range = min === max ? stamp(min) : stamp(min) + '–' + stamp(max)
+  }
   log(
     'Checked 10 ideas at',
-    board.duration,
-    'seconds and 3 ranked IDs. Structure only. Verify the sources and claims separately.',
+    range,
+    'and 3 ranked IDs. Structure only. Verify the sources and claims separately.',
   )
 }
 
