@@ -8,7 +8,7 @@ import { validate } from '../assets/three/src/rules.js'
 
 // Structure-only fixtures. No network access, history or scientific claims in these examples.
 function sample(duration) {
-  const board = newBoard(duration)
+  const board = newBoard(duration, 'general')
   board.top = [8, 2, 7]
   for (const row of board.ideas) {
     Object.assign(row, {

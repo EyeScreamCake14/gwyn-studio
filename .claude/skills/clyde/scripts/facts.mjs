@@ -54,30 +54,47 @@ function sourceKey(raw, where) {
   return u.host.replace(/^www\./, '') + u.pathname.replace(/\/+$/, '') + u.search
 }
 
-export function newBoard(duration = 65) {
+function checkFocus(focus) {
+  requireThat(focus === 'japan' || focus === 'general', 'Board focus must be japan or general')
+}
+
+export function newBoard(duration = 65, focus = 'japan') {
   durationCheck(duration)
+  checkFocus(focus)
+  const japan = focus === 'japan'
   const ideas = Array.from({ length: 10 }, (_, i) => {
     const a = Math.max(1, Math.round((duration * (4 + (i % 4))) / 65))
     const b = Math.min(duration - 1, Math.round((duration * (47 + (i % 6))) / 65))
+    const source = () => ({
+      publisher: '',
+      url: '',
+      claim: '',
+      role: 'mechanism',
+      ...(japan ? { locator: '' } : {}),
+    })
     return {
       id: i + 1,
       title: '',
       kind: 'explanation',
+      ...(japan ? { japan: { scope: '', period: '' }, recommendation: '' } : {}),
       opening: '',
       mystery: '',
       beats: [0, a, b].map((start, j) => ({ start, end: [a, b, duration][j], action: '' })),
       reveal: '',
       animation: '',
       replay: '',
-      sources: [{ publisher: '', url: '', claim: '', role: 'mechanism' }],
+      sources: japan ? [source(), source()] : [source()],
     }
   })
-  return { duration, top: [], ideas }
+  return { focus, duration, top: [], ideas }
 }
 
 export function checkBoard(board) {
-  const { duration, top, ideas } = board ?? {}
+  // Saved boards from before 3.6.1 have no focus field.
+  const { duration, top, ideas, focus = 'general' } = board ?? {}
   durationCheck(duration)
+  checkFocus(focus)
+  const japan = focus === 'japan'
   requireThat(Array.isArray(ideas) && ideas.length === 10, 'Supply exactly 10 ideas')
   const ids = new Set(),
     titles = new Set()
@@ -99,6 +116,14 @@ export function checkBoard(board) {
     requireThat(!titles.has(title), where + 'needs a distinct title')
     titles.add(title)
     requireThat(kind === 'event' || kind === 'explanation', where + 'kind must be event or explanation')
+    if (japan) {
+      text(idea.japan?.scope, where + 'Japan scope')
+      requireThat(
+        !/^(?:japan|日本|日本国)$/iu.test(idea.japan.scope.trim()),
+        where + 'scope needs a specific place, institution or national rule',
+      )
+      text(idea.japan?.period, where + 'Japan period')
+    }
     requireThat(Array.isArray(beats) && beats.length === 3, where + 'needs exactly 3 beats')
     let last = 0
     for (const [j, beat] of beats.entries()) {
@@ -114,6 +139,11 @@ export function checkBoard(board) {
     }
     requireThat(last === duration, where + 'payoff must end at ' + duration + ' seconds')
     requireThat(Array.isArray(sources) && sources.length > 0, where + 'needs supporting sources')
+    if (japan)
+      requireThat(
+        sources.length >= 2,
+        where + 'needs at least two distinct source pages for the Japan fact and its explanation',
+      )
     const roles = new Set(),
       seen = new Set()
     for (const [j, source] of sources.entries()) {
@@ -121,6 +151,7 @@ export function checkBoard(board) {
       const { publisher, url, claim, role } = source ?? {}
       text(publisher, at + 'publisher')
       text(claim, at + 'claim')
+      if (japan) text(source.locator, at + 'locator')
       requireThat(role === 'mechanism' || role === 'event', at + 'role must be mechanism or event')
       const key = sourceKey(url, at + 'url')
       requireThat(
@@ -142,6 +173,10 @@ export function checkBoard(board) {
     Array.isArray(top) && top.length === 3 && new Set(top).size === 3 && top.every((id) => ids.has(id)),
     'Rank three different idea IDs in top, strongest first',
   )
+  if (japan) {
+    for (const id of top)
+      text(ideas.find((row) => row.id === id).recommendation, 'Idea ' + id + ' recommendation')
+  }
   return board
 }
 
@@ -156,9 +191,10 @@ const md = (s) =>
     .replaceAll('>', '&gt;')
 
 export function renderBoard(input) {
-  const { duration, top, ideas } = checkBoard(input)
+  const { duration, top, ideas, focus } = checkBoard(input)
+  const japan = focus === 'japan'
   const lines = [
-    '# CLYDE · Ten factual stories',
+    japan ? '# CLYDE · Ten facts about Japan' : '# CLYDE · Ten factual stories',
     '',
     'Each outline runs ' + stamp(duration) + '.',
     '',
@@ -166,8 +202,19 @@ export function renderBoard(input) {
     '',
   ]
   for (const [i, id] of top.entries()) {
-    const { title } = ideas.find((row) => row.id === id)
-    lines.push(i + 1 + '. [#' + id + ' · ' + md(title) + '](#story-' + id + ')')
+    const { title, recommendation } = ideas.find((row) => row.id === id)
+    lines.push(
+      i +
+        1 +
+        '. [#' +
+        id +
+        ' · ' +
+        md(title) +
+        '](#story-' +
+        id +
+        ')' +
+        (japan ? ' — ' + md(recommendation) : ''),
+    )
   }
   for (const row of [...ideas].sort((a, b) => a.id - b.id)) {
     lines.push(
@@ -178,6 +225,7 @@ export function renderBoard(input) {
       '',
       '*' + types[row.kind] + '*',
       '',
+      ...(japan ? ['**Scope**  ' + md(row.japan.scope) + ' · ' + md(row.japan.period), ''] : []),
       '**Opening shot**  ' + md(row.opening),
       '',
       '**Mystery**  ' + md(row.mystery),
@@ -217,7 +265,8 @@ export function renderBoard(input) {
           '>) · ' +
           src.role +
           ' · ' +
-          md(src.claim),
+          md(src.claim) +
+          (japan ? ' · ' + md(src.locator) : ''),
       )
     }
   }
@@ -235,13 +284,13 @@ export function selectIdea(input, id) {
     'Let the result land, then return to the opening detail.',
   ]
   const cameras = [
-    'Frame the action and its stakes together. ' + row.opening,
-    row.animation,
-    'Match the test angle and hold on the consequence before cutting to the reaction.',
+    'Show the clue and its stakes together on frame 0. ' + row.opening,
+    row.animation + ' Move only to reveal new information. Hold the comparison at a fixed scale.',
+    'Match the test angle. Hold on the consequence, then revisit the clue. ' + row.replay,
   ]
   const sounds = [
-    'Start on the sound of the action.',
-    'Duck the score for the first sign of change.',
+    'Start with the action. Leave space for the opening words.',
+    'Keep the bed quiet and steady. Let the spoken phrase lead the change of view.',
     'Align the accent with contact. Keep the last words clear.',
   ]
   const tests = [
@@ -253,6 +302,15 @@ export function selectIdea(input, id) {
     status:
       'Provisional. Recheck the evidence, write the narration and retime every cue to the approved take.',
     id,
+    ...(input.focus === 'japan' ? { focus: 'japan', japan: { ...row.japan } } : {}),
+    // Editorial guidance travels in direction.json, outside the factual proof and the spoken copy.
+    directionReference: {
+      name: 'Ricks Clips',
+      channel: 'https://www.youtube.com/@RicksClips3000',
+      sample: 'https://www.youtube.com/shorts/PLe2Gu3FDuA',
+      edit: 'Try centring the edit about five frames after the clause starts at 30 fps. Keep the proof clear of the transition.',
+      captions: 'Time short cards to the take. Keep faces, hands and the clue clear.',
+    },
     kind: row.kind,
     title: row.title,
     mystery: row.mystery,
@@ -271,6 +329,11 @@ export function selectIdea(input, id) {
       shots: [],
     })),
     recheck: [
+      ...(input.focus === 'japan'
+        ? [
+            'Recheck the Japanese names, dates and geography. Keep the claim within the documented scope and period.',
+          ]
+        : []),
       'Read each original source. Match claims to passages and shot IDs. Verify the mechanism independently of the incident.',
       'Check quantities, units, variants and period details. Label reconstructions and remove unsupported specifics.',
       'Link maps on first mention and verify models, geometry and usage rights against their records.',
@@ -309,11 +372,13 @@ export function selectIdea(input, id) {
 
 export function runFacts([op, file, ...args], log = console.log) {
   const usage =
-    'Use facts.mjs init FILE [SECONDS] | check FILE | board FILE OUTPUT.md | select FILE ID OUTPUT.json'
+    'Use facts.mjs init FILE [SECONDS] [--general] | check FILE | board FILE OUTPUT.md | select FILE ID OUTPUT.json'
+  const general = op === 'init' && args.at(-1) === '--general'
+  if (general) args.pop()
   requireThat(
     file &&
       (op === 'init'
-        ? args.length <= 1
+        ? args.length <= 1 && !String(args[0]).startsWith('--')
         : (op === 'check' && !args.length) ||
           (op === 'board' && args.length === 1) ||
           (op === 'select' && args.length === 2 && /^(?:[1-9]|10)$/.test(args[0]))),
@@ -325,7 +390,8 @@ export function runFacts([op, file, ...args], log = console.log) {
     })
     log('Created', path)
   }
-  if (op === 'init') return save(file, newBoard(args.length ? Number(args[0]) : 65))
+  if (op === 'init')
+    return save(file, newBoard(args.length ? Number(args[0]) : 65, general ? 'general' : 'japan'))
   const board = JSON.parse(readFileSync(file, 'utf8'))
   if (op === 'board') return save(args[0], renderBoard(board))
   if (op === 'select') return save(args[1], selectIdea(board, Number(args[0])))

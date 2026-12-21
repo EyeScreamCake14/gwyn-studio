@@ -4,14 +4,14 @@ Use the [offline helper](../scripts/facts.mjs) for a new factual story board. Ke
 
 ## Step 1 · Research and offer choices
 
-Set `F` to the path of the installed helper. Start in the episode directory.
+For an open brief, follow [researching Japan facts](japan-facts.md). The author researches the sources. The helper organizes and checks the results. Set `F` to the path of the installed helper. Start in the episode directory.
 
 ```sh
 F=/path/to/clyde/scripts/facts.mjs
 node "$F" init pitches.json
 ```
 
-The template contains ten blank rows, varied starting splits and an empty ranking. The proposed runtime is 65 seconds. For a different brief, append the whole seconds to `init`, as in `node "$F" init short.json 25`. Change the splits to suit the action. The actual recording sets production timing later.
+The default template uses `"focus":"japan"` with ten blank rows, varied starting splits and an empty ranking. For an explicitly different subject, use `node "$F" init pitches.json --general` or `node "$F" init short.json 25 --general`. Existing boards without a focus field keep their original behavior. The proposed runtime is 65 seconds. For a different brief, append the whole seconds to `init`, as in `node "$F" init short.json 25`. Change the splits to suit the action. The actual recording sets production timing later.
 
 | JSON field | How to fill it |
 |---|---|
@@ -23,6 +23,12 @@ The template contains ten blank rows, varied starting splits and an empty rankin
 | `sources` | Each record needs `publisher`, a direct HTTP(S) `url`, a specific supported `claim` and `role`. Use `mechanism` for evidence of how or why. For an event add a separate page with role `event` for evidence of what occurred. Keep one entry per page in a pitch. |
 | `top` | Rank three distinct numeric IDs in order of recommendation, for example `[6,2,9]`. Favor clear stakes, visual proof and a fair reason to look twice. Preserve the original IDs. |
 
+### Additional fields for Japan facts
+
+- Put the place, operator, institution, community or specific national rule in `japan.scope`. Include the prefecture when it helps distinguish locations. Put the relevant date, era or data period in `japan.period`.
+- List the direct Japan-specific record first. Its URL becomes the title link. Include at least one other distinct page that independently supports the explanation. Use role `mechanism` for each source explaining a practice or principle. For a documented incident, set the record's role to `event` and keep separate mechanism evidence. Supply a `locator` for every source, such as a section heading, page or table number. Preserve a Japanese heading when that makes the passage easier to find.
+- Set `recommendation` on each of the three ranked ideas. State why the particular image and evidence make a compelling short. The helper reads each recommendation by original idea ID, even when the board is reordered.
+
 Read the actual sources before presenting the choices. Check what each page supports and where the evidence stops. Trace recycled reports to their origin. A verified principle alone cannot establish that an incident happened. If the event is unsupported, remove the incident and present only a clearly identified demonstration of the supported principle, or replace the idea. Label any illustrative staging inside a documented event. Clearly signal uncertainty.
 
 ```sh
@@ -30,13 +36,15 @@ node "$F" check pitches.json
 node "$F" board pitches.json choices.md
 ```
 
-`check` validates structure, joined time ranges, IDs, titles, rankings, source fields and common placeholders. It catches some duplicate page links, including fragments and common tracking parameters. A pass cannot establish link availability, editorial independence, originality, factual accuracy or audience response. Manually check these first four points. Measure audience response only from actual analytics. `board` validates again and writes a Markdown list with links, durations and evidence. Share the choices and wait for the user to select a number or title.
+`check` validates structure, joined time ranges, IDs, titles, rankings, source fields and common placeholders. It catches some duplicate page links, including fragments and common tracking parameters. For Japan boards it also checks scope, period, two distinct pages, locators and the three recommendations. A pass cannot establish Japan relevance, link availability, editorial independence, originality, factual accuracy or audience response. Manually check these first four points. Measure audience response only from actual analytics. `board` validates again and writes a Markdown list with links, durations and evidence. Share the choices and wait for the user to select a number or title.
 
 ## Steps 2–7 · Develop the selected idea
 
 After the user chooses, run `node "$F" select pitches.json 6 draft.json`, replacing `6` with the selected ID. If a specific premise, recording or existing episode already determines the story, go directly to that stage without inventing a board.
 
-1. Check `depiction` and `recheck`. The `evidence` entries start as pending for production. Confirm every final claim against the original, adding `passage` or page reference, `checkedOn`, material `limits`, dependent `shots` and review `status`. Add records for new claims, changes of scale and any dated quotation. Remove unsupported assertions from picture and voice. Keep [geographic and model evidence](real-world.md) with the production records.
+For new Japan and general boards, `directionReference` identifies the [Ricks Clips study](ricksclips-measured.md). It travels to `direction.json` separately from `evidence`. Use the proposed opening, camera hold and reaction to develop the story. Place actual cuts and dissolves after hearing the recording.
+
+1. Check `depiction` and `recheck`. The Japan handoff retains the selected scope, period and source locators. Revisit each passage in context. The `evidence` entries start as pending for production. Confirm every final claim against the original, adding `passage` or page reference, `checkedOn`, material `limits`, dependent `shots` and review `status`. Add records for new claims, changes of scale and any dated quotation. Remove unsupported assertions from picture and voice. Keep [geographic and model evidence](real-world.md) with the production records.
 2. Use `performance` to plan the third-person read and any clearly separated dialogue. Write the clean narration only now, then prepare the [performance copy](tagged-narration.md). Keep an approved take intact.
 3. Develop `timing` into the [Three.js plan](three.md). This nested object starts with three provisional scenes and exclusive review ranges at 30 fps. At 65 seconds the final boundary is frame 1950 and the last displayed frame is 1949. Split the beats where the story requires actual cuts. Replace the generic instructions with specific cameras, movement, sound cues, tests and the shot IDs implemented in the scene code. Retain a comparison landmark and lock the scale for the decisive change.
 4. Retime all cues, shot boundaries, review ranges and captions to the actual take. Use `node /path/to/clyde/scripts/three.mjs init film --factual selection.json` to import the selection, then complete the generated timing and proof fields per [factual Shorts](factual-shorts.md). Recheck each evidence link after shot IDs change. Watch the comparison muted, then listen for sync. Review both exports before [Step 9](step8.md).

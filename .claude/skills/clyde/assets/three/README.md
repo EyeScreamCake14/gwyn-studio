@@ -1,5 +1,7 @@
 # CLYDE portrait studio
 
+Use the [3.6 staging guide](STAGING.md) for camera timing, multi-subject composition, cast continuity, tracked focus, optical fitting and the integrated render check. For repeatable comparisons, see [camera and continuity benchmarks](STAGING_BENCHMARK.md) and [the moving focus chart](FOCUS.md).
+
 Use [Hands, props and pointing](HANDS.md) before animating a hand action. The point pose needs a live pointAt target, registered review ranges and a complete preflight. Inspect the decoded gesture sheets from each encode. Use a shared handPalette for all appearances, including ordinary poses.
 
 Use a new directory for each production. This starter tests a portrait pipeline with a three-second original harbor scene in a procedural photoreal world. It needs no downloads. The only sample audio is a locally synthesized click and chime made by the demo command. Keep it out of production. Build production audio from the approved take with `npm run mix` (see [Sound mix](#sound-mix)). Its built-in synths are original code and safe to use.
@@ -191,3 +193,7 @@ Use the exports from src/proof.js in original shot code. Give matchedView the wo
 Return a projected guard for each face, hand or proof that must remain clear. Use sightline with actual opaque foreground objects for named review intervals. The renderer measures the phrase in the bundled font, checks the outlined dock including its shadow, and flags caption/guard overlap. Default center is (239,636) on the 540 × 960 stage. Each phrase can specify y from 128 to 650 and accent true for a gold emphasis. Split longer phrases naturally. A passing projection is only as complete as its guards. Watch both compressed results on a phone-size display.
 
 Run npm run check to write plan.md and captions.srt. Run the complete preflight before rendering. A preflight with warnings needs a fresh check after correction. Use the usual render, encode and verification steps above. Inspect factual and historical evidence manually.
+
+## Earlier optional controls
+
+[Camera, effects, cast, caption and audio examples](CINEMATOGRAPHY.md) cover the new plan fields, shot helpers, cost, compatibility and limits. Existing plans keep the same defaults. Use `W=360 node seek.mjs 0,1,45,46,47,54` to compare sequential and shuffled frames in the demo.

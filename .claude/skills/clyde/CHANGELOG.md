@@ -1,5 +1,73 @@
 # CLYDE release history
 
+## 3.6.2 · 21 December 2026 · Ricks Clips directing study
+
+New films use the [Ricks Clips study](references/ricksclips-measured.md) for story selection, framing, camera holds, edits, captions, sound and review. The study covers [one Short](https://www.youtube.com/shorts/PLe2Gu3FDuA) attributed to [Ricks Clips](https://www.youtube.com/@RicksClips3000) by YouTube metadata. It replaces the previous directing breakdown and the combined figures from two examples. Measurements describe the sample and serve as guidance.
+
+New selections carry the channel and sample links in `directionReference` and the project’s `direction.json`. Factual evidence and spoken copy stay separate. The camera notes carry the chosen opening, the comparison and the clue to revisit. New tests check the study links and the transfer from story selection to a factual project.
+
+Japan facts, the 65-second target, the photoreal default, the six-prompt v3 format and existing productions retain their settings. The player and the classic set label now use subject-neutral wording. This release changes no rendering algorithm or dependency.
+
+## 3.6.1 · 21 December 2026 · Japan facts in Step 1
+
+New factual boards default to ten Japan stories. The [research guide](references/japan-facts.md) covers Japanese and English research, local records, independent explanations, dates, geographic scope and fair comparisons. Rank the top three by evidence and visual storytelling, explain each pick and wait for the user's selection.
+
+The [board helper](references/facts-cli.md) checks for scope, period, at least two distinct source pages, a passage locator for every page and reasons for the three recommendations. It preserves the context and locators in the selected draft. The author still reads each page and checks the claims. Existing boards remain readable and an explicit different topic uses the general board. Production steps 2–9 and the renderers are unchanged.
+
+Nine additional tests cover the Japan template, evidence fields, rankings, selected draft, old boards and command options. The skill suite now has 72 checks, including the six originality and link checks.
+
+## 3.6 · 21 December 2026 · Camera timing, composition, cast and focus
+
+The [staging guide](assets/three/STAGING.md) connects the new controls to planning, shot updates, preflight, finishing and review. All controls are opt-in. This release keeps the existing dependencies, camera presets, numeric focus path, captions and classic workflow.
+
+- Camera marks can span uneven intervals. Tracks sample position, aim, field of view and roll on the absolute clock, including shutter samples. Use explicit stops to preserve a reaction before a move. Compare motion onset, direction, peak and speed at the original frame times. The offline reframe command fits bounded corrections to motion residuals and subject boxes, with protected intervals for artwork and settled takes.
+- Composition guards check several projected subjects, their relative sizes and placement, landmarks, line ends, the horizon, edge clearance and caption overlap. Individual styled caption cards can override the entrance scale.
+- Cast declarations build fresh rigs from a shared identity. Animate poses by absolute frame, direct gaze, hold and release a prop and compare live landmarks through cuts. The same preflight reports missed marks and missing actors.
+- The raster lens can follow a named point on a moving object, hold a world mark or pull focus over time. A depth-aware sampling mode separates foreground coverage from background blur and keeps color taps aligned with depth. Hidden surfaces remain unavailable to a single depth layer.
+
+### Verification
+
+The standard JavaScript suites cover 63 skill checks including six originality tests, 25 classic checks and 191 portrait checks. The classic example initializer adds two tests. Four decoded-motion tests and an optional browser lens test cover additional paths. The two-shot browser check exercises moving dissolves, subframes, poses, focus and caption placement. It also requires failures for a missed box, a changed performer and a missing focal target.
+
+On the [paired staging benchmark](assets/three/STAGING_BENCHMARK.md), the original presets averaged 2.105 logical pixels of center error across 272 withheld frames. The automatic track averaged 1.820 and the track with intentional stops marked averaged 0.456. The [lens benchmark](assets/three/FOCUS.md) compares a moving focus target with the best single fixed distance. These fixtures measure known scenes. Always verify the film separately.
+
+## 3.5 · 21 December 2026 · Camera, scene and sound controls
+
+All new production controls are opt-in. Existing projects keep their own renderers. The starter uses the same JavaScript dependency versions. See [Cinematography and sound options](references/cinematography.md) for examples and limitations.
+
+- A1 adds a whip preset and seeded shake with a bounded frame range.
+- A2 lets the outgoing scene keep moving through a dissolve and adds a linear fade.
+- A3 lets a film disable or customize its vignette.
+- A4 adds world-space glow lines and ribbons with reversible draw-on.
+- A5 fits camera endpoints offline from screen rectangles, world bounds and a horizon.
+- A6 bundles Montserrat ExtraBold Latin 800 from Fontsource 5.3.1 with its SIL Open Font License. The standalone viewer carries both fonts.
+- A7 adds 3D toon figures with model-space outlines, facial poses and guard restrictions for hand actions.
+- A8 grades the scene, effects and ink before blending, keeping captions separate.
+- A9 samples a bounded shutter per film or shot and preserves integer-frame checks.
+- A10 adds seeded particle emitters for steam, smoke, dust, hay and sparks.
+- A11 adds rolling assemblies, vehicles and arc-length travel on curved tracks.
+- A12 adds caption font, stroke, fill, halo, wrapping, position and pop controls with matching proof measurements.
+- A13 adds depth-aware focus to photoreal and stylized raster scenes.
+- A14 adds a seeded noise bed, three original synth cues and a printed loudness range.
+- A15 adds lead, pause and short-pair options to the caption command.
+- A16 extends the originality matcher to the second vocabulary and release files.
+- A17 checks default output against five saved 3.4 fixtures.
+- A18 adds effect tests and a reusable sequence-versus-seek command.
+- A19 updates the skill heading, description, display name and release history.
+
+### Checks
+
+The skill suite grew from 61 to 63 tests, the classic starter stayed at 25 and the Three.js suite grew from 121 to 135. All 223 passed, including originality. In separate disposable copies, each of 15 feature mutations triggered a test failure.
+
+
+At 360 × 640 final quality, 373 JPEGs were byte-identical to 3.4. The four 90-frame fixtures cover photoreal, stylized, toon and combined legacy options. The other 13 frames exercise the factual caption branch using the fallback proof fixture. All five plans, subtitle files and AAC files matched. A 90-frame demo encode passed decoded checks with zero flags.
+
+Five shuffled seeks matched each of the photoreal and combined legacy sequences on both versions. Seven ordered versus shuffled renders with the new effects matched, including fractional time and a moving dissolve. The combined draft and 720 × 1280 final smoke frames passed. A synthetic focus test preserved caption glyph overlap at 1.0. The new 3-second audio mix measured −16 LUFS and −7.2 dBTP and repeated byte for byte.
+
+Local timings varied with concurrent software rendering. For a more controlled comparison, the supplied prototype measurements in seconds per frame with each feature on versus off were 6.6 vs 2.3 during moving dissolves, 17.51 vs 2.19 for eight shutter samples, 3.92 vs 2.46 for depth of field and 2.42 vs 2.46 for grading. These are planning estimates for the techniques. Measure the actual project before budgeting a full render.
+
+CLYDE-3.4.skill (commit 09da3fa) is the rollback point.
+
 ## 3.4 · 18 December 2026 · Opt-in tools for the measured channel style
 
 These come from measuring two films from the channel the v3 prompts were written from. Every new feature is opt-in. No default changes. Photoreal stays the default look and dissolves stay 6 frames. Captions stay hand-placed or aligned. encode.mjs and the classic starter are unchanged, and existing plans render the same frames. There are no new dependencies.

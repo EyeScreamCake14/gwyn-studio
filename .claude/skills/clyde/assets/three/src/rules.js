@@ -1,3 +1,5 @@
+import { checkStaging } from './staging.js'
+import { checkOptions } from './options.js'
 import { checkGestures, gestureWarnings } from './gestures.js'
 import { checkProof } from './proof.js'
 import { checkWorld } from './worldplan.js'
@@ -7,8 +9,9 @@ export const DISSOLVE_FRAMES = 6
 export const dissolveLength = (sc) =>
   sc?.transitionIn === 'dissolve' ? (sc.transitionFrames ?? DISSOLVE_FRAMES) : 0
 // Opacity of the held frame d frames after the cut. At 6 frames this equals world.js 1 - s(0, 6, d + 0.85).
-export const dissolveAlpha = (d, n = DISSOLVE_FRAMES) => {
+export const dissolveAlpha = (d, n = DISSOLVE_FRAMES, curve) => {
   if (!(d >= 0 && d < n)) return 0
+  if (curve === 'linear') return Math.max(0, 1 - (d + 1) / (n + 1))
   const x = Math.min(1, Math.max(0, (d + 0.85) / n))
   return 1 - x * x * (3 - 2 * x)
 }
@@ -72,6 +75,8 @@ export function validate(plan, keys) {
     'Expected title, 30 fps and integer durationInFrames',
   )
   ok(scenes?.[0]?.cut === 0, 'Start at zero')
+  checkOptions(plan)
+  checkStaging(plan)
   ok(Array.isArray(phrases), 'Supply phrases, or [] for silent work')
   if (plan.editOnsets !== undefined) ok(typeof plan.editOnsets === 'boolean', 'editOnsets must be a boolean')
   const used = new Set()

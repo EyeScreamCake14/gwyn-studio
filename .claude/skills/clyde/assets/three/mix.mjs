@@ -29,7 +29,7 @@ export const FPS = 30,
 const PER_FRAME = RATE / FPS
 export const MIX_DEFAULTS = Object.freeze({ target: -16, tolerance: 2, truePeak: -1, normalize: true })
 export const BED_DEFAULTS = Object.freeze({ style: 'steady', under: 19, duck: 0, gain: 0 })
-export const BED_STYLES = Object.freeze(['steady', 'discovery'])
+export const BED_STYLES = Object.freeze(['steady', 'discovery', 'noise'])
 // Headroom kept under the true-peak ceiling before AAC, which can overshoot by a few tenths of a dB.
 const MARGIN = 0.5
 const CHAIN = 'aresample=48000,aformat=sample_fmts=flt:channel_layouts=stereo'
@@ -101,6 +101,15 @@ export function bedSamples(seconds, { seed = 253, style = 'steady', rate = SYNTH
   ok(BED_STYLES.includes(style), 'bed.style must be one of ' + BED_STYLES.join(', '))
   const pick = noiseFrom(seedOf('bed:' + seed)),
     roll = (n) => Math.floor(((pick() + 1) / 2) * n)
+  if (style === 'noise') {
+    let low = 0,
+      slow = 0
+    return Float32Array.from({ length: Math.round(seconds * rate) }, (_, i) => {
+      low = 0.92 * low + 0.08 * pick()
+      slow = 0.997 * slow + 0.003 * low
+      return (low - slow) * 0.35 * Math.min(1, i / (rate * 0.05), (seconds * rate - i) / (rate * 0.05))
+    })
+  }
   const shift = roll(8) - 4,
     order = ORDERS[roll(ORDERS.length)],
     chords = CHORDS.map((c) => c.map((n) => n + shift))
@@ -332,6 +341,46 @@ const SYNTHS = {
           (0.035 * Math.sin(tau * (650 * t + 2600 * t * t - 5700 * t ** 3)) + 0.019 * noise()) *
           Math.sin((Math.PI * t) / 0.27) ** 2,
       ),
+  },
+  steam: {
+    len: 1.1,
+    sync: 0,
+    play(s, n) {
+      let low = 0
+      s.add(0, 1.1, (t) => {
+        const x = n()
+        low = 0.65 * low + 0.35 * x
+        return 0.28 * (x - low) * Math.min(1, t * 40) * Math.exp(-3 * t)
+      })
+    },
+  },
+  screech: {
+    len: 0.8,
+    sync: 0,
+    play(s, n) {
+      s.add(
+        0,
+        0.8,
+        (t) =>
+          Math.sin((Math.PI * t) / 0.8) ** 2 *
+          (0.13 * Math.sin(tau * (1710 * t + 250 * t * t) + 2 * Math.sin(84 * t)) +
+            0.06 * Math.sin(tau * 2577 * t) +
+            0.035 * n()),
+      )
+    },
+  },
+  whistle: {
+    len: 1.4,
+    sync: 0,
+    play(s, n) {
+      s.add(
+        0,
+        1.4,
+        (t) =>
+          Math.min(1, t * 14, (1.4 - t) * 4) *
+          (0.12 * Math.sin(tau * 489 * t + Math.sin(32 * t)) + 0.09 * Math.sin(tau * 616 * t) + 0.02 * n()),
+      )
+    },
   },
   cough: {
     len: 0.41,
@@ -838,7 +887,7 @@ export function cli(argv) {
       r.cues.length + (r.cues.length === 1 ? ' cue' : ' cues'),
     ].filter(Boolean)
   console.error(
-    `Mixed ${parts.join(' + ')} → ${output.file} · ${l.integrated} LUFS · ${l.truePeak} dBTP · ` +
+    `Mixed ${parts.join(' + ')} → ${output.file} · ${l.integrated} LUFS · LRA ${l.lra} LU · ${l.truePeak} dBTP · ` +
       `${output.duration.toFixed(3)} s · sha256 ${output.sha256.slice(0, 12)}`,
   )
   return r

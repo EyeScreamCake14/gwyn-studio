@@ -1,9 +1,10 @@
+import { checkShake } from './options.js'
 // Camera presets: truck, crane, topDown, orbit, arc and pushThrough.
 // A preset takes a start pose { pos, at, fov, roll } and returns a move: a pure function of progress u (0–1),
 // or of a frame and its [start, end] range, that gives the pose for camera(pos, at, fov, roll) or shoot().
 // Every move is eased with smootherstep, so it starts and ends at rest with zero velocity and acceleration:
 // moves chained end to start join without a jump. A path through waypoints follows a centripetal
-// CatmullRomCurve3 at even speed (getPointAt). Nothing shakes or whips, and nothing reads a clock or Math.random.
+// CatmullRomCurve3 at even speed (getPointAt). Whip and shake are explicit. No move reads a clock or Math.random.
 // Angles are in degrees; roll is in radians, as in camera(). Positive sideways values move the camera to its right.
 import {
   CatmullRomCurve3,
@@ -40,9 +41,12 @@ function point(a, what) {
 }
 // One waypoint [x, y, z] or a list of them.
 const points = (v, what) =>
-  (v === undefined || (Array.isArray(v) && !v.length) ? [] : Array.isArray(v[0]) || v[0]?.isVector3 ? v : [v]).map(
-    (q) => point(q, what),
-  )
+  (v === undefined || (Array.isArray(v) && !v.length)
+    ? []
+    : Array.isArray(v[0]) || v[0]?.isVector3
+      ? v
+      : [v]
+  ).map((q) => point(q, what))
 function pose(p, base = {}) {
   const pos = point(p?.pos, 'pos'),
     at = point(p?.at, 'at'),
@@ -57,7 +61,8 @@ function pose(p, base = {}) {
 function heading(p, what) {
   const [x, , z] = sub(p.at, p.pos),
     h = Math.hypot(x, z)
-  if (!(h > 1e-6 * len(sub(p.at, p.pos)))) throw Error(what + ' needs a view with a heading, not straight up or down')
+  if (!(h > 1e-6 * len(sub(p.at, p.pos))))
+    throw Error(what + ' needs a view with a heading, not straight up or down')
   return [x / h, 0, z / h]
 }
 const right = ([x, , z]) => [-z, 0, x]
@@ -83,7 +88,8 @@ function path(list) {
 function progress(u, range) {
   if (range !== undefined) {
     const [a, b] = range
-    if (!(Number.isFinite(a) && Number.isFinite(b) && b > a)) throw Error('A camera frame range needs start < end')
+    if (!(Number.isFinite(a) && Number.isFinite(b) && b > a))
+      throw Error('A camera frame range needs start < end')
     u = (u - a) / (b - a)
   }
   if (!Number.isFinite(u)) throw Error('Camera progress must be a finite number')
@@ -99,7 +105,8 @@ function check(from, to, at) {
   for (let i = 0; i <= 64; i++) {
     const c = i === 0 ? from : i === 64 ? to : at(i / 64),
       d = sub(c.at, c.pos)
-    if (![...c.pos, ...c.at, c.fov, c.roll].every(Number.isFinite)) throw Error('Camera move gave a non-finite pose')
+    if (![...c.pos, ...c.at, c.fov, c.roll].every(Number.isFinite))
+      throw Error('Camera move gave a non-finite pose')
     if (!(len(d) > 1e-9)) throw Error('Camera move passes through its aim')
     if (deg(Math.asin(Math.min(1, Math.abs(d[1]) / len(d)))) > STEEP)
       throw Error('Camera move looks straight up or down; use topDown, which keeps the frame upright')
@@ -142,7 +149,10 @@ export function crane(p, rise, o = {}) {
   p = pose(p)
   const back = num(o.back ?? 0, 'crane back'),
     lift = num(o.lift ?? 0, 'crane lift'),
-    pos = add(add(p.pos, [0, num(rise, 'crane rise'), 0]), back ? scale(heading(p, 'crane back'), -back) : [0, 0, 0]),
+    pos = add(
+      add(p.pos, [0, num(rise, 'crane rise'), 0]),
+      back ? scale(heading(p, 'crane back'), -back) : [0, 0, 0],
+    ),
     at = add(p.at, [0, lift, 0]),
     to = finish(p, pos, at, o),
     track = path([p.pos, ...points(o.via, 'crane via'), pos])
@@ -202,7 +212,11 @@ export function arc(p, angle, o = {}) {
     t = rad(num(angle, 'arc angle')),
     [r, a, y] = around(p.pos, p.at)
   if (!(r + back > 0)) throw Error('arc back must leave the camera outside its aim')
-  const at = (e) => ({ pos: place(p.at, r + back * e, a + t * e, y + rise * e), at: [...p.at], ...lens(p, to, e) }),
+  const at = (e) => ({
+      pos: place(p.at, r + back * e, a + t * e, y + rise * e),
+      at: [...p.at],
+      ...lens(p, to, e),
+    }),
     to = finish(p, place(p.at, r + back, a + t, y + rise), p.at, o)
   return move(p, to, at)
 }
@@ -245,7 +259,9 @@ export function reverse(m) {
 }
 
 const same = (a, b) =>
-  [...a.pos, ...a.at, a.fov, a.roll].every((v, i) => Math.abs(v - [...b.pos, ...b.at, b.fov, b.roll][i]) <= 1e-6)
+  [...a.pos, ...a.at, a.fov, a.roll].every(
+    (v, i) => Math.abs(v - [...b.pos, ...b.at, b.fov, b.roll][i]) <= 1e-6,
+  )
 // One camera through [start, end, step] frame ranges in order. A step is a move, or a function that gets the
 // previous end pose and returns a move, so each step starts where the last one stopped. The camera holds its
 // start pose before the first step, and holds between steps and after the last. Returns a pure function of
@@ -304,4 +320,20 @@ export function pace(m, frames) {
     q = r
   }
   return { speed, turn }
+}
+
+export const whip = (p, angle, opts = {}) => orbit(p, angle, { ...opts, center: p.pos })
+export function shake(p, f, o) {
+  checkShake(o)
+  const [a, b] = o.range
+  if (f <= a || f >= b) return p
+  const env = Math.sin((Math.PI * (f - a)) / (b - a)) ** 2
+  const wave = (i) =>
+    env *
+    Math.sin(((2 * Math.PI * (f - a) * o.hz) / 30) * (1 + i * 0.137) + Math.sin((o.seed + i) * 127.1) * 43758)
+  return {
+    ...p,
+    at: p.at.map((v, i) => (i < 2 ? v + wave(i) * o.amp : v)),
+    roll: (p.roll ?? 0) + wave(2) * (o.roll ?? 0),
+  }
 }

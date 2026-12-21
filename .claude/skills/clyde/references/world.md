@@ -1,6 +1,6 @@
 # Step 4 · World generation
 
-Build one photorealistic Three.js world for the film before planning shots. Physically based materials, a real sky and sun, scanned surfaces and models, real shadows and lens-like post-processing make the setting read as a photograph. The inked CLYDE cast stays drawn and is lit, shadowed and graded into that world. This is the default for every new Three.js film. Use the stylized railroad look or the painted [toon look](#toon-look) only on request. Existing episodes keep their own look and renderer.
+Build one photorealistic Three.js world for the film before planning shots. Physically based materials, a real sky and sun, scanned surfaces and models, real shadows and lens-like post-processing make the setting read as a photograph. The inked CLYDE cast stays drawn and is lit, shadowed and graded into that world. This is the default for every new Three.js film. Use the stylized look or the painted [toon look](#toon-look) only on request. Existing episodes keep their own look and renderer.
 
 Read [real maps and models](real-world.md) first when the story has a real place or subject. The world must agree with the map, the period and the confirmed subjects.
 
@@ -10,7 +10,7 @@ Fill the `world` object in assets/timing.json. The factual initializer creates a
 
 | Field | Decision |
 |---|---|
-| look | `photoreal`, `stylized` when the user asks for the railroad look, or `toon` when the user asks for a painted cel look. A stylized record needs nothing else. A toon record needs everything a photoreal one does, because it is the same world drawn differently. |
+| look | `photoreal`, `stylized` when the user asks for the classic look, or `toon` when the user asks for a painted cel look. A stylized record needs nothing else. A toon record needs everything a photoreal one does, because it is the same world drawn differently. |
 | toon | Only with look `toon`, all optional: `{outline, ink, fill}`. `outline` is the ink line width in pixels at 720 wide, 0–8, default 2; 0 turns the lines off. It scales with the output, so it is 1 px at 360 wide and 3 px at 1080. `ink` is the line colour as `#rrggbb`, default `#20192a`, the cast's own ink. `fill` scales the light in the shade, 0–4, default 1. |
 | place, period | The real location and era, or the invented setting. |
 | date, time, lat, lon | For a documented event, the local date and clock time and the site in degrees. Optional for fiction. |
@@ -125,7 +125,7 @@ SAMPLES=256 W=720 npm run still -- 0,480
 
 ## Toon look
 
-On request, `world.look: "toon"` draws the same world as a painted cel film with ink lines, the look of the [measured channel films](ricksclips-measured.md). It is opt-in. Photoreal stays the default, and photoreal and stylized frames are unchanged. The record is validated like a photoreal one, and `plan.md` adds a line such as `Toon · 3 light bands · ink #20192a · line 2 px at 720 wide · shade fill ×1`.
+On request, `world.look: "toon"` draws the same world as a painted cel film with ink lines, as seen in the [Ricks Clips sample](ricksclips-measured.md). It is opt-in. Photoreal stays the default, and photoreal and stylized frames are unchanged. The record is validated like a photoreal one, and `plan.md` adds a line such as `Toon · 3 light bands · ink #20192a · line 2 px at 720 wide · shade fill ×1`.
 
 ```json
 "world": { "look": "toon", "toon": { "outline": 2, "ink": "#20192a", "fill": 1 }, "place": "…", "period": "…", "scale": "metre", "sun": { "elevation": 38, "azimuth": 210 }, "reference": "…", "reconstruction": "…", "assets": [] }
@@ -141,7 +141,7 @@ On request, `world.look: "toon"` draws the same world as a painted cel film with
 
 ## Limits
 
-Film frames are real-time rasterization. Light bounces come from the sky only, and path tracing is for stills. There is no volumetric fog and no depth of field, because the depth pass cannot read the drawn cast. Toon films have no depth of field either, for the same reason: the drawn cast writes no depth for a lens pass. Toon films also have no ambient occlusion or bloom. Anti-tiling breaks up repetition but does not project textures onto steep cliffs, which stretch. Build cliffs from scanned models instead. Direct focus with staging and lens choice instead. The drawn cast casts shadows but does not receive them, so grade a performer by hand with `inked(…, { grade })` when they step into shade. A photographed sky's own ground never matches modelled ground, so prefer puresky HDRIs. Disclose reconstructions in the film and in the review. A photoreal image of a real event is still an illustration.
+Film frames are real-time rasterization. Light bounces come from the sky only, and path tracing is for stills. There is no volumetric fog. Photoreal and stylized raster shots can use [depth of field](cinematography.md). Each inked card has one depth. Toon worlds omit the lens pass, ambient occlusion and bloom. Anti-tiling breaks up repetition but does not project textures onto steep cliffs, which stretch. Build cliffs from scanned models instead. Direct focus with staging and lens choice first. The drawn cast casts shadows but does not receive them, so grade a performer by hand with `inked(…, { grade })` when they step into shade. A photographed sky's own ground never matches modelled ground, so prefer puresky HDRIs. Disclose reconstructions in the film and in the review. A photoreal image of a real event is still an illustration.
 
 ## Classic and existing projects
 

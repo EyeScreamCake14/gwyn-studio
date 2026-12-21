@@ -1,4 +1,5 @@
 import { solvePoint, drawHand, handPose } from './hand2d.js'
+import { styledCaption } from './captionStyle.js'
 import { captionBounds } from './proof.js'
 const { PI, sin, cos, abs, sqrt, pow, min, max, round, floor } = Math,
   T = 2 * PI,
@@ -499,6 +500,7 @@ export function stride(distance, side, running) {
 function subtitle(f) {
   let q = film.phrases.find((p) => f >= p.start && f < p.end)
   if (!q) return
+  if (film.captionStyle) return styledCaption(c, film, q, f)
   let s = 1 - 0.063 * (1 - r(q.start, q.start + 2, f))
   if (film.proof) {
     const { x, y } = captionBounds(q, 370)

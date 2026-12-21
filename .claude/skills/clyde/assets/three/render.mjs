@@ -1,4 +1,5 @@
 import './check.mjs'
+import { continuityWarnings } from './src/continuity.js'
 import { stepWarnings, gestureZones } from './src/gestures.js'
 import { signature, validImage, evidence } from './hand-pass.mjs'
 import puppeteer from 'puppeteer-core'
@@ -27,7 +28,9 @@ if (
   w <= 0 ||
   w % 9 ||
   !frames.length ||
-  frames.some((f) => !Number.isSafeInteger(f) || f < 0 || f >= n)
+  frames.some(
+    (f) => !Number.isFinite(f) || (!Number.isInteger(f) && opts.CLYDE_SEEK !== '1') || f < 0 || f >= n,
+  )
 )
   throw Error('Invalid render dimensions or frame range')
 mkdirSync(dir, { recursive: true })
@@ -106,15 +109,29 @@ try {
   )
   await p.waitForFunction('window.paint', { timeout: 90000 })
   const issues = [],
+    actors = [],
     samples = []
   let stamp = Date.now(),
     i = 0
   for (let f of frames) {
     const dest = dir + '/' + String(f).padStart(4, '0') + '.jpg'
     const tracked = inspect && gestureZones(plan).some((z) => z.start <= f && f < z.end)
-    if (!preflight && opts.SKIP && existsSync(dest) && (!tracked || validImage(dest, sign, w))) continue
-    let [data, warnings, hands, traced] = await p.evaluate(
-      async (f) => [await window.paint(f), window.warnings, window.handSamples, window.stillStats],
+    if (
+      !preflight &&
+      opts.SKIP &&
+      !plan.review?.some((z) => (z.actors || z.composition) && f >= z.start && f < z.end) &&
+      existsSync(dest) &&
+      (!tracked || validImage(dest, sign, w))
+    )
+      continue
+    let [data, warnings, hands, traced, cast] = await p.evaluate(
+      async (f) => [
+        await window.paint(f),
+        window.warnings,
+        window.handSamples,
+        window.stillStats,
+        window.actorSamples,
+      ],
       f,
     )
     if (still) {
@@ -122,6 +139,7 @@ try {
         throw Error('Frame ' + f + ' is not in a photoreal world. Path traced stills need realWorld().')
       console.log('still', f, traced.samples, 'samples in', traced.seconds.toFixed(0), 's')
     }
+    if (Number.isInteger(f)) actors.push(...(cast || []))
     samples.push(...(hands || []))
     for (const item of warnings) issues.push({ frame: f, ...item })
     if (!preflight) {
@@ -140,6 +158,7 @@ try {
         'fps',
       )
   }
+  if (actors.length) issues.push(...continuityWarnings(actors, plan.continuityLimits))
   if (inspect) {
     issues.push(...stepWarnings(samples))
     if (sign !== signature()) issues.push({ name: 'Source changed while checking hands' })

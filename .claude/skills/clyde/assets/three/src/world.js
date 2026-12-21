@@ -23,7 +23,17 @@ export let scene,
   fx = [],
   basis = V(),
   sunset = false
-export function frame(f) {
+import { shake as cameraShake } from './cameras.js'
+let shakeSpec, trackedPose, correction, shiftedCamera
+export function frame(f, spec, pose, optics) {
+  shakeSpec = spec
+  trackedPose = pose
+  correction = optics
+  if (shiftedCamera && !correction) {
+    shiftedCamera.zoom = 1
+    shiftedCamera.clearViewOffset()
+    shiftedCamera = undefined
+  }
   F = f
   t = f / 30
   fx = []
@@ -460,6 +470,14 @@ export function world(dusk = false, fog = 0.007) {
   scene.background = C(dusk ? 0xee966e : 0x394c9c)
 }
 export function camera(pos, at, fov = 55, roll = 0) {
+  if (trackedPose) ({ pos, at, fov, roll } = trackedPose)
+  if (shakeSpec) ({ at, roll } = cameraShake({ pos, at, fov, roll }, F, shakeSpec))
+  if (correction) {
+    cam.zoom = correction.scale
+    cam.setViewOffset(540, 960, -correction.x, -correction.y, 540, 960)
+    roll += correction.roll
+    shiftedCamera = cam
+  }
   cam.position.set(...pos)
   cam.fov = fov
   cam.lookAt(...at)
@@ -537,6 +555,7 @@ export function player(id, scale = 1, ground = true, res = 640) {
   map.generateMipmaps = false
   let m = new T.SpriteMaterial({ map, transparent: true, alphaTest: 0.01, depthWrite: false })
   let spr = new T.Sprite(m)
+  spr.userData.performer = true
   spr.center.set(0.5, 64 / 512)
   scene.add(spr)
   let sh = ground && shadow(scene, 0, 0, 0, 1.23 * scale, 0.52 * scale, 0.75),
@@ -601,5 +620,28 @@ export function player(id, scale = 1, ground = true, res = 640) {
   return show
 }
 // Camera presets (src/cameras.js): eased moves that give { pos, at, fov, roll }. shoot() hands one to camera().
-export { truck, crane, topDown, orbit, arc, pushThrough, reverse, chain, pace } from './cameras.js'
-export const shoot = (p) => (camera(p.pos, p.at, p.fov, p.roll), p)
+export {
+  whip,
+  shake,
+  truck,
+  crane,
+  topDown,
+  orbit,
+  arc,
+  pushThrough,
+  reverse,
+  chain,
+  pace,
+} from './cameras.js'
+export const shoot = (p) => (camera(p.pos, p.at, p.fov, p.roll), trackedPose ?? p)
+export { overlay } from './overlay.js'
+export { particles } from './particles.js'
+export { rail } from './rail.js'
+import { toon3d } from './toon3d.js'
+export { toon3d }
+// Call in a shot factory. Existing card actors still use player() directly.
+export function castMember(parent, film, id) {
+  const m = film.cast?.find((member) => member.id === id)
+  if (!m || m.type !== 'toon3d') throw Error('Expected a declared toon3d cast member: ' + id)
+  return toon3d(parent, m)
+}

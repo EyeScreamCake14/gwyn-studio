@@ -4,7 +4,13 @@ import { shots } from './src/shots.js'
 import { validate, editWarnings, ONSET_LEAD } from './src/rules.js'
 import { worldSummary } from './src/worldplan.js'
 const plan = JSON.parse(readFileSync('assets/timing.json', 'utf8'))
+import { mixConfig } from './mix.mjs'
 validate(plan, Object.keys(shots))
+if (
+  plan.mix?.bed?.style === 'noise' ||
+  plan.mix?.cues?.some((c) => ['steam', 'screech', 'whistle'].includes(c.synth))
+)
+  mixConfig(plan)
 // Opt-in edit timing ("editOnsets": true): warnings only, never a failure.
 const edits = editWarnings(plan)
 for (const e of edits) console.warn('Edit timing · ' + e.reason)

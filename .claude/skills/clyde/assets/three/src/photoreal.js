@@ -1,3 +1,4 @@
+import { lensPass, lensQuality } from './lens.js'
 // Step 4 · World generation. A physically based Three.js world for the inked CLYDE cast.
 // Everything is a function of the frame and fixed seeds, so direct seeks match sequential renders.
 // External files load only from assets/world and must be declared in the plan's world.assets.
@@ -451,13 +452,32 @@ class WorldAO extends GTAOPass {
   }
 }
 
+function disposeComposition() {
+  if (!pipe) return
+  // Undo cutout settings if the same scene or a shared material is used without a lens.
+  for (const [material, saved] of pipe.cutouts) {
+    material.depthWrite = saved.depthWrite
+    material.alphaTest = saved.alphaTest
+    material.needsUpdate = true
+  }
+  pipe.composer.passes.forEach((p) => p.dispose?.())
+  pipe.composer.dispose()
+  pipe = null
+}
+
 // Draw one frame. Stylized scenes keep the original direct render.
-export function present(scene, cam, f) {
+export function present(scene, cam, f, dof) {
   const cfg = scene.userData.photoreal
+  if (pipe?.lens && !dof) disposeComposition()
   if (look === 'toon') return presentToon(scene, cam, f, cfg)
+  if (still)
+    scene.traverse((o) => {
+      if (o.userData.rasterEffect) throw Error(o.userData.rasterEffect + ' requires raster rendering')
+    })
   if (!cfg) {
     renderer.toneMapping = T.NoToneMapping
     renderer.shadowMap.enabled = false
+    if (dof) return compose(scene, cam, {}, dof, f)
     return renderer.render(scene, cam)
   }
   renderer.toneMapping = tones[cfg.toneMapping] ?? T.NeutralToneMapping
@@ -466,33 +486,61 @@ export function present(scene, cam, f) {
   for (const fn of cfg.ticks) fn(f)
   if (still) return pathTrace(scene, cam, cfg)
   if (cfg.csm) cascade(scene, cam, cfg)
-  if (!cfg.post) return renderer.render(scene, cam)
-  if (pipe?.scene !== scene) {
-    if (pipe) {
-      pipe.composer.passes.forEach((p) => p.dispose?.())
-      pipe.composer.dispose()
-    }
+  if (!cfg.post && !dof) return renderer.render(scene, cam)
+  return compose(scene, cam, cfg.post || {}, dof, f)
+}
+function compose(scene, cam, post, dof, frame) {
+  const quality = lensQuality(dof)
+  if (pipe?.scene !== scene || pipe.cam !== cam || pipe.quality !== quality) {
+    disposeComposition()
+    const cutouts = new Map()
     const [w, h] = size,
       // Supersampling already smooths edges, so multisampling is only used at 1×.
-      target = new T.WebGLRenderTarget(w, h, { type: T.HalfFloatType, samples: draft || ss > 1 ? 0 : 4 }),
+      target = new T.WebGLRenderTarget(w, h, {
+        type: T.HalfFloatType,
+        samples: dof || draft || ss > 1 ? 0 : 4,
+      }),
       composer = new EffectComposer(renderer, target)
     composer.setPixelRatio(1)
     composer.setSize(w, h)
     composer.addPass(new RenderPass(scene, cam))
-    if (cfg.post.ao && !draft) {
+    let lens
+    if (dof) {
+      for (const buffer of [composer.readBuffer, composer.writeBuffer])
+        buffer.depthTexture = new T.DepthTexture(w, h)
+      lens = lensPass(cam, w, h, dof)
+      composer.addPass(lens)
+    }
+    if (post.ao && !draft) {
       const ao = new WorldAO(scene, cam, w, h)
-      ao.blendIntensity = cfg.post.ao
+      ao.blendIntensity = post.ao
       ao.updateGtaoMaterial({
-        radius: cfg.post.aoRadius ?? 0.6,
+        radius: post.aoRadius ?? 0.6,
         distanceFallOff: 1,
         thickness: 1,
         samples: 12,
       })
       composer.addPass(ao)
     }
-    if (cfg.post.bloom) composer.addPass(new UnrealBloomPass(new T.Vector2(w, h), cfg.post.bloom, 0.4, 0.92))
+    if (post.bloom) composer.addPass(new UnrealBloomPass(new T.Vector2(w, h), post.bloom, 0.4, 0.92))
     composer.addPass(new OutputPass())
-    pipe = { scene, composer }
+    pipe = { scene, cam, composer, lens, quality, cutouts }
+  }
+  // Re-evaluate after every shot update and world tick, including fractional shutter samples.
+  if (pipe.lens) {
+    pipe.lens.setLens(dof, scene, frame)
+    // A shot tick may swap performer material or add a new card mid-shot.
+    const { cutouts } = pipe
+    scene.traverse((o) => {
+      if (!o.userData.inked && !o.userData.performer) return
+      for (const m of Array.isArray(o.material) ? o.material : [o.material]) {
+        if (!m || cutouts.has(m)) continue
+        cutouts.set(m, { depthWrite: m.depthWrite, alphaTest: m.alphaTest })
+        m.depthWrite = true
+        m.alphaTest = 0.5
+        m.needsUpdate = true
+      }
+    })
   }
   pipe.composer.render()
 }

@@ -15,7 +15,13 @@ const docs = [
 const read = (f) => readFileSync(f, 'utf8')
 // The subject words of the measured reference film, kept in ROT13 so they never appear in the skill itself.
 const rot13 = (s) => s.replace(/[a-z]/gi, (c) => String.fromCharCode((c.charCodeAt(0) & 96) + ((c.charCodeAt(0) & 31) + 12) % 26 + 1))
-const banned = new RegExp(['fcrne', 'fuvryq', 'hafgbccnoyr', 'haoernxnoyr'].map(rot13).join('|'), 'gi')
+// Project-specific vocabulary stays outside the distributable skill.
+const termsFile = process.env.CLYDE_ORIGINALITY_TERMS_FILE
+const extra = termsFile ? read(termsFile).split(/\r?\n/).map((s) => s.trim()).filter(Boolean) : []
+if (termsFile && !extra.length) throw Error('Expected at least one local originality term')
+const subjects = ['fcrne', 'fuvryq', 'hafgbccnoyr', 'haoernxnoyr'].map(rot13)
+const escapeTerm = (term) => term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+const banned = new RegExp([...subjects, ...extra].map(escapeTerm).join('|'), 'gi')
 const hits = (text) => text.split('\n').flatMap((line, i) => [...line.matchAll(banned)].map((m) => i + 1 + ': ' + m[0]))
 
 // Links outside code: [text](target) or [text](<target> "title"). Schemes are external.
@@ -47,6 +53,10 @@ function anchors(file) {
 test('The matcher is case-insensitive and finds the words inside longer ones', () => {
   const [a, b, c, d] = ['fcrne', 'fuvryq', 'hafgbccnoyr', 'haoernxnoyr'].map(rot13)
   assert.equal(hits(['A ' + a.toUpperCase(), 'x' + b + 's', c[0].toUpperCase() + c.slice(1), d + '.'].join('\n')).length, 4)
+  for (const term of extra) assert.ok(hits('prefix' + term.toUpperCase() + 's').length > 0)
+  const literal = new RegExp(escapeTerm('a.b+'))
+  assert.ok(literal.test('a.b+'))
+  assert.ok(!literal.test('azbb'))
   assert.deepEqual(hits('Appear, shelf and a stoppable, breakable test.'), [])
 })
 
@@ -55,10 +65,35 @@ test("SKILL.md and every reference keep the measured film's subject words out", 
   for (const f of docs) assert.deepEqual(hits(read(join(root, f))), [], f + ' names the reference film')
 })
 
-test('SKILL.md, the v3 workflow and the visual direction guide link to the measured rules', () => {
+test('A16 scan release files, tools, code and bundled assets',()=>{
+  const files=['CHANGELOG.md','agents/openai.yaml','assets/three/README.md','assets/three/CINEMATOGRAPHY.md']
+  for(const dir of ['scripts','assets/three','assets/three/src','assets/three/assets']){
+    for(const f of readdirSync(join(root,dir),{withFileTypes:true})){
+      if(f.isFile()&&(/\.(m?js|md|html|woff2|txt)$/.test(f.name)||f.name==='LICENSE'))files.push(dir+'/'+f.name)
+    }
+  }
+  for(const f of files)assert.deepEqual(hits(read(join(root,f))),[],f)
+})
+
+test('Ricks Clips is the directing reference in the skill, launcher and measured study', () => {
+  const channel = 'https://www.youtube.com/@RicksClips3000'
+  const study = read(join(root, 'references/ricksclips-measured.md'))
+  for (const file of ['SKILL.md', 'agents/openai.yaml', 'references/ricksclips-measured.md']) {
+    assert.ok(read(join(root, file)).includes(channel), file)
+  }
+  assert.ok(study.includes('https://www.youtube.com/shorts/PLe2Gu3FDuA'))
+  const retired = new RegExp(rot13('fraf[ _-]*oybk|envyebnq-nanylfvf'), 'i')
+  for (const f of [...docs, 'agents/openai.yaml']) {
+    assert.doesNotMatch(f, retired)
+    assert.doesNotMatch(read(join(root, f)), retired, f)
+  }
+})
+
+test('The workflow and production guides point to the same study', () => {
   const measured = join(root, 'references', 'ricksclips-measured.md')
   assert.ok(existsSync(measured))
-  for (const f of ['SKILL.md', 'references/vertical-prompts.md', 'references/explainer-direction.md'])
+  const guides = ['japan-facts', 'facts-cli', 'factual-shorts', 'explainer-direction', 'three', 'world', 'motion-review', 'vertical-prompts']
+  for (const f of ['SKILL.md', ...guides.map((name) => 'references/' + name + '.md')])
     assert.ok(
       links(join(root, f)).some((l) => l.target === measured),
       f + ' should link to references/ricksclips-measured.md',

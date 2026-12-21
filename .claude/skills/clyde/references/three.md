@@ -6,9 +6,9 @@ Before modeling, read [real maps and models](real-world.md). Put sourced maps, c
 
 ## The look to carry forward
 
-New films are photoreal. Build the world in [Step 4](world.md) before shot design: a real sky and sun, physically based surfaces, scanned models, real shadows and aerial haze, with the inked cast grounded by `inked()`. Keep the railroad short as the benchmark for staging and readability. A low view along a strong edge, a textured foreground, cooler atmospheric distance, a clear contact shadow and a bright costume accent keep the image legible on a phone. Light on metal, a moving silhouette in the distance or a changing shadow should explain something about the action. Use close details, scale reveals and two-person reactions. Keep the first frame active. End on a readable consequence and reaction.
+New films are photoreal. Build the world in [Step 4](world.md) before shot design: a real sky and sun, physically based surfaces, scanned models, real shadows and aerial haze, with the inked cast grounded by `inked()`. Use the [Ricks Clips study](ricksclips-measured.md) for staging and readability. Hold the camera while a viewer compares two details. Let the next move reveal the result. A low view along a strong edge, a textured foreground, cooler atmospheric distance, a clear contact shadow and a bright costume accent keep the image legible on a phone. Light on metal, a moving silhouette in the distance or a changing shadow should explain something about the action. Use close details, scale reveals and two-person reactions. Keep the first frame active. End on a readable consequence and reaction.
 
-The stylized railroad look (painted sky, Lambert materials, halos and blob shadows from `world()`) remains available when the user asks for it, and existing episodes keep it. A painted cel look with ink lines is available on request with `world.look: "toon"` (see [the toon look](world.md#toon-look)). Photoreal stays the default.
+The stylized look (painted sky, Lambert materials, halos and blob shadows from `world()`) remains available when the user asks for it, and existing episodes keep it. A painted cel look with ink lines is available on request with `world.look: "toon"` (see [the toon look](world.md#toon-look)). Photoreal stays the default.
 
 Build volumes with Three.js meshes, physically based materials, real perspective, foreground occlusion and parallax. Mount the inked articulated performers at their feet in world space. Preserve head shape, relative height, clothing, hat and distinctive color through the film. Keep joints connected and hold the feet at the floor under load. Attach held props to a live grip, separate them at release and let them follow inertia. Apply physical changes to the object before adding glows or other emphasis. Animate hats, sweat and steam as secondary reactions. Use an on-screen mouth performance only for visible dialogue.
 
@@ -25,11 +25,11 @@ For a factual film use [the factual initializer and proof fields](factual-shorts
 
 ## Opt-in tools
 
-These four tools arrived in 3.4. Each one is off until a plan or command asks for it, so existing plans render the same frames and keep the same sound. The [measured channel style](ricksclips-measured.md) shows which settings match the channel's films.
+These four tools arrived in 3.4. Each one is off until a plan or command asks for it, so existing plans render the same frames and keep the same sound. Use the [Ricks Clips study](ricksclips-measured.md) to choose settings for each new shot.
 
 ### Camera presets
 
-`camera(pos, at, fov, roll)` works as before. For the camera language the channel films use, call the presets instead of writing lerps by hand. That language is mostly still, with trucks, cranes, top-down views, slow orbits, fast arcs and push-throughs, and no whip pans, crash zooms or shake. Import them from world.js, like `camera()`:
+`camera(pos, at, fov, roll)` works as before. Use the presets to plan moves like those in the sample. That language is mostly still, with trucks, cranes, top-down views, slow orbits, fast arcs and push-throughs, and no whip pans, crash zooms or shake. Import them from world.js, like `camera()`:
 
 ```js
 import { shoot, chain, arc, crane, topDown } from './world.js'
@@ -70,14 +70,14 @@ Angles, `turn` and `pitch` are in degrees. `roll` is in radians, as in `camera()
 - **Every move starts and ends at rest.** The ease is a smootherstep, so chained moves join with no jump in speed, and gaps between steps are holds, which is how a mostly still camera is planned. The camera settles at every join. For one journey that never stops, use one preset with waypoints (`via` or `through`), not two chained presets.
 - **Guards are unchanged.** Call `shoot()` first, then compute guards with `screen()` and `sightline()`. With roll 0 the aim projects to the frame centre (270, 480). Put fast moves (an arc, a top-down view, a push) in `review` ranges.
 - **Top-down views and the cast.** Pitch 89.9 suits sets, maps and props; it stops just short of vertical so the top of the frame keeps its heading. While the inked cast is in shot, end at pitch 85 or lower (70–80 is safest). At 89.9 the camera-facing cast card lies flat and the floor cuts through it. In steep views onto a textured floor, check faces at full size, because faint floor lines can show through the cast.
-- **Whip check.** At fov 55 in portrait (about 33° wide), 1° per frame moves the picture about 3% of the frame width per frame. That is about the fastest move measured in the channel films. For example, a 2-unit truck over 30 frames peaks at 0.125 units per frame; a top-down rise from eye level peaks at 5.4° per frame over 30 frames and 2.7° over 60; a 40° orbit over 120 frames peaks at 0.6°.
+- **Whip check.** At fov 55 in portrait (about 33° wide), 1° per frame moves the picture about 3% of the frame width per frame. That is about the fastest move measured in the sample. For example, a 2-unit truck over 30 frames peaks at 0.125 units per frame; a top-down rise from eye level peaks at 5.4° per frame over 30 frames and 2.7° over 60; a 40° orbit over 120 frames peaks at 0.6°.
 - **Seeking is safe.** The presets are pure functions of progress or frame, so a sought frame matches the sequential render. Build them once in the shot factory. A move throws when it is made if it cannot work: the aim equals the position, the path passes through the aim, the view turns straight up or down (use `topDown`), or a push ends behind the camera.
 
 ### Dissolves and edit timing
 
-- **Dissolve length.** `"transitionIn": "dissolve"` holds the outgoing shot's last frame and fades it over the first 6 frames of the new shot, as before. Add `"transitionFrames": n` to that scene for another length, a whole number from 2 to 15. Use 8 for the measured channel style. Setting it on a hard cut is an error. A dissolving scene must last at least n + 1 frames (7 by default). The held frame's opacity is 1 − smoothstep((d + 0.85)/n) for frames d = 0 to n − 1. Its last value is under 2%, so the visible blend reads as about n − 1 frames, as the 6-frame dissolve always has. A plan without the field renders byte for byte as before.
+- **Dissolve length.** `"transitionIn": "dissolve"` holds the outgoing shot's last frame and fades it over the first 6 frames of the new shot, as before. Add `"transitionFrames": n` to that scene for another length, a whole number from 2 to 15. Try 8 for a change of time or place at 30 fps. Setting it on a hard cut is an error. A dissolving scene must last at least n + 1 frames (7 by default). The held frame's opacity is 1 − smoothstep((d + 0.85)/n) for frames d = 0 to n − 1. Its last value is under 2%, so the visible blend reads as about n − 1 frames, as the 6-frame dissolve always has. A plan without the field renders byte for byte as before.
 - **Edit timing check.** Add `"editOnsets": true` at the top of assets/timing.json. It is off by default and must be a boolean. `npm run check`, and render and encode, which run it first, then print `Edit timing · …` warnings and add an "Edit timing" section to the end of plan.md. It never fails a check. Each edit's centre should land 4–6 frames after a phrase onset (`phrases[].start`). A hard cut is centred on its cut frame. An n-frame dissolve is centred at cut + (n − 1)/2, so put an 8-frame dissolve's cut 1–2 frames after the onset and a 6-frame one 2–3 frames after. Scene cuts and `internalCuts` are both checked.
-- **Why.** In the measured films every edit lands just after a sentence, clause or quoted line starts, so the cut feels caused by the line. The check is only as good as the phrase starts. With auto-chunked captions every 1–3 words is an onset, so aim for the start of a sentence or clause rather than any card.
+- **Why.** In the measured Short all seven edits land just after a sentence, clause or quoted line starts, so the cut feels caused by the line. The check is only as good as the phrase starts. With auto-chunked captions every 1–3 words is an onset, so aim for the start of a sentence or clause rather than any card.
 
 ### Captions from word times
 
@@ -107,15 +107,16 @@ Hand-placed and aligned phrases stay the default. Existing projects can copy cap
 - **Gates.** −16 LUFS ±2 and true peak ≤ −1 dBTP by default (`target`, `tolerance`, `truePeak`), measured on the final AAC. For the measured channel level set `"target": -15` and `"truePeak": -2`. A failed gate writes nothing; lower the hottest cue or the bed.
 - **Evidence.** assets/sound.mix.json records the sha256, licence and level of every part. Keep it with the Step 9 evidence. The full field list is in [the renderer guide](../assets/three/README.md#sound-mix).
 
-## Motion checks based on the railroad revisions
+## Motion checks for holds, moves and edits
 
-Apply the [motion and revision guide](motion-review.md) while planning and when reviewing the encoded film. Choose continuity, static background and contact checks for the specific shot. The [starter controls](../assets/three/README.md#motion-and-contact) include examples.
+Apply the [motion and revision guide](motion-review.md) during planning and after encoding. The [starter controls](../assets/three/README.md#motion-and-contact) include examples.
 
-| Location in that film | What to guard against in any new scene |
+| Camera beat | What to check |
 |---|---|
-| 00:22–00:27 | A fast camera orbit can lose part of a face, reveal a free-floating prop or rush through a window. Stage a clean close insert at contact and cut back to a composed reaction. Keep the subject visible through the full move. Anchor the flag or tool to the performer. Use continuous eased paths or a deliberate cut. |
-| 00:49–00:55 | A near-ground push with a changing look target can whip sideways and back, crop a seated actor or make a repeating floor shimmer. Use a fixed subject for each view, smooth the lens and yaw, and show stress on the material while keeping the camera and surroundings steady. Use a matched reaction shot. |
-| 01:00–01:02 | A planned edit interrupted the approach. A lamp covered the subject and a camera jolt moved the background. Keep the approach continuous, test sightlines and settle the camera before deformation. Build joined surfaces and preserve attachments and shape through the following cut. |
+| Opening hold | The clue, the expression and the object of attention read together on a phone. Check the view with the first caption. |
+| Revealing move | Check the whole silhouette, held props, foreground crossings and the last frame before settling. Keep the destination sharp. |
+| Comparison | Lock scale and check a static landmark while the subject changes. Review the decisive interval without overlays. |
+| Edit and reaction | Inspect incoming and outgoing poses. Recheck the transition centre against the spoken clause. Keep contact outside the blend and preserve the result. |
 
 Keep the near and far planes tight enough for the set. Separate overlapping faces. Check glow sprites where they cross the surface. If a sharp straight edge splits a lit object, place the glow just clear of it or composite a soft screen-space glow with occlusion based on the source point. Reserve depth-tested lights for actual occlusion. Avoid coplanar overlays and long thin patterns below a pixel. Test anti-aliasing, mipmaps, contrast at distance and the actual mobile encode. Treat occlusion as a designed moment with an entry and an exit. Avoid double faces during dissolves. Keep captions outside transition buffers. Prefer a hard cut when the two subjects overlap. Make movement a function of absolute frame, with deterministic seeds. Test direct seeking as well as sequential frames.
 
@@ -127,3 +128,11 @@ Keep the near and far planes tight enough for the set. Separate overlapping face
 - Deliver the verified MP4 first. Include a small fast-start MP4 for mobile, a readable plan, optional local viewer and editable source. Exclude caches, raw private inputs and credentials. A self-contained viewer contains its mix. Keep it private. If downloads fail use a private authenticated preview with range support and save links when available. Avoid unsolicited external publication.
 
 - Run [Step 9](step8.md) after verification. Include feedback and each file's flagged moments. Reopen on subsequent corrections. A preview or isolated export check is insufficient to close production.
+
+### Clyde 3.6 shot staging
+
+Follow the [staging guide](../assets/three/STAGING.md) for a multi-key camera, calibrated projection, named focal planes, cast review and caption-aware composition. Use [timed moves](../assets/three/CAMERA_TRACK.md) to separate continuous motion from intentional rests. Test [composition](../assets/three/COMPOSITION.md) on visible landmarks, then compare [cast and prop continuity](../assets/three/CONTINUITY.md) immediately before and after cuts. Review the [focused subject](../assets/three/FOCUS.md) at delivery size. Re-measure apparent motion with shutter, focus, overlays and caption timing enabled. Existing plans remain unchanged.
+
+### Earlier opt-in controls
+
+See [Cinematography and sound options](cinematography.md) for camera fitting, shake, moving dissolves, world overlays, figures, vehicles, particles, grading, lens settings, caption styling and mix tools. Use the default renderer unless the production calls for a specific option.

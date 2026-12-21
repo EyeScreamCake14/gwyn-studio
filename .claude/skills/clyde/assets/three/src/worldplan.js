@@ -122,7 +122,7 @@ export function checkWorld(plan) {
 // Lines for plan.md so the world decisions are readable beside the shots.
 export function worldSummary(w) {
   if (!w) return []
-  if (w.look === 'stylized') return ['## World', 'Look · stylized (classic CLYDE railroad sets)']
+  if (w.look === 'stylized') return ['## World', 'Look · stylized (classic CLYDE sets)']
   return [
     '## World',
     'Look · ' + w.look + ' · ' + w.place + ' · ' + w.period,

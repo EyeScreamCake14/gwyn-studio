@@ -262,6 +262,9 @@ export function chunkWords(words, options = {}) {
   if (!(Number.isInteger(o.hold) && o.hold >= 0 && o.hold <= 90)) fail('hold must be 0–90 frames')
   if (!(Number.isInteger(o.at) && o.at >= 0 && o.at < n)) fail('at must be a frame inside the film')
   if (o.y !== undefined && !(Number.isFinite(o.y) && o.y >= 60 && o.y <= 868)) fail('y must be 60–868')
+  if (!Number.isInteger(o.lead ?? 0) || Math.abs(o.lead ?? 0) > 90) fail('lead must be -90 to 90 frames')
+  if (!Number.isFinite(o.gap ?? 0) || (o.gap ?? 0) < 0) fail('gap must be nonnegative ms')
+  if (o.pairs !== undefined && typeof o.pairs !== 'boolean') fail('pairs must be boolean')
   if (!words.length) return []
   const cards = []
   for (const w of words) {
@@ -269,7 +272,13 @@ export function chunkWords(words, options = {}) {
     if (
       !c ||
       c.words.length >= o.maxWords ||
-      (w.start - c.start) * 1000 > o.window + 1e-6 ||
+      (o.pairs
+        ? c.words.length > 1 ||
+          c.words[0].length > 5 ||
+          w.text.length > 5 ||
+          /\p{P}$/u.test(c.words[0]) ||
+          (w.start - c.start) * 1000 > o.window + 1e-6
+        : (w.start - c.start) * 1000 > o.window + 1e-6) ||
       (o.maxChars && c.words.join(' ').length + 1 + w.text.length > o.maxChars)
     )
       cards.push({ start: w.start, end: w.end, words: [w.text] })
@@ -278,7 +287,7 @@ export function chunkWords(words, options = {}) {
   // A small epsilon keeps 0.3 s × 30 on frame 9, not 8.
   const frame = (t) => o.at + Math.floor(t * o.fps + 1e-6)
   let last = -1
-  const starts = cards.map((c) => (last = Math.max(frame(c.start), last + 1)))
+  const starts = cards.map((c) => (last = Math.max(frame(c.start) - (o.lead ?? 0), last + 1)))
   if (starts.at(-1) >= n)
     fail(
       'Caption "' +
@@ -291,9 +300,12 @@ export function chunkWords(words, options = {}) {
   return cards.map((c, i) => ({
     start: starts[i],
     end:
-      i + 1 < cards.length
+      i + 1 < cards.length && !(o.gap !== undefined && (cards[i + 1].start - c.end) * 1000 >= o.gap)
         ? starts[i + 1]
-        : Math.min(n, Math.max(starts[i] + 1, o.at + Math.ceil(c.end * o.fps - 1e-6) + o.hold)),
+        : Math.min(
+            starts[i + 1] ?? n,
+            Math.max(starts[i] + 1, o.at + Math.ceil(c.end * o.fps - 1e-6) + o.hold),
+          ),
     text: c.words.join(' '),
     ...(o.y === undefined ? {} : { y: o.y }),
   }))
@@ -345,7 +357,7 @@ const readText = (path) => {
 }
 const usage =
   'Usage: node captions.mjs WORDS.json [PLAN.json] [--text CLEAN.txt] [--at FRAME] [--y DOCK]\n' +
-  '  [--window MS] [--max-words 1-3] [--max-chars N] [--hold FRAMES] [--out NEW.json | --write]\n' +
+  '  [--pairs] [--lead FRAMES] [--gap MS] [--window MS] [--max-words 1-3] [--max-chars N] [--hold FRAMES] [--out NEW.json | --write]\n' +
   'PLAN defaults to assets/timing.json. Without --out or --write the phrases are printed as JSON.'
 export function cli(argv) {
   const pos = [],
@@ -356,12 +368,15 @@ export function cli(argv) {
       '--window': 'window',
       '--max-words': 'maxWords',
       '--max-chars': 'maxChars',
+      '--lead': 'lead',
+      '--gap': 'gap',
       '--hold': 'hold',
     }
   let out, write, text
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i]
-    if (a === '--write') write = true
+    if (a === '--pairs') o.pairs = true
+    else if (a === '--write') write = true
     else if (a === '--out' || a === '--text') {
       if (!argv[i + 1]) fail(usage)
       ;(a === '--out' ? (v) => (out = v) : (v) => (text = v))(argv[++i])

@@ -52,7 +52,7 @@ test('toon is an opt-in look with the photoreal record, its own settings and a p
   assert.ok(!worldSummary(demo.world).some((l) => l.startsWith('Toon')))
   assert.deepEqual(worldSummary({ look: 'stylized' }), [
     '## World',
-    'Look · stylized (classic CLYDE railroad sets)',
+    'Look · stylized (classic CLYDE sets)',
   ])
   assert.deepEqual(TOON, { outline: 2, ink: '#20192a', fill: 1 })
 })
