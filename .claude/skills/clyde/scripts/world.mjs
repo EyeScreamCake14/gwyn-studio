@@ -7,7 +7,7 @@
 import { createHash } from 'node:crypto'
 import { mkdirSync, readFileSync, writeFileSync, copyFileSync, existsSync } from 'node:fs'
 import { dirname, join, resolve, basename } from 'node:path'
-import { fileURLToPath } from 'node:url'
+import { isMain } from './is-main.mjs'
 
 const rad = Math.PI / 180
 
@@ -164,7 +164,7 @@ function flags(args) {
   return out
 }
 
-if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+if (isMain(import.meta)) {
   const [op, ...rest] = process.argv.slice(2),
     a = flags(rest)
   const usage =

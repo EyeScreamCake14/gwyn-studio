@@ -2,6 +2,8 @@
 
 ## 3.6.2 · 21 December 2026 · Ricks Clips directing study
 
+The repository exposes Clyde to Codex through a link to the same folder used by Claude Code. The skill commands work through both paths. Project-specific originality terms can be supplied through a local file using `CLYDE_ORIGINALITY_TERMS_FILE`. Keep it outside the shared skill.
+
 New films use the [Ricks Clips study](references/ricksclips-measured.md) for story selection, framing, camera holds, edits, captions, sound and review. The study covers [one Short](https://www.youtube.com/shorts/PLe2Gu3FDuA) attributed to [Ricks Clips](https://www.youtube.com/@RicksClips3000) by YouTube metadata. It replaces the previous directing breakdown and the combined figures from two examples. Measurements describe the sample and serve as guidance.
 
 New selections carry the channel and sample links in `directionReference` and the project’s `direction.json`. Factual evidence and spoken copy stay separate. The camera notes carry the chosen opening, the comparison and the clue to revisit. New tests check the study links and the transfer from story selection to a factual project.

@@ -1,8 +1,7 @@
 #!/usr/bin/env node
 // Local, offline Step 1 board and provisional Step 2 handoff. No network or speech generation.
 import { readFileSync, writeFileSync } from 'node:fs'
-import { resolve } from 'node:path'
-import { fileURLToPath } from 'node:url'
+import { isMain } from './is-main.mjs'
 
 const fps = 30
 const labels = ['Hook', 'Complication', 'Payoff']
@@ -403,7 +402,7 @@ export function runFacts([op, file, ...args], log = console.log) {
   )
 }
 
-if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+if (isMain(import.meta)) {
   try {
     runFacts(process.argv.slice(2))
   } catch (error) {

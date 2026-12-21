@@ -1,6 +1,6 @@
 // Offline pinhole fit. Boxes and the horizon row use normalized screen coordinates.
 import { readFileSync } from 'node:fs'
-import { pathToFileURL } from 'node:url'
+import { isMain } from './is-main.mjs'
 const dot = (a, b) => a.reduce((s, x, i) => s + x * b[i], 0)
 const axis = (a, b) => a.map((x, i) => x - b[i])
 function pack({ pos, at, fov, roll = 0 }) {
@@ -129,7 +129,7 @@ export function fit({ start, targets, horizon, aspect = 9 / 16 }) {
   }
   return { pose: basis(p).pose, rms: Math.sqrt(dot(e, e) / e.length) }
 }
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+if (isMain(import.meta)) {
   const input = JSON.parse(readFileSync(process.argv[2], 'utf8'))
   for (const beat of [input].flat()) {
     const {
