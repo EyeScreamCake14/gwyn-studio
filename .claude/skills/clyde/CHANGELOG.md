@@ -1,5 +1,20 @@
 # CLYDE release history
 
+## 3.6.5 · 22 December 2026 · Cascaded shadows on shared materials
+
+With cascaded shadows (`shadow: { cascades: 3 }`), a frame's lighting depended on where the render started. `mat()`, `procedural()` and a set's own material cache share one material between shots, but each shot builds its own CSM. The second shot to use a shared material called `csm.setupMaterial()` again. That replaced the material's shader hook, and the cascade chunks were never added back. The next program built from it took the full sun from every cascade light and lost the cascade shadows. Frames rendered after another shot came out over-lit and flatter than the same frames rendered first. Found on the Takanawa film. Its 4-way parallel render mixed the two looks, and one cut showed a visible jump in brightness.
+
+`cascade()` now keeps the material's hook runner and points it at the current shot's CSM. A program already compiled in an earlier shot is handed to the current shot's CSM, so its cascade uniforms follow the shot on screen. A new starter test, `cascade.test.mjs`, presents two shots that share a `mat()` material with cascades on. It checks that the later shot still compiles the cascade shader, that its CSM drives the program, and that a material used by one shot is set up once. Two of its three tests failed on 3.6.4, and all three pass on 3.6.5.
+
+Checks run on the staged release:
+- The skill suite: 80 of 80.
+- A fresh portrait project: `npm run check`, 195 of 195 including the new test, `motion_test.py`, the demo, the preflight, the render, both encodes, `verify.py` on both copies, and the viewer.
+- The same demo rendered on 3.6.4 and 3.6.5: all 90 frames are identical, the decoded audio is identical and the length is unchanged. The demo has no cascades, so this is expected.
+- The demo with cascades on, one `mat()` rug on the pier and a spare lamp in its second shot: frame 70 rendered alone and after frame 10. On 3.6.4 the two differed in 14,531 pixels by more than 8 levels (largest 88), with the rug washed out. On 3.6.5 they are identical.
+- Classic starter files are byte-identical to 3.6.4, so the classic path is unchanged.
+
+Films without cascaded shadows render exactly as before. Projects made from earlier releases can copy the `cascade()` function from the new `src/photoreal.js`.
+
 ## 3.6.4 · 22 December 2026 · Hand evidence in films with a Step 4 world
 
 `verify.py` could not verify any film whose project has a Step 4 world. `hand-pass.mjs` signs the plan, the renderer, the shot code and every file under `assets/world`. `hand_review.py` signed the same files except the world, so the two signatures never matched when `assets/world` held files. Every verification then stopped with "Failed or stale hand evidence. Run full preflight again", even straight after a full preflight. Running the preflight again could not fix it. Found while verifying the Takanawa film, whose world holds 23 licensed assets.

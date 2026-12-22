@@ -667,14 +667,23 @@ function cascade(scene, cam, cfg) {
       )
         if (!cfg.lit.has(m)) {
           cfg.lit.add(m)
+          // mat(), procedural() and a set's own material cache share one material between shots, and each
+          // shot has its own CSM. setupMaterial() replaces onBeforeCompile, which would drop the edits hooked
+          // on earlier (the cascade chunks among them). A program built from that takes the full sun from every
+          // cascade light and loses the cascade shadows. Keep the hook runner and point it at this shot's CSM.
+          const runner = m.onBeforeCompile
           csm.setupMaterial(m)
-          const uniforms = m.onBeforeCompile
+          m.userData.csmUniforms = m.onBeforeCompile
+          m.onBeforeCompile = runner
           hook(m, 'csm', (shader, r) => {
-            uniforms(shader, r)
+            m.userData.csmUniforms(shader, r)
+            m.userData.csmShader = shader
             for (const k of ['lights_fragment_begin', 'lights_pars_begin'])
               for (const stage of ['vertexShader', 'fragmentShader'])
                 shader[stage] = shader[stage].replace('#include <' + k + '>', CSMShader[k])
           })
+          // A program compiled in an earlier shot keeps its uniforms: let this shot's CSM update them.
+          if (m.userData.csmShader) csm.shaders.set(m, m.userData.csmShader)
         }
   })
   for (const l of csm.lights) {
