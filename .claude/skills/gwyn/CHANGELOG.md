@@ -1,5 +1,12 @@
 # GWYN release history
 
+## 3.4 · 22 December 2026 · Verifier fix and overlay check
+
+Two fixes found while revising a photoreal film.
+
+- **Photoreal projects pass verification.** `verify.py` rejected every project with an `assets/world` folder as having stale hand evidence, even straight after a complete preflight. The Node hand pass fingerprints the world assets and the Python verifier did not, so the two fingerprints never matched. `hand_review.py` now hashes the same files in the same order. `signature.test.mjs` compares both fingerprints with and without nested world assets.
+- **Overlay overlap check.** A shot can return each drawn card, badge, label or inset as `{ name, overlay: true, x, y, w, h }` beside its guards. Preflight warns when an overlay leaves the frame, covers the caption (at the scene's caption height, or the proof caption box), covers a guarded subject, or overlaps another overlay. `allow: [names]` permits an intended cover. Framing, gesture and proof caption checks ignore overlays. `overlay.test.mjs` covers each case.
+
 ## 3.3 · 17 December 2026 · Six photoreal rendering upgrades
 
 Measured against a review of current Three.js photorealism practice. Each upgrade fixes a visible failure in rendered video.

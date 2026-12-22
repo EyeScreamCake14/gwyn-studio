@@ -66,7 +66,7 @@ export function proofWarnings(plan, f, guards, width) {
     const {x,y,half,height}=captionBounds(q,width)
     if (!positive(width) || width>475 || x-half<32 || x+half>438 || y-height<90 || y+height>684)
       found.push({name:'Shorts clearance or text too long',text:q.text})
-    for(const g of guards) if (Math.abs(x-g.x)<half+(g.r||0) && Math.abs(y-g.y)<height+(g.r||0))
+    for(const g of guards) if (!g.overlay && Math.abs(x-g.x)<half+(g.r||0) && Math.abs(y-g.y)<height+(g.r||0))
       found.push({name:g.name,reason:'caption covers subject',text:q.text})
   }
   return found

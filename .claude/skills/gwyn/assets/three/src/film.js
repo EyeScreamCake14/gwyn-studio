@@ -3,7 +3,7 @@ import { viewer } from './viewer.js'
 import { gestureSamples } from './gestures.js'
 import { T, I, posedHands, canvas, scene, cam, fx, frame, release, world, s, clamp } from './world.js'
 import { shots } from './shots.js'
-import { frameWarnings } from './rules.js'
+import { frameWarnings, overlayWarnings } from './rules.js'
 import { bindRenderer, preloadWorld, present, supersampling } from './photoreal.js'
 const query = new URLSearchParams(location.search),
   preflight = query.has('offline') && query.has('preflight'),
@@ -65,11 +65,12 @@ function draw(f, blend = true) {
   window.handSamples = gestureSamples(guards, film, f)
   window.warnings = frameWarnings(guards, film, f)
   window.warnings.push(...(scene.userData.photoreal?.warnings ?? []))
-  if (film.proof) {
-    const q = film.phrases.find((v) => f >= v.start && f < v.end)
-    c.font = '900 38px "Nunito Sans"'
-    window.warnings.push(...proofWarnings(film, f, guards, q ? c.measureText(q.text).width : 0))
-  }
+  // Caption width as subtitle() draws it: 38 px in proof films, 41 px otherwise.
+  const q = film.phrases.find((v) => f >= v.start && f < v.end)
+  c.font = film.proof ? '900 38px "Nunito Sans"' : '900 41px "Nunito Sans"'
+  const captionWidth = q ? c.measureText(q.text).width : 0
+  window.warnings.push(...overlayWarnings(guards, film, f, captionWidth))
+  if (film.proof) window.warnings.push(...proofWarnings(film, f, guards, captionWidth))
   if (preflight) return
   active = f
   present(scene, cam, f)

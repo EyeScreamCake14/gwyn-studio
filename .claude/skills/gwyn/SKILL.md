@@ -1,9 +1,9 @@
 ---
 name: gwyn
-description: Create GWYN 3.3 factual YouTube Shorts by default. Check hand consistency, pointing accuracy and prop contact through camera changes. Research real events and surprising facts, offer ten sourced ideas and rank three, then build a 65-second visual explanation after selection. Preserve requested fiction and existing work. Use for new GWYN content, ten timed ideas, photoreal world generation, real maps, accurate real-world models, story selection, emotionally expressive ElevenLabs tagged narration, script revisions and iPad voice handoff, voiceover sync, camera work, captions, sound, playback review, visual glitch fixes, motion continuity, MP4 delivery and automatic post-production learning with a comparison to earlier videos after every film and revision. New films default to portrait photoreal Three.js worlds with expressive inked characters at 30 fps. Preserve existing episodes and support classic 2D Remotion and explicit Ricks Clips v3 JSON requests.
+description: Create GWYN 3.4 factual YouTube Shorts by default. Check hand consistency, pointing accuracy and prop contact through camera changes. Research real events and surprising facts, offer ten sourced ideas and rank three, then build a 65-second visual explanation after selection. Preserve requested fiction and existing work. Use for new GWYN content, ten timed ideas, photoreal world generation, real maps, accurate real-world models, story selection, emotionally expressive ElevenLabs tagged narration, script revisions and iPad voice handoff, voiceover sync, camera work, captions, sound, playback review, visual glitch fixes, motion continuity, MP4 delivery and automatic post-production learning with a comparison to earlier videos after every film and revision. New films default to portrait photoreal Three.js worlds with expressive inked characters at 30 fps. Preserve existing episodes and support classic 2D Remotion and explicit Ricks Clips v3 JSON requests.
 ---
 
-# Gwyn 3.3
+# Gwyn 3.4
 
 **Default for a new video, including “Create a new video using GWYN”.** Start with [factual Shorts](references/factual-shorts.md). Use the [railroad analysis](references/railroad-analysis.md) to direct an original story about a verified fact or event. Plan for 65 seconds within a 60–70 second range. Preserve the supplied length, recording or requested format. Keep fiction on request. Continue existing episodes from their current step.
 
@@ -110,7 +110,7 @@ Prefer supplied ElevenLabs timestamps when available by setting `WORDS_FILE` bef
 | Step | Decisions and implementation |
 |---|---|
 | 5 · Picture | Show anticipation, contact and result. Choose framing, motion and the reason to cut. Set camera keys, transitions, actions, effects and prop changes. Check entry state against the previous exit. When showing a change, revisit the same framing, scale and landmark. Mark the before, test and outcome frames with matching `compare` events. |
-| 6 · Voice and captions | Use the actual line, word onsets, pauses and caption intervals. Keep the caption clear of faces, hands and the object that tells the story. For snappy phrase captions use `phraseStarts` with checked word timings. Keep full lines when timing or legibility is uncertain. |
+| 6 · Voice and captions | Use the actual line, word onsets, pauses and caption intervals. Keep the caption clear of faces, hands and the object that tells the story. Return every drawn card, badge and inset as an overlay box so preflight catches overlaps with the caption, guarded subjects and other overlays. For snappy phrase captions use `phraseStarts` with checked word timings. Keep full lines when timing or legibility is uncertain. |
 | 7 · Music and effects | Tie multiple events to words or frames. Lower the score for speech. Time contact sounds, quiet gaps and musical returns to visible causes. Separate the warning, visible failure and impact so a loud cue never gives away the turn. Consider the full-length `discovery` score for a new explainer. |
 | 8 · Review and export | Name a visible or audible test for every important beat. Plan checks for the cut, event, result and final file. |
 
