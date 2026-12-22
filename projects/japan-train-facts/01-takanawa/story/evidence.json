@@ -1,0 +1,295 @@
+{
+ "checkedOn": "2026-12-22",
+ "records": [
+  {
+   "id": "c01",
+   "claim": "Japan's first railway ran between Shimbashi and Yokohama and opened in 1872.",
+   "url": "https://www.bunka.go.jp/prmagazine/rensai/news/news_003.html",
+   "publisher": "Agency for Cultural Affairs (文化庁), ぶんかる News 003: 高輪築堤跡（たかなわちくていあと）の史跡指定について",
+   "locator": "1．高輪築堤跡とは, paragraph 1",
+   "passage": "明治5年（1872）9月12日、日本初の鉄道が新橋・横浜間に開業しました（この日は新暦10月14日であり、「鉄道の日」になっています）。",
+   "checkedOn": "2026-12-22",
+   "limits": "Only the year is narrated. 9/12 is the old-calendar date (14 October in the new calendar), so never say 12 September. 'First' is the Agency's own 日本初. Do not use its 'East Asia's first'.",
+   "shots": [
+    "causeway-frame0",
+    "where-the-sea-was"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "c02",
+   "claim": "The shore was close: the sea embankment ran just off the Tokaido shore road ('The shore's right there').",
+   "url": "https://www.bunka.go.jp/prmagazine/rensai/news/news_003.html",
+   "publisher": "Agency for Cultural Affairs (文化庁), ぶんかる News 003",
+   "locator": "1．高輪築堤跡とは, caption to 図2 (歌川広重（三代）「東京品川海辺蒸気車鉄道之真景」)",
+   "passage": "蒸気機関車が海上の築堤を走っている。手前に人、人力車、馬車が見えるのが東海道。築堤の橋の下を船が通っている。",
+   "checkedOn": "2026-12-22",
+   "limits": "No page gives a distance from shore. The closeness is read from the period print and the 1878 map. The print shows the Tokaido busy, so the empty road is staging inside the 'Reconstruction' label.",
+   "shots": [
+    "causeway-frame0",
+    "shore-road-look"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "c03",
+   "claim": "Part of the line ran on an embankment built in the sea ('a wall in the sea').",
+   "url": "https://www.bunka.go.jp/prmagazine/rensai/news/news_003.html",
+   "publisher": "Agency for Cultural Affairs (文化庁), ぶんかる News 003",
+   "locator": "1．高輪築堤跡とは, paragraph 1",
+   "passage": "東アジア初の鉄道の総延長は約29kmあり、そのうち約2.7kmは、海上に堤を築いてレールを敷き、その上を蒸気機関車が走りました。",
+   "checkedOn": "2026-12-22",
+   "limits": "'Wall' is figurative. Under 2．発見から保存に至る経緯 the Agency gives the 1872 single-track embankment as about 17.5 m wide and 3.8 m high, so model a broad, low embankment. Avoid 'Asia's first'.",
+   "shots": [
+    "causeway-frame0",
+    "causeway-shrug",
+    "embankment-close"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "c04",
+   "claim": "The former Satsuma estate and Ministry of War land lay along the shore road ('what lined the shore').",
+   "url": "https://www.bunka.go.jp/prmagazine/rensai/news/news_003.html",
+   "publisher": "Agency for Cultural Affairs (文化庁), ぶんかる News 003",
+   "locator": "1．高輪築堤跡とは, paragraph 2",
+   "passage": "平坦地の少ない東海道（とうかいどう）沿いには旧薩摩（きゅうさつま）藩邸（はんてい）や兵部省（ひょうぶしょう）の軍用地があったのです（図1）。",
+   "checkedOn": "2026-12-22",
+   "limits": "No page gives parcel positions or extents, so the parcels are drawn as approximate with soft edges. In the same paragraph the Agency also cites opposition over the construction budget and scarce flat land.",
+   "shots": [
+    "map-shorelines",
+    "map-landholders"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "c05",
+   "claim": "Both holdings were hard to get: the route avoided land that was hard to acquire.",
+   "url": "https://www.bunka.go.jp/prmagazine/rensai/news/news_003.html",
+   "publisher": "Agency for Cultural Affairs (文化庁), ぶんかる News 003",
+   "locator": "1．高輪築堤跡とは, paragraph 2",
+   "passage": "なぜ海の上にレールを敷いたのでしょうか。それは、鉄道用地の取得が困難な地域を避けて鉄道を通すためです。",
+   "checkedOn": "2026-12-22",
+   "limits": "The Agency gives the two holdings as its explanation for 'areas where railway land was hard to acquire' but does not literally say 'both'; this is a fair reading. The on-screen tag quotes 'hard to acquire' and names the Agency.",
+   "shots": [
+    "map-landholders"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "c06",
+   "claim": "According to Minato City's museum, the Ministry of War refused to hand over the Takanawa land, citing national defence.",
+   "url": "https://www.minato-rekishi.com/pdf/tikutei_04.pdf",
+   "publisher": "Minato City Local History Museum (港区立郷土歴史館), flyer 「高輪築堤出土！」 (early 2021, announcing a 21 March 2021 site tour)",
+   "locator": "〇高輪築堤とは, paragraph 1",
+   "passage": "しかし、高輪周辺の土地は国防上必要であるとの理由で兵部省が鉄道当局への引き渡しを拒んだため、本芝から高輪海岸を経て品川停車場に至るまでの約 2.7km の区間は海上に築堤を建造し、その築堤の上に列車を走らせることとしました。",
+   "checkedOn": "2026-12-22",
+   "limits": "'The Takanawa land' renders 高輪周辺の土地 (land around Takanawa). The flyer text names no issuer; it is hosted on the museum's official site. Attribute the refusal to the Ministry of War, never to Saigo.",
+   "shots": [
+    "map-gate-closes"
+   ],
+   "status": "verified with attribution"
+  },
+  {
+   "id": "c07",
+   "claim": "That refusal is why the section was built in the sea ('So ... went to sea').",
+   "url": "https://www.minato-rekishi.com/pdf/tikutei_04.pdf",
+   "publisher": "Minato City Local History Museum (港区立郷土歴史館), flyer 「高輪築堤出土！」",
+   "locator": "〇高輪築堤とは, paragraph 1",
+   "passage": "兵部省が鉄道当局への引き渡しを拒んだため、本芝から高輪海岸を経て品川停車場に至るまでの約 2.7km の区間は海上に築堤を建造し",
+   "checkedOn": "2026-12-22",
+   "limits": "The causal 'So' follows the flyer's own 拒んだため, straight after the attributed line. The Agency gives the broader 'hard to acquire' reason; Waseda says Okuma changed the route after the Ministry refused even surveys.",
+   "shots": [
+    "map-line-offshore"
+   ],
+   "status": "verified with attribution"
+  },
+  {
+   "id": "c08",
+   "claim": "From near Tamachi to Shinagawa, about 2.7 kilometres of the roughly 29 km line ran on the sea embankment (spoken: '2.7 kilometres of the line'; caption: 'about 2.7 km of a roughly 29 km line').",
+   "url": "https://www.waseda.jp/inst/weekly/?p=106178",
+   "publisher": "Waseda University, Waseda Weekly: 渡邉義浩（早稲田大学歴史館 館長）「大隈重信と高輪築堤」 (page dated 2023/04/20)",
+   "locator": "Article body, paragraph beginning 「そこで大隈は」",
+   "passage": "高輪築堤は、新橋～横浜間の約29㎞のうち、現在の田町駅の北から旧品川停車場までの約2.7㎞区間について海上に堤を造り、その上に鉄道を走らせたものである。",
+   "checkedOn": "2026-12-22",
+   "limits": "'Shinagawa' is the old 1872 station, labelled as such on the map. 'Near Tamachi' renders 'north of today's Tamachi Station' (Honshiba in the Minato flyer). Both figures are approximate, and the Agency and the Minato flyer give the same 2.7 and 29 km. No dates are taken from this page.",
+   "shots": [
+    "map-line-offshore"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "c09",
+   "claim": "One railway pioneer (named Inoue Masaru on the card) later credited the sea route to a bold decision by Okuma Shigenobu.",
+   "url": "https://www.bunka.go.jp/prmagazine/rensai/news/news_003.html",
+   "publisher": "Agency for Cultural Affairs (文化庁), ぶんかる News 003",
+   "locator": "1．高輪築堤跡とは, paragraph 3",
+   "passage": "“鉄道の父”と称される井上勝（いのうえまさる）（初代鉄道頭（てつどうのかみ）、後の鉄道庁長官）は、鉄道建設に積極的だった大隈重信（おおくましげのぶ）の英断により海の上を線路が通ったと回顧しています。",
+   "checkedOn": "2026-12-22",
+   "limits": "This is a recollection reported by the Agency, not quoted or dated, so it is paraphrased only. The card names Inoue, with no portraits.",
+   "shots": [
+    "okuma-card"
+   ],
+   "status": "verified with attribution"
+  },
+  {
+   "id": "c10",
+   "claim": "Local residents asked for gaps (bridges) in the embankment so their boats could pass.",
+   "url": "https://www.bunka.go.jp/prmagazine/rensai/news/news_003.html",
+   "publisher": "Agency for Cultural Affairs (文化庁), ぶんかる News 003",
+   "locator": "1．高輪築堤跡とは, paragraph after 図2",
+   "passage": "築堤に橋を設けて船が通れるようにしたのは、地元住民の要望によるものでした。船が通れないと、築堤が漁師の出漁を妨げてしまうからです。",
+   "checkedOn": "2026-12-22",
+   "limits": "The openings were bridges; 'gaps' is a plain-English rendering. Card: 'Gaps left at local residents' request'.",
+   "shots": [
+    "embankment-close",
+    "boat-through-gap"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "c11",
+   "claim": "The No. 7 bridge was one of those boat openings ('one of those gaps, bridge number seven'; 'The gap the locals asked for').",
+   "url": "https://www.minato-rekishi.com/pdf/tikutei_04.pdf",
+   "publisher": "Minato City Local History Museum (港区立郷土歴史館), flyer 「高輪築堤出土！」",
+   "locator": "〇高輪築堤とは, paragraph 2; caption 写真２",
+   "passage": "今回発見された第７橋梁を含む第５～第８の４つの橋梁は、この地域の住民が漁業や商売品輸送のための舟を出入りさせられるように設置されたものです。 / 写真２ ４か所に水路のための橋脚が作られています。",
+   "checkedOn": "2026-12-22",
+   "limits": "The sources name abutments (橋台) and piers (橋脚). None says arch or names the deck material, so there is no arch and no 'timber' caption.",
+   "shots": [
+    "causeway-frame0",
+    "boat-through-gap",
+    "excavation-overhead",
+    "gap-today"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "c12",
+   "claim": "Then land was reclaimed, more tracks were laid, and the embankment was buried.",
+   "url": "https://www.waseda.jp/inst/weekly/?p=106178",
+   "publisher": "Waseda University, Waseda Weekly: 渡邉義浩「大隈重信と高輪築堤」",
+   "locator": "Article body, paragraph beginning 「やがて高輪築堤は」",
+   "passage": "やがて高輪築堤は、東京湾の埋め立ての進展と線路の複々線化などにより地中に埋没し、その姿を消した。",
+   "checkedOn": "2026-12-22",
+   "limits": "No date is given for the burial, and none is narrated. 複々線化 means adding tracks, hence 'more tracks were laid'. Never show or say that the whole bay was filled.",
+   "shots": [
+    "map-reclamation"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "c13",
+   "claim": "In April 2019, construction near Shinagawa Station uncovered part of the old stone wall.",
+   "url": "https://www.minato-rekishi.com/pdf/tikutei_05.pdf",
+   "publisher": "Minato City Local History Museum (港区立郷土歴史館), excavation notes PDF tikutei_05 (PDF created May 2021)",
+   "locator": "〇出土の経緯, paragraph 1",
+   "passage": "高輪築堤は、平成 31（2019）年 4 月、品川駅改良工事の際に石垣の一部が発見されました。",
+   "checkedOn": "2026-12-22",
+   "limits": "The Agency (2．発見から保存に至る経緯) gives the same date as 平成31年（2019）4月、品川駅周辺の工事で石垣が見つかりました. Do not say Takanawa Gateway station workers found it. There is no named finder, and the dig shot is labelled illustrative.",
+   "shots": [
+    "dig-2019"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "c14",
+   "claim": "Card: '2020 · full excavation (Minato City)', over the long north-south wall.",
+   "url": "https://www.bunka.go.jp/prmagazine/rensai/news/news_003.html",
+   "publisher": "Agency for Cultural Affairs (文化庁), ぶんかる News 003",
+   "locator": "2．発見から保存に至る経緯, paragraph 1",
+   "passage": "令和2年（2020）、開発予定地の全面的な発掘調査が港区教育委員会により行われ、南北に長い高輪築堤跡が確認されたのです。",
+   "checkedOn": "2026-12-22",
+   "limits": "The excavation was by the Minato City Board of Education. The 2020 sentence confirms the long embankment and names no bridge, so the card sits over the long wall only and clears before the No. 7 label.",
+   "shots": [
+    "excavation-overhead"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "c15",
+   "claim": "A full excavation then revealed the No. 7 bridge (its abutments), undated.",
+   "url": "https://www.watch.impress.co.jp/docs/news/1504929.html",
+   "publisher": "Impress Watch (加藤綾), 31 May 2023",
+   "locator": "Article body, paragraph beginning 「発掘調査の結果」",
+   "passage": "発掘調査の結果、第7橋梁の橋台を含む開業当初の高輪築堤の遺構が残っていることが判明。",
+   "checkedOn": "2026-12-22",
+   "limits": "No page read gives a year for the No. 7 find. The Agency first mentions No. 7 in the April 2021 preservation decision, and the Minato flyer of early 2021 says 今回発見された第７橋梁. Hence 'then' rather than 'In 2020'. What survives is the abutments; the deck is gone.",
+   "shots": [
+    "excavation-overhead"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "c16",
+   "claim": "The No. 7 bridge section kept in place is planned to go on show in spring 2028.",
+   "url": "https://www.watch.impress.co.jp/docs/news/2145262.html",
+   "publisher": "Impress Watch, 2 Oct 2026 18:52",
+   "locator": "Photo caption under the No. 7 bridge model photo, near the top of the article",
+   "passage": "発見された高輪築堤の第7橋梁模型。28年春には、現地保存の築堤第7橋梁部を公開予定(26年3月撮影)",
+   "checkedOn": "2026-12-22",
+   "limits": "The only source is one news photo caption, and the photo dates from March 2026. The target has moved before (Impress 2023 gave FY2027). The fact checker read an NHK headline (16 Nov 2026) about missing embankment stones during works near the No. 7 bridge; nothing read changes spring 2028. Say 'planned', keep the card 'news report, Oct 2026', and recheck JR East before release.",
+   "shots": [
+    "excavation-plan-card"
+   ],
+   "status": "verified with attribution"
+  },
+  {
+   "id": "c17",
+   "claim": "The gap is dry now: where the track ran is no longer sea (map label 'Shore on an 1878 map').",
+   "url": "https://www.bunka.go.jp/prmagazine/rensai/news/news_003.html",
+   "publisher": "Agency for Cultural Affairs (文化庁), ぶんかる News 003",
+   "locator": "1．高輪築堤跡とは, caption to 図1",
+   "passage": "図1　明治11年の古地図。現在の線路はすべて海だった。",
+   "checkedOn": "2026-12-22",
+   "limits": "'Dry' means only that it is no longer at sea, not that it is open to view. The site is a closed works site, so the shot is tagged 'Illustration' with no visitors or display. This 1878 map is the only dated period map read, so the shoreline is not labelled 1872.",
+   "shots": [
+    "map-shorelines",
+    "gap-today"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "c18",
+   "claim": "Tag: 'National historic site since 2021' (No. 7 section).",
+   "url": "https://www.watch.impress.co.jp/docs/news/1504929.html",
+   "publisher": "Impress Watch (加藤綾), 31 May 2023",
+   "locator": "Article body, paragraph beginning 「発掘調査の結果」",
+   "passage": "2021年9月17日に第7橋梁部および公園部が、すでに指定されていた「旧新橋停車場跡」に追加する形で「旧新橋停車場跡及び高輪築堤跡」として史跡指定された。",
+   "checkedOn": "2026-12-22",
+   "limits": "It was designated by being added to the existing Former Shimbashi Station Site. The tag applies to the No. 7 section shown.",
+   "shots": [
+    "gap-today"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "c19",
+   "claim": "Japan's first railway went to sea because it couldn't get the land.",
+   "url": "https://www.bunka.go.jp/prmagazine/rensai/news/news_003.html",
+   "publisher": "Agency for Cultural Affairs (文化庁), ぶんかる News 003",
+   "locator": "1．高輪築堤跡とは, paragraph 2",
+   "passage": "それは、鉄道用地の取得が困難な地域を避けて鉄道を通すためです。",
+   "checkedOn": "2026-12-22",
+   "limits": "This summarises the Agency's 'hard to acquire' and the Minato museum's 'refused', both attributed earlier in the script, and names no single actor. It is not the only factor: the Agency also cites budget opposition and scarce flat land.",
+   "shots": [
+    "where-the-sea-was"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "c20",
+   "claim": "And then the land came out to meet it: reclamation of Tokyo Bay brought land out over the embankment's line.",
+   "url": "https://www.waseda.jp/inst/weekly/?p=106178",
+   "publisher": "Waseda University, Waseda Weekly: 渡邉義浩「大隈重信と高輪築堤」",
+   "locator": "Article body, paragraph beginning 「やがて高輪築堤は」",
+   "passage": "やがて高輪築堤は、東京湾の埋め立ての進展と線路の複々線化などにより地中に埋没し、その姿を消した。",
+   "checkedOn": "2026-12-22",
+   "limits": "A figurative description of documented reclamation, with no date. Water still lies to the east, so keep the framing at ground level.",
+   "shots": [
+    "where-the-sea-was"
+   ],
+   "status": "verified"
+  }
+ ]
+}

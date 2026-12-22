@@ -1,0 +1,130 @@
+{
+ "title": "The Railway on the Sea",
+ "duration": 72,
+ "status": "provisional: times estimated at Joel's measured pace (about 3.0 words/s); the recorded take sets them",
+ "boardId": 1,
+ "throughline": "The shore was right there, but the land along it was hard to get, and the Ministry of War would not hand over the Takanawa land, so the railway went to sea. The locals got gaps in the wall for their boats. Today one of those gaps stands dry beside glass towers, because the land the railway could not get later came out to meet it.",
+ "answer": "Japan's first railway ran on an embankment in the sea for about 2.7 kilometres because it could not get the shore land it needed. The former Satsuma estate and Ministry of War land along the Tokaido was hard to acquire, and Minato City's museum says the Ministry of War refused to hand over the Takanawa land, citing national defence. Later reclamation and extra tracks buried the embankment, so the No. 7 bridge, one of the gaps the locals asked for so their boats could pass, now stands dry.",
+ "recurringDetail": "The No. 7 bridge gap: dressed-stone abutments with a flat deck on piers and X-braced railings, copied from the period print and JR East's model. It is never an arch and its deck is never captioned as timber. Frame 0: a fishing boat slides toward it on open water. About 39.5 s: the same boat passes through it ('They asked for gaps, so their boats could pass'). About 51.4 s: the overhead dig shows it dry with the deck gone and an undated label ('one of those gaps, bridge number seven'). About 58.5 s: it returns at the frame-0 height and angle (the old waterline), dry beside glass towers, and the figure walks in along the boat's path ('The gap the locals asked for is dry now'). The figure then turns to where the sea was. A word motif runs alongside it: 'The shore's right there', then 'what lined the shore', then 'Both hard to get', then 'couldn't get the land, and then the land came out to meet it'.",
+ "scenes": [
+  {
+   "at": 0,
+   "beat": "hook",
+   "shot": "causeway-frame0",
+   "line": "Japan's first railway, Shimbashi to Yokohama, 1872.",
+   "picture": "Frame 0. Silent hold from 0.0 to about 2.3 s, then the voice comes in. Low side view at water level, with the corner label 'Reconstruction'. A British-built tank locomotive pulls four-wheel coaches along a stone-faced embankment with open water on both sides and wave-break piles on the sea side. The engine is unnumbered and unlabelled, is not presented as the first-train engine, and should be checked against the Railway Museum record. Build the embankment to the Agency's 1872 proportions: low and broad (about 17.5 m wide and 3.8 m high), with sloping stone faces in level courses, not a thin vertical wall. From water level it still reads as a narrow strip between open water. The tiled-roof shore and a green hillside are close at left. A small fishing boat slides toward the No. 7 bridge gap under the track: dressed-stone abutments with a flat deck on piers and X-braced railings, copied from the period print (Agency fig. 2) and JR East's model. No arch, and no caption naming the deck material. The inked stick figure stands on the empty shore road and looks from the road to the train in the water. The empty road is a staging choice covered by the 'Reconstruction' label; the period print shows the road busy."
+  },
+  {
+   "at": 6.8,
+   "beat": "hook",
+   "shot": "shore-road-look",
+   "line": "The shore's right there.",
+   "picture": "Push in from the frame-0 water-side angle toward the figure on the empty shore road (the Tokaido). That way 'right there' points across a short stretch of water to the land, not at the ground under the camera. The figure looks along the empty road, then turns to the train out on the water."
+  },
+  {
+   "at": 7.9,
+   "beat": "hook",
+   "shot": "causeway-shrug",
+   "line": "Why put it on a wall in the sea?",
+   "picture": "About 5 frames after 'Why' begins, cut to the reverse view from the shore, behind the figure. The embankment runs offshore, parallel to the land. The figure shrugs as the boat reaches the No. 7 gap. The hook ends at about 9.6 s."
+  },
+  {
+   "at": 10.2,
+   "beat": "complication",
+   "shot": "first-guesses",
+   "line": "Shorter? Cheaper? Or just showing off?",
+   "picture": "Medium shot of the figure on the shore road with the train behind. It ticks off one, two, three fingers, one per guess, timed to the words. The same hand stays raised and the count holds 1-2-3. Word captions only. No card or line says the guesses are wrong."
+  },
+  {
+   "at": 12.7,
+   "beat": "complication",
+   "shot": "map-shorelines",
+   "line": "But look what lined the shore.",
+   "picture": "Cut on the [pause] (about 12.7 s) to a top-down real map from Tamachi to Shinagawa, locked to today's track alignment, with the Takanawa Gateway station footprint as the fixed edge. Two shorelines are labelled: 'Shore on an 1878 map' (traced from the Agency's fig. 1, the only dated period map read) and 'Shore today'. The old track runs just offshore, parallel to the old shore. Both shorelines read through the pause and under the line, which starts at about 13.7 s. On 'shore', the strip along the old shore road begins to glow."
+  },
+  {
+   "at": 15.2,
+   "beat": "complication",
+   "shot": "map-landholders",
+   "line": "The former Satsuma estate, and Ministry of War land. Both hard to get.",
+   "picture": "Same locked map. Two soft-edged parcels marked 'approximate' take their labels on their words: 'Former Satsuma estate', then 'Ministry of War land'. Small source tag: 'hard to acquire · Agency for Cultural Affairs'. The offshore line stays in view as the comparison edge."
+  },
+  {
+   "at": 20,
+   "beat": "complication",
+   "shot": "map-gate-closes",
+   "line": "According to Minato City's museum, the Ministry refused to hand over the Takanawa land, citing national defence.",
+   "picture": "Same locked map. An inked gate swings shut across the Ministry of War land around Takanawa (approximate outline). Source card on 'According to': 'Refused to hand over the land, citing national defence · Minato City Local History Museum'. No Saigo and no likenesses."
+  },
+  {
+   "at": 27.3,
+   "beat": "complication",
+   "shot": "map-line-offshore",
+   "line": "So from near Tamachi to Shinagawa, about 2.7 kilometres of the line went to sea.",
+   "picture": "Same locked map. The railway line peels away from the blocked parcels and runs out along the embankment in the water, from north of today's Tamachi Station to the old Shinagawa station (labelled 'Shinagawa station, 1872'). Caption: 'about 2.7 km of a roughly 29 km line'."
+  },
+  {
+   "at": 32.8,
+   "beat": "complication",
+   "shot": "okuma-card",
+   "line": "One railway pioneer later credited the sea route to a bold decision by Okuma Shigenobu.",
+   "picture": "Same locked map. Text name cards only, no portraits: 'Inoue Masaru, railway pioneer (later recollection)' on 'One railway pioneer', then 'Okuma Shigenobu' on his name. The offshore line pulses once behind them."
+  },
+  {
+   "at": 38.2,
+   "beat": "complication",
+   "shot": "embankment-close",
+   "line": "And the locals?",
+   "picture": "Back to the 1872 reconstruction. A close shot along the sloping stone face of the embankment, with wave-break piles on the sea side and small boats pulled up on the shore beyond. The figure looks from the boats to the wall. The shot holds through the [short pause], from about 38.9 to 39.5 s."
+  },
+  {
+   "at": 39.5,
+   "beat": "complication",
+   "shot": "boat-through-gap",
+   "line": "They asked for gaps, so their boats could pass.",
+   "picture": "Cut about 5 frames after 'They' begins. Close-up of the No. 7 gap: the fishing boat from frame 0 glides under the flat railed deck on piers, between dressed-stone abutments. No arch and no material caption. Label: 'No. 7 bridge (reconstruction)'. Card: 'Gaps left at local residents' request'. The complication ends at about 41.5 s."
+  },
+  {
+   "at": 42.1,
+   "beat": "payoff",
+   "shot": "map-reclamation",
+   "line": "Then land was reclaimed, more tracks were laid, and the wall was buried.",
+   "picture": "The same locked top-down map, labelled 'time-lapse', with no dates. Fill pushes the sea back from the 1878-map shore to today's coast, extra track lines multiply on 'more tracks were laid', and the embankment sinks under the fill to a dashed outline. Water stays east of today's coast, so the whole bay is never shown filled. The station footprint stays fixed. The fill settles during the paragraph gap."
+  },
+  {
+   "at": 45.8,
+   "beat": "payoff",
+   "shot": "dig-2019",
+   "line": "In April 2019, construction near Shinagawa Station uncovered part of the old stone wall.",
+   "picture": "Card: 'April 2019'. Ground level on a construction site near Shinagawa Station, where a short run of dressed stone shows through the soil (only part of the wall). Labelled illustrative, with no named finder. The figure peers over the hoarding. Do not show the No. 7 bridge yet."
+  },
+  {
+   "at": 51.4,
+   "beat": "payoff",
+   "shot": "excavation-overhead",
+   "line": "A full excavation then revealed one of those gaps, bridge number seven.",
+   "picture": "Overhead of the dig, tagged 'Reconstruction' unless licensed photos are used. The card '2020 · full excavation (Minato City)' sits over the long north-south wall while 'A full excavation' is spoken, then clears. The camera settles on the No. 7 bridge, matched to the Agency's photo 2 and the Minato flyer's photo 2: stone abutments on either side of a channel, wooden pile stubs and a few puddles, with the deck gone. An undated label, 'No. 7 bridge', lands on 'bridge number seven'."
+  },
+  {
+   "at": 55.5,
+   "beat": "payoff",
+   "shot": "excavation-plan-card",
+   "line": "It's planned to go on show in spring 2028.",
+   "picture": "The same overhead holds. Small card: 'Spring 2028 · planned (news report, Oct 2026)'. Nothing is shown as already on display, and none of the stretches reburied in 2026 appears."
+  },
+  {
+   "at": 58.5,
+   "beat": "payoff",
+   "shot": "gap-today",
+   "line": "The gap the locals asked for is dry now.",
+   "picture": "Closing image. Cut about 5 frames after 'The gap' begins. The same No. 7 gap as frame 0, at the same low eye height (the old waterline) and a matched angle: dry dressed-stone abutments in an excavation behind works hoarding, glass towers beside them, and a present-day JR train passing behind on today's tracks. Small tags: 'Illustration' and 'National historic site since 2021'. No finished display, visitors or paths. The figure walks into the gap along the path the fishing boat took."
+  },
+  {
+   "at": 60.9,
+   "beat": "payoff",
+   "shot": "where-the-sea-was",
+   "line": "Japan's first railway went to sea because it couldn't get the land, and then the land came out to meet it.",
+   "picture": "At ground level, the figure turns to look where the sea used to be: towers and filled land, with no water in view. Avoid any wide or aerial framing that would suggest the whole bay was filled. The camera settles during the short pause before 'and then the land came out to meet it'. The last word lands at about 65.8 s, followed by a silent final hold of about 3.8 s to about 69.6 s, with slack to 72 s."
+  }
+ ]
+}

@@ -1,0 +1,1580 @@
+{
+ "drafts": [
+  {
+   "angle": "First guess. Open on the oddity: the shore is right there, so why is Japan's first railway out in the water? Invite three quick guesses (shorter, cheaper, showing off). Then the locked Tamachi to Shinagawa map, with the 1872 shoreline drawn over today's, takes over the middle beat. The narration never says the guesses are false, because no source covers distance or cost. Instead the map \"points to the shore\" and the documented reason replaces the guess: the former Satsuma estate and Ministry of War land were hard to acquire, and Minato City's museum says the Ministry refused to hand over the Takanawa land. The No. 7 boat gap is set up in close-up and then followed through burial, the 2019 find, the 2020 excavation and the October 2026 decision to keep more of it underground. It comes back dry beside the towers, and the last sentence answers the question.",
+   "answerSentence": "Japan's first railway ran on a wall in the sea for about 2.7 kilometres because the shore land it needed was hard to acquire: it was the former Satsuma estate and Ministry of War land, and Minato City's museum says the Ministry of War refused to hand over the Takanawa land, so the track was laid on an embankment out in the water.",
+   "scenes": [
+    {
+     "beat": "hook",
+     "shot": "causeway-frame0",
+     "at": 0,
+     "line": "That's Japan's first railway, 1872, Shimbashi to Yokohama.",
+     "picture": "Frame 0, silent hold from 0.0 to 2.0 s; the line starts at 2.0. Low side view at water level, labelled 'Reconstruction'. A British-built 150-class-type tank locomotive (no number shown) and four-wheel coaches cross a narrow stone-faced causeway with open water on both sides. The tiled-roof shore and a green hillside are close at left. A fishing boat slides toward the No. 7 bridge gap under the track: dressed-stone abutments with a timber deck on piers, NOT an arch. The stick figure stands on the shore road."
+    },
+    {
+     "beat": "hook",
+     "shot": "figure-turns-to-train",
+     "at": 5,
+     "line": "And it's running on a wall in the sea.",
+     "picture": "Same view. The stick figure looks from the empty shore road out to the train in the water. The train keeps moving along the causeway, with the wave-break piles visible on the sea side."
+    },
+    {
+     "beat": "hook",
+     "shot": "figure-shrugs",
+     "at": 8,
+     "line": "The shore's right there. So why the water?",
+     "picture": "Reverse angle from beside the causeway, looking back at how close the shore is, with the figure small on the road. The figure shrugs."
+    },
+    {
+     "beat": "complication",
+     "shot": "guess-cards",
+     "at": 10.7,
+     "line": "Shorter? Cheaper? Showing off?",
+     "picture": "Medium shot of the figure on the shore road with the train behind. It ticks off one, two, three fingers, one per guess, timed to the words. Check that the same hand and finger count hold through the move. Captions only, no extra cards."
+    },
+    {
+     "beat": "complication",
+     "shot": "map-lock",
+     "at": 12,
+     "line": "Tamachi to Shinagawa. The 1872 shoreline, laid over today's.",
+     "picture": "Cut to a top-down real map, Tamachi to Shinagawa, locked to today's track alignment, with the Takanawa Gateway station footprint as the fixed edge. The 1872 shoreline is drawn over today's coast, and both are labelled. After the line, a 2.0 s silent hold (15.4 to 17.4) so both shorelines can be read."
+    },
+    {
+     "beat": "complication",
+     "shot": "map-sea-stretch",
+     "at": 15.4,
+     "line": "That's about 2.7 kilometres of a roughly 29-kilometre line.",
+     "picture": "Same locked map. Silent hold from 15.4 to 17.4; the line starts at 17.4. The offshore stretch lights up, from north of today's Tamachi Station to the old Shinagawa station, out beyond the 1872 shoreline. Small card: 'about 2.7 km of about 29 km'."
+    },
+    {
+     "beat": "complication",
+     "shot": "map-points-ashore",
+     "at": 21.1,
+     "line": "But the map points to the shore.",
+     "picture": "Same locked map. A 1.0 s beat (21.1 to 22.1) before the clue, then the line. The highlight slides from the sea stretch onto the shore parcels beside it, which outline but are not yet labelled."
+    },
+    {
+     "beat": "complication",
+     "shot": "map-parcels-light",
+     "at": 24.4,
+     "line": "The former Satsuma estate. Ministry of War land. Both hard to acquire.",
+     "picture": "Same locked map. The shore parcels label one at a time on their words: 'Former Satsuma estate', then 'Ministry of War land'. Both hold lit while the offshore line stays in view as the comparison edge."
+    },
+    {
+     "beat": "complication",
+     "shot": "map-gate-closes",
+     "at": 28.4,
+     "line": "Minato City's museum says the Ministry of War refused to hand over the Takanawa land, citing national defence.",
+     "picture": "Same locked map. A gate graphic closes across the Ministry of War parcel at Takanawa. Source card: 'Refused to hand over the land, citing national defence: Minato City Local History Museum'."
+    },
+    {
+     "beat": "complication",
+     "shot": "map-line-to-sea",
+     "at": 34.4,
+     "line": "Railway pioneer Inoue Masaru later recalled the sea route as Okuma Shigenobu's bold decision.",
+     "picture": "Same locked map. The track line bends away from the blocked parcels and out onto the embankment over the water. Name cards only, with no likenesses: 'Inoue Masaru, railway pioneer (later recollection)' and 'Okuma Shigenobu'."
+    },
+    {
+     "beat": "complication",
+     "shot": "boat-gap-closeup",
+     "at": 39.1,
+     "line": "Locals asked for gaps so boats could pass, like bridge number seven.",
+     "picture": "Back to the 1872 reconstruction at water level. Close-up of the stone facing and the No. 7 bridge gap: dressed-stone abutments, a timber deck on piers, no arch. A fishing boat passes under the deck. Label: 'No. 7 bridge (reconstruction)'."
+    },
+    {
+     "beat": "payoff",
+     "shot": "map-fill-timelapse",
+     "at": 43.1,
+     "line": "Later, land reclamation and track widening buried the wall.",
+     "picture": "The same locked map in time-lapse. Fill pushes the sea back from the 1872 shoreline to today's, the tracks widen, and the embankment line sinks under the fill and dims. The station footprint stays fixed."
+    },
+    {
+     "beat": "payoff",
+     "shot": "card-2019-walls",
+     "at": 46.1,
+     "line": "In April 2019, construction near Shinagawa Station uncovered its stone walls.",
+     "picture": "Card: 'April 2019'. Ground level in a construction site near Shinagawa Station, where a stone wall face is exposed in the soil. Labelled as illustrative, with no named finder. Do not show the No. 7 bridge yet."
+    },
+    {
+     "beat": "payoff",
+     "shot": "card-2020-overhead",
+     "at": 50.1,
+     "line": "In 2020, the site was fully excavated.",
+     "picture": "Card: '2020, fully excavated (Minato City)'. Overhead view of the whole excavation: the long stone wall and the dry abutments of the No. 7 bridge."
+    },
+    {
+     "beat": "payoff",
+     "shot": "card-2026-reburied",
+     "at": 52.8,
+     "line": "In October 2026, JR East changed its plans to keep two more stretches underground.",
+     "picture": "Card: 'October 2026: about 50 m and about 110 m more, kept in the ground'. Simple section or overhead diagram showing two stretches covered back over with soil. Never shown on display."
+    },
+    {
+     "beat": "payoff",
+     "shot": "dry-gap-towers",
+     "at": 57.8,
+     "line": "That gap for the boats is dry now, planned to go on show in spring 2028.",
+     "picture": "A 1.0 s silent beat (57.8 to 58.8) on the new image before the line. The same No. 7 gap from frame 0, at the same low eye height and matched angle: dry dressed-stone abutments in an excavation, with glass towers beside them and a present-day JR train passing behind on today's tracks. Small card: 'Spring 2028 (planned)'."
+    },
+    {
+     "beat": "payoff",
+     "shot": "figure-looks-to-sea",
+     "at": 64.5,
+     "line": "Japan's first railway went to sea because it couldn't get the shore.",
+     "picture": "The stick figure stands between the dry abutments and turns to look where the sea used to be. The line ends at about 68.5, followed by a 2.5 s silent final hold to 71.0."
+    }
+   ],
+   "tagged": "[curious] That's Japan's first railway, 1872, Shimbashi to Yokohama. And it's running on a wall in the sea.\n\nThe shore's right there. So why the water? [mischievously] Shorter? Cheaper? Showing off?\n\nTamachi to Shinagawa. The 1872 shoreline, laid over today's.\n\n[pause] That's about 2.7 kilometres of a roughly 29-kilometre line.\n\n[short pause] But the map points to the shore.\n\nThe former Satsuma estate. Ministry of War land. Both hard to acquire.\n\nMinato City's museum says the Ministry of War refused to hand over the Takanawa land, citing national defence.\n\nRailway pioneer Inoue Masaru later recalled the sea route as Okuma Shigenobu's bold decision.\n\n[warmly] Locals asked for gaps so boats could pass, like bridge number seven.\n\n[quietly] Later, land reclamation and track widening buried the wall.\n\n[surprised] In April 2019, construction near Shinagawa Station uncovered its stone walls. In 2020, the site was fully excavated.\n\nIn October 2026, JR East changed its plans to keep two more stretches underground.\n\n[softly] That gap for the boats is dry now, planned to go on show in spring 2028.\n\nJapan's first railway went to sea because it couldn't get the shore.",
+   "wordCount": 179,
+   "estSeconds": 71,
+   "silentSeconds": 8.5,
+   "notes": "CHECK: The skill's checker (.claude/skills/clyde/scripts/check-narration.mjs --report) passes. The tagged copy matches the clean text: 179 spoken words, 8 cues (curious, mischievously, pause, short pause, warmly, quietly, surprised, softly), one of each, with no stacking or dangling-cue warnings. 8 of the 17 lines are tagged. The working files are /tmp/claude-0/s/115293782050/scratchpad/clean.txt and /tmp/claude-0/s/115293782050/scratchpad/tagged.txt (scratch only, nothing written to the project).\n\nTIMING: estSeconds 71.0 is 179/3.0 = 59.7 s of speech, plus 2.8 s for 8 number tokens (1872 twice, 2.7, 29-kilometre, 2019, 2020, 2026, 2028) at about 0.35 s each, plus 8.5 s of silence. The number allowance comes from the earlier takes' word-times.json files, where years ran 0.46 to 0.76 s each. The plain 3.0 words-per-second rule with no allowance gives 68.2 s. Measured pace on those takes: KFC 303 words in 98.4 s (3.08 words/s); Yellow Bumps 442 words in 148.2 s (2.98 words/s). Silences: opening 2.0 s, map hold 2.0 s, beat before the clue 1.0 s, beat on the dry gap 1.0 s, final hold 2.5 s. If the take runs long, shorten the holds first (final to 2.0 s, map to 1.5 s). The next cut would be 'In 2020, the site was fully excavated.', moved onto its card. 'at' is the start of each scene; where a silence comes before a line, the line starts after it, as noted in the picture field.\n\nBEATS: The hook question line runs to 10.7 s. The complication runs from 10.7 to 43.1 s and includes the boat-gap close-up (starting at 39.1), which the board places in the complication. The payoff runs from 43.1 to 71.0 s.\n\nFACT HANDLING: Every claim comes from scriptSafeClaims. The narration does not say the sea route was not shorter or cheaper, because no source covers that. The map replaces the guess with the Agency's documented reason. Attributions: 'Minato City's museum says' for the refusal citing national defence. Inoue's recollection is paraphrased: 'recalled the sea route as Okuma Shigenobu's bold decision'. Ministry of War only, never Saigo. 1872 only. 2.7 of about 29 km. Walls found in April 2019 and the site fully excavated in 2020, so the No. 7 bridge is never said to have been found in 2019. October 2026 is described as 'changed its plans to keep two more stretches underground' (reburied, not on display); the about 50 m and about 110 m figures go on the card. Spring 2028 is said as 'planned'. No arch, no 'Asia's first', and no likenesses.\n\nSOURCE NOTE: 'like bridge number seven' relies on scriptSafeClaims (the four waterway bridges for boats) together with the Minato flyer passage that puts No. 7 among bridges No. 5 to 8, built for residents' boats. An editor may want to confirm this.\n\nDROPPED FOR TIME:\n- The Waseda survey line (12 words, about 4 s). If it is restored, use exactly 'According to a Waseda University history, it wouldn't even allow a survey.' after the Minato line, and cut the same time elsewhere.\n- The 2021 national historic site is not narrated. It can be a small dated label on the 2020 overhead or left out.\n- The Shinagawa Daiba stones were omitted.\n\nSPEAKABILITY: 'bridge number seven' is spelled out so the voice doesn't read 'No.' as 'no'; on-screen labels can still say 'No. 7 bridge'. Spelling is British throughout ('kilometres', 'defence')."
+  },
+  {
+   "angle": "people said no: the Ministry of War refused the shore, Okuma Shigenobu made the bold call to go to sea (as Inoue Masaru recalled), and the locals asked for gaps so their boats could pass. The gap they asked for is what comes back at the end.",
+   "answerSentence": "Japan's first railway ran on a wall in the sea because the land on the Takanawa shore was hard to get: it was the former Satsuma estate and Ministry of War land, and the Ministry of War refused to hand its land over. So, in a bold decision that Inoue Masaru later credited to Okuma Shigenobu, about 2.7 km of the line was built on an embankment in the bay.",
+   "scenes": [
+    {
+     "beat": "hook",
+     "shot": "causeway-1872",
+     "at": 2,
+     "line": "Japan's first railway, Shimbashi to Yokohama, 1872.",
+     "picture": "The shot opens at frame 0 and holds silent from 0 to 2.0 s. Low side view at water level: an 1872 British-built tank locomotive (150-class type, not labelled as No. 1) pulls four-wheel coaches along a narrow stone-faced causeway with open water on both sides. Tiled roofs and a green hillside on the shore are close by. A small fishing boat slides toward the No. 7 bridge gap under the track: two dressed-stone abutments with a timber deck on piers, not an arch. The voice comes in at 2.0 s."
+    },
+    {
+     "beat": "hook",
+     "shot": "shore-road-look",
+     "at": 5,
+     "line": "The shore's right there.",
+     "picture": "The inked stick figure on the shore road (the Tokaido) looks along the empty road, then turns to the train out on the water."
+    },
+    {
+     "beat": "hook",
+     "shot": "causeway-shrug",
+     "at": 6.3,
+     "line": "Why put it on a wall in the sea?",
+     "picture": "A wider view from the shore: the causeway runs offshore parallel to the land. The figure shrugs while the boat reaches the gap."
+    },
+    {
+     "beat": "complication",
+     "shot": "first-guesses",
+     "at": 9.3,
+     "line": "Shorter? Cheaper? Or just showing off?",
+     "picture": "The figure counts on its fingers while three small inked thought sketches pop up, labelled as guesses: a straight ruler line across the water (shorter), a coin (cheaper) and a flourish around the locomotive (showing off). Cut to the map at about 11.3 s."
+    },
+    {
+     "beat": "complication",
+     "shot": "map-shorelines",
+     "at": 12.8,
+     "line": "But look what lined the shore.",
+     "picture": "A top-down real map from Tamachi to Shinagawa, locked to today's track alignment, with the Takanawa Gateway station footprint as the fixed edge. The 1872 shoreline is drawn over today's. It holds silent for 1.5 s (11.3 to 12.8 s) so the viewer can read both shorelines. On the line, the parcels along the 1872 shore begin to glow."
+    },
+    {
+     "beat": "complication",
+     "shot": "map-landholders",
+     "at": 14.8,
+     "line": "The former Satsuma estate, and Ministry of War land.",
+     "picture": "Two shore parcels light up on the same locked map, labelled 'former Satsuma estate' and 'Ministry of War land'. A small source tag reads 'hard to acquire, per Agency for Cultural Affairs'."
+    },
+    {
+     "beat": "complication",
+     "shot": "map-gate-closes",
+     "at": 17.8,
+     "line": "Minato City's museum says the Ministry refused to hand over its Takanawa land, citing national defence.",
+     "picture": "An inked gate swings shut across the Ministry of War parcel. A card reads 'refused to hand it over, citing national defence', credited to the Minato City Local History Museum."
+    },
+    {
+     "beat": "complication",
+     "shot": "surveyor-turned-back",
+     "at": 23.2,
+     "line": "According to a Waseda University history, it wouldn't even allow a survey.",
+     "picture": "An illustrated surveyor with a level and staff walks up to the shut gate and is turned back. The label reads 'Illustration, per a Waseda University history'. No Saigo and no likenesses."
+    },
+    {
+     "beat": "complication",
+     "shot": "okuma-call",
+     "at": 27.2,
+     "line": "Railway pioneer Inoue Masaru recalled that Okuma Shigenobu made the bold call.",
+     "picture": "On the map, a pen line for the route bends away from the shore and out into the bay. Text name cards only, with no portraits: 'Okuma Shigenobu' and, smaller, 'as recalled by railway pioneer Inoue Masaru'."
+    },
+    {
+     "beat": "complication",
+     "shot": "map-line-offshore",
+     "at": 31.2,
+     "line": "So from near Tamachi to Shinagawa, about 2.7 kilometres went to sea.",
+     "picture": "The route settles onto an embankment line offshore between labelled Tamachi and Shinagawa. A caption reads 'about 2.7 km of a roughly 29 km line'."
+    },
+    {
+     "beat": "complication",
+     "shot": "embankment-close",
+     "at": 35.8,
+     "line": "And the locals?",
+     "picture": "Back in 1872, a close shot along the stone-faced embankment, with wave-break piles on the sea side and small boats pulled up on the shore beyond. The figure looks from the boats to the wall. Then there is a 0.8 s beat with no speech, the clue pause."
+    },
+    {
+     "beat": "complication",
+     "shot": "boat-through-gap",
+     "at": 37.6,
+     "line": "They asked for gaps, so their boats could pass.",
+     "picture": "The frame-0 fishing boat glides through the No. 7 bridge gap, past the dressed-stone abutments and under the timber deck on piers, not an arch. A card reads 'openings left at local residents' request'."
+    },
+    {
+     "beat": "payoff",
+     "shot": "map-reclamation",
+     "at": 40.6,
+     "line": "Then the bay was filled in, the tracks widened, and the wall was buried.",
+     "picture": "The same locked top-down map, labelled 'time-lapse'. Fill pushes the sea back from the 1872 shoreline to today's, the tracks widen, and the embankment line sinks under fill while the station footprint stays fixed. It holds 0.8 s after the line to let the fill settle."
+    },
+    {
+     "beat": "payoff",
+     "shot": "dig-2019",
+     "at": 46.1,
+     "line": "In April 2019, construction near Shinagawa Station uncovered its stone walls.",
+     "picture": "A card reads 'April 2019'. A construction site near Shinagawa Station, where a course of dressed stone shows through the soil. This is an illustrative reconstruction with no named finder. The figure peers over the hoarding."
+    },
+    {
+     "beat": "payoff",
+     "shot": "excavation-2020",
+     "at": 50.1,
+     "line": "In 2020, Minato City's full dig revealed bridge number seven.",
+     "picture": "A card reads '2020'. An overhead view of the full excavation: the long stone wall and the No. 7 bridge abutments, now dry, with the timber deck gone."
+    },
+    {
+     "beat": "payoff",
+     "shot": "abutments-2021",
+     "at": 53.8,
+     "line": "In 2021, it joined a national historic site.",
+     "picture": "A card reads '2021, national historic site (Former Shimbashi Station Site and Takanawa Embankment Site)'. The camera pushes slowly down toward the two dry abutments."
+    },
+    {
+     "beat": "payoff",
+     "shot": "gap-today",
+     "at": 56.8,
+     "line": "The gap the locals asked for is planned to go on show in spring 2028.",
+     "picture": "The closing image: the No. 7 bridge gap as dry stone abutments in an excavation, with glass towers beside it. The figure walks into the gap on the path the fishing boat took in frame 0. A small card reads 'planned display: spring 2028 (news report)'. None of the reburied 2026 stretches appear."
+    },
+    {
+     "beat": "payoff",
+     "shot": "where-the-sea-was",
+     "at": 62.5,
+     "line": "The train was out in the water because the Ministry of War said no.",
+     "picture": "The figure stands between the abutments and turns to look where the sea used to be, toward the towers and the filled land. After a 0.4 s lead-in, the image holds silent for 3.0 s after the last word (67.2 to 70.2 s)."
+    }
+   ],
+   "tagged": "[curious] Japan's first railway, Shimbashi to Yokohama, 1872. The shore's right there. Why put it on a wall in the sea?\n\n[mischievously] Shorter? Cheaper? Or just showing off?\n\n[pause] But look what lined the shore. The former Satsuma estate, and Ministry of War land.\n\nMinato City's museum says the Ministry refused to hand over its Takanawa land, citing national defence. According to a Waseda University history, it wouldn't even allow a survey.\n\nRailway pioneer Inoue Masaru recalled that Okuma Shigenobu made the bold call. So from near Tamachi to Shinagawa, about 2.7 kilometres went to sea.\n\nAnd the locals? [short pause] They asked for gaps, so their boats could pass.\n\n[quietly] Then the bay was filled in, the tracks widened, and the wall was buried.\n\n[surprised] In April 2019, construction near Shinagawa Station uncovered its stone walls. In 2020, Minato City's full dig revealed bridge number seven. In 2021, it joined a national historic site.\n\n[warmly] The gap the locals asked for is planned to go on show in spring 2028.\n\n[softly] The train was out in the water because the Ministry of War said no.",
+   "wordCount": 177,
+   "estSeconds": 70.2,
+   "silentSeconds": 8.5,
+   "notes": "Checks: the Clyde checker (.claude/skills/clyde/scripts/check-narration.mjs) passes. The tagged text matches the clean text, with 8 cues: curious, mischievously, pause, short pause, quietly, surprised, warmly, softly. No cues are stacked, and 10 of the 18 lines carry no cue. The drafts are saved in scratch only: /tmp/claude-0/s/115293782050/scratchpad/t1/clean.txt and /tmp/claude-0/s/115293782050/scratchpad/t1/tagged.txt. Nothing was written to the project.\n\nTiming: there are 177 whitespace words. Read aloud they are about 185 words, because 1872, 2.7, 2019, 2020, 2021 and 2028 each take two or three spoken words. At 3.0 words per second that is about 61.7 s of speech. Planned silence is 8.5 s: the opening 0 to 2.0 s, a 1.5 s map hold before 'But look what lined the shore', a 0.8 s clue beat (the [short pause]), 0.8 s after the burial time-lapse, 0.4 s before the last line and a 3.0 s final hold. The estimated total is 70.2 s. The provisional beat boundaries fall at 9.3 s and 40.6 s, against the pitch's 9 s and 40 s; the take will decide the final times. Line 9 has two unfamiliar names and may read slowly. If the take runs long, cut 'Or just' first, then 'Railway pioneer', then move the 2021 line onto a card.\n\nEvery narrated fact comes from scriptSafeClaims:\n- The Ministry of War is the one that refused, per Minato City's museum, and 'Takanawa land' is their wording. The Waseda claim is introduced with 'according to a Waseda University history'.\n- Okuma 'made the bold call' as Inoue recalled. This is a paraphrase, not a quotation.\n- The former Satsuma estate is never said to have refused. It is only named as one of the landholders, and the suggested map tag says 'hard to acquire'.\n- The date is 1872 only. The narration does not say 'Asia's first', does not mention Saigo, does not describe an arch and does not call 2019 the bridge find. The full 2020 dig revealed bridge No. 7.\n- The 2028 showing uses the allowed 'is planned' wording. The on-screen card names the news report.\n\nLeft out to fit the word budget, with on-screen cards suggested where useful:\n- the October 2026 JR East change to keep about 50 m and 110 m more, reburied\n- the Daiba fort stones\n- the roughly 29 km line length (on the caption only)\n- the spoken 'according to a news report' for 2028\n\nThe 2026 reversal (JR East first said keeping more would be difficult, then changed its plans) fits this angle well. It would cost about 20 words, which would need trimming somewhere else.\n\n'Bridge number seven' is spelled out so the voice does not read 'No.' as 'no'. 'Kilometres' uses the earlier scripts' spelling. Preview whether 1872 is read as 'eighteen seventy-two'.\n\nThe opening detail returns changed: the gap left so fishing boats could pass is now dry, kept in place and planned to go on show, and the figure stands where the boat once went through. The last sentence answers the opening question by echoing the frame-0 image."
+  },
+  {
+   "angle": "Where did the sea go: the sea is the character that vanishes. In 1872 the railway is pushed off the land onto a wall in the water. Then the water itself is filled in and the wall is buried under land. From 2019 to 2026 the stone comes back, and the gap left for fishing boats ends the film as dry abutments looking out at towers, with no sea left.",
+   "answerSentence": "Japan's first railway ran about 2.7 kilometres on a wall in the sea because it could not get the shore land, the former Satsuma estate and Ministry of War land, and later reclamation pushed the land out over that sea and buried the wall until construction near Shinagawa uncovered it in 2019.",
+   "scenes": [
+    {
+     "beat": "hook",
+     "shot": "causeway-1872",
+     "at": 2,
+     "line": "Japan's first railway, 1872.",
+     "picture": "The shot opens at frame 0 and stays silent from 0 to 2.0 s. Low side view at water level: a British-built tank locomotive with four-wheel coaches crosses a narrow stone-faced causeway with open water on both sides. The tiled-roof shore is close on the left. Under the track is the No. 7 bridge, a waterway gap between dressed-stone abutments with a timber deck on piers (not an arch). A small fishing boat slides toward the gap. A small 'reconstruction' label sits in a corner."
+    },
+    {
+     "beat": "hook",
+     "shot": "causeway-1872",
+     "at": 3.6,
+     "line": "For about 2.7 kilometres, it ran on a wall in the sea.",
+     "picture": "Same take. The camera eases along the causeway at water level, keeping the near shore and the open water in frame together. The boat reaches the gap. Short card: 'about 2.7 km in the sea'."
+    },
+    {
+     "beat": "hook",
+     "shot": "shore-road-shrug",
+     "at": 7.9,
+     "line": "So why leave dry land?",
+     "picture": "Reverse angle from the shore road. The inked stick figure stands on the empty road, looks from the road to the train out on the water, and shrugs."
+    },
+    {
+     "beat": "complication",
+     "shot": "map-guesses",
+     "at": 9.6,
+     "line": "A shortcut from Shimbashi to Yokohama? Cheaper? Showing off?",
+     "picture": "Cut to a top-down real map of the whole line with Shimbashi and Yokohama labelled at the ends. Three small guess cards appear in time with the words: 'shortcut?', 'cheaper?', 'showing off?'."
+    },
+    {
+     "beat": "complication",
+     "shot": "map-1872-shore",
+     "at": 12.6,
+     "line": "Here's the 1872 shore, Tamachi to Shinagawa.",
+     "picture": "The map pushes in and locks on Tamachi to Shinagawa, with today's track alignment and the Takanawa Gateway station footprint as the fixed edge. The 1872 shoreline is drawn over today's, and the sea is tinted well inland of the present coast. The 1872 line runs just offshore, parallel to the shore, so it is visibly not a shortcut. Hold the locked map still through the 2.2 s pause before the next line."
+    },
+    {
+     "beat": "complication",
+     "shot": "map-land-owners",
+     "at": 17.4,
+     "line": "Along it sat the former Satsuma estate, and Ministry of War land.",
+     "picture": "Same locked map. Two shore parcels light up in turn with labels: 'former Satsuma estate' and 'Ministry of War land (Hyobusho)'."
+    },
+    {
+     "beat": "complication",
+     "shot": "map-gate-closes",
+     "at": 21.4,
+     "line": "Minato City's museum says the Ministry refused to hand over its Takanawa land, citing national defence.",
+     "picture": "A gate swings shut across the Ministry of War parcel at Takanawa. Source card: 'refused to hand it over, citing national defence (Minato City Local History Museum)'."
+    },
+    {
+     "beat": "complication",
+     "shot": "map-line-offshore",
+     "at": 26.8,
+     "line": "So the railway went to sea.",
+     "picture": "The railway line peels off the shore and runs out along the embankment in the water. Caption: '2.7 km of about 29 km'."
+    },
+    {
+     "beat": "complication",
+     "shot": "okuma-card",
+     "at": 28.8,
+     "line": "Railway pioneer Inoue Masaru credited it to Okuma Shigenobu's bold decision.",
+     "picture": "Name card only, with no likenesses: 'Okuma Shigenobu: a bold decision, as recalled by railway pioneer Inoue Masaru'. The offshore line pulses once behind it."
+    },
+    {
+     "beat": "complication",
+     "shot": "gap-cutaway",
+     "at": 32.4,
+     "line": "Locals asked for gaps so their boats could get through.",
+     "picture": "Cutaway of the embankment (labelled reconstruction): stone facing, wave-break piles on the sea side, and the No. 7 gap between dressed-stone abutments with a timber deck on piers. The fishing boat from frame 0 passes through under the track."
+    },
+    {
+     "beat": "complication",
+     "shot": "map-sea-retreats",
+     "at": 35.8,
+     "line": "Then the sea began to disappear.",
+     "picture": "Back to the same locked map. In a labelled time-lapse, reclaimed land spreads out from the 1872 shore toward today's coastline and the blue water shrinks away."
+    },
+    {
+     "beat": "complication",
+     "shot": "map-wall-buried",
+     "at": 37.8,
+     "line": "Reclaimed land and extra tracks buried the wall.",
+     "picture": "Extra track lines multiply alongside the old route. The embankment line sinks under grey fill and fades to a dashed outline."
+    },
+    {
+     "beat": "payoff",
+     "shot": "dig-2019",
+     "at": 41.2,
+     "line": "In April 2019, construction near Shinagawa Station uncovered stone walls.",
+     "picture": "After a 0.8 s silent beat, card 'April 2019'. Ground level on a construction site near Shinagawa Station: a bucket scrapes back fill and exposes a run of dressed stone. This is an illustrative moment, since there is no record of who found it first."
+    },
+    {
+     "beat": "payoff",
+     "shot": "dig-2020-overhead",
+     "at": 44.9,
+     "line": "Minato City fully excavated the site in 2020.",
+     "picture": "Card '2020'. An overhead view of the full excavation: the long wall runs through the dig, and the No. 7 bridge abutments sit dry in the earth."
+    },
+    {
+     "beat": "payoff",
+     "shot": "gap-2021-site",
+     "at": 47.8,
+     "line": "In 2021, the stretch with that boat gap joined a national historic site.",
+     "picture": "Card '2021: national historic site'. The camera settles low on the dry No. 7 gap in the excavation, matching the frame-0 angle, and the protected stretch is outlined."
+    },
+    {
+     "beat": "payoff",
+     "shot": "map-2026-stretches",
+     "at": 52.5,
+     "line": "In October 2026, JR East changed its plans to keep about 50 and about 110 metres more.",
+     "picture": "Card 'October 2026: JR East changes its plans'. On the locked map, two more stretches outline, labelled 'about 50 m' and 'about 110 m'."
+    },
+    {
+     "beat": "payoff",
+     "shot": "map-2026-reburied",
+     "at": 59,
+     "line": "Reburied, not on display.",
+     "picture": "Earth fills back over those two stretches, which fade to dashed outlines labelled 'reburied'. They are never shown on display."
+    },
+    {
+     "beat": "payoff",
+     "shot": "gap-dry-towers",
+     "at": 60.4,
+     "line": "The railway went to sea because it couldn't get the land,",
+     "picture": "Closing image, at the frame-0 height that used to be the waterline: the same No. 7 gap, now dry stone abutments in an excavation beside glass towers. The stick figure stands between the abutments where the fishing boat once slid through."
+    },
+    {
+     "beat": "payoff",
+     "shot": "gap-dry-look",
+     "at": 64.6,
+     "line": "and then the land came out to meet it.",
+     "picture": "After a 0.6 s beat, the stick figure turns to look where the sea used to be: towers and today's tracks, with no water anywhere. Hold silent for about 3 s to the end of the film (about 70.6 s estimated, with slack to 72 s)."
+    }
+   ],
+   "tagged": "[curious] Japan's first railway, 1872. For about 2.7 kilometres, it ran on a wall in the sea.\n\nSo why leave dry land? A shortcut from Shimbashi to Yokohama? Cheaper? [mischievously] Showing off?\n\nHere's the 1872 shore, Tamachi to Shinagawa.\n\n[pause] Along it sat the former Satsuma estate, and Ministry of War land. Minato City's museum says the Ministry refused to hand over its Takanawa land, citing national defence.\n\nSo the railway went to sea. Railway pioneer Inoue Masaru credited it to Okuma Shigenobu's bold decision.\n\nLocals asked for gaps so their boats could get through.\n\n[thoughtful] Then the sea began to disappear. Reclaimed land and extra tracks buried the wall.\n\n[short pause] In April 2019, construction near Shinagawa Station uncovered stone walls. Minato City fully excavated the site in 2020.\n\nIn 2021, the stretch with that boat gap joined a national historic site.\n\nIn October 2026, JR East changed its plans to keep about 50 and about 110 metres more. [quietly] Reburied, not on display.\n\n[warmly] The railway went to sea because it couldn't get the land, [short pause] and then the land came out to meet it.",
+   "wordCount": 178,
+   "estSeconds": 70.6,
+   "silentSeconds": 8.6,
+   "notes": "Checks: the Clyde checker (check-narration.mjs --report) passes. The tagged copy matches the clean text, which is the scene lines joined in order. There are 178 spoken words and 8 cues (curious, mischievously, pause, thoughtful, short pause x2, quietly, warmly), with none stacked.\n\nTiming method: 3.0 words per second, plus 0.3 s for each digit token because those are long to say (1872 twice, 2.7, 2019, 2020, 2021, 2026, 50, 110). Planned silences total 8.6 s: the opening 2.0, the map hold before the clue 2.2, a beat before 2019 0.8, a beat before the last clause 0.6, and a final hold of about 3.0. Speech ends at about 67.6 s and the estimate is about 70.6 s, leaving about 1.4 s for a slower take.\n\nBeat boundaries drift a little:\n- The hook question ends at about 9.6 s.\n- I put the sea-vanishing and burial lines (35.8–41 s) at the end of the complication. In this angle the burial is the second complication.\n- The payoff starts with the 2019 line at about 41.2 s. If the editor wants the payoff exactly at 40 s, cut \"Here's\" or shorten the map hold.\n\nFacts: all are from scriptSafeClaims.\n- Ministry of War, never Saigo.\n- The refusal is attributed to Minato City's museum.\n- 2.7 km is said as \"about 2.7 kilometres\", and \"about 29 km\" appears only on the caption card.\n- No arch. Nothing says \"Asia's first\". No 12 September date. No claim that Takanawa Gateway dug it up.\n- The 2026 stretches are \"about 50 and about 110 metres more\", reburied and never shown on display.\n\nDropped for time:\n- The Waseda survey refusal, so no surveyor illustration is needed. If it is added back, say \"According to a Waseda University history\".\n- The Daiba fort stones.\n- JR East first saying preservation would be difficult.\n- The spring 2028 display. That line would be \"is planned ... according to a news report\" and would cost about 4.5 s.\n\nHow the opening gap returns: the 2021 line (\"the stretch with that boat gap\") and the dry-gap closing image bring it back. The last sentence answers both the why and where the sea went.\n\nPronunciation: \"2.7\" should read as \"two point seven\" and \"110\" as \"a hundred and ten\". Preview \"JR East\" and \"Shigenobu\".\n\nWorking files: /tmp/claude-0/s/115293782050/scratchpad/takanawa/clean.txt and /tmp/claude-0/s/115293782050/scratchpad/takanawa/tagged-para.txt. Nothing was written to the project."
+  }
+ ],
+ "merged": {
+  "title": "The Railway on the Sea",
+  "answerSentence": "Japan's first railway ran on a wall in the sea for about 2.7 kilometres because it could not get the shore land it needed: the former Satsuma estate and Ministry of War land along the coast was hard to acquire, and Minato City's museum says the Ministry of War refused to hand over the Takanawa land, citing national defence. Later reclamation brought the land out over that sea and buried the wall, so the gap the locals asked for to let their boats through now stands dry.",
+  "throughline": "The shore was right there, but the people who held it would not give it up, so the railway went to sea. The locals got a gap in the wall for their boats. Today that gap stands dry beside glass towers, because the land the railway could not get later came out to meet it.",
+  "recurringDetail": "The No. 7 bridge gap: dressed-stone abutments with a timber deck on piers, never an arch. Frame 0: a fishing boat slides toward it on open water. 36 s: the same boat passes through it ('They asked for gaps, so their boats could pass'). 48 s: the 2020 overhead shows it dry in the dig. 52 s: it returns at the frame-0 height and angle (the old waterline), dry beside glass towers, and the stick figure walks in along the boat's path ('The gap the locals asked for is dry now'). The figure then turns to where the sea was. A word motif runs alongside it: 'The shore's right there', then 'what lined the shore', then 'couldn't get the land, and then the land came out to meet it'.",
+  "scenes": [
+   {
+    "beat": "hook",
+    "shot": "causeway-frame0",
+    "at": 0,
+    "line": "Japan's first railway, Shimbashi to Yokohama, 1872.",
+    "picture": "Frame 0, silent hold from 0.0 to 2.0 s; the voice comes in at 2.0. Low side view at water level, corner label 'Reconstruction'. A British-built 150-class-type tank locomotive (no number shown, not labelled as the first-train engine) pulls four-wheel coaches along a narrow stone-faced causeway with open water on both sides and wave-break piles on the sea side. The tiled-roof shore and a green hillside are close at left. A small fishing boat slides toward the No. 7 bridge gap under the track: dressed-stone abutments with a timber deck on piers, NOT an arch. The inked stick figure stands on the shore road."
+   },
+   {
+    "beat": "hook",
+    "shot": "shore-road-look",
+    "at": 4.8,
+    "line": "The shore's right there.",
+    "picture": "Same space, a closer view from behind the figure on the empty shore road (the Tokaido). It looks along the empty road, then turns to the train out on the water. The gap between road and causeway reads as short."
+   },
+   {
+    "beat": "hook",
+    "shot": "causeway-shrug",
+    "at": 6.3,
+    "line": "Why put it on a wall in the sea?",
+    "picture": "Wider reverse view from the shore. The causeway runs offshore, parallel to the land. The figure shrugs while the boat reaches the No. 7 gap."
+   },
+   {
+    "beat": "complication",
+    "shot": "first-guesses",
+    "at": 9.5,
+    "line": "Shorter? Cheaper? Or just showing off?",
+    "picture": "Medium shot of the figure on the shore road with the train behind. It ticks off one, two, three fingers, one per guess, timed to the words. The same hand stays raised and the finger count holds 1-2-3 through the move. Word captions only, no extra cards."
+   },
+   {
+    "beat": "complication",
+    "shot": "map-shorelines",
+    "at": 11.6,
+    "line": "But look what lined the shore.",
+    "picture": "Cut to a top-down real map, Tamachi to Shinagawa, locked to today's track alignment, with the Takanawa Gateway station footprint as the fixed edge. The 1872 shoreline is drawn over today's coast and both are labelled. The 1872 track runs just offshore, parallel to the old shore, as drawn from the real map. Silent hold 11.6 to 13.3 s so both shorelines can be read ([pause]); the line starts at 13.3. On 'shore', the parcels along the 1872 shore begin to glow."
+   },
+   {
+    "beat": "complication",
+    "shot": "map-landholders",
+    "at": 15.5,
+    "line": "The former Satsuma estate, and Ministry of War land. Both hard to acquire.",
+    "picture": "Same locked map. The shore parcels label one at a time on their words: 'Former Satsuma estate', then 'Ministry of War land'. Small source tag: 'hard to acquire · Agency for Cultural Affairs'. The offshore line stays in view as the comparison edge."
+   },
+   {
+    "beat": "complication",
+    "shot": "map-gate-closes",
+    "at": 19.9,
+    "line": "Minato City's museum says the Ministry refused to hand over the Takanawa land, citing national defence.",
+    "picture": "Same locked map. An inked gate swings shut across the Ministry of War parcel at Takanawa. Source card: 'Refused to hand over the land, citing national defence · Minato City Local History Museum'. No Saigo and no likenesses."
+   },
+   {
+    "beat": "complication",
+    "shot": "map-line-offshore",
+    "at": 25.4,
+    "line": "So from near Tamachi to Shinagawa, about 2.7 kilometres went to sea.",
+    "picture": "Same locked map. The railway line peels away from the blocked parcels and runs out along the embankment in the water, from north of today's Tamachi Station to the old Shinagawa station, both labelled. Caption: 'about 2.7 km of a roughly 29 km line'."
+   },
+   {
+    "beat": "complication",
+    "shot": "okuma-card",
+    "at": 29.9,
+    "line": "Railway pioneer Inoue Masaru later credited it to Okuma Shigenobu's bold decision.",
+    "picture": "Same locked map. Text name cards only, no portraits: 'Okuma Shigenobu' and, smaller, 'Inoue Masaru, railway pioneer (later recollection)'. The offshore line pulses once behind them."
+   },
+   {
+    "beat": "complication",
+    "shot": "embankment-close",
+    "at": 34.1,
+    "line": "And the locals?",
+    "picture": "Back to the 1872 reconstruction. A close shot along the stone-faced embankment, with wave-break piles on the sea side and small boats pulled up on the shore beyond. The figure looks from the boats to the wall. The shot holds through the short pause, the clue beat, 35.1 to 36.0 s."
+   },
+   {
+    "beat": "complication",
+    "shot": "boat-through-gap",
+    "at": 36,
+    "line": "They asked for gaps, so their boats could pass.",
+    "picture": "Cut on the line onset. Close-up of the No. 7 gap: the fishing boat from frame 0 glides under the timber deck on piers, between dressed-stone abutments. No arch. Label: 'No. 7 bridge (reconstruction)'. Card: 'Gaps left at local residents' request'."
+   },
+   {
+    "beat": "payoff",
+    "shot": "map-reclamation",
+    "at": 39.2,
+    "line": "Then land was reclaimed, the tracks widened, and the wall was buried.",
+    "picture": "The same locked top-down map, labelled 'time-lapse'. Fill pushes the sea back from the 1872 shoreline to today's, extra track lines multiply, and the embankment sinks under the fill to a dashed outline. The station footprint stays fixed. Hold 0.6 s after the line so the fill settles."
+   },
+   {
+    "beat": "payoff",
+    "shot": "dig-2019",
+    "at": 43.9,
+    "line": "In April 2019, construction near Shinagawa Station uncovered its stone walls.",
+    "picture": "Card: 'April 2019'. Ground level on a construction site near Shinagawa Station, where a course of dressed stone shows through the soil. Labelled illustrative, with no named finder. The figure peers over the hoarding. Do not show the No. 7 bridge yet."
+   },
+   {
+    "beat": "payoff",
+    "shot": "excavation-2020",
+    "at": 48.1,
+    "line": "In 2020, a full excavation revealed bridge number seven.",
+    "picture": "Card: '2020 · fully excavated (Minato City)'. Overhead view of the whole dig: the long stone wall, with the No. 7 bridge abutments sitting dry in the earth and the timber deck gone."
+   },
+   {
+    "beat": "payoff",
+    "shot": "gap-today",
+    "at": 51.6,
+    "line": "The gap the locals asked for is dry now.",
+    "picture": "Closing image. Silent 0.8 s beat on the new view (51.6 to 52.4 s), then the line. The same No. 7 gap from frame 0, at the same low eye height (the old waterline) and a matched angle: dry dressed-stone abutments in an excavation, glass towers beside them, and a present-day JR train passing behind on today's tracks. The figure walks into the gap along the path the fishing boat took. Small corner tag: 'National historic site since 2021'."
+   },
+   {
+    "beat": "payoff",
+    "shot": "gap-today-card",
+    "at": 55.5,
+    "line": "It's planned to go on show in spring 2028.",
+    "picture": "Same shot continues. Small card: 'Spring 2028 · planned (news report, Oct 2026)'. The figure stops between the abutments. None of the stretches reburied in 2026 appear, and nothing is shown as on display yet."
+   },
+   {
+    "beat": "payoff",
+    "shot": "where-the-sea-was",
+    "at": 59,
+    "line": "Japan's first railway went to sea because it couldn't get the land, and then the land came out to meet it.",
+    "picture": "The figure turns to look where the sea used to be: towers and filled land, with no water anywhere. The camera settles during the short pause before 'and then the land came out to meet it'. The last word lands at about 66.5 s, then a silent final hold to about 69.5 s, with slack to 72 s."
+   }
+  ],
+  "tagged": "[curious] Japan's first railway, Shimbashi to Yokohama, 1872. The shore's right there. Why put it on a wall in the sea?\n\n[mischievously] Shorter? Cheaper? Or just showing off?\n\n[pause] But look what lined the shore. The former Satsuma estate, and Ministry of War land. Both hard to acquire.\n\nMinato City's museum says the Ministry refused to hand over the Takanawa land, citing national defence.\n\nSo from near Tamachi to Shinagawa, about 2.7 kilometres went to sea. Railway pioneer Inoue Masaru later credited it to Okuma Shigenobu's bold decision.\n\nAnd the locals? [short pause] They asked for gaps, so their boats could pass.\n\n[quietly] Then land was reclaimed, the tracks widened, and the wall was buried.\n\n[surprised] In April 2019, construction near Shinagawa Station uncovered its stone walls. In 2020, a full excavation revealed bridge number seven.\n\n[softly] The gap the locals asked for is dry now. It's planned to go on show in spring 2028.\n\n[warmly] Japan's first railway went to sea because it couldn't get the land, [short pause] and then the land came out to meet it.",
+  "wordCount": 168,
+  "estSeconds": 69.5,
+  "voiceDirection": "Joel, off-camera, third person, conversational, at his usual pace of about 3.0 words per second. Open curious, as if pointing out something odd to one person. Read the three guesses lightly with a small smile, not as a gag. On the map, go plain and matter-of-fact: the landholders and the museum line are evidence. Say the Japanese names evenly, with no strong English stress, and don't speed through them. Lift on 'And the locals?' and let the short pause sit. Go quiet for the burial, give a small lift of surprise for 2019, and stay soft on the dry gap. Finish warm and a little wry: the pause before 'and then the land came out to meet it' should feel like a half-smile. Stop clean on 'it'. Numbers: 'eighteen seventy-two', 'two point seven', 'twenty nineteen', 'twenty twenty', 'twenty twenty-eight'.",
+  "performanceArc": "Curious hook, 2 to 9 s. Mischievous guesses, 9.5 to 11.5 s. A pause on the map, then matter-of-fact evidence, 13 to 34 s (landholders, the museum's refusal, 2.7 km to sea, Okuma's decision). A lift and a short pause for the locals' clue, 34 to 39 s. Quiet burial, 39 to 43 s. Surprised rediscovery, 44 to 51 s. Soft callback on the dry gap, 52 to 59 s. A warm, wry line that answers the question, 59 to 66.5 s. Then a silent hold of about 3 s.",
+  "pronunciations": [
+   {
+    "word": "Shimbashi",
+    "guidance": "SHIM-bah-shee, even syllables"
+   },
+   {
+    "word": "Yokohama",
+    "guidance": "yoh-koh-HAH-mah, light, even stress"
+   },
+   {
+    "word": "1872",
+    "guidance": "eighteen seventy-two"
+   },
+   {
+    "word": "Satsuma",
+    "guidance": "SAHTS-mah; the middle 'u' is almost silent"
+   },
+   {
+    "word": "Minato",
+    "guidance": "mee-NAH-toh"
+   },
+   {
+    "word": "Takanawa",
+    "guidance": "tah-kah-NAH-wah, even syllables"
+   },
+   {
+    "word": "defence",
+    "guidance": "dih-FENS (British spelling, normal pronunciation)"
+   },
+   {
+    "word": "Tamachi",
+    "guidance": "tah-MAH-chee"
+   },
+   {
+    "word": "Shinagawa",
+    "guidance": "shee-NAH-gah-wah, even syllables"
+   },
+   {
+    "word": "2.7 kilometres",
+    "guidance": "two point seven kilometres"
+   },
+   {
+    "word": "Inoue Masaru",
+    "guidance": "ee-NOH-oo-eh mah-SAH-roo; four clear vowels in Inoue"
+   },
+   {
+    "word": "Okuma Shigenobu",
+    "guidance": "OH-koo-mah shee-geh-NOH-boo; don't rush the pair"
+   },
+   {
+    "word": "2019",
+    "guidance": "twenty nineteen"
+   },
+   {
+    "word": "2020",
+    "guidance": "twenty twenty"
+   },
+   {
+    "word": "2028",
+    "guidance": "twenty twenty-eight"
+   }
+  ],
+  "judging": "Scores out of 5 on factual safety / read-aloud / muted viewer and listener reaching the same answer / closing changes the opening gap / fit to 68-72 s with 8-10 s of silence / cue placement.\n\nDRAFT A (first guess), 5/3/4/4/3/4 = 23. Factually clean. Its weak spots are lines that read out the screen ('Tamachi to Shinagawa. The 1872 shoreline, laid over today's.') and a vague turn ('But the map points to the shore.'). At 179 words with eight number tokens it estimates 71 s, with no slack.\n\nDRAFT B (people said no), 4/5/4/5/4/4 = 26. It reads best aloud ('But look what lined the shore.', 'And the locals? [short pause] They asked for gaps...') and has the strongest callback ('The gap the locals asked for...'). Problems: 'its Takanawa land' claims ownership that the Minato wording doesn't state. 'The bay was filled in' overstates. The Waseda line repeats the refusal. The last line, 'because the Ministry of War said no', turns an attributed refusal into the sole, unattributed cause and drops Satsuma.\n\nDRAFT C (where did the sea go), 5/3/5/4/4/4 = 24. It has the best final sentence. Its map, with the 1872 line running parallel just offshore, lets a muted viewer test the shortcut guess without anyone narrating a claim about distance. Weaknesses: the 2026 line is heavy with numbers ('about 50 and about 110 metres more'), the boat gap comes back only through the 2021 line, and the 2028 display is dropped.\n\nBASE: B. Kept from B: the hook, the guesses, 'But look what lined the shore', the landholders line, the Minato line (now 'the Takanawa land'), 'So from near Tamachi to Shinagawa, about 2.7 kilometres went to sea', 'And the locals? / They asked for gaps...', the 2019 line, 'The gap the locals asked for', and the cue skeleton.\n\nGRAFTED: From A, 'Both hard to acquire.' (the Agency's documented reason, and the only thing that explains why Satsuma matters), 'is dry now' on the callback, and the finger-count staging with captions only for the guesses. From C, the closing sentence (with A's 'Japan's first railway' added as a bookend to the opening), the 'credited it to Okuma Shigenobu's bold decision' wording placed after the result so 'it' is clear, and the parallel-offshore map note. Burial line rewritten as 'Then land was reclaimed, the tracks widened, and the wall was buried', which keeps B's rhythm and the scriptSafe wording. 2020 line changed to 'a full excavation revealed bridge number seven'; the card names Minato City.\n\nCUT FOR REPETITION AND TIME: The Waseda survey line repeats the refusal. If it is restored, use exactly 'According to a Waseda University history, it wouldn't even allow a survey.' after the Minato line. 2021 moved to a corner tag on the closing shot. October 2026 is off the spoken track. It is about the other stretches rather than the gap, and saying it would push the read to about 72 s with no slack. If the take comes in under about 66 s, restore 'In October 2026, JR East changed its plans to keep two more stretches underground.' after the 2020 line, on a card reading 'about 50 m and about 110 m more, reburied, not on display'. The Daiba stones are dropped. No sentence says the guesses are false.\n\nSAFETY: Ministry of War only, no Saigo; the refusal is attributed to Minato City's museum; 1872 only, no 12 September; about 2.7 km, with 29 km on the caption; walls found April 2019 and the bridge revealed by the 2020 excavation; spring 2028 is 'planned', with the card naming the news report; no arch, no 'Asia's first', no likenesses; the 2019 discovery is labelled illustrative.\n\nCHECK: the Clyde checker (check-narration.mjs --report) passes. The tagged copy matches the clean scene lines: 168 spoken words, 9 cues (curious, mischievously, pause, short pause x2, quietly, surprised, softly, warmly), with no stacking or dangling cues. 8 of the 17 scene lines carry a cue.\n\nTIMING: at 3.0 words per second plus 0.35 s per number token, speech ends at about 66.5 s. Planned silence is 8.7 s: opening 2.0, map hold 1.7, clue beat 0.8, fill settle 0.6, dry-gap beat 0.8, final hold about 2.8. Total about 69.5 s, with 2.5 s of slack for the Japanese names. Beats: hook 0 to 9.3 s, complication 9.5 to 39.0 s, payoff 39.2 to 69.5 s. If the take runs long, trim the final hold to 2.0 s, then cut 'Or just'.\n\nScratch files only, nothing written to the project: /tmp/claude-0/s/115293782050/scratchpad/editor/clean.json, /tmp/claude-0/s/115293782050/scratchpad/editor/clean.txt and /tmp/claude-0/s/115293782050/scratchpad/editor/tagged.txt."
+ },
+ "facts": {
+  "claims": [
+   {
+    "n": 1,
+    "text": "Japan's first railway, Shimbashi to Yokohama, 1872.",
+    "verdict": "supported",
+    "sources": [
+     "https://www.bunka.go.jp/prmagazine/rensai/news/news_003.html",
+     "https://kumanichi.com/articles/2042249"
+    ],
+    "passage": "Agency: 明治5年（1872）9月12日、日本初の鉄道が新橋・横浜間に開業しました（この日は新暦10月14日であり、「鉄道の日」になっています）。 Kyodo: 高輪築堤は１８７２年に日本で最初に開業した新橋―横浜間のうち…",
+    "limits": "The year only is narrated, so the old-calendar date (12 Sept) versus the new-calendar date (14 Oct) does not come up.",
+    "fix": "none",
+    "shots": [
+     "causeway-frame0"
+    ]
+   },
+   {
+    "n": 2,
+    "text": "The shore's right there.",
+    "verdict": "supported",
+    "sources": [
+     "https://www.bunka.go.jp/prmagazine/rensai/news/news_003.html"
+    ],
+    "passage": "Agency 図1 caption: 明治11年の古地図。現在の線路はすべて海だった。 図2 caption (Hiroshige III print): 蒸気機関車が海上の築堤を走っている。手前に人、人力車、馬車が見えるのが東海道。築堤の橋の下を船が通っている。",
+    "limits": "No page gives a distance from shore. The closeness comes from the period print and the 1878 map.",
+    "fix": "none",
+    "shots": [
+     "shore-road-look"
+    ]
+   },
+   {
+    "n": 3,
+    "text": "Why put it on a wall in the sea?",
+    "verdict": "supported",
+    "sources": [
+     "https://www.bunka.go.jp/prmagazine/rensai/news/news_003.html",
+     "https://kumanichi.com/articles/2042249"
+    ],
+    "passage": "Agency: そのうち約2.7kmは、海上に堤を築いてレールを敷き、その上を蒸気機関車が走りました。 Kyodo: 線路の一部を海上に敷設するために築かれた石積みの堤防。",
+    "limits": "'Wall' is figurative. The Agency gives the 1872 single-track embankment as about 17.5 m wide and 3.8 m high, so it was a broad embankment, not a thin wall (see picture issues).",
+    "fix": "none (narration); match the embankment's proportions in the picture",
+    "shots": [
+     "causeway-shrug",
+     "causeway-frame0"
+    ]
+   },
+   {
+    "n": 4,
+    "text": "Shorter? Cheaper? Or just showing off?",
+    "verdict": "supported",
+    "sources": [
+     "https://www.bunka.go.jp/prmagazine/rensai/news/news_003.html"
+    ],
+    "passage": "Agency: 政府が明治2年（1869）に鉄道建設を決定した後も莫大な建設予算の前に反対する人々が多く、加えて…",
+    "limits": "These are questions, not assertions. No page rules cost out as a factor, and the Agency mentions opposition over the huge construction budget. Do not add any card or line saying the guesses were wrong.",
+    "fix": "none",
+    "shots": [
+     "first-guesses"
+    ]
+   },
+   {
+    "n": 5,
+    "text": "But look what lined the shore. The former Satsuma estate, and Ministry of War land.",
+    "verdict": "supported",
+    "sources": [
+     "https://www.bunka.go.jp/prmagazine/rensai/news/news_003.html"
+    ],
+    "passage": "Agency: 平坦地の少ない東海道（とうかいどう）沿いには旧薩摩（きゅうさつま）藩邸（はんてい）や兵部省（ひょうぶしょう）の軍用地があったのです（図1）。",
+    "limits": "The page places them 'along the Tokaido' (the shore road) but gives no parcel positions or extents.",
+    "fix": "none",
+    "shots": [
+     "map-shorelines",
+     "map-landholders"
+    ]
+   },
+   {
+    "n": 6,
+    "text": "Both hard to acquire.",
+    "verdict": "supported",
+    "sources": [
+     "https://www.bunka.go.jp/prmagazine/rensai/news/news_003.html"
+    ],
+    "passage": "Agency: なぜ海の上にレールを敷いたのでしょうか。それは、鉄道用地の取得が困難な地域を避けて鉄道を通すためです。…加えて、平坦地の少ない東海道沿いには旧薩摩藩邸や兵部省の軍用地があったのです",
+    "limits": "The Agency gives the Satsuma estate and the military land as the explanation for 'areas where railway land was hard to acquire'. It does not literally say 'both were hard to acquire', and it also cites budget opposition and scarce flat land. Still a fair reading.",
+    "fix": "none (optional, closer: 'Land that was hard to acquire.')",
+    "shots": [
+     "map-landholders"
+    ]
+   },
+   {
+    "n": 7,
+    "text": "Minato City's museum says the Ministry refused to hand over the Takanawa land, citing national defence.",
+    "verdict": "supported",
+    "sources": [
+     "https://www.minato-rekishi.com/pdf/tikutei_04.pdf"
+    ],
+    "passage": "Minato flyer: しかし、高輪周辺の土地は国防上必要であるとの理由で兵部省が鉄道当局への引き渡しを拒んだため、本芝から高輪海岸を経て品川停車場に至るまでの約 2.7km の区間は海上に築堤を建造し…",
+    "limits": "'The Takanawa land' renders 高輪周辺の土地 (land around Takanawa). The flyer's text does not name its issuer. It is hosted on the official Minato City Local History Museum site (site title 港区立郷土歴史館), so the attribution is to a flyer the museum published. The card text matches.",
+    "fix": "none",
+    "shots": [
+     "map-gate-closes"
+    ]
+   },
+   {
+    "n": 8,
+    "text": "So ... went to sea.",
+    "verdict": "supported",
+    "sources": [
+     "https://www.minato-rekishi.com/pdf/tikutei_04.pdf",
+     "https://www.waseda.jp/inst/weekly/?p=106178"
+    ],
+    "passage": "Minato: …引き渡しを拒んだため、…約 2.7km の区間は海上に築堤を建造し、その築堤の上に列車を走らせることとしました。 Waseda: そこで大隈は、この土地を避けて、海上に通すルートに変更した。",
+    "limits": "The causal 'So' after the Minato line matches the flyer's own 'because it refused' (拒んだため).",
+    "fix": "none",
+    "shots": [
+     "map-line-offshore"
+    ]
+   },
+   {
+    "n": 9,
+    "text": "from near Tamachi to Shinagawa",
+    "verdict": "supported",
+    "sources": [
+     "https://www.waseda.jp/inst/weekly/?p=106178",
+     "https://www.minato-rekishi.com/pdf/tikutei_04.pdf"
+    ],
+    "passage": "Waseda: 現在の田町駅の北から旧品川停車場までの約2.7㎞区間について海上に堤を造り… Minato: 本芝から高輪海岸を経て品川停車場に至るまでの約 2.7km",
+    "limits": "'Shinagawa' means the old 1872 Shinagawa station. The map labels it that way, which is correct. 'Near Tamachi' renders 'north of today's Tamachi Station' (Honshiba in the Minato flyer).",
+    "fix": "none",
+    "shots": [
+     "map-line-offshore"
+    ]
+   },
+   {
+    "n": 10,
+    "text": "about 2.7 kilometres (caption: 'about 2.7 km of a roughly 29 km line')",
+    "verdict": "supported",
+    "sources": [
+     "https://www.bunka.go.jp/prmagazine/rensai/news/news_003.html",
+     "https://www.minato-rekishi.com/pdf/tikutei_04.pdf",
+     "https://www.waseda.jp/inst/weekly/?p=106178"
+    ],
+    "passage": "Agency: 東アジア初の鉄道の総延長は約29kmあり、そのうち約2.7kmは、海上に堤を築いて… Minato: 約 29km の鉄道建設…約 2.7km の区間 Waseda: 新橋～横浜間の約29㎞のうち…約2.7㎞区間",
+    "limits": "Both figures are approximate in all three sources.",
+    "fix": "none",
+    "shots": [
+     "map-line-offshore"
+    ]
+   },
+   {
+    "n": 11,
+    "text": "Railway pioneer Inoue Masaru later credited it to Okuma Shigenobu's bold decision.",
+    "verdict": "supported",
+    "sources": [
+     "https://www.bunka.go.jp/prmagazine/rensai/news/news_003.html"
+    ],
+    "passage": "Agency: “鉄道の父”と称される井上勝（いのうえまさる）（初代鉄道頭、後の鉄道庁長官）は、鉄道建設に積極的だった大隈重信（おおくましげのぶ）の英断により海の上を線路が通ったと回顧しています。",
+    "limits": "This is a paraphrase of a recollection reported by the Agency. The recollection itself is not quoted or dated. 'It' correctly refers to the track going over the sea. The name card is fine, with no portraits.",
+    "fix": "none",
+    "shots": [
+     "okuma-card"
+    ]
+   },
+   {
+    "n": 12,
+    "text": "And the locals? They asked for gaps, so their boats could pass. (card: 'Gaps left at local residents' request')",
+    "verdict": "supported",
+    "sources": [
+     "https://www.bunka.go.jp/prmagazine/rensai/news/news_003.html",
+     "https://www.minato-rekishi.com/pdf/tikutei_04.pdf"
+    ],
+    "passage": "Agency: 築堤に橋を設けて船が通れるようにしたのは、地元住民の要望によるものでした。船が通れないと、築堤が漁師の出漁を妨げてしまうからです。 Minato: 第５～第８の４つの橋梁は、この地域の住民が漁業や商売品輸送のための舟を出入りさせられるように設置されたものです。",
+    "limits": "The openings were bridges. 'Gaps' is a fair plain-English rendering.",
+    "fix": "none",
+    "shots": [
+     "embankment-close",
+     "boat-through-gap"
+    ]
+   },
+   {
+    "n": 13,
+    "text": "(a) The No. 7 bridge was one of the boat openings ('No. 7 bridge (reconstruction)' label; 'The gap the locals asked for')",
+    "verdict": "supported",
+    "sources": [
+     "https://www.minato-rekishi.com/pdf/tikutei_04.pdf",
+     "https://www.bunka.go.jp/prmagazine/rensai/news/news_003.html",
+     "https://www.minato-rekishi.com/pdf/tikutei_05.pdf"
+    ],
+    "passage": "Minato: 今回発見された第７橋梁を含む第５～第８の４つの橋梁は、この地域の住民が漁業や商売品輸送のための舟を出入りさせられるように設置されたものです。 写真２ ４か所に水路のための橋脚が作られています。 Agency: 第7橋梁（新橋から数えて7番目の橋）… 写真2 第7橋梁. Minato tikutei_05: 第７橋梁橋台部…築堤の一部を切って設けられた橋梁の橋台部分です。",
+    "limits": "The Minato flyer states it explicitly, so the closing image's premise holds. The Agency's photo 2 and the Minato photo 2 show a channel between stone abutments with wooden pile stubs. The period print (Agency fig. 2) and JR East's model (Impress 2026 photo) show a flat deck with railings, not an arch. No page states that the deck was timber.",
+    "fix": "none",
+    "shots": [
+     "causeway-frame0",
+     "causeway-shrug",
+     "boat-through-gap",
+     "gap-today"
+    ]
+   },
+   {
+    "n": 14,
+    "text": "Then land was reclaimed, the tracks widened, and the wall was buried.",
+    "verdict": "supported",
+    "sources": [
+     "https://www.waseda.jp/inst/weekly/?p=106178",
+     "https://www.bunka.go.jp/prmagazine/rensai/news/news_003.html"
+    ],
+    "passage": "Waseda: やがて高輪築堤は、東京湾の埋め立ての進展と線路の複々線化などにより地中に埋没し、その姿を消した。 Agency: 明治32年（1899）に3線に拡幅した後は幅21m強",
+    "limits": "No date is given for the burial. No date is taken from Waseda.",
+    "fix": "none",
+    "shots": [
+     "map-reclamation"
+    ]
+   },
+   {
+    "n": 15,
+    "text": "In April 2019, construction near Shinagawa Station uncovered its stone walls.",
+    "verdict": "supported",
+    "sources": [
+     "https://www.bunka.go.jp/prmagazine/rensai/news/news_003.html",
+     "https://kumanichi.com/articles/2042249",
+     "https://www.minato-rekishi.com/pdf/tikutei_05.pdf"
+    ],
+    "passage": "Agency: 平成31年（2019）4月、品川駅周辺の工事で石垣が見つかりました。 Minato tikutei_05: 平成 31（2019）年 4 月、品川駅改良工事の際に石垣の一部が発見されました。 Kyodo: ２０１９年に品川駅の改良工事で一部が見つかって以降",
+    "limits": "Only part of the wall was exposed in 2019 (Minato flyer 05 and Kyodo both say 一部). The plural 'walls' reads slightly bigger than that.",
+    "fix": "none required (tighter: 'uncovered part of its stone wall.')",
+    "shots": [
+     "dig-2019"
+    ]
+   },
+   {
+    "n": 16,
+    "text": "In 2020, a full excavation ... (card: '2020 · fully excavated (Minato City)')",
+    "verdict": "supported",
+    "sources": [
+     "https://www.bunka.go.jp/prmagazine/rensai/news/news_003.html"
+    ],
+    "passage": "Agency: 令和2年（2020）、開発予定地の全面的な発掘調査が港区教育委員会により行われ、南北に長い高輪築堤跡が確認されたのです。",
+    "limits": "The Agency credits the Minato City Board of Education with the full excavation and says it confirmed the long north–south embankment. It names no bridge in that sentence.",
+    "fix": "none",
+    "shots": [
+     "excavation-2020"
+    ]
+   },
+   {
+    "n": 17,
+    "text": "In 2020, a full excavation revealed bridge number seven.",
+    "verdict": "overreach",
+    "sources": [
+     "https://www.bunka.go.jp/prmagazine/rensai/news/news_003.html",
+     "https://www.minato-rekishi.com/pdf/tikutei_04.pdf",
+     "https://www.waseda.jp/inst/weekly/?p=106178",
+     "https://www.watch.impress.co.jp/docs/news/1504929.html",
+     "https://travel.watch.impress.co.jp/docs/news/1292617.html"
+    ],
+    "passage": "Agency: the 2020 sentence names only 南北に長い高輪築堤跡. The first mention of No. 7 is 同年[2021]4月、第7橋梁を含む築堤（長さ80m）…を現地保存. Minato flyer (for the 21 Mar 2021 tour, entries by 24 Feb): 今回発見された第７橋梁. Waseda: 令和2（2021）年、…本格的な発掘が開始され、第7橋梁橋台座が発見された (year mislabelled; dates from this page are banned). Impress 2023: 発掘調査の結果、第7橋梁の橋台を含む…遺構が残っていることが判明 (no year). Travel Watch, 2 Dec 2020 (JR East release): the structure found in July 2020, with no mention of No. 7.",
+    "limits": "Read together, the pages place the No. 7 reveal somewhere between the 2020 excavation and February 2021. None ties it to 2020 with a usable date. A search summary of a JR East summary PDF says a November 2020 committee already proposed keeping 80 m around the No. 7 abutment, but that PDF returned 403 and was not read.",
+    "fix": "'A full excavation then revealed bridge number seven.' Keep the card '2020 · fully excavated (Minato City)'. Keep 'In 2020' only after reading a JR East or Minato document that dates the No. 7 find to 2020.",
+    "shots": [
+     "excavation-2020"
+    ]
+   },
+   {
+    "n": 18,
+    "text": "(b) The No. 7 bridge section is the part kept in place and planned for display (implied by 'The gap the locals asked for ... It's planned to go on show')",
+    "verdict": "supported",
+    "sources": [
+     "https://www.bunka.go.jp/prmagazine/rensai/news/news_003.html",
+     "https://www.watch.impress.co.jp/docs/news/1504929.html",
+     "https://www.watch.impress.co.jp/docs/news/2145262.html"
+    ],
+    "passage": "Agency: 同年4月、第7橋梁を含む築堤（長さ80m）と、北側の公園に隣接する築堤（長さ40m）を現地保存し…JR東日本は、第7橋梁を現地保存するため、建設予定の建物の位置を変更することを決め. Impress 2023: 2021年9月17日に第7橋梁部および公園部が…史跡指定された…2027年度の公開を予定. Impress 2026 caption: 28年春には、現地保存の築堤第7橋梁部を公開予定",
+    "limits": "'Kept in place' means in situ, not continuously on view. Leads outside the board list (Wikipedia, citing Tokyo Shimbun of 17 May 2021 and Asahi of 16 Nov 2026; not read as primaries) say the section was temporarily reburied in 2021 and re-excavated from May 2026 for the opening works. The 2026 change concerns other stretches (about 50 m and 110 m in Blocks 5/6) and does not touch the No. 7 section.",
+    "fix": "none",
+    "shots": [
+     "gap-today",
+     "gap-today-card"
+    ]
+   },
+   {
+    "n": 19,
+    "text": "The gap the locals asked for is dry now.",
+    "verdict": "supported",
+    "sources": [
+     "https://www.bunka.go.jp/prmagazine/rensai/news/news_003.html",
+     "https://www.waseda.jp/inst/weekly/?p=106178",
+     "https://www.minato-rekishi.com/pdf/tikutei_04.pdf"
+    ],
+    "passage": "Agency 図1: 明治11年の古地図。現在の線路はすべて海だった。 Waseda: 東京湾の埋め立ての進展と線路の複々線化などにより地中に埋没. Minato: 第７橋梁を含む第５～第８の４つの橋梁は…舟を出入りさせられるように設置",
+    "limits": "'Dry' only means it is no longer at sea. It says nothing about whether the abutments are exposed or visible today. The site is a closed works site: the Agency (2021) says it cannot be seen because of construction, and JR East's 16 Nov 2026 damage report concerns preservation and opening works near the No. 7 bridge.",
+    "fix": "none",
+    "shots": [
+     "gap-today"
+    ]
+   },
+   {
+    "n": 20,
+    "text": "It's planned to go on show in spring 2028. (card: 'Spring 2028 · planned (news report, Oct 2026)')",
+    "verdict": "supported",
+    "sources": [
+     "https://www.watch.impress.co.jp/docs/news/2145262.html",
+     "https://news.web.nhk/newsweb/na/nd-20261116de76758"
+    ],
+    "passage": "Impress 2026 (published 2026-10-02 18:52), photo caption: 発見された高輪築堤の第7橋梁模型。28年春には、現地保存の築堤第7橋梁部を公開予定(26年3月撮影)",
+    "limits": "(c) Present-tense status after the 2 Oct 2026 change: the only source is one news photo caption. JR East's own pages returned 403. The target has moved before: Impress 2023 gave FY2027. After 2 Oct, NHK (16 Nov 2026, headline read; body gated) reports that JR East filed a damage report with the Agency because 3 embankment stones went missing. A search summary of JR East's 16 Nov release says this happened on 22 Oct 2026 during preservation and opening works near the No. 7 bridge. Nothing read says spring 2028 has changed. 'Planned' plus the sourced card is the right strength; recheck before publishing.",
+    "fix": "none (keep 'planned' and the card; recheck JR East before release)",
+    "shots": [
+     "gap-today-card"
+    ]
+   },
+   {
+    "n": 21,
+    "text": "Corner tag: 'National historic site since 2021'",
+    "verdict": "supported",
+    "sources": [
+     "https://www.watch.impress.co.jp/docs/news/1504929.html",
+     "https://www.bunka.go.jp/prmagazine/rensai/news/news_003.html"
+    ],
+    "passage": "Impress 2023: 2021年9月17日に第7橋梁部および公園部が、すでに指定されていた「旧新橋停車場跡」に追加する形で「旧新橋停車場跡及び高輪築堤跡」として史跡指定された。 Agency: 令和3年8月23日…史跡に指定すべきとの答申",
+    "limits": "It was designated by addition to the existing Former Shimbashi Station Site. The tag applies to the No. 7 section, which is correct for this shot.",
+    "fix": "none",
+    "shots": [
+     "gap-today"
+    ]
+   },
+   {
+    "n": 22,
+    "text": "Japan's first railway went to sea because it couldn't get the land,",
+    "verdict": "supported",
+    "sources": [
+     "https://www.bunka.go.jp/prmagazine/rensai/news/news_003.html",
+     "https://www.minato-rekishi.com/pdf/tikutei_04.pdf"
+    ],
+    "passage": "Agency: 鉄道用地の取得が困難な地域を避けて鉄道を通すためです。 Minato: 兵部省が鉄道当局への引き渡しを拒んだため…海上に築堤を建造",
+    "limits": "The line merges the Agency's 'hard to acquire' with Minato's 'refused' into an unattributed summary. That is acceptable because both are attributed earlier and it does not name a single actor. It is not the only factor: the Agency also cites budget opposition and scarce flat land.",
+    "fix": "none (optional: 'couldn't get the land it needed')",
+    "shots": [
+     "where-the-sea-was"
+    ]
+   },
+   {
+    "n": 23,
+    "text": "and then the land came out to meet it.",
+    "verdict": "supported",
+    "sources": [
+     "https://www.waseda.jp/inst/weekly/?p=106178",
+     "https://www.bunka.go.jp/prmagazine/rensai/news/news_003.html"
+    ],
+    "passage": "Waseda: 東京湾の埋め立ての進展…により地中に埋没し、その姿を消した。 Agency 図1: 現在の線路はすべて海だった。",
+    "limits": "A figurative way of describing reclamation.",
+    "fix": "none",
+    "shots": [
+     "where-the-sea-was"
+    ]
+   }
+  ],
+  "pictureIssues": [
+   "causeway-frame0 / recurringDetail, 'narrow stone-faced causeway': the Agency gives the 1872 single-track embankment as about 17.5 m wide and 3.8 m high. Minato flyer 05 describes sea-side facing sloped at about 30 degrees, laid in 布積み courses on timber sill beams. Build a broad, low embankment with sloping stone faces, not a thin vertical wall.",
+   "causeway-frame0, boat-through-gap, recurringDetail, 'timber deck on piers': abutments and piers are sourced (Impress 2023 橋台; Minato photo 2 水路のための橋脚; Agency photo 2 shows wooden pile stubs in the channel). No page states that the deck was timber. Copy the flat deck with X-braced railings from the period print (Agency fig. 2) and the JR East model (Impress 2026 photo). Never caption or narrate 'timber'. No arch anywhere: correct as written.",
+   "causeway-frame0: no page read names a builder, class or coach type for the 'British-built 150-class-type tank locomotive' or the 'four-wheel coaches'. The Agency says only that Locomotive No. 1, now at the Railway Museum, ran at the time. Keep the engine unnumbered and unlabelled, and check it against the Railway Museum record.",
+   "shore-road-look / frame 0, 'empty shore road (the Tokaido)': the Agency's period print shows the Tokaido busy with people, rickshaws and horse carriages. An empty road is a staging choice. Either add some traffic or keep it clearly part of the 'Reconstruction'.",
+   "map-shorelines: the only period map in the sources is the Agency's 1878 (Meiji 11) map. An '1872 shoreline' label is not backed by any read map. Label it 'Shoreline, 1878 map' or find a dated 1872 survey.",
+   "map-landholders: no page read gives positions or outlines for the 'Former Satsuma estate' and 'Ministry of War land' parcels, and the Agency's 1878 map does not label them legibly. Trace them from a documented map or mark them 'approximate' with soft edges.",
+   "excavation-2020: the shot shows the No. 7 bridge revealed under a '2020' card, but no read page dates the No. 7 find to 2020 (claim 17). Make the card read '2020 · full excavation begins (Minato City)' or keep the No. 7 reveal undated. Match Agency photo 2 / Minato photo 2: stone abutments either side of a channel, with wooden pile stubs and some puddles, and the deck gone. Label it a reconstruction unless licensed photos are used.",
+   "gap-today, the present-day view: today the No. 7 section is a closed works site. The Agency (2021) says the site cannot be seen because of construction. A search summary of JR East's 16 Nov 2026 release, with NHK's 16 Nov headline read, describes preservation and opening works near the No. 7 bridge, where 3 stones went missing on 22 Oct 2026. Wikipedia, not a read primary, says the section was reburied for protection in 2021 and re-excavated from May 2026. The figure walking freely between clean, finished abutments implies public access that does not exist before spring 2028. Add a small 'Illustration' tag and show no finished display, visitors or paths. The towers beside it are fine: Takanawa Gateway City opened in March 2026 per Impress 2026, and Impress 2023's renders show the No. 7 section viewed from an adjacent building.",
+   "gap-today-card: correct as written. It shows none of the stretches reburied in October 2026 and nothing as already on display.",
+   "where-the-sea-was, 'no water anywhere': water out of view at ground level is fine. In any wider or aerial framing, though, the canals and the bay still exist to the east, in Konan. Do not imply the whole bay was filled; the board already rejected 'the bay was filled in'.",
+   "Non-picture text (throughline): 'the people who held it would not give it up' goes beyond the sources. Only the Ministry of War's refusal is documented (Minato flyer; Waseda), and no page says the holders of the Satsuma estate refused. Fix: 'the Ministry of War would not give it up' or 'the land was hard to get'."
+  ]
+ },
+ "ear": {
+  "issues": [
+   {
+    "line": "estSeconds / TIMING (whole script)",
+    "problem": "The script probably runs short of the 68 to 72 s band. The stated 69.5 s total does not follow from the plan's own model: 168 / 3.0 = 56.0 s, plus 5 x 0.35 for numbers = 57.75 s, plus 8.7 s of silence = 66.45 s. The scene onsets add about 3 s of slack between lines on top of a pace that already includes Joel's pauses. I measured his earlier takes from their words.json files. KFC: 305 words in 98.4 s (3.10 w/s, with 18.5 s of gaps inside). Yellow Bumps: 441 words in 148.2 s (2.98 w/s, with 30.6 s of gaps inside). Calibrated on those takes by words and by syllables (this script has 176 spoken words and about 266 syllables once numbers are expanded), speech lasts about 57 to 63 s. With 2.0 s of opening silence and a 2.8 s final hold, the total is about 63 to 69 s, central about 65 s, which is below the 68 s floor. Also, the take stays intact, so the in-take holds are only what Joel produces. His sentence and paragraph gaps measured 0.4 to 0.7 s, [short pause] gave about 0.4 to 0.8 s, and the longest gap in either take was 1.26 s (after [sighs]). The 1.7 s map hold will likely come out about 0.8 to 1.2 s, and the uncued 0.8 s dry-gap beat about 0.5 s.",
+    "fix": "Apply the should-level rewrites below. Together they add 9 words, about 1.5 to 3 s. Lengthen the final hold to about 3.5 to 4 s, and optionally start the voice at about 2.3 s; planned silence still totals about 8.7 to 9.5 s, because the in-take holds shrink. The central estimate is then about 68 to 69 s, range about 66 to 71 s. Keep the October 2026 line as the fallback only if the recorded speech ends before about 62 s. Restate estSeconds as about 65 s for the script as written, and mark all scene 'at' times provisional until they are reset from the take.",
+    "severity": "must"
+   },
+   {
+    "line": "Railway pioneer Inoue Masaru later credited it to Okuma Shigenobu's bold decision.",
+    "problem": "This is the hardest line to read. It has four Japanese name tokens in one breath (29 syllables in a 4.2 s window; it needs about 6 to 6.5 s). 'Credited it to' is a run of stops that is easy to stumble on. 'It' has no clear noun (the last one was '2.7 kilometres'). The possessive on a Japanese name ('Shigenobu's') risks a garbled ending. Inoue is optional, and ElevenLabs often mangles the o-u-e.",
+    "fix": "\"One railway pioneer later credited the sea route to a bold decision by Okuma Shigenobu.\" The name card still identifies Inoue Masaru (later recollection), so picture and words agree, and the attribution matches the Agency's 回顧 (recollection). If Inoue must be spoken: \"Railway pioneer Inoue Masaru later credited the sea route to a bold decision by Okuma Shigenobu.\"",
+    "severity": "should"
+   },
+   {
+    "line": "In 2020, a full excavation revealed bridge number seven.",
+    "problem": "This is the first time the word 'bridge' is spoken. A listener has only heard 'gaps', so 'bridge number seven' sounds like a new, unexplained object until the next sentence. The label is on screen at 36 s, so a muted viewer and a listener get different information, which the judging criteria are meant to prevent.",
+    "fix": "\"In 2020, a full excavation revealed one of those gaps, bridge number seven.\" (+4 words, which also helps the runtime.) The Minato flyer supports it: bridges 5 to 8, including No. 7, were built so residents' boats could pass.",
+    "severity": "should"
+   },
+   {
+    "line": "It's planned to go on show in spring 2028.",
+    "problem": "This practical note sits between the emotional callback ('The gap the locals asked for is dry now.') and the line that answers the question. It flattens the payoff, and its 'It' points back loosely to 'the gap' rather than to the No. 7 bridge section the claim is about.",
+    "fix": "Move it directly after the 2020 line, where 'It' is clearly bridge number seven, and put the 'Spring 2028 · planned (news report)' card on the 2020 overhead. Then the closing sequence runs 'The gap the locals asked for is dry now.' straight into 'Japan's first railway went to sea...'. In the tagged copy it joins the [surprised] paragraph, and [softly] then opens a one-line paragraph.",
+    "severity": "should"
+   },
+   {
+    "line": "In April 2019, construction near Shinagawa Station uncovered its stone walls.",
+    "problem": "'Its' refers back to 'the wall' in the previous sentence, so it reads as 'the wall's stone walls'.",
+    "fix": "\"...uncovered the old stone walls.\" (+1 word). It ties back to the buried wall without a pronoun and stays within the safe claim that walls were found in April 2019.",
+    "severity": "should"
+   },
+   {
+    "line": "Then land was reclaimed, the tracks widened, and the wall was buried.",
+    "problem": "'The tracks widened' can be heard as the rails themselves getting wider. The source (Waseda: 線路の複々線化) means more tracks were added, and the picture shows extra track lines multiplying, so the words and the picture pull apart.",
+    "fix": "\"Then land was reclaimed, more tracks were laid, and the wall was buried.\" It keeps the three-part rhythm and matches both the source and the time-lapse.",
+    "severity": "should"
+   },
+   {
+    "line": "[pause] But look what lined the shore. (map hold 11.6-13.3) and the dry-gap beat (51.6-52.4)",
+    "problem": "The edit plan cuts to the map 1.7 s before any speech, and to the closing image 0.8 s before its line. Neither silence will exist at that length in an intact take: [pause] plus the paragraph break gives about 0.8 to 1.2 s, and 51.6 has no cue at all. The map cut would land on dead air or on the tail of 'showing off?'.",
+    "fix": "Cut to the map on the [pause] and let the two labelled shorelines read under 'But look what lined the shore' (about 1.5 s of speech), with the parcels glowing on 'shore'. Cut the closing image about 0.15 to 0.2 s after 'The gap' begins, as in the Ricks study, rather than before it. Set both from the take.",
+    "severity": "should"
+   },
+   {
+    "line": "The shore's right there. (shot shore-road-look)",
+    "problem": "Picture and words fight. The camera stands on the shore road behind the figure, so 'right there' points at the ground under the camera rather than at a shore seen across water.",
+    "fix": "For this line, shoot from the causeway or water side toward the figure on the empty road, or keep the frame-0 angle and push in. Then cut to the shore-side reverse on 'Why put it on a wall in the sea?'.",
+    "severity": "should"
+   },
+   {
+    "line": "The former Satsuma estate, and Ministry of War land. Both hard to acquire.",
+    "problem": "'Acquire' is the only formal, paperwork verb in the read. The last line's payoff is 'couldn't get the land', and that callback lands harder if 'get' is planted here.",
+    "fix": "\"Both hard to get.\" This faithfully renders the Agency's 取得が困難. The source tag can still quote 'hard to acquire'.",
+    "severity": "nit"
+   },
+   {
+    "line": "Minato City's museum says the Ministry refused to hand over the Takanawa land, citing national defence.",
+    "problem": "This is the longest line (16 words, about 31 syllables, about 6.5 to 7 s against a 5.5 s window). 'City's museum says the' is a run of s-sounds.",
+    "fix": "Optionally: \"According to Minato City's museum, the Ministry refused to hand over the Takanawa land, citing national defence.\" It gives a natural breath after the attribution and keeps the source wording. Otherwise leave it and let the take set the window.",
+    "severity": "nit"
+   },
+   {
+    "line": "[surprised] In April 2019, ...",
+    "problem": "Joel has not used [surprised] in either earlier take, and here it falls on a date, so the risk is a pitched-up 'April' or an added gasp rather than surprise at the find.",
+    "fix": "Preview it. If it colours the date or adds a gasp, drop the cue (8 cues) and let the paragraph break after [quietly] carry the lift.",
+    "severity": "nit"
+   },
+   {
+    "line": "[mischievously] Shorter? Cheaper? Or just showing off? / [pause] But look...",
+    "problem": "[pause] is not a tone cue, so the mischievous smile can carry into the evidence lines that the voice direction wants plain and matter-of-fact.",
+    "fix": "If the preview smiles through 'But look what lined the shore', swap [pause] for [thoughtful]. The count stays at 9, and the paragraph break still gives about 0.5 s.",
+    "severity": "nit"
+   },
+   {
+    "line": "Hook (0-9 s): lines at 0 / 4.8 / 6.3",
+    "problem": "Line 1 (19 syllables, two comma breaks, two place names and a year) needs about 3.5 s from the 2.0 s entry. The 4.8 and 6.3 onsets are therefore about 1 to 1.5 s early, and the hook question will end at about 9.5 to 10 s rather than 9.3 s.",
+    "fix": "No wording change needed. Treat the hook boundary as about 10 s and let the take set the onsets.",
+    "severity": "nit"
+   }
+  ],
+  "wordCount": 168,
+  "estSeconds": 65,
+  "cueReview": "I checked the tagged copy against the scene lines (joined with spaces) using the Clyde checker (check-narration.mjs --report). It matches, with 168 spoken words and 9 cues: curious, mischievously, pause, short pause x2, quietly, surprised, softly, warmly. Every cue is from the allowed set. There are no stacked cues and no dangling tag, and 8 of the 17 lines carry a cue, which is within the guide's 'most lines untagged' and about 6 to 10 cues. Each cue sits at the start of the paragraph or phrase it changes; the two [short pause] cues fall correctly between 'And the locals?' and 'They asked', and before 'and then the land came out to meet it'.\n\nDelivery risks, measured from Joel's own takes (words.json for KFC and Yellow Bumps): [short pause] gave only about 0.4 to 0.8 s, and sentence and paragraph gaps were 0.4 to 0.7 s. So [pause] cannot deliver the planned 1.7 s map hold, and the uncued 0.8 s dry-gap beat will be about 0.5 s. [surprised] is untested with this voice and lands on a date. [mischievously] may carry past [pause] into the evidence. The voice direction asks for a lift on 'And the locals?', but no cue requests it; the [short pause] after it is enough, so I would not add one.\n\nFacts: every spoken claim matches scriptSafeClaims and avoids doNotSay. I checked the passages: 'the gap the locals asked for' is supported by the Minato flyer (bridges 5 to 8, including No. 7, were built for residents' boats), and 'track widening' means adding tracks (複々線化).\n\nTiming: the plan's 69.5 s total contradicts its own arithmetic (66.45 s). Calibrated on Joel's measured pace, the script as written comes to about 65 s (range about 63 to 69 s), below the 68 s floor.\n\nI tested the combined should-level fix set in scratch files: /tmp/claude-0/s/115293782050/scratchpad/review/rev.json and /tmp/claude-0/s/115293782050/scratchpad/review/rev_tagged.txt. It still passes the checker, at 177 words with the same 9 cues. It reaches about 68 to 69 s with a final hold of about 3.5 to 4 s. The original copies I checked are /tmp/claude-0/s/115293782050/scratchpad/review/clean.json and /tmp/claude-0/s/115293782050/scratchpad/review/tagged.txt.",
+  "cleanEqualsTagged": true
+ },
+ "fixed": {
+  "final": {
+   "title": "The Railway on the Sea",
+   "answerSentence": "Japan's first railway ran on an embankment in the sea for about 2.7 kilometres because it could not get the shore land it needed. The former Satsuma estate and Ministry of War land along the Tokaido was hard to acquire, and Minato City's museum says the Ministry of War refused to hand over the Takanawa land, citing national defence. Later reclamation and extra tracks buried the embankment, so the No. 7 bridge, one of the gaps the locals asked for so their boats could pass, now stands dry.",
+   "throughline": "The shore was right there, but the land along it was hard to get, and the Ministry of War would not hand over the Takanawa land, so the railway went to sea. The locals got gaps in the wall for their boats. Today one of those gaps stands dry beside glass towers, because the land the railway could not get later came out to meet it.",
+   "recurringDetail": "The No. 7 bridge gap: dressed-stone abutments with a flat deck on piers and X-braced railings, copied from the period print and JR East's model. It is never an arch and its deck is never captioned as timber. Frame 0: a fishing boat slides toward it on open water. About 39.5 s: the same boat passes through it ('They asked for gaps, so their boats could pass'). About 51.4 s: the overhead dig shows it dry with the deck gone and an undated label ('one of those gaps, bridge number seven'). About 58.5 s: it returns at the frame-0 height and angle (the old waterline), dry beside glass towers, and the figure walks in along the boat's path ('The gap the locals asked for is dry now'). The figure then turns to where the sea was. A word motif runs alongside it: 'The shore's right there', then 'what lined the shore', then 'Both hard to get', then 'couldn't get the land, and then the land came out to meet it'.",
+   "scenes": [
+    {
+     "beat": "hook",
+     "shot": "causeway-frame0",
+     "at": 0,
+     "line": "Japan's first railway, Shimbashi to Yokohama, 1872.",
+     "picture": "Frame 0. Silent hold from 0.0 to about 2.3 s, then the voice comes in. Low side view at water level, with the corner label 'Reconstruction'. A British-built tank locomotive pulls four-wheel coaches along a stone-faced embankment with open water on both sides and wave-break piles on the sea side. The engine is unnumbered and unlabelled, is not presented as the first-train engine, and should be checked against the Railway Museum record. Build the embankment to the Agency's 1872 proportions: low and broad (about 17.5 m wide and 3.8 m high), with sloping stone faces in level courses, not a thin vertical wall. From water level it still reads as a narrow strip between open water. The tiled-roof shore and a green hillside are close at left. A small fishing boat slides toward the No. 7 bridge gap under the track: dressed-stone abutments with a flat deck on piers and X-braced railings, copied from the period print (Agency fig. 2) and JR East's model. No arch, and no caption naming the deck material. The inked stick figure stands on the empty shore road and looks from the road to the train in the water. The empty road is a staging choice covered by the 'Reconstruction' label; the period print shows the road busy."
+    },
+    {
+     "beat": "hook",
+     "shot": "shore-road-look",
+     "at": 6.8,
+     "line": "The shore's right there.",
+     "picture": "Push in from the frame-0 water-side angle toward the figure on the empty shore road (the Tokaido). That way 'right there' points across a short stretch of water to the land, not at the ground under the camera. The figure looks along the empty road, then turns to the train out on the water."
+    },
+    {
+     "beat": "hook",
+     "shot": "causeway-shrug",
+     "at": 7.9,
+     "line": "Why put it on a wall in the sea?",
+     "picture": "About 5 frames after 'Why' begins, cut to the reverse view from the shore, behind the figure. The embankment runs offshore, parallel to the land. The figure shrugs as the boat reaches the No. 7 gap. The hook ends at about 9.6 s."
+    },
+    {
+     "beat": "complication",
+     "shot": "first-guesses",
+     "at": 10.2,
+     "line": "Shorter? Cheaper? Or just showing off?",
+     "picture": "Medium shot of the figure on the shore road with the train behind. It ticks off one, two, three fingers, one per guess, timed to the words. The same hand stays raised and the count holds 1-2-3. Word captions only. No card or line says the guesses are wrong."
+    },
+    {
+     "beat": "complication",
+     "shot": "map-shorelines",
+     "at": 12.7,
+     "line": "But look what lined the shore.",
+     "picture": "Cut on the [pause] (about 12.7 s) to a top-down real map from Tamachi to Shinagawa, locked to today's track alignment, with the Takanawa Gateway station footprint as the fixed edge. Two shorelines are labelled: 'Shore on an 1878 map' (traced from the Agency's fig. 1, the only dated period map read) and 'Shore today'. The old track runs just offshore, parallel to the old shore. Both shorelines read through the pause and under the line, which starts at about 13.7 s. On 'shore', the strip along the old shore road begins to glow."
+    },
+    {
+     "beat": "complication",
+     "shot": "map-landholders",
+     "at": 15.2,
+     "line": "The former Satsuma estate, and Ministry of War land. Both hard to get.",
+     "picture": "Same locked map. Two soft-edged parcels marked 'approximate' take their labels on their words: 'Former Satsuma estate', then 'Ministry of War land'. Small source tag: 'hard to acquire · Agency for Cultural Affairs'. The offshore line stays in view as the comparison edge."
+    },
+    {
+     "beat": "complication",
+     "shot": "map-gate-closes",
+     "at": 20,
+     "line": "According to Minato City's museum, the Ministry refused to hand over the Takanawa land, citing national defence.",
+     "picture": "Same locked map. An inked gate swings shut across the Ministry of War land around Takanawa (approximate outline). Source card on 'According to': 'Refused to hand over the land, citing national defence · Minato City Local History Museum'. No Saigo and no likenesses."
+    },
+    {
+     "beat": "complication",
+     "shot": "map-line-offshore",
+     "at": 27.3,
+     "line": "So from near Tamachi to Shinagawa, about 2.7 kilometres of the line went to sea.",
+     "picture": "Same locked map. The railway line peels away from the blocked parcels and runs out along the embankment in the water, from north of today's Tamachi Station to the old Shinagawa station (labelled 'Shinagawa station, 1872'). Caption: 'about 2.7 km of a roughly 29 km line'."
+    },
+    {
+     "beat": "complication",
+     "shot": "okuma-card",
+     "at": 32.8,
+     "line": "One railway pioneer later credited the sea route to a bold decision by Okuma Shigenobu.",
+     "picture": "Same locked map. Text name cards only, no portraits: 'Inoue Masaru, railway pioneer (later recollection)' on 'One railway pioneer', then 'Okuma Shigenobu' on his name. The offshore line pulses once behind them."
+    },
+    {
+     "beat": "complication",
+     "shot": "embankment-close",
+     "at": 38.2,
+     "line": "And the locals?",
+     "picture": "Back to the 1872 reconstruction. A close shot along the sloping stone face of the embankment, with wave-break piles on the sea side and small boats pulled up on the shore beyond. The figure looks from the boats to the wall. The shot holds through the [short pause], from about 38.9 to 39.5 s."
+    },
+    {
+     "beat": "complication",
+     "shot": "boat-through-gap",
+     "at": 39.5,
+     "line": "They asked for gaps, so their boats could pass.",
+     "picture": "Cut about 5 frames after 'They' begins. Close-up of the No. 7 gap: the fishing boat from frame 0 glides under the flat railed deck on piers, between dressed-stone abutments. No arch and no material caption. Label: 'No. 7 bridge (reconstruction)'. Card: 'Gaps left at local residents' request'. The complication ends at about 41.5 s."
+    },
+    {
+     "beat": "payoff",
+     "shot": "map-reclamation",
+     "at": 42.1,
+     "line": "Then land was reclaimed, more tracks were laid, and the wall was buried.",
+     "picture": "The same locked top-down map, labelled 'time-lapse', with no dates. Fill pushes the sea back from the 1878-map shore to today's coast, extra track lines multiply on 'more tracks were laid', and the embankment sinks under the fill to a dashed outline. Water stays east of today's coast, so the whole bay is never shown filled. The station footprint stays fixed. The fill settles during the paragraph gap."
+    },
+    {
+     "beat": "payoff",
+     "shot": "dig-2019",
+     "at": 45.8,
+     "line": "In April 2019, construction near Shinagawa Station uncovered part of the old stone wall.",
+     "picture": "Card: 'April 2019'. Ground level on a construction site near Shinagawa Station, where a short run of dressed stone shows through the soil (only part of the wall). Labelled illustrative, with no named finder. The figure peers over the hoarding. Do not show the No. 7 bridge yet."
+    },
+    {
+     "beat": "payoff",
+     "shot": "excavation-overhead",
+     "at": 51.4,
+     "line": "A full excavation then revealed one of those gaps, bridge number seven.",
+     "picture": "Overhead of the dig, tagged 'Reconstruction' unless licensed photos are used. The card '2020 · full excavation (Minato City)' sits over the long north-south wall while 'A full excavation' is spoken, then clears. The camera settles on the No. 7 bridge, matched to the Agency's photo 2 and the Minato flyer's photo 2: stone abutments on either side of a channel, wooden pile stubs and a few puddles, with the deck gone. An undated label, 'No. 7 bridge', lands on 'bridge number seven'."
+    },
+    {
+     "beat": "payoff",
+     "shot": "excavation-plan-card",
+     "at": 55.5,
+     "line": "It's planned to go on show in spring 2028.",
+     "picture": "The same overhead holds. Small card: 'Spring 2028 · planned (news report, Oct 2026)'. Nothing is shown as already on display, and none of the stretches reburied in 2026 appears."
+    },
+    {
+     "beat": "payoff",
+     "shot": "gap-today",
+     "at": 58.5,
+     "line": "The gap the locals asked for is dry now.",
+     "picture": "Closing image. Cut about 5 frames after 'The gap' begins. The same No. 7 gap as frame 0, at the same low eye height (the old waterline) and a matched angle: dry dressed-stone abutments in an excavation behind works hoarding, glass towers beside them, and a present-day JR train passing behind on today's tracks. Small tags: 'Illustration' and 'National historic site since 2021'. No finished display, visitors or paths. The figure walks into the gap along the path the fishing boat took."
+    },
+    {
+     "beat": "payoff",
+     "shot": "where-the-sea-was",
+     "at": 60.9,
+     "line": "Japan's first railway went to sea because it couldn't get the land, and then the land came out to meet it.",
+     "picture": "At ground level, the figure turns to look where the sea used to be: towers and filled land, with no water in view. Avoid any wide or aerial framing that would suggest the whole bay was filled. The camera settles during the short pause before 'and then the land came out to meet it'. The last word lands at about 65.8 s, followed by a silent final hold of about 3.8 s to about 69.6 s, with slack to 72 s."
+    }
+   ],
+   "tagged": "[curious] Japan's first railway, Shimbashi to Yokohama, 1872. The shore's right there. Why put it on a wall in the sea?\n\n[mischievously] Shorter? Cheaper? Or just showing off?\n\n[pause] But look what lined the shore. The former Satsuma estate, and Ministry of War land. Both hard to get.\n\nAccording to Minato City's museum, the Ministry refused to hand over the Takanawa land, citing national defence.\n\nSo from near Tamachi to Shinagawa, about 2.7 kilometres of the line went to sea. One railway pioneer later credited the sea route to a bold decision by Okuma Shigenobu.\n\nAnd the locals? [short pause] They asked for gaps, so their boats could pass.\n\n[quietly] Then land was reclaimed, more tracks were laid, and the wall was buried.\n\n[surprised] In April 2019, construction near Shinagawa Station uncovered part of the old stone wall. A full excavation then revealed one of those gaps, bridge number seven.\n\nIt's planned to go on show in spring 2028.\n\n[softly] The gap the locals asked for is dry now.\n\n[warmly] Japan's first railway went to sea because it couldn't get the land, [short pause] and then the land came out to meet it.",
+   "wordCount": 182,
+   "estSeconds": 69.6,
+   "voiceDirection": "Joel, off-camera, third person, conversational, at his usual pace of about 3.0 words per second. Don't push the pace to hit a time. Open curious, as if pointing out something odd to one person. Read the three guesses lightly with a small smile, not as a gag, then drop the smile on the [pause]: the map lines are evidence, read plain and matter-of-fact. Take a natural breath after 'According to Minato City's museum,'. Say the Japanese names evenly, with no strong English stress, and don't speed through them. 'Okuma Shigenobu' ends its sentence, so let it land. Lift on 'And the locals?' and let the short pause sit. Go quiet for the burial, give a small lift of surprise at the 2019 find and the bridge, then read the 2028 plan plainly. Stay soft on the dry gap. Finish warm and a little wry: the pause before 'and then the land came out to meet it' should feel like a half-smile. Stop clean on 'it'. Numbers: 'eighteen seventy-two', 'two point seven', 'twenty nineteen', 'twenty twenty-eight'. Preview checks: if [surprised] pitches up 'April' or adds a gasp, drop that cue (leaving 8) and let the paragraph break carry the lift. If the [mischievously] smile carries into 'But look what lined the shore', swap [pause] for [thoughtful].",
+   "performanceArc": "All times are provisional until reset from the take. Curious hook, 2.3 to about 9.6 s. Mischievous guesses, 10.2 to 12.7 s. A pause as the map arrives, then plain evidence from 13.7 to about 37.6 s (the landholders, the museum's refusal, 2.7 km of the line to sea, Okuma's decision). A lift and a short pause for the locals' clue, 38.2 to 41.5 s. Quiet burial, 42.1 to 45.2 s. A small lift of surprise for the 2019 find and the bridge, 45.8 to 54.9 s. A plain read of the 2028 plan, 55.5 to 57.9 s. Soft on the dry gap, 58.5 to 60.3 s. A warm, wry line that answers the question, 60.9 to about 65.8 s. Then a silent hold of about 3.8 s to about 69.6 s.",
+   "pronunciations": [
+    {
+     "word": "Shimbashi",
+     "guidance": "SHIM-bah-shee, even syllables"
+    },
+    {
+     "word": "Yokohama",
+     "guidance": "yoh-koh-HAH-mah, light, even stress"
+    },
+    {
+     "word": "1872",
+     "guidance": "eighteen seventy-two"
+    },
+    {
+     "word": "Satsuma",
+     "guidance": "SAHTS-mah; the middle 'u' is almost silent"
+    },
+    {
+     "word": "Minato",
+     "guidance": "mee-NAH-toh"
+    },
+    {
+     "word": "Takanawa",
+     "guidance": "tah-kah-NAH-wah, even syllables"
+    },
+    {
+     "word": "defence",
+     "guidance": "dih-FENS (British spelling, normal pronunciation)"
+    },
+    {
+     "word": "Tamachi",
+     "guidance": "tah-MAH-chee"
+    },
+    {
+     "word": "Shinagawa",
+     "guidance": "shee-NAH-gah-wah, even syllables"
+    },
+    {
+     "word": "2.7 kilometres",
+     "guidance": "two point seven kilometres"
+    },
+    {
+     "word": "Okuma Shigenobu",
+     "guidance": "OH-koo-mah shee-geh-NOH-boo; it ends the sentence, so don't swallow it"
+    },
+    {
+     "word": "2019",
+     "guidance": "twenty nineteen"
+    },
+    {
+     "word": "2028",
+     "guidance": "twenty twenty-eight"
+    }
+   ],
+   "judging": "Scores out of 5 on factual safety / read-aloud / muted viewer and listener reaching the same answer / closing changes the opening gap / fit to 68-72 s with 8-10 s of silence / cue placement.\n\nDRAFT A (first guess), 5/3/4/4/3/4 = 23. Factually clean, but some lines read out the screen and the turn is vague. DRAFT B (people said no), 4/5/4/5/4/4 = 26. Best read aloud and strongest callback ('The gap the locals asked for'), but it claimed ownership ('its Takanawa land'), said 'the bay was filled in', and ended on an unattributed sole cause. DRAFT C (where did the sea go), 5/3/5/4/4/4 = 24. Best final sentence and the parallel-offshore map, but a number-heavy 2026 line and a weak boat-gap return. BASE: B. GRAFTED: from A, 'Both hard to acquire' (now 'Both hard to get'), 'is dry now' and the finger-count staging. From C, the closing sentence with A's 'Japan's first railway' bookend, the Okuma credit (now 'credited the sea route to a bold decision by Okuma Shigenobu'), and the parallel-offshore map.\n\nREVISION AFTER FACT CHECK AND EAR REVIEW: The one non-supported fact (claim 17, overreach) is fixed: the No. 7 reveal is no longer dated ('A full excavation then revealed one of those gaps, bridge number seven'), and the 2020 card sits only over the long wall, which the Agency does date to 2020. The fact check confirmed the No. 7 bridge was a residents' boat opening (Minato flyer: bridges 5-8 including No. 7) and is the section kept in place and planned for display, so the ending stands. All the ear review's should-level line fixes are applied, plus the 'hard to get' and 'According to' nits. The 2028 line now follows the bridge reveal, so 'It' is clear and the close runs straight from 'dry now' into the answer. Picture notes now carry all of the fact check's picture issues.\n\nTIMING (all 'at' values are provisional spoken onsets, except frame 0, and the map cut lands on the [pause] at 12.7 s). Per-line model calibrated on Joel's two takes (words.json): articulation 5.35-5.79 syllables/s with 5.55 used, sentence gaps about 0.45 s, comma gaps about 0.3 s, paragraph 0.6 s, [pause] 1.0 s, [short pause] 0.6 s. The copy has 182 words and about 272 syllables with numbers expanded. Voice in at 2.3 s, last word at about 65.8 s (range 63.8-67.6 s), final hold 3.8 s, total about 69.6 s (range 67.6-71.4 s). Cross-check: a flat 3.0 words/s plus 0.35 s for each of 4 number tokens gives 62.1 s of speech and 68.2 s total. Planned silence is about 8.9 s: opening 2.3, map pause 1.0, clue pause 0.6, dry-gap paragraph 0.6, closing pause 0.6, final hold 3.8. Fallbacks: if the take's speech ends before about 62 s, restore 'In October 2026, JR East changed its plans to keep two more stretches underground.' after the 2028 line, with a card reading 'about 50 m and about 110 m more, reburied, not on display'. If the last word lands after about 68 s, trim the final hold to 2.5 s, then cut 'Or just'.\n\nCHECK: the Clyde checker (check-narration.mjs --report) passes with 182 spoken words and 9 cues (curious, mischievously, pause, short pause x2, quietly, surprised, softly, warmly), with no stacking or dangling warnings. 8 of the 17 scene lines carry a cue. All passages were re-fetched and matched on 2026-12-22 (Agency, Minato flyers 04 and 05, Waseda, Impress 2023 and 2026, Kyodo/Kumanichi). Scratch files only, nothing written to the project: /tmp/claude-0/s/115293782050/scratchpad/final1/clean.json and /tmp/claude-0/s/115293782050/scratchpad/final1/tagged.txt."
+  },
+  "changes": [
+   "Fact fix, claim 17 (overreach): 'In 2020, a full excavation revealed bridge number seven.' became 'A full excavation then revealed one of those gaps, bridge number seven.' The No. 7 find is no longer dated, and 'one of those gaps' (from the ear review) means 'bridge' is no longer a new, unexplained word.",
+   "Excavation shot renamed from excavation-2020 to excavation-overhead. The '2020 · full excavation (Minato City)' card now sits only over the long north-south wall, which is what the Agency's 2020 sentence covers, and clears before the No. 7 bridge appears. The No. 7 label is undated. The picture is matched to the Agency's and the Minato flyer's photo 2 (abutments either side of a channel, wooden pile stubs, puddles, deck gone) and tagged 'Reconstruction'.",
+   "Ear 'must' (runtime): re-estimated from Joel's measured takes instead of the old 69.5 s figure, which did not add up. Voice now starts at about 2.3 s and the final hold is 3.8 s. Added 'of the line' to the 2.7 km sentence (+3 words, from the safe claim 'about 2.7 km of the roughly 29 km line') to bring the central estimate into the band: about 69.6 s, range 67.6-71.4 s. The October 2026 line is kept as a written fallback. All 'at' times are marked provisional.",
+   "The task asked for should-level fixes that add no words. The Inoue, 'one of those gaps', 'part of the old', 'more tracks were laid' and 'According to' fixes each add words, but they were applied because the ear review's must-level runtime fix depends on them. The total is 182 words, inside 160-185.",
+   "Inoue line: 'Railway pioneer Inoue Masaru later credited it to Okuma Shigenobu's bold decision.' became 'One railway pioneer later credited the sea route to a bold decision by Okuma Shigenobu.' The card still names Inoue Masaru (later recollection). The Inoue Masaru and 2020 pronunciation entries were removed.",
+   "Moved 'It's planned to go on show in spring 2028.' to directly after the bridge reveal, as its own untagged paragraph, so that 'It' refers to bridge number seven. The 2028 card moved onto the overhead (new scene excavation-plan-card). The close now runs from 'The gap the locals asked for is dry now.' straight into the answer.",
+   "2019 line: 'uncovered its stone walls' became 'uncovered part of the old stone wall'. This fixes the 'its' pronoun (ear) and follows the fact check (Minato flyer 05 and Kyodo say only part was found, 一部).",
+   "Burial line: 'the tracks widened' became 'more tracks were laid', which matches 複々線化 and the time-lapse of multiplying tracks.",
+   "Edit plan: the map cut now lands on the [pause], and the shorelines read under 'But look what lined the shore'. The closing image cuts about 5 frames after 'The gap' begins. The 1.7 s and 0.8 s silent holds that an intact take cannot deliver were removed.",
+   "shore-road-look restaged as a push-in from the water-side frame-0 angle toward the figure, so 'right there' points across the water to the land. causeway-shrug is the shore-side reverse, cut on 'Why'.",
+   "Nit applied: 'Both hard to acquire.' became 'Both hard to get.' It plants the 'get' of the last line, and the on-screen source tag still says 'hard to acquire'.",
+   "Nit applied: 'Minato City's museum says the Ministry refused...' became 'According to Minato City's museum, the Ministry refused...', which gives a breath after the attribution and breaks up the run of s-sounds.",
+   "Hook boundary moved to about 10 s; the hook now ends at about 9.6 s.",
+   "Picture fixes from the fact check: the embankment is built low and broad (about 17.5 m by 3.8 m) with sloping stone faces, though it still reads as a narrow strip from water level. The No. 7 deck is a flat railed deck on piers copied from the period print and JR East's model, never captioned as timber, and never an arch. The locomotive is unnumbered and unlabelled. The empty Tokaido is kept inside the 'Reconstruction' label. The map labels the shoreline 'Shore on an 1878 map' instead of 1872. The landholder parcels are marked 'approximate' with soft edges. The reclamation time-lapse leaves water east of today's coast. gap-today gets an 'Illustration' tag and works hoarding, with no visitors, display or paths. where-the-sea-was stays at ground level with no aerial view.",
+   "Throughline fixed: 'the people who held it would not give it up' (unsupported for the Satsuma estate) became 'the land along it was hard to get, and the Ministry of War would not hand over the Takanawa land'.",
+   "answerSentence updated: 'embankment' instead of 'wall', 'along the Tokaido' instead of 'along the coast', reclamation together with extra tracks as the cause of the burial, and the No. 7 bridge named as one of the gaps the locals asked for.",
+   "recurringDetail, voiceDirection, performanceArc and pronunciations updated to the new times and wording. The voice direction now carries preview fallbacks for [surprised] and [pause].",
+   "The checker passes: the tagged copy equals the clean copy once the cues are removed, with 182 words and 9 cues across 8 of 17 lines, and no warnings."
+  ],
+  "rejected": [
+   "Fact check, claim 6, optional 'Land that was hard to acquire.': not used. The ear review's 'Both hard to get.' renders 取得が困難 just as faithfully, plants the last line's 'get', and keeps both landholders in view. The on-screen tag still quotes 'hard to acquire'.",
+   "Fact check, claim 22, optional 'couldn't get the land it needed': not used. The verdict was 'supported' as written, and 'it needed' would break the get/land/land turn of the payoff line.",
+   "Ear review fix 'In 2020, a full excavation revealed one of those gaps...': kept 'one of those gaps' but dropped 'In 2020', because the fact check found no source that dates the No. 7 find to 2020 (claim 17).",
+   "Ear review fix 'uncovered the old stone walls': changed to 'part of the old stone wall', because the Minato flyer 05 and Kyodo say only part of the wall (一部) was exposed in 2019.",
+   "Ear review alternative that keeps Inoue Masaru spoken: not used. Four Japanese name tokens in one breath is the read risk the ear flagged, and the name card still identifies him.",
+   "Picture issue option 'card: 2020 · full excavation begins': not used, because no source read says 'begins'. Instead the card reads '2020 · full excavation (Minato City)', sits over the long wall the Agency dates to 2020, and the No. 7 label is undated.",
+   "Picture issue 'add some traffic to the Tokaido': not used. The fixed frame-0 brief asks for an empty road, so the road stays empty inside the 'Reconstruction' label, which is the alternative the fact check allowed.",
+   "Ear nit, drop [surprised]: not dropped outright. It is untested rather than wrong, so it stays with a preview rule in the voice direction: drop it if it colours 'April' or adds a gasp.",
+   "Ear nit, swap [pause] for [thoughtful]: [pause] is kept because it marks the map cut. The swap is in the voice direction as a fallback in case the preview smiles through the evidence.",
+   "Ear review 'restate estSeconds as about 65 s': superseded. That figure was for the old copy; the revised copy and holds re-estimate to about 69.6 s.",
+   "Ear review fallback 'restore the October 2026 line': not restored now, because the estimate reaches the band without it. It stays as the written fallback if the take's speech ends before about 62 s."
+  ],
+  "evidence": [
+   {
+    "id": "c01",
+    "claim": "Japan's first railway ran between Shimbashi and Yokohama and opened in 1872.",
+    "url": "https://www.bunka.go.jp/prmagazine/rensai/news/news_003.html",
+    "publisher": "Agency for Cultural Affairs (文化庁), ぶんかる News 003: 高輪築堤跡（たかなわちくていあと）の史跡指定について",
+    "locator": "1．高輪築堤跡とは, paragraph 1",
+    "passage": "明治5年（1872）9月12日、日本初の鉄道が新橋・横浜間に開業しました（この日は新暦10月14日であり、「鉄道の日」になっています）。",
+    "checkedOn": "2026-12-22",
+    "limits": "Only the year is narrated. 9/12 is the old-calendar date (14 October in the new calendar), so never say 12 September. 'First' is the Agency's own 日本初. Do not use its 'East Asia's first'.",
+    "shots": [
+     "causeway-frame0",
+     "where-the-sea-was"
+    ],
+    "status": "verified"
+   },
+   {
+    "id": "c02",
+    "claim": "The shore was close: the sea embankment ran just off the Tokaido shore road ('The shore's right there').",
+    "url": "https://www.bunka.go.jp/prmagazine/rensai/news/news_003.html",
+    "publisher": "Agency for Cultural Affairs (文化庁), ぶんかる News 003",
+    "locator": "1．高輪築堤跡とは, caption to 図2 (歌川広重（三代）「東京品川海辺蒸気車鉄道之真景」)",
+    "passage": "蒸気機関車が海上の築堤を走っている。手前に人、人力車、馬車が見えるのが東海道。築堤の橋の下を船が通っている。",
+    "checkedOn": "2026-12-22",
+    "limits": "No page gives a distance from shore. The closeness is read from the period print and the 1878 map. The print shows the Tokaido busy, so the empty road is staging inside the 'Reconstruction' label.",
+    "shots": [
+     "causeway-frame0",
+     "shore-road-look"
+    ],
+    "status": "verified"
+   },
+   {
+    "id": "c03",
+    "claim": "Part of the line ran on an embankment built in the sea ('a wall in the sea').",
+    "url": "https://www.bunka.go.jp/prmagazine/rensai/news/news_003.html",
+    "publisher": "Agency for Cultural Affairs (文化庁), ぶんかる News 003",
+    "locator": "1．高輪築堤跡とは, paragraph 1",
+    "passage": "東アジア初の鉄道の総延長は約29kmあり、そのうち約2.7kmは、海上に堤を築いてレールを敷き、その上を蒸気機関車が走りました。",
+    "checkedOn": "2026-12-22",
+    "limits": "'Wall' is figurative. Under 2．発見から保存に至る経緯 the Agency gives the 1872 single-track embankment as about 17.5 m wide and 3.8 m high, so model a broad, low embankment. Avoid 'Asia's first'.",
+    "shots": [
+     "causeway-frame0",
+     "causeway-shrug",
+     "embankment-close"
+    ],
+    "status": "verified"
+   },
+   {
+    "id": "c04",
+    "claim": "The former Satsuma estate and Ministry of War land lay along the shore road ('what lined the shore').",
+    "url": "https://www.bunka.go.jp/prmagazine/rensai/news/news_003.html",
+    "publisher": "Agency for Cultural Affairs (文化庁), ぶんかる News 003",
+    "locator": "1．高輪築堤跡とは, paragraph 2",
+    "passage": "平坦地の少ない東海道（とうかいどう）沿いには旧薩摩（きゅうさつま）藩邸（はんてい）や兵部省（ひょうぶしょう）の軍用地があったのです（図1）。",
+    "checkedOn": "2026-12-22",
+    "limits": "No page gives parcel positions or extents, so the parcels are drawn as approximate with soft edges. In the same paragraph the Agency also cites opposition over the construction budget and scarce flat land.",
+    "shots": [
+     "map-shorelines",
+     "map-landholders"
+    ],
+    "status": "verified"
+   },
+   {
+    "id": "c05",
+    "claim": "Both holdings were hard to get: the route avoided land that was hard to acquire.",
+    "url": "https://www.bunka.go.jp/prmagazine/rensai/news/news_003.html",
+    "publisher": "Agency for Cultural Affairs (文化庁), ぶんかる News 003",
+    "locator": "1．高輪築堤跡とは, paragraph 2",
+    "passage": "なぜ海の上にレールを敷いたのでしょうか。それは、鉄道用地の取得が困難な地域を避けて鉄道を通すためです。",
+    "checkedOn": "2026-12-22",
+    "limits": "The Agency gives the two holdings as its explanation for 'areas where railway land was hard to acquire' but does not literally say 'both'; this is a fair reading. The on-screen tag quotes 'hard to acquire' and names the Agency.",
+    "shots": [
+     "map-landholders"
+    ],
+    "status": "verified"
+   },
+   {
+    "id": "c06",
+    "claim": "According to Minato City's museum, the Ministry of War refused to hand over the Takanawa land, citing national defence.",
+    "url": "https://www.minato-rekishi.com/pdf/tikutei_04.pdf",
+    "publisher": "Minato City Local History Museum (港区立郷土歴史館), flyer 「高輪築堤出土！」 (early 2021, announcing a 21 March 2021 site tour)",
+    "locator": "〇高輪築堤とは, paragraph 1",
+    "passage": "しかし、高輪周辺の土地は国防上必要であるとの理由で兵部省が鉄道当局への引き渡しを拒んだため、本芝から高輪海岸を経て品川停車場に至るまでの約 2.7km の区間は海上に築堤を建造し、その築堤の上に列車を走らせることとしました。",
+    "checkedOn": "2026-12-22",
+    "limits": "'The Takanawa land' renders 高輪周辺の土地 (land around Takanawa). The flyer text names no issuer; it is hosted on the museum's official site. Attribute the refusal to the Ministry of War, never to Saigo.",
+    "shots": [
+     "map-gate-closes"
+    ],
+    "status": "verified with attribution"
+   },
+   {
+    "id": "c07",
+    "claim": "That refusal is why the section was built in the sea ('So ... went to sea').",
+    "url": "https://www.minato-rekishi.com/pdf/tikutei_04.pdf",
+    "publisher": "Minato City Local History Museum (港区立郷土歴史館), flyer 「高輪築堤出土！」",
+    "locator": "〇高輪築堤とは, paragraph 1",
+    "passage": "兵部省が鉄道当局への引き渡しを拒んだため、本芝から高輪海岸を経て品川停車場に至るまでの約 2.7km の区間は海上に築堤を建造し",
+    "checkedOn": "2026-12-22",
+    "limits": "The causal 'So' follows the flyer's own 拒んだため, straight after the attributed line. The Agency gives the broader 'hard to acquire' reason; Waseda says Okuma changed the route after the Ministry refused even surveys.",
+    "shots": [
+     "map-line-offshore"
+    ],
+    "status": "verified with attribution"
+   },
+   {
+    "id": "c08",
+    "claim": "From near Tamachi to Shinagawa, about 2.7 kilometres of the roughly 29 km line ran on the sea embankment (spoken: '2.7 kilometres of the line'; caption: 'about 2.7 km of a roughly 29 km line').",
+    "url": "https://www.waseda.jp/inst/weekly/?p=106178",
+    "publisher": "Waseda University, Waseda Weekly: 渡邉義浩（早稲田大学歴史館 館長）「大隈重信と高輪築堤」 (page dated 2023/04/20)",
+    "locator": "Article body, paragraph beginning 「そこで大隈は」",
+    "passage": "高輪築堤は、新橋～横浜間の約29㎞のうち、現在の田町駅の北から旧品川停車場までの約2.7㎞区間について海上に堤を造り、その上に鉄道を走らせたものである。",
+    "checkedOn": "2026-12-22",
+    "limits": "'Shinagawa' is the old 1872 station, labelled as such on the map. 'Near Tamachi' renders 'north of today's Tamachi Station' (Honshiba in the Minato flyer). Both figures are approximate, and the Agency and the Minato flyer give the same 2.7 and 29 km. No dates are taken from this page.",
+    "shots": [
+     "map-line-offshore"
+    ],
+    "status": "verified"
+   },
+   {
+    "id": "c09",
+    "claim": "One railway pioneer (named Inoue Masaru on the card) later credited the sea route to a bold decision by Okuma Shigenobu.",
+    "url": "https://www.bunka.go.jp/prmagazine/rensai/news/news_003.html",
+    "publisher": "Agency for Cultural Affairs (文化庁), ぶんかる News 003",
+    "locator": "1．高輪築堤跡とは, paragraph 3",
+    "passage": "“鉄道の父”と称される井上勝（いのうえまさる）（初代鉄道頭（てつどうのかみ）、後の鉄道庁長官）は、鉄道建設に積極的だった大隈重信（おおくましげのぶ）の英断により海の上を線路が通ったと回顧しています。",
+    "checkedOn": "2026-12-22",
+    "limits": "This is a recollection reported by the Agency, not quoted or dated, so it is paraphrased only. The card names Inoue, with no portraits.",
+    "shots": [
+     "okuma-card"
+    ],
+    "status": "verified with attribution"
+   },
+   {
+    "id": "c10",
+    "claim": "Local residents asked for gaps (bridges) in the embankment so their boats could pass.",
+    "url": "https://www.bunka.go.jp/prmagazine/rensai/news/news_003.html",
+    "publisher": "Agency for Cultural Affairs (文化庁), ぶんかる News 003",
+    "locator": "1．高輪築堤跡とは, paragraph after 図2",
+    "passage": "築堤に橋を設けて船が通れるようにしたのは、地元住民の要望によるものでした。船が通れないと、築堤が漁師の出漁を妨げてしまうからです。",
+    "checkedOn": "2026-12-22",
+    "limits": "The openings were bridges; 'gaps' is a plain-English rendering. Card: 'Gaps left at local residents' request'.",
+    "shots": [
+     "embankment-close",
+     "boat-through-gap"
+    ],
+    "status": "verified"
+   },
+   {
+    "id": "c11",
+    "claim": "The No. 7 bridge was one of those boat openings ('one of those gaps, bridge number seven'; 'The gap the locals asked for').",
+    "url": "https://www.minato-rekishi.com/pdf/tikutei_04.pdf",
+    "publisher": "Minato City Local History Museum (港区立郷土歴史館), flyer 「高輪築堤出土！」",
+    "locator": "〇高輪築堤とは, paragraph 2; caption 写真２",
+    "passage": "今回発見された第７橋梁を含む第５～第８の４つの橋梁は、この地域の住民が漁業や商売品輸送のための舟を出入りさせられるように設置されたものです。 / 写真２ ４か所に水路のための橋脚が作られています。",
+    "checkedOn": "2026-12-22",
+    "limits": "The sources name abutments (橋台) and piers (橋脚). None says arch or names the deck material, so there is no arch and no 'timber' caption.",
+    "shots": [
+     "causeway-frame0",
+     "boat-through-gap",
+     "excavation-overhead",
+     "gap-today"
+    ],
+    "status": "verified"
+   },
+   {
+    "id": "c12",
+    "claim": "Then land was reclaimed, more tracks were laid, and the embankment was buried.",
+    "url": "https://www.waseda.jp/inst/weekly/?p=106178",
+    "publisher": "Waseda University, Waseda Weekly: 渡邉義浩「大隈重信と高輪築堤」",
+    "locator": "Article body, paragraph beginning 「やがて高輪築堤は」",
+    "passage": "やがて高輪築堤は、東京湾の埋め立ての進展と線路の複々線化などにより地中に埋没し、その姿を消した。",
+    "checkedOn": "2026-12-22",
+    "limits": "No date is given for the burial, and none is narrated. 複々線化 means adding tracks, hence 'more tracks were laid'. Never show or say that the whole bay was filled.",
+    "shots": [
+     "map-reclamation"
+    ],
+    "status": "verified"
+   },
+   {
+    "id": "c13",
+    "claim": "In April 2019, construction near Shinagawa Station uncovered part of the old stone wall.",
+    "url": "https://www.minato-rekishi.com/pdf/tikutei_05.pdf",
+    "publisher": "Minato City Local History Museum (港区立郷土歴史館), excavation notes PDF tikutei_05 (PDF created May 2021)",
+    "locator": "〇出土の経緯, paragraph 1",
+    "passage": "高輪築堤は、平成 31（2019）年 4 月、品川駅改良工事の際に石垣の一部が発見されました。",
+    "checkedOn": "2026-12-22",
+    "limits": "The Agency (2．発見から保存に至る経緯) gives the same date as 平成31年（2019）4月、品川駅周辺の工事で石垣が見つかりました. Do not say Takanawa Gateway station workers found it. There is no named finder, and the dig shot is labelled illustrative.",
+    "shots": [
+     "dig-2019"
+    ],
+    "status": "verified"
+   },
+   {
+    "id": "c14",
+    "claim": "Card: '2020 · full excavation (Minato City)', over the long north-south wall.",
+    "url": "https://www.bunka.go.jp/prmagazine/rensai/news/news_003.html",
+    "publisher": "Agency for Cultural Affairs (文化庁), ぶんかる News 003",
+    "locator": "2．発見から保存に至る経緯, paragraph 1",
+    "passage": "令和2年（2020）、開発予定地の全面的な発掘調査が港区教育委員会により行われ、南北に長い高輪築堤跡が確認されたのです。",
+    "checkedOn": "2026-12-22",
+    "limits": "The excavation was by the Minato City Board of Education. The 2020 sentence confirms the long embankment and names no bridge, so the card sits over the long wall only and clears before the No. 7 label.",
+    "shots": [
+     "excavation-overhead"
+    ],
+    "status": "verified"
+   },
+   {
+    "id": "c15",
+    "claim": "A full excavation then revealed the No. 7 bridge (its abutments), undated.",
+    "url": "https://www.watch.impress.co.jp/docs/news/1504929.html",
+    "publisher": "Impress Watch (加藤綾), 31 May 2023",
+    "locator": "Article body, paragraph beginning 「発掘調査の結果」",
+    "passage": "発掘調査の結果、第7橋梁の橋台を含む開業当初の高輪築堤の遺構が残っていることが判明。",
+    "checkedOn": "2026-12-22",
+    "limits": "No page read gives a year for the No. 7 find. The Agency first mentions No. 7 in the April 2021 preservation decision, and the Minato flyer of early 2021 says 今回発見された第７橋梁. Hence 'then' rather than 'In 2020'. What survives is the abutments; the deck is gone.",
+    "shots": [
+     "excavation-overhead"
+    ],
+    "status": "verified"
+   },
+   {
+    "id": "c16",
+    "claim": "The No. 7 bridge section kept in place is planned to go on show in spring 2028.",
+    "url": "https://www.watch.impress.co.jp/docs/news/2145262.html",
+    "publisher": "Impress Watch, 2 Oct 2026 18:52",
+    "locator": "Photo caption under the No. 7 bridge model photo, near the top of the article",
+    "passage": "発見された高輪築堤の第7橋梁模型。28年春には、現地保存の築堤第7橋梁部を公開予定(26年3月撮影)",
+    "checkedOn": "2026-12-22",
+    "limits": "The only source is one news photo caption, and the photo dates from March 2026. The target has moved before (Impress 2023 gave FY2027). The fact checker read an NHK headline (16 Nov 2026) about missing embankment stones during works near the No. 7 bridge; nothing read changes spring 2028. Say 'planned', keep the card 'news report, Oct 2026', and recheck JR East before release.",
+    "shots": [
+     "excavation-plan-card"
+    ],
+    "status": "verified with attribution"
+   },
+   {
+    "id": "c17",
+    "claim": "The gap is dry now: where the track ran is no longer sea (map label 'Shore on an 1878 map').",
+    "url": "https://www.bunka.go.jp/prmagazine/rensai/news/news_003.html",
+    "publisher": "Agency for Cultural Affairs (文化庁), ぶんかる News 003",
+    "locator": "1．高輪築堤跡とは, caption to 図1",
+    "passage": "図1　明治11年の古地図。現在の線路はすべて海だった。",
+    "checkedOn": "2026-12-22",
+    "limits": "'Dry' means only that it is no longer at sea, not that it is open to view. The site is a closed works site, so the shot is tagged 'Illustration' with no visitors or display. This 1878 map is the only dated period map read, so the shoreline is not labelled 1872.",
+    "shots": [
+     "map-shorelines",
+     "gap-today"
+    ],
+    "status": "verified"
+   },
+   {
+    "id": "c18",
+    "claim": "Tag: 'National historic site since 2021' (No. 7 section).",
+    "url": "https://www.watch.impress.co.jp/docs/news/1504929.html",
+    "publisher": "Impress Watch (加藤綾), 31 May 2023",
+    "locator": "Article body, paragraph beginning 「発掘調査の結果」",
+    "passage": "2021年9月17日に第7橋梁部および公園部が、すでに指定されていた「旧新橋停車場跡」に追加する形で「旧新橋停車場跡及び高輪築堤跡」として史跡指定された。",
+    "checkedOn": "2026-12-22",
+    "limits": "It was designated by being added to the existing Former Shimbashi Station Site. The tag applies to the No. 7 section shown.",
+    "shots": [
+     "gap-today"
+    ],
+    "status": "verified"
+   },
+   {
+    "id": "c19",
+    "claim": "Japan's first railway went to sea because it couldn't get the land.",
+    "url": "https://www.bunka.go.jp/prmagazine/rensai/news/news_003.html",
+    "publisher": "Agency for Cultural Affairs (文化庁), ぶんかる News 003",
+    "locator": "1．高輪築堤跡とは, paragraph 2",
+    "passage": "それは、鉄道用地の取得が困難な地域を避けて鉄道を通すためです。",
+    "checkedOn": "2026-12-22",
+    "limits": "This summarises the Agency's 'hard to acquire' and the Minato museum's 'refused', both attributed earlier in the script, and names no single actor. It is not the only factor: the Agency also cites budget opposition and scarce flat land.",
+    "shots": [
+     "where-the-sea-was"
+    ],
+    "status": "verified"
+   },
+   {
+    "id": "c20",
+    "claim": "And then the land came out to meet it: reclamation of Tokyo Bay brought land out over the embankment's line.",
+    "url": "https://www.waseda.jp/inst/weekly/?p=106178",
+    "publisher": "Waseda University, Waseda Weekly: 渡邉義浩「大隈重信と高輪築堤」",
+    "locator": "Article body, paragraph beginning 「やがて高輪築堤は」",
+    "passage": "やがて高輪築堤は、東京湾の埋め立ての進展と線路の複々線化などにより地中に埋没し、その姿を消した。",
+    "checkedOn": "2026-12-22",
+    "limits": "A figurative description of documented reclamation, with no date. Water still lies to the east, so keep the framing at ground level.",
+    "shots": [
+     "where-the-sea-was"
+    ],
+    "status": "verified"
+   }
+  ]
+ }
+}
