@@ -99,7 +99,7 @@ export function newBoard(duration = perStory, focus = 'general') {
 }
 
 export function checkBoard(board) {
-  // Saved boards from before 3.4 have no focus field.
+  // Saved boards from before 3.5 have no focus field.
   const { duration: shared, top, ideas, focus = 'general' } = board ?? {}
   const adaptive = shared === perStory
   if (!adaptive) durationCheck(shared)

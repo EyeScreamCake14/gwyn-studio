@@ -43,7 +43,7 @@ The previous general checker accepted the edit at frame 1820 because it was list
 - **Effects.** Emit sparks at their physical origin, let them fade at the end of their own lifetimes and taper old smoke as new smoke develops. Avoid a whole particle system resetting on a single frame. Keep effects subordinate to the contact and time sound to the actual event.
 - **Editing.** The side view begins at frame 1888, after the viewer has seen the bend. A clean cut keeps the engine from appearing twice. Preserve the later reaction, narration and audio tail.
 
-## Camera, focus and edits with the 3.4 tools
+## Camera, focus and edits with the 3.5 tools
 
 When a film uses camera tracks, focus pulls or dissolves from the [shot staging guide](../assets/three/STAGING.md), add these checks.
 

@@ -1,4 +1,4 @@
-# Camera tracks in Gwyn 3.4
+# Camera tracks in Gwyn 3.5
 
 Use a track when the eye, aim, field of view or roll must hit a pose on a particular frame. Leave `cameraTrack` out of a scene to keep its existing camera.
 

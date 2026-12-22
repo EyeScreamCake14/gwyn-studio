@@ -1,6 +1,6 @@
 # GWYN Studio
 
-Holds the GWYN 3.4 skill so it's available in Claude Code cloud sessions (including the Claude app on iPad). In Codex, use `$gwyn`: the repository link at `.agents/skills/gwyn` points to the same folder.
+Holds the GWYN 3.5 skill so it's available in Claude Code cloud sessions (including the Claude app on iPad). In Codex, use `$gwyn`: the repository link at `.agents/skills/gwyn` points to the same folder.
 
 Start a Claude Code session with this repository selected and type `/gwyn` followed by your request, for example:
 

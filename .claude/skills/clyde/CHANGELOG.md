@@ -1,5 +1,9 @@
 # CLYDE release history
 
+## 3.6.4 · 22 December 2026 · Photoreal projects pass verification
+
+`verify.py` rejected every project with an `assets/world` folder as having stale hand evidence, even straight after a complete preflight. The Node hand pass fingerprints the world assets and the Python verifier did not, so the two fingerprints never matched. `hand_review.py` now hashes the same files in the same order. `signature.test.mjs` compares both fingerprints with and without nested world assets. The same fix is in GWYN 3.4.
+
 ## 3.6.3 · 21 December 2026 · Story length in Step 1
 
 Each new pitch gets its own runtime of 40–120 seconds based on the action, explanation and payoff. The [story board](references/facts-cli.md) shows the estimate beside each title and in the top three. Each pitch explains why the time fits.

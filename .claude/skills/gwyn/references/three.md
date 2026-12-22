@@ -25,7 +25,7 @@ For a factual film use [the factual initializer and proof fields](factual-shorts
 
 ## Opt-in tools
 
-These four tools arrived in 3.4. Each one is off until a plan or command asks for it, so existing plans render the same frames and keep the same sound. Choose settings for each new shot from what that shot needs to show.
+These four tools arrived in 3.5. Each one is off until a plan or command asks for it, so existing plans render the same frames and keep the same sound. Choose settings for each new shot from what that shot needs to show.
 
 ### Camera presets
 
@@ -129,7 +129,7 @@ Keep the near and far planes tight enough for the set. Separate overlapping face
 
 - Run [Step 9](step8.md) after verification. Include feedback and each file's flagged moments. Reopen on subsequent corrections. A preview or isolated export check is insufficient to close production.
 
-### Gwyn 3.4 shot staging
+### Gwyn 3.5 shot staging
 
 Follow the [staging guide](../assets/three/STAGING.md) for a multi-key camera, calibrated projection, named focal planes, cast review and caption-aware composition. Use [timed moves](../assets/three/CAMERA_TRACK.md) to separate continuous motion from intentional rests. Test [composition](../assets/three/COMPOSITION.md) on visible landmarks, then compare [cast and prop continuity](../assets/three/CONTINUITY.md) immediately before and after cuts. Review the [focused subject](../assets/three/FOCUS.md) at delivery size. Re-measure apparent motion with shutter, focus, overlays and caption timing enabled. Existing plans remain unchanged.
 

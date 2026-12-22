@@ -1,4 +1,4 @@
-# Shot staging in Gwyn 3.4
+# Shot staging in Gwyn 3.5
 
 Use these tools when the shot calls for precise staging. Existing plans work without new fields. A camera path can be accurate while a face still looks wrong. Keep separate records for camera motion, projected framing, model continuity and focal depth.
 

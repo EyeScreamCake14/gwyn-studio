@@ -1,8 +1,8 @@
 # GWYN release history
 
-## 3.4 · 22 December 2026 · Production tools from Clyde, with GWYN's own defaults
+## 3.5 · 22 December 2026 · Production tools from Clyde, with GWYN's own defaults
 
-Clyde started as a copy of GWYN 3.3 and added production tools in its releases 3.4 to 3.6.3. GWYN 3.4 takes those tools. GWYN keeps its own defaults: stories on any factual subject, and the railroad analysis as its directing reference. The Clyde channel study is not included. Existing episodes and plans render as before, and every new tool is opt-in unless noted.
+Clyde started as a copy of GWYN 3.3 and added production tools in its releases 3.4 to 3.6.4. GWYN 3.5 takes those tools. GWYN keeps its own defaults: stories on any factual subject, and the railroad analysis as its directing reference. The Clyde channel study is not included. Existing episodes and plans render as before, and every new tool is opt-in unless noted.
 
 - **Story length per idea.** Step 1 recommends 40–120 seconds for each story from its action, explanation and payoff, and shows the time and the reason beside every title. `facts.mjs init` starts a per-story board. Selecting an idea carries its runtime, reason, scene cuts and review ranges into the project. A requested length, a fixed format, saved boards and approved recordings keep their timing.
 - **Japan research, on request.** `facts.mjs init FILE --japan` adds scope, period, two distinct sources with locators and a reason for each top-three pick, following references/japan-facts.md. Without the flag a board covers any subject, as before.
@@ -12,13 +12,21 @@ Clyde started as a copy of GWYN 3.3 and added production tools in its releases 3
 - **Edits, captions and sound.** Dissolve length per cut and moving dissolves. `npm run captions` turns word timings into short caption cards. Caption styling controls and a bundled Montserrat ExtraBold font (SIL Open Font License). `npm run mix` builds the soundtrack from the approved take with a seeded quiet bed, original synth cues and loudness gates of −16 LUFS and −1 dBTP.
 - **Review.** `seek.mjs` checks that frames rendered out of order match the sequence. `staging-smoke.mjs` checks a cut, a missed composition and a missing focus target. The motion and revision guide adds checks for camera moves, focus and edits.
 - **Codex.** `.agents/skills/gwyn` links to this skill so Codex finds it in the repository. The scripts run through that link.
+- The 3.4 overlay check also works with styled captions: it measures the caption box the renderer actually lays out.
 - New skill tests check that the railroad analysis stays the directing reference, that Japan research stays opt-in, that every relative link and heading resolves, and that the board helper works through the link.
 
 ### Checks
 
-Ran the skill tests (80), the classic starter tests (25) and the portrait starter tests (191) in a fresh project. All pass. Preflight checked 90 frames. Frames rendered out of order matched the sequential render. The staging smoke test caught a changed actor, a missed composition and a missing focus target. The 90-frame demo rendered in the photoreal world, and the master and phone MP4s both verified with 0 flags. A full photoreal production with the new tools remains untested.
+Ran the skill tests (80), the classic starter tests (25) and the portrait starter tests (199) in a fresh project, after merging GWYN 3.4. All pass. Preflight checked 90 frames. Frames rendered out of order matched the sequential render. The staging smoke test caught a changed actor, a missed composition and a missing focus target. The 90-frame demo rendered in the photoreal world, and the master and phone MP4s both verified with 0 flags. A full photoreal production with the new tools remains untested.
 
-GWYN 3.3 (commit c01e491) is the rollback point.
+GWYN 3.4 (commit 324500c) is the rollback point.
+
+## 3.4 · 22 December 2026 · Verifier fix and overlay check
+
+Two fixes found while revising a photoreal film.
+
+- **Photoreal projects pass verification.** `verify.py` rejected every project with an `assets/world` folder as having stale hand evidence, even straight after a complete preflight. The Node hand pass fingerprints the world assets and the Python verifier did not, so the two fingerprints never matched. `hand_review.py` now hashes the same files in the same order. `signature.test.mjs` compares both fingerprints with and without nested world assets.
+- **Overlay overlap check.** A shot can return each drawn card, badge, label or inset as `{ name, overlay: true, x, y, w, h }` beside its guards. Preflight warns when an overlay leaves the frame, covers the caption (at the scene's caption height, or the proof caption box), covers a guarded subject, or overlaps another overlay. `allow: [names]` permits an intended cover. Framing, gesture and proof caption checks ignore overlays. `overlay.test.mjs` covers each case.
 
 ## 3.3 · 17 December 2026 · Six photoreal rendering upgrades
 

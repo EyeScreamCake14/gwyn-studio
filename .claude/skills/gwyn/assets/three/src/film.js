@@ -11,7 +11,7 @@ import { viewer } from './viewer.js'
 import { gestureSamples } from './gestures.js'
 import { T, I, camera, posedHands, canvas, scene, cam, fx, frame, release, clamp } from './world.js'
 import { shots } from './shots.js'
-import { frameWarnings, dissolveLength, dissolveAlpha } from './rules.js'
+import { frameWarnings, overlayWarnings, dissolveLength, dissolveAlpha } from './rules.js'
 import { bindRenderer, preloadWorld, present, supersampling } from './photoreal.js'
 const query = new URLSearchParams(location.search),
   preflight = query.has('offline') && query.has('preflight'),
@@ -110,14 +110,13 @@ function draw(
     }
     const focus = (sc.dof ?? film.world?.post?.dof)?.focus
     if (preflight && focus && typeof focus === 'object') focusAt(focus, scene, cam, f)
-    if (film.proof) {
-      const q = film.phrases.find((v) => f >= v.start && f < v.end)
-      c.font = '900 38px "Nunito Sans"'
-      const bounds = q && film.captionStyle ? layout(c, film, q, f) : undefined
-      window.warnings.push(
-        ...proofWarnings(film, f, guards, bounds?.width ?? (q ? c.measureText(q.text).width : 0), bounds),
-      )
-    }
+    // Caption width as subtitle() draws it: 38 px in proof films, 41 px otherwise, or the styled layout.
+    const q = film.phrases.find((v) => f >= v.start && f < v.end)
+    c.font = film.proof ? '900 38px "Nunito Sans"' : '900 41px "Nunito Sans"'
+    const bounds = q && film.captionStyle ? layout(c, film, q, f) : undefined
+    const captionWidth = bounds?.width ?? (q ? c.measureText(q.text).width : 0)
+    window.warnings.push(...overlayWarnings(guards, film, f, captionWidth, captionBox(c, film, sc, f)))
+    if (film.proof) window.warnings.push(...proofWarnings(film, f, guards, captionWidth, bounds))
   }
   if (preflight || guardsOnly) return
   present(scene, cam, f, settings[i].dof)

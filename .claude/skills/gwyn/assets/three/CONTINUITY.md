@@ -1,6 +1,6 @@
 # Keeping a 3D cast consistent across cuts
 
-Gwyn 3.4 offers an optional review for a continuous piece of action. Existing shot factories keep their old behavior. Use a stable cast ID, give each shot a fresh rig, and pose both from the same absolute film clock. Check the frames on either side of each cut. A new camera can change the screen position dramatically while the wrist moves only a few millimeters.
+Gwyn 3.5 offers an optional review for a continuous piece of action. Existing shot factories keep their old behavior. Use a stable cast ID, give each shot a fresh rig, and pose both from the same absolute film clock. Check the frames on either side of each cut. A new camera can change the screen position dramatically while the wrist moves only a few millimeters.
 
 ## One action in two shots
 

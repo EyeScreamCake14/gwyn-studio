@@ -1,9 +1,9 @@
 ---
 name: gwyn
-description: Create GWYN 3.4 factual YouTube Shorts by default. Research real events and surprising facts on any subject, offer ten sourced stories, rank three and wait for selection. Choose 40–120 seconds for each new story based on its content. Build original portrait Three.js films at 30 fps in photoreal worlds with expressive inked characters. Use for story selection, scripts, ElevenLabs tagged narration, iPad voice handoff, voiceover sync, real maps, accurate models, camera tracks and holds, composition, cast and hand continuity, depth of field, captions from word times, soundtrack mixing, animation, timing, MP4 delivery, review, revisions and post-production learning with comparisons to earlier films. Preserve existing episodes and requested fiction. Support classic 2D Remotion and explicit Ricks Clips v3 JSON requests.
+description: Create GWYN 3.5 factual YouTube Shorts by default. Research real events and surprising facts on any subject, offer ten sourced stories, rank three and wait for selection. Choose 40–120 seconds for each new story based on its content. Build original portrait Three.js films at 30 fps in photoreal worlds with expressive inked characters. Use for story selection, scripts, ElevenLabs tagged narration, iPad voice handoff, voiceover sync, real maps, accurate models, overlay checks, camera tracks and holds, composition, cast and hand continuity, depth of field, captions from word times, soundtrack mixing, animation, timing, MP4 delivery, review, revisions and post-production learning with comparisons to earlier films. Preserve existing episodes and requested fiction. Support classic 2D Remotion and explicit Ricks Clips v3 JSON requests.
 ---
 
-# Gwyn 3.4
+# Gwyn 3.5
 
 **Default for a new video, including “Create a new video using GWYN”.** Start with [factual Shorts](references/factual-shorts.md). Use the [railroad analysis](references/railroad-analysis.md) to direct an original story about a verified fact or event. Choose a runtime of **0:40–2:00 for each new story** in Step 1. Preserve the supplied length, recording or requested format. Keep fiction on request. Continue existing episodes from their current step.
 
@@ -122,7 +122,7 @@ Prefer supplied ElevenLabs timestamps when available by setting `WORDS_FILE` bef
 | Step | Decisions and implementation |
 |---|---|
 | 5 · Picture | Show anticipation, contact and result. Choose framing, motion and the reason to cut. Set camera keys, transitions, actions, effects and prop changes. Check entry state against the previous exit. When showing a change, revisit the same framing, scale and landmark. Mark the before, test and outcome frames with matching `compare` events. |
-| 6 · Voice and captions | Use the actual line, word onsets, pauses and caption intervals. Keep the caption clear of faces, hands and the object that tells the story. For snappy phrase captions use `phraseStarts` with checked word timings. Keep full lines when timing or legibility is uncertain. |
+| 6 · Voice and captions | Use the actual line, word onsets, pauses and caption intervals. Keep the caption clear of faces, hands and the object that tells the story. Return every drawn card, badge and inset as an overlay box so preflight catches overlaps with the caption, guarded subjects and other overlays. For snappy phrase captions use `phraseStarts` with checked word timings. Keep full lines when timing or legibility is uncertain. |
 | 7 · Music and effects | Tie multiple events to words or frames. Lower the score for speech. Time contact sounds, quiet gaps and musical returns to visible causes. Separate the warning, visible failure and impact so a loud cue never gives away the turn. Consider the full-length `discovery` score for a new explainer. |
 | 8 · Review and export | Name a visible or audible test for every important beat. Plan checks for the cut, event, result and final file. |
 
