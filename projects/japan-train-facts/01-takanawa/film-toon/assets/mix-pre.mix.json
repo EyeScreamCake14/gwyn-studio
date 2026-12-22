@@ -1,0 +1,211 @@
+{
+  "tool": "mix.mjs",
+  "version": 1,
+  "fps": 30,
+  "frames": 2020,
+  "rate": 48000,
+  "samples": 3232000,
+  "seed": 304231371,
+  "voice": {
+    "file": "input/narration.mp3",
+    "at": 69,
+    "gain": 0,
+    "sha256": "4fe2a72fdb04cb772bb30ebc0ad11103c53c4bbef61936c7ee1c8e01b93ff1aa",
+    "loudness": -23.8,
+    "applied": 2.8
+  },
+  "bed": {
+    "style": "steady",
+    "under": 19,
+    "duck": 0,
+    "gain": 0,
+    "loudness": -34.2,
+    "applied": -5.8,
+    "sha256": "3eace4bc9a992ec4799c50e8eb1bfeb0a32ca43b741ff6dbe8e68496cf6f48d9"
+  },
+  "cues": [
+    {
+      "frame": 8,
+      "source": "synth:steam",
+      "sha256": "a69fe7d38eb4e690972398aef8d95106c30ea7994adb5df49b415df1f9432cde",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -14,
+      "startSample": 12800
+    },
+    {
+      "frame": 34,
+      "source": "synth:whistle",
+      "sha256": "c5f02b3d41813a223309af22df0a7dc7fe6a8305a409dbf759e12a2ff29428f9",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -20,
+      "startSample": 54400
+    },
+    {
+      "frame": 316,
+      "source": "synth:pop",
+      "sha256": "84d162a045949e6e3f935c019c975719158c8a6af444027e7b9b45faa002dada",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -16,
+      "startSample": 505600
+    },
+    {
+      "frame": 338,
+      "source": "synth:pop",
+      "sha256": "84d162a045949e6e3f935c019c975719158c8a6af444027e7b9b45faa002dada",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -16,
+      "startSample": 540800
+    },
+    {
+      "frame": 366,
+      "source": "synth:pop",
+      "sha256": "84d162a045949e6e3f935c019c975719158c8a6af444027e7b9b45faa002dada",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -16,
+      "startSample": 585600
+    },
+    {
+      "frame": 675,
+      "source": "synth:clack",
+      "sha256": "f151e50d675b0f37326adb575d296b47be712864f4f777378a58ff7b8ded9c09",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -8,
+      "startSample": 1080000
+    },
+    {
+      "frame": 797,
+      "source": "synth:pencil",
+      "sha256": "f53876cd18cc524657b158a4dd6b7a95004d2e0c9e2b39cc9ae1d712a45830e8",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0.11,
+      "gain": -12,
+      "startSample": 1269920
+    },
+    {
+      "frame": 1040,
+      "source": "synth:ping",
+      "sha256": "79714a7accbd13c5feebcfdffad46afb3f1f6468594e39f397c924dc3c22ea9b",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -16,
+      "startSample": 1664000
+    },
+    {
+      "frame": 1199,
+      "source": "synth:strain",
+      "sha256": "9fd52fda90f65f056261aa57d79b8e2d390b4e47a263194e7bce9c2f47d6dc7d",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0.42,
+      "gain": -16,
+      "startSample": 1898240
+    },
+    {
+      "frame": 1282,
+      "source": "synth:rub",
+      "sha256": "ffdc245cd4c4fb975652a057c4401684c1a9c9755bca406e3f6e2f30b7b63b55",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0.145,
+      "gain": -12,
+      "startSample": 2044240
+    },
+    {
+      "frame": 1309,
+      "source": "synth:click",
+      "sha256": "fdd3e326100ce28747957a8378aab2e350da5f93f1b1367da3b7aeae3e7a5a63",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -14,
+      "startSample": 2094400
+    },
+    {
+      "frame": 1388,
+      "source": "synth:pop",
+      "sha256": "84d162a045949e6e3f935c019c975719158c8a6af444027e7b9b45faa002dada",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -14,
+      "startSample": 2220800
+    },
+    {
+      "frame": 1551,
+      "source": "synth:chime",
+      "sha256": "83245fb1a08c7d37e4e9bb945df57d6d8d3240baa4f77689a57512d62b558f59",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -16,
+      "startSample": 2481600
+    },
+    {
+      "frame": 1677,
+      "source": "synth:step",
+      "sha256": "4a32575bafb397e4a01a0c0b56d0c2e6e6f84eeccdd36c80e1c664f8a3e11222",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -14,
+      "startSample": 2683200
+    },
+    {
+      "frame": 1690,
+      "source": "synth:step",
+      "sha256": "972c1ff4df3fde84f82f0dd4e342e3607d1e62ebc14404e65c2d79d2a782cff4",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -14,
+      "startSample": 2704000
+    },
+    {
+      "frame": 1703,
+      "source": "synth:step",
+      "sha256": "8a631352f573cb3a204d721b4f477bded209ccde029fd2dbdadbd1d161ae6b85",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -14,
+      "startSample": 2724800
+    },
+    {
+      "frame": 1716,
+      "source": "synth:step",
+      "sha256": "7c1a86b5b2be880c3a1b919721640919ca96e46db1847172ce0705402cc51d99",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -14,
+      "startSample": 2745600
+    },
+    {
+      "frame": 1868,
+      "source": "synth:bell",
+      "sha256": "b8bdf9e5046a82325a11ea311e1e41f9d64b208e976bee7b5d98abae8b95972a",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -16,
+      "startSample": 2988800
+    }
+  ],
+  "normalize": {
+    "enabled": true,
+    "gain": 0.1,
+    "limitedByPeak": false
+  },
+  "loudness": {
+    "integrated": -21,
+    "lra": 6.8,
+    "truePeak": -2,
+    "target": -21,
+    "tolerance": 1,
+    "ceiling": -1
+  },
+  "output": {
+    "file": "assets/mix-pre.m4a",
+    "sha256": "13abed07f8a969ae5b41900a7517dde90143b3e340eed5656bfeb8ef6d52dbcb",
+    "duration": 67.333,
+    "codec": "aac",
+    "channels": 2
+  },
+  "warnings": []
+}

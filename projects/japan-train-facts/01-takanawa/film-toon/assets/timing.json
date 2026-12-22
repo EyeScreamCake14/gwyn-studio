@@ -1,0 +1,1626 @@
+{
+ "title": "Japan's first railway ran on a wall in the sea: the Takanawa Embankment, buried and found again in 2019",
+ "fps": 30,
+ "durationInFrames": 2020,
+ "throughline": "Why would Japan's first railway leave dry land and run on a wall in the sea? Flat land along the Tokaido coast was scarce and the former Satsuma estate and Ministry of War land were hard to acquire, so about 2.7 km of the line was laid on an embankment built in the sea (Agency for Cultural Affairs; Waseda). Minato City's local history museum says the Ministry of War refused to hand over the Takanawa land, citing national defence. Railway pioneer Inoue Masaru later credited Okuma Shigenobu's bold decision. Reclamation and new tracks buried the embankment until construction near Shinagawa Station exposed part of its stone wall in April 2019; the full excavation revealed the No. 7 bridge, one of the gaps left for boats, which is planned to go on show in spring 2028.\n\nOpening image — Frame 0, held 2 s, low side view at water level: a small British-built tank locomotive and four-wheel coaches cross a narrow stone-faced causeway with open water on both sides. To the left, a shore of tiled roofs and a green hillside only a short distance away. Under the track, a gap between two dressed-stone abutments, spanned by a timber deck on piers (the No. 7 bridge), with a small fishing boat sliding toward it. The land is right there, yet the train is out in the water. Returning detail — The No. 7 bridge gap with a fishing boat sliding toward it in frame 0 returns at the end as two dry stone abutments in an excavation beside glass towers. The opening left for boats is the part kept in place and planned to go on show.",
+ "continuity": "Opening image — Frame 0, held 2 s, low side view at water level: a small British-built tank locomotive and four-wheel coaches cross a narrow stone-faced causeway with open water on both sides. To the left, a shore of tiled roofs and a green hillside only a short distance away. Under the track, a gap between two dressed-stone abutments, spanned by a timber deck on piers (the No. 7 bridge), with a small fishing boat sliding toward it. The land is right there, yet the train is out in the water. Returning detail — The No. 7 bridge gap with a fishing boat sliding toward it in frame 0 returns at the end as two dry stone abutments in an excavation beside glass towers. The opening left for boats is the part kept in place and planned to go on show.",
+ "scenes": [
+  {
+   "shot": "causeway-frame0",
+   "cut": 0,
+   "transitionIn": "cut",
+   "action": "hook",
+   "camera": "Frame 0. Silent hold from 0.0 to about 2.3 s, then the voice comes in. Low side view at water level, with the corner label 'Reconstruction'. A British-built tank locomotive pulls four-wheel coaches along a stone-faced embankment with open water on both sides and wave-break piles on the sea side. The engine is unnumbered and unlabelled, is not presented as the first-train engine, and should be checked against the Railway Museum record. Build the embankment to the Agency's 1872 proportions: low and broad (about 17.5 m wide and 3.8 m high), with sloping stone faces in level courses, not a thin vertical wall. From water level it still reads as a narrow strip between open water. The tiled-roof shore and a green hillside are close at left. A small fishing boat slides toward the No. 7 bridge gap under the track: dressed-stone abutments with a flat deck on piers and X-braced railings, copied from the period print (Agency fig. 2) and JR East's model. No arch, and no caption naming the deck material. The inked stick figure stands on the empty shore road and looks from the road to the train in the water. The empty road is a staging choice covered by the 'Reconstruction' label; the period print shows the road busy.",
+   "sound": "Narration: Japan's first railway, Shimbashi to Yokohama, 1872.",
+   "verify": "Silent hold to frame 69, then the voice."
+  },
+  {
+   "shot": "shore-road-look",
+   "cut": 220,
+   "transitionIn": "cut",
+   "action": "hook",
+   "camera": "Push in from the frame-0 water-side angle toward the figure on the empty shore road (the Tokaido). That way 'right there' points across a short stretch of water to the land, not at the ground under the camera. The figure looks along the empty road, then turns to the train out on the water.",
+   "sound": "Narration: The shore's right there.",
+   "verify": "Picture matches story.json for this shot; cut lands 5 frames after \"The\" begins."
+  },
+  {
+   "shot": "causeway-shrug",
+   "cut": 260,
+   "transitionIn": "cut",
+   "action": "hook",
+   "camera": "About 5 frames after 'Why' begins, cut to the reverse view from the shore, behind the figure. The embankment runs offshore, parallel to the land. The figure shrugs as the boat reaches the No. 7 gap. The hook ends at about 9.6 s.",
+   "sound": "Narration: Why put it on a wall in the sea?",
+   "verify": "Picture matches story.json for this shot; cut lands 5 frames after \"Why\" begins."
+  },
+  {
+   "shot": "first-guesses",
+   "cut": 321,
+   "transitionIn": "cut",
+   "action": "complication",
+   "camera": "Medium shot of the figure on the shore road with the train behind. It ticks off one, two, three fingers, one per guess, timed to the words. The same hand stays raised and the count holds 1-2-3. Word captions only. No card or line says the guesses are wrong.",
+   "sound": "Narration: Shorter? Cheaper? Or just showing off?",
+   "verify": "Picture matches story.json for this shot; cut lands 5 frames after \"Shorter?\" begins."
+  },
+  {
+   "shot": "map-shorelines",
+   "cut": 409,
+   "transitionIn": "cut",
+   "action": "complication",
+   "camera": "Cut on the [pause] (about 12.7 s) to a top-down real map from Tamachi to Shinagawa, locked to today's track alignment, with the Takanawa Gateway station footprint as the fixed edge. Two shorelines are labelled: 'Shore on an 1880s survey map' (GSI 明治期の低湿地 1880s survey shoreline; the Agency's 1878 map, fig. 1, used as a check) and 'Shore today'. The old track runs just offshore, parallel to the old shore. Both shorelines read through the pause and under the line, which starts at about 13.7 s. On 'shore', the strip along the old shore road begins to glow.",
+   "sound": "Narration: But look what lined the shore.",
+   "verify": "Picture matches story.json for this shot; cut lands 5 frames after \"But\" begins."
+  },
+  {
+   "shot": "map-landholders",
+   "cut": 460,
+   "transitionIn": "cut",
+   "action": "complication",
+   "camera": "Same locked map. Two soft-edged parcels marked 'approximate' take their labels on their words: 'Former Satsuma estate', then 'Ministry of War land'. Small source tag: 'hard to acquire · Agency for Cultural Affairs'. The offshore line stays in view as the comparison edge.",
+   "sound": "Narration: The former Satsuma estate, and Ministry of War land. Both hard to get.",
+   "verify": "Picture matches story.json for this shot; cut lands 5 frames after \"The\" begins."
+  },
+  {
+   "shot": "map-gate-closes",
+   "cut": 598,
+   "transitionIn": "cut",
+   "action": "complication",
+   "camera": "Same locked map. An inked gate swings shut across the Ministry of War land around Takanawa (approximate outline). Source card on 'According to': 'Refused to hand over the land, citing national defence · Minato City Local History Museum'. No Saigo and no likenesses.",
+   "sound": "Narration: According to Minato City's museum, the Ministry refused to hand over the Takanawa land, citing national defence.",
+   "verify": "Picture matches story.json for this shot; cut lands 5 frames after \"According\" begins."
+  },
+  {
+   "shot": "map-line-offshore",
+   "cut": 780,
+   "transitionIn": "cut",
+   "action": "complication",
+   "camera": "Same locked map. The railway line peels away from the blocked parcels and runs out along the embankment in the water, from north of today's Tamachi Station to the old Shinagawa station (labelled 'Shinagawa station, 1872'). Caption: 'about 2.7 km of a roughly 29 km line'.",
+   "sound": "Narration: So from near Tamachi to Shinagawa, about 2.7 kilometres of the line went to sea.",
+   "verify": "Picture matches story.json for this shot; cut lands 5 frames after \"So\" begins."
+  },
+  {
+   "shot": "okuma-card",
+   "cut": 925,
+   "transitionIn": "cut",
+   "action": "complication",
+   "camera": "Same locked map. Text name cards only, no portraits: 'Inoue Masaru, railway pioneer (later recollection)' on 'One railway pioneer', then 'Okuma Shigenobu' on his name. The offshore line pulses once behind them.",
+   "sound": "Narration: One railway pioneer later credited the sea route to a bold decision by Okuma Shigenobu.",
+   "verify": "Picture matches story.json for this shot; cut lands 5 frames after \"One\" begins."
+  },
+  {
+   "shot": "embankment-close",
+   "cut": 1086,
+   "transitionIn": "cut",
+   "action": "complication",
+   "camera": "Back to the 1872 reconstruction. A close shot along the sloping stone face of the embankment, with wave-break piles on the sea side and small boats pulled up on the shore beyond. The figure looks from the boats to the wall. The shot holds through the [short pause], from about 38.9 to 39.5 s.",
+   "sound": "Narration: And the locals?",
+   "verify": "Picture matches story.json for this shot; cut lands 5 frames after \"And\" begins."
+  },
+  {
+   "shot": "boat-through-gap",
+   "cut": 1114,
+   "transitionIn": "cut",
+   "action": "complication",
+   "camera": "Cut about 5 frames after 'They' begins. Close-up of the No. 7 gap: the fishing boat from frame 0 glides under the flat railed deck on piers, between dressed-stone abutments. No arch and no material caption. Label: 'No. 7 bridge (reconstruction)'. Card: 'Gaps left at local residents' request'. The complication ends at about 41.5 s.",
+   "sound": "Narration: They asked for gaps, so their boats could pass.",
+   "verify": "Picture matches story.json for this shot; cut lands 5 frames after \"They\" begins."
+  },
+  {
+   "shot": "map-reclamation",
+   "cut": 1189,
+   "transitionIn": "cut",
+   "action": "payoff",
+   "camera": "The same locked top-down map, labelled 'time-lapse', with no dates. Fill pushes the sea back from the 1878-map shore to today's coast, extra track lines multiply on 'more tracks were laid', and the embankment sinks under the fill to a dashed outline. Water stays east of today's coast, so the whole bay is never shown filled. The station footprint stays fixed. The fill settles during the paragraph gap.",
+   "sound": "Narration: Then land was reclaimed, more tracks were laid, and the wall was buried.",
+   "verify": "Picture matches story.json for this shot; cut lands 5 frames after \"Then\" begins."
+  },
+  {
+   "shot": "dig-2019",
+   "cut": 1311,
+   "transitionIn": "cut",
+   "action": "payoff",
+   "camera": "Card: 'April 2019'. Ground level on a construction site near Shinagawa Station, where a short run of dressed stone shows through the soil (only part of the wall). Labelled illustrative, with no named finder. The figure peers over the hoarding. Do not show the No. 7 bridge yet.",
+   "sound": "Narration: In April 2019, construction near Shinagawa Station uncovered part of the old stone wall.",
+   "verify": "Picture matches story.json for this shot; cut lands 5 frames after \"In\" begins."
+  },
+  {
+   "shot": "excavation-overhead",
+   "cut": 1467,
+   "transitionIn": "cut",
+   "action": "payoff",
+   "camera": "Overhead of the dig, tagged 'Reconstruction' unless licensed photos are used. The card '2020 · full excavation (Minato City)' sits over the long north-south wall while 'A full excavation' is spoken, then clears. The camera settles on the No. 7 bridge, matched to the Agency's photo 2 and the Minato flyer's photo 2: stone abutments on either side of a channel, wooden pile stubs and a few puddles, with the deck gone. An undated label, 'No. 7 bridge', lands on 'bridge number seven'.",
+   "sound": "Narration: A full excavation then revealed one of those gaps, bridge number seven.",
+   "verify": "Picture matches story.json for this shot; cut lands 5 frames after \"A\" begins."
+  },
+  {
+   "shot": "excavation-plan-card",
+   "cut": 1590,
+   "transitionIn": "cut",
+   "action": "payoff",
+   "camera": "The same overhead holds. Small card: 'Spring 2028 · planned (news report, Oct 2026)'. Nothing is shown as already on display, and none of the stretches reburied in 2026 appears.",
+   "sound": "Narration: It's planned to go on show in spring 2028.",
+   "verify": "Picture matches story.json for this shot; cut lands 5 frames after \"It's\" begins."
+  },
+  {
+   "shot": "gap-today",
+   "cut": 1668,
+   "transitionIn": "cut",
+   "action": "payoff",
+   "camera": "Closing image. Cut about 5 frames after 'The gap' begins. The same No. 7 gap as frame 0, at the same low eye height (the old waterline) and a matched angle: dry dressed-stone abutments in an excavation behind works hoarding, glass towers beside them, and a present-day JR train passing behind on today's tracks. Small tags: 'Illustration' and 'National historic site since 2021'. No finished display, visitors or paths. The figure walks into the gap along the path the fishing boat took.",
+   "sound": "Narration: The gap the locals asked for is dry now.",
+   "verify": "Picture matches story.json for this shot; cut lands 5 frames after \"The\" begins."
+  },
+  {
+   "shot": "where-the-sea-was",
+   "cut": 1745,
+   "transitionIn": "cut",
+   "action": "payoff",
+   "camera": "At ground level, the figure turns to look where the sea used to be: towers and filled land, with no water in view. Avoid any wide or aerial framing that would suggest the whole bay was filled. The camera settles during the short pause before 'and then the land came out to meet it'. The last word lands at about 65.8 s, followed by a silent final hold of about 3.8 s to about 69.6 s, with slack to 72 s.",
+   "sound": "Narration: Japan's first railway went to sea because it couldn't get the land, and then the land came out to meet it.",
+   "verify": "Picture matches story.json for this shot; cut lands 5 frames after \"Japan's\" begins."
+  }
+ ],
+ "phrases": [
+  {
+   "start": 69,
+   "end": 127,
+   "text": "Japan's first railway,"
+  },
+  {
+   "start": 127,
+   "end": 165,
+   "text": "Shimbashi to Yokohama,"
+  },
+  {
+   "start": 165,
+   "end": 215,
+   "text": "1872."
+  },
+  {
+   "start": 215,
+   "end": 254,
+   "text": "The shore's right there."
+  },
+  {
+   "start": 260,
+   "end": 282,
+   "text": "Why put it on a wall",
+   "y": 270
+  },
+  {
+   "start": 282,
+   "end": 310,
+   "text": "in the sea?",
+   "y": 270
+  },
+  {
+   "start": 316,
+   "end": 338,
+   "text": "Shorter?",
+   "y": 270
+  },
+  {
+   "start": 338,
+   "end": 357,
+   "text": "Cheaper?",
+   "y": 270
+  },
+  {
+   "start": 357,
+   "end": 398,
+   "text": "Or just showing off?",
+   "y": 270
+  },
+  {
+   "start": 409,
+   "end": 426,
+   "text": "But look what lined",
+   "y": 548
+  },
+  {
+   "start": 426,
+   "end": 455,
+   "text": "the shore.",
+   "y": 548
+  },
+  {
+   "start": 455,
+   "end": 469,
+   "text": "The former",
+   "y": 548
+  },
+  {
+   "start": 469,
+   "end": 493,
+   "text": "Satsuma estate,",
+   "y": 548
+  },
+  {
+   "start": 493,
+   "end": 556,
+   "text": "and Ministry of War land.",
+   "y": 548
+  },
+  {
+   "start": 556,
+   "end": 593,
+   "text": "Both hard to get.",
+   "y": 548
+  },
+  {
+   "start": 593,
+   "end": 607,
+   "text": "According to",
+   "y": 548
+  },
+  {
+   "start": 607,
+   "end": 650,
+   "text": "Minato City's museum,",
+   "y": 548
+  },
+  {
+   "start": 650,
+   "end": 676,
+   "text": "the Ministry refused",
+   "y": 548
+  },
+  {
+   "start": 676,
+   "end": 695,
+   "text": "to hand over",
+   "y": 548
+  },
+  {
+   "start": 695,
+   "end": 727,
+   "text": "the Takanawa land,",
+   "y": 548
+  },
+  {
+   "start": 727,
+   "end": 775,
+   "text": "citing national defence.",
+   "y": 548
+  },
+  {
+   "start": 775,
+   "end": 810,
+   "text": "So from near Tamachi",
+   "y": 548
+  },
+  {
+   "start": 810,
+   "end": 842,
+   "text": "to Shinagawa,",
+   "y": 548
+  },
+  {
+   "start": 842,
+   "end": 878,
+   "text": "about 2.7 kilometres",
+   "y": 548
+  },
+  {
+   "start": 878,
+   "end": 920,
+   "text": "of the line went to sea.",
+   "y": 548
+  },
+  {
+   "start": 920,
+   "end": 962,
+   "text": "One railway pioneer",
+   "y": 548
+  },
+  {
+   "start": 962,
+   "end": 983,
+   "text": "later credited",
+   "y": 548
+  },
+  {
+   "start": 983,
+   "end": 1003,
+   "text": "the sea route",
+   "y": 548
+  },
+  {
+   "start": 1003,
+   "end": 1034,
+   "text": "to a bold decision",
+   "y": 548
+  },
+  {
+   "start": 1034,
+   "end": 1081,
+   "text": "by Okuma Shigenobu.",
+   "y": 548
+  },
+  {
+   "start": 1086,
+   "end": 1103,
+   "text": "And the locals?",
+   "y": 250
+  },
+  {
+   "start": 1114,
+   "end": 1133,
+   "text": "They asked for gaps,"
+  },
+  {
+   "start": 1133,
+   "end": 1154,
+   "text": "so their boats"
+  },
+  {
+   "start": 1154,
+   "end": 1182,
+   "text": "could pass."
+  },
+  {
+   "start": 1189,
+   "end": 1225,
+   "text": "Then land was reclaimed,",
+   "y": 548
+  },
+  {
+   "start": 1225,
+   "end": 1262,
+   "text": "more tracks were laid,",
+   "y": 548
+  },
+  {
+   "start": 1262,
+   "end": 1303,
+   "text": "and the wall was buried.",
+   "y": 548
+  },
+  {
+   "start": 1311,
+   "end": 1352,
+   "text": "In April 2019,"
+  },
+  {
+   "start": 1352,
+   "end": 1369,
+   "text": "construction near"
+  },
+  {
+   "start": 1369,
+   "end": 1391,
+   "text": "Shinagawa Station"
+  },
+  {
+   "start": 1391,
+   "end": 1421,
+   "text": "uncovered part"
+  },
+  {
+   "start": 1421,
+   "end": 1462,
+   "text": "of the old stone wall."
+  },
+  {
+   "start": 1462,
+   "end": 1488,
+   "text": "A full excavation"
+  },
+  {
+   "start": 1488,
+   "end": 1507,
+   "text": "then revealed"
+  },
+  {
+   "start": 1507,
+   "end": 1551,
+   "text": "one of those gaps,"
+  },
+  {
+   "start": 1551,
+   "end": 1585,
+   "text": "bridge number seven."
+  },
+  {
+   "start": 1585,
+   "end": 1604,
+   "text": "It's planned to go"
+  },
+  {
+   "start": 1604,
+   "end": 1663,
+   "text": "on show in spring 2028."
+  },
+  {
+   "start": 1668,
+   "end": 1683,
+   "text": "The gap the locals",
+   "y": 300
+  },
+  {
+   "start": 1683,
+   "end": 1740,
+   "text": "asked for is dry now.",
+   "y": 300
+  },
+  {
+   "start": 1740,
+   "end": 1775,
+   "text": "Japan's first railway",
+   "y": 300
+  },
+  {
+   "start": 1775,
+   "end": 1795,
+   "text": "went to sea",
+   "y": 300
+  },
+  {
+   "start": 1795,
+   "end": 1820,
+   "text": "because it couldn't",
+   "y": 300
+  },
+  {
+   "start": 1820,
+   "end": 1851,
+   "text": "get the land,",
+   "y": 300
+  },
+  {
+   "start": 1851,
+   "end": 1881,
+   "text": "and then the land",
+   "y": 300
+  },
+  {
+   "start": 1881,
+   "end": 1918,
+   "text": "came out to meet it.",
+   "y": 300
+  }
+ ],
+ "review": [
+  {
+   "start": 0,
+   "end": 220,
+   "continuous": true,
+   "sightlines": [
+    "train"
+   ],
+   "note": "Frame 0: the train on the wall and the boat sliding toward the No. 7 gap."
+  },
+  {
+   "start": 1114,
+   "end": 1189,
+   "continuous": true,
+   "sightlines": [
+    "boat"
+   ],
+   "note": "The frame-0 boat passes under the No. 7 deck."
+  },
+  {
+   "start": 1189,
+   "end": 1311,
+   "continuous": true,
+   "sightlines": [
+    "line",
+    "shore"
+   ],
+   "note": "Decisive change: the 1880s sea fills to today's coast and the line is buried."
+  },
+  {
+   "start": 321,
+   "end": 338,
+   "gesture": {
+    "id": "guide",
+    "kind": "point",
+    "target": "wall",
+    "active": [
+     321,
+     338
+    ]
+   },
+   "note": "'Shorter?': the onlooker points at the wall line across the water."
+  },
+  {
+   "start": 1668,
+   "end": 1745,
+   "continuous": true,
+   "sightlines": [
+    "figure",
+    "gap"
+   ],
+   "note": "Payoff: the dry gap at the frame-0 camera; the onlooker walks in."
+  }
+ ],
+ "world": {
+  "look": "toon",
+  "place": "Takanawa Embankment (高輪築堤), the sea embankment of the Shimbashi–Yokohama railway between north of present-day Tamachi Station and the old Shinagawa station, Minato City, Tokyo; present-day scenes at the Takanawa Gateway redevelopment on the same site",
+  "period": "1872 (opening of the line) for the sea scenes; 2019–2026 for the excavation and present-day scenes",
+  "date": "1872-10-14",
+  "time": "09:40",
+  "sun": {
+   "elevation": 37.1,
+   "azimuth": 139.6
+  },
+  "scale": "metre",
+  "reference": "Layout: Utagawa Hiroshige III triptych of the line at Takanawa (about 1872-73; thought to show the same-design No. 8 bridge), Hiroshige III 1878 Takanawa moonlight print, Agency for Cultural Affairs page and figures, Minato City Board of Education flyers 04/05 and the booklet '概説 高輪築堤' (sections, photos), JR East 1:10 model photo (Impress 2026), Commons original-form photo of locomotive No. 1 (JGR-150SL original), CC0 site photos of the No. 7 works, Apr-Nov 2026 (白眉の騎士). Map: GSI Meiji-period lowland tiles, OSM (ODbL), Agency 1878 map. Dimensions: projects/japan-train-facts/01-takanawa/world-research.json.",
+  "reconstruction": "Reconstructed or estimated: embankment land face and grass slope, sea level and tide (TP 0), wave-break pile top height, No. 7 deck soffit (about TP +2.2) and girder material (dark, uncaptioned), railing proportions, locomotive livery (museum's founding-era green with yellow lining) and width, coach body (1872 open-platform type, dimensions undocumented), boat type (generic Edo-Bay temma), Tokaido road width (10 m), roadside houses, plateau woods, Daiba silhouettes, telegraph pole spacing, present-day hoarding and the uncovered No. 7 at the closed works site.",
+  "assets": [
+   {
+    "id": "kloofendal_38d_partly_cloudy_puresky",
+    "kind": "hdri",
+    "name": "Kloofendal 38d Partly Cloudy (Pure Sky)",
+    "source": "https://polyhaven.com/a/kloofendal_38d_partly_cloudy_puresky",
+    "license": "CC0-1.0",
+    "author": "Greg Zaal, Jarod Guest",
+    "resolution": "2k",
+    "files": [
+     {
+      "path": "assets/world/kloofendal_38d_partly_cloudy_puresky/kloofendal_38d_partly_cloudy_puresky_2k.hdr",
+      "role": "environment",
+      "md5": "38ee83ed18b97311af058e41056999ea"
+     }
+    ]
+   },
+   {
+    "id": "japanese_stone_wall",
+    "kind": "surface",
+    "name": "Japanese Stone Wall",
+    "source": "https://polyhaven.com/a/japanese_stone_wall",
+    "license": "CC0-1.0",
+    "author": "Rico Cilliers, Charlotte Baglioni, Dario Barresi",
+    "resolution": "1k",
+    "files": [
+     {
+      "path": "assets/world/japanese_stone_wall/japanese_stone_wall_diff_1k.jpg",
+      "role": "color",
+      "md5": "b4c088dad912242317866f042ccb83ab"
+     },
+     {
+      "path": "assets/world/japanese_stone_wall/japanese_stone_wall_nor_gl_1k.jpg",
+      "role": "normal",
+      "md5": "355bca794dc19b91e5065136baeaf1f2"
+     },
+     {
+      "path": "assets/world/japanese_stone_wall/japanese_stone_wall_arm_1k.jpg",
+      "role": "arm",
+      "md5": "fd0559b78dfb0e32fab446b75602ac9e"
+     }
+    ]
+   },
+   {
+    "id": "damp_beach_sand",
+    "kind": "surface",
+    "name": "Damp Beach Sand",
+    "source": "https://polyhaven.com/a/damp_beach_sand",
+    "license": "CC0-1.0",
+    "author": "Dimitrios Savva",
+    "resolution": "1k",
+    "files": [
+     {
+      "path": "assets/world/damp_beach_sand/damp_beach_sand_diff_1k.jpg",
+      "role": "color",
+      "md5": "7914af7bb383c00889e0838edd85f1a0"
+     },
+     {
+      "path": "assets/world/damp_beach_sand/damp_beach_sand_nor_gl_1k.jpg",
+      "role": "normal",
+      "md5": "7d27a3d1448b7b407a8644b32ee19fbc"
+     },
+     {
+      "path": "assets/world/damp_beach_sand/damp_beach_sand_arm_1k.jpg",
+      "role": "arm",
+      "md5": "8f79f014e0401f6e1c8d2c71ebbbbc82"
+     }
+    ]
+   },
+   {
+    "id": "grass_ground",
+    "kind": "surface",
+    "name": "Grass Ground",
+    "source": "https://polyhaven.com/a/grass_ground",
+    "license": "CC0-1.0",
+    "author": "Charlotte Baglioni",
+    "resolution": "1k",
+    "files": [
+     {
+      "path": "assets/world/grass_ground/grass_ground_diff_1k.jpg",
+      "role": "color",
+      "md5": "299047258586c762735b7284d3c662c3"
+     },
+     {
+      "path": "assets/world/grass_ground/grass_ground_nor_gl_1k.jpg",
+      "role": "normal",
+      "md5": "d518c5b2af6f2c0297bc807b351f511f"
+     },
+     {
+      "path": "assets/world/grass_ground/grass_ground_arm_1k.jpg",
+      "role": "arm",
+      "md5": "e0499d084eaddc110671ebfee26bd941"
+     }
+    ]
+   },
+   {
+    "id": "wood_planks_grey",
+    "kind": "surface",
+    "name": "Wood Planks Grey",
+    "source": "https://polyhaven.com/a/wood_planks_grey",
+    "license": "CC0-1.0",
+    "author": "Rob Tuytel",
+    "resolution": "1k",
+    "files": [
+     {
+      "path": "assets/world/wood_planks_grey/wood_planks_grey_diff_1k.jpg",
+      "role": "color",
+      "md5": "f2b4a70fed329c13850917c5f2d1498c"
+     },
+     {
+      "path": "assets/world/wood_planks_grey/wood_planks_grey_nor_gl_1k.jpg",
+      "role": "normal",
+      "md5": "fe633ea606ac22b732d4204a7fa52b03"
+     },
+     {
+      "path": "assets/world/wood_planks_grey/wood_planks_grey_arm_1k.jpg",
+      "role": "arm",
+      "md5": "2da2c5b43105bd0b1bcc8712e8164406"
+     }
+    ]
+   },
+   {
+    "id": "gravel_stones",
+    "kind": "surface",
+    "name": "Gravel Stones",
+    "source": "https://polyhaven.com/a/gravel_stones",
+    "license": "CC0-1.0",
+    "author": "Amal Kumar",
+    "resolution": "1k",
+    "files": [
+     {
+      "path": "assets/world/gravel_stones/gravel_stones_diff_1k.jpg",
+      "role": "color",
+      "md5": "0e04ba65c86cbc55554877bad6a40354"
+     },
+     {
+      "path": "assets/world/gravel_stones/gravel_stones_nor_gl_1k.jpg",
+      "role": "normal",
+      "md5": "ae11c45b9bf93346c4b521ab02ec165d"
+     },
+     {
+      "path": "assets/world/gravel_stones/gravel_stones_arm_1k.jpg",
+      "role": "arm",
+      "md5": "c59176ad39cf572390a45463d94bc789"
+     }
+    ]
+   },
+   {
+    "id": "grey_roof_tiles",
+    "kind": "surface",
+    "name": "Grey Roof Tiles",
+    "source": "https://polyhaven.com/a/grey_roof_tiles",
+    "license": "CC0-1.0",
+    "author": "Rob Tuytel",
+    "resolution": "1k",
+    "files": [
+     {
+      "path": "assets/world/grey_roof_tiles/grey_roof_tiles_diff_1k.jpg",
+      "role": "color",
+      "md5": "9a0d2c1ca66e79972c7c35cefa238cf7"
+     },
+     {
+      "path": "assets/world/grey_roof_tiles/grey_roof_tiles_nor_gl_1k.jpg",
+      "role": "normal",
+      "md5": "95003919cdb2fcb2f499594bdf0ee827"
+     },
+     {
+      "path": "assets/world/grey_roof_tiles/grey_roof_tiles_arm_1k.jpg",
+      "role": "arm",
+      "md5": "9c7eefaca8e99854cb1a3dc2d999ee9b"
+     }
+    ]
+   },
+   {
+    "id": "clay_plaster",
+    "kind": "surface",
+    "name": "Clay Plaster",
+    "source": "https://polyhaven.com/a/clay_plaster",
+    "license": "CC0-1.0",
+    "author": "Amal Kumar",
+    "resolution": "1k",
+    "files": [
+     {
+      "path": "assets/world/clay_plaster/clay_plaster_diff_1k.jpg",
+      "role": "color",
+      "md5": "aab6ac83dcf134a370279825de143c26"
+     },
+     {
+      "path": "assets/world/clay_plaster/clay_plaster_nor_gl_1k.jpg",
+      "role": "normal",
+      "md5": "82e9cc526a00b3b8fddf7e43c40bdb38"
+     },
+     {
+      "path": "assets/world/clay_plaster/clay_plaster_arm_1k.jpg",
+      "role": "arm",
+      "md5": "55fabcbfc3c70876b9101345b8e1f0ac"
+     }
+    ]
+   },
+   {
+    "id": "japanese_wooden_wall",
+    "kind": "surface",
+    "name": "Japanese Wooden Wall",
+    "source": "https://polyhaven.com/a/japanese_wooden_wall",
+    "license": "CC0-1.0",
+    "author": "Charlotte Baglioni",
+    "resolution": "1k",
+    "files": [
+     {
+      "path": "assets/world/japanese_wooden_wall/japanese_wooden_wall_diff_1k.jpg",
+      "role": "color",
+      "md5": "6a83e4b8c7a42ef136a7b04af01b84aa"
+     },
+     {
+      "path": "assets/world/japanese_wooden_wall/japanese_wooden_wall_nor_gl_1k.jpg",
+      "role": "normal",
+      "md5": "5fba804b96d57059ebd9a0f6f57cfff7"
+     },
+     {
+      "path": "assets/world/japanese_wooden_wall/japanese_wooden_wall_arm_1k.jpg",
+      "role": "arm",
+      "md5": "d9ccb2690c361aa552b10fb16a038248"
+     }
+    ]
+   },
+   {
+    "id": "dirt",
+    "kind": "surface",
+    "name": "Dirt",
+    "source": "https://polyhaven.com/a/dirt",
+    "license": "CC0-1.0",
+    "author": "Charlotte Baglioni",
+    "resolution": "1k",
+    "files": [
+     {
+      "path": "assets/world/dirt/dirt_diff_1k.jpg",
+      "role": "color",
+      "md5": "cb37e24797597b1dd1ae3819fa80f076"
+     },
+     {
+      "path": "assets/world/dirt/dirt_nor_gl_1k.jpg",
+      "role": "normal",
+      "md5": "362610edf09fd31735958eecec823a84"
+     },
+     {
+      "path": "assets/world/dirt/dirt_arm_1k.jpg",
+      "role": "arm",
+      "md5": "b734c3c74da00491da65aff33cd06d2e"
+     }
+    ]
+   },
+   {
+    "id": "excavated_soil_wall",
+    "kind": "surface",
+    "name": "Excavated Soil Wall",
+    "source": "https://polyhaven.com/a/excavated_soil_wall",
+    "license": "CC0-1.0",
+    "author": "Amal Kumar",
+    "resolution": "1k",
+    "files": [
+     {
+      "path": "assets/world/excavated_soil_wall/excavated_soil_wall_diff_1k.jpg",
+      "role": "color",
+      "md5": "d54b94d47cbe687a0a41853b2f9b29db"
+     },
+     {
+      "path": "assets/world/excavated_soil_wall/excavated_soil_wall_nor_gl_1k.jpg",
+      "role": "normal",
+      "md5": "102de7c8d31a1c845082b8163e85938a"
+     },
+     {
+      "path": "assets/world/excavated_soil_wall/excavated_soil_wall_arm_1k.jpg",
+      "role": "arm",
+      "md5": "c03807366ae4e93ef2fd40f75d11bc59"
+     }
+    ]
+   },
+   {
+    "id": "brown_mud_02",
+    "kind": "surface",
+    "name": "Brown Mud 02",
+    "source": "https://polyhaven.com/a/brown_mud_02",
+    "license": "CC0-1.0",
+    "author": "Rob Tuytel",
+    "resolution": "1k",
+    "files": [
+     {
+      "path": "assets/world/brown_mud_02/brown_mud_02_diff_1k.jpg",
+      "role": "color",
+      "md5": "c3842f023e11a08c8cf521c947ce08c8"
+     },
+     {
+      "path": "assets/world/brown_mud_02/brown_mud_02_nor_gl_1k.jpg",
+      "role": "normal",
+      "md5": "880720109b4fe95652137b2243e41ca4"
+     },
+     {
+      "path": "assets/world/brown_mud_02/brown_mud_02_arm_1k.jpg",
+      "role": "arm",
+      "md5": "286d4937781fe2b10c563106a2d6b817"
+     }
+    ]
+   },
+   {
+    "id": "concrete_wall_009",
+    "kind": "surface",
+    "name": "Concrete Wall 009",
+    "source": "https://polyhaven.com/a/concrete_wall_009",
+    "license": "CC0-1.0",
+    "author": "Charlotte Baglioni",
+    "resolution": "1k",
+    "files": [
+     {
+      "path": "assets/world/concrete_wall_009/concrete_wall_009_diff_1k.jpg",
+      "role": "color",
+      "md5": "183930f83ca9b70797b1226833d64bf3"
+     },
+     {
+      "path": "assets/world/concrete_wall_009/concrete_wall_009_nor_gl_1k.jpg",
+      "role": "normal",
+      "md5": "68c543079c71fd14e9f0b38b126eb116"
+     },
+     {
+      "path": "assets/world/concrete_wall_009/concrete_wall_009_arm_1k.jpg",
+      "role": "arm",
+      "md5": "c904f122ef2a61f06b0d71b0c5ba6a85"
+     }
+    ]
+   },
+   {
+    "id": "corrugated_iron_03",
+    "kind": "surface",
+    "name": "Corrugated Iron 03",
+    "source": "https://polyhaven.com/a/corrugated_iron_03",
+    "license": "CC0-1.0",
+    "author": "Charlotte Baglioni",
+    "resolution": "1k",
+    "files": [
+     {
+      "path": "assets/world/corrugated_iron_03/corrugated_iron_03_diff_1k.jpg",
+      "role": "color",
+      "md5": "e066ab142176aee5e974f86c0463c02c"
+     },
+     {
+      "path": "assets/world/corrugated_iron_03/corrugated_iron_03_nor_gl_1k.jpg",
+      "role": "normal",
+      "md5": "0e32aa6a9b361b237c0faf236f0cbdec"
+     },
+     {
+      "path": "assets/world/corrugated_iron_03/corrugated_iron_03_arm_1k.jpg",
+      "role": "arm",
+      "md5": "d05e31d030df0fefb776ed2fabd83637"
+     }
+    ]
+   },
+   {
+    "id": "asphalt_02",
+    "kind": "surface",
+    "name": "Asphalt 02",
+    "source": "https://polyhaven.com/a/asphalt_02",
+    "license": "CC0-1.0",
+    "author": "Rob Tuytel",
+    "resolution": "1k",
+    "files": [
+     {
+      "path": "assets/world/asphalt_02/asphalt_02_diff_1k.jpg",
+      "role": "color",
+      "md5": "fa19772d4817754c3efab708c651f5a8"
+     },
+     {
+      "path": "assets/world/asphalt_02/asphalt_02_nor_gl_1k.jpg",
+      "role": "normal",
+      "md5": "338da8de636ea36133170578cac82e8e"
+     },
+     {
+      "path": "assets/world/asphalt_02/asphalt_02_arm_1k.jpg",
+      "role": "arm",
+      "md5": "33820445f43af5e5ee484674b6939271"
+     }
+    ]
+   },
+   {
+    "id": "exterior_wall_cladding_03",
+    "kind": "surface",
+    "name": "Exterior Wall Cladding 03",
+    "source": "https://polyhaven.com/a/exterior_wall_cladding_03",
+    "license": "CC0-1.0",
+    "author": "Charlotte Baglioni",
+    "resolution": "1k",
+    "files": [
+     {
+      "path": "assets/world/exterior_wall_cladding_03/exterior_wall_cladding_03_diff_1k.jpg",
+      "role": "color",
+      "md5": "b8373b399ccea7430d404ea424fc6cad"
+     },
+     {
+      "path": "assets/world/exterior_wall_cladding_03/exterior_wall_cladding_03_nor_gl_1k.jpg",
+      "role": "normal",
+      "md5": "e03dba02e0b84bde814ce11f17863e2c"
+     },
+     {
+      "path": "assets/world/exterior_wall_cladding_03/exterior_wall_cladding_03_arm_1k.jpg",
+      "role": "arm",
+      "md5": "604a0cc67566cb8f19bab1d95f801f24"
+     }
+    ]
+   },
+   {
+    "id": "mossy_stone_wall",
+    "kind": "surface",
+    "name": "Mossy Stone Wall",
+    "source": "https://polyhaven.com/a/mossy_stone_wall",
+    "license": "CC0-1.0",
+    "author": "Amal Kumar",
+    "resolution": "1k",
+    "files": [
+     {
+      "path": "assets/world/mossy_stone_wall/mossy_stone_wall_diff_1k.jpg",
+      "role": "color",
+      "md5": "ae70425d2aec4b8f454dc1762c1ec881"
+     },
+     {
+      "path": "assets/world/mossy_stone_wall/mossy_stone_wall_nor_gl_1k.jpg",
+      "role": "normal",
+      "md5": "e7e6c0318498ddb0bc0ece957ee2d86d"
+     },
+     {
+      "path": "assets/world/mossy_stone_wall/mossy_stone_wall_arm_1k.jpg",
+      "role": "arm",
+      "md5": "4a343a3de5134ef04f38dab2495d4e20"
+     }
+    ]
+   },
+   {
+    "id": "modular_wooden_pier",
+    "kind": "model",
+    "name": "Modular Wooden Pier",
+    "source": "https://polyhaven.com/a/modular_wooden_pier",
+    "license": "CC0-1.0",
+    "author": "Rico Cilliers",
+    "resolution": "1k",
+    "files": [
+     {
+      "path": "assets/world/modular_wooden_pier/modular_wooden_pier_1k.gltf",
+      "role": "model",
+      "md5": "5a5c75c7711b8804c680970a60bd382f"
+     },
+     {
+      "path": "assets/world/modular_wooden_pier/textures/modular_wooden_pier_poles_arm_1k.jpg",
+      "role": "texture",
+      "md5": "feb305e6fc0f59f48c57e0e5e591b637"
+     },
+     {
+      "path": "assets/world/modular_wooden_pier/modular_wooden_pier.bin",
+      "role": "buffer",
+      "md5": "dbdbeca4676a3012a64b4daa75d1f97c"
+     },
+     {
+      "path": "assets/world/modular_wooden_pier/textures/modular_wooden_pier_planks_arm_1k.jpg",
+      "role": "texture",
+      "md5": "e6ffdf7314cc015aaa5c0899326b42a7"
+     },
+     {
+      "path": "assets/world/modular_wooden_pier/textures/modular_wooden_pier_planks_diff_1k.jpg",
+      "role": "texture",
+      "md5": "f3fef39b0ec16e4006678c846d3601ab"
+     },
+     {
+      "path": "assets/world/modular_wooden_pier/textures/modular_wooden_pier_poles_diff_1k.jpg",
+      "role": "texture",
+      "md5": "7aade157e5892017ee86a6e13074b727"
+     },
+     {
+      "path": "assets/world/modular_wooden_pier/textures/modular_wooden_pier_poles_nor_gl_1k.jpg",
+      "role": "texture",
+      "md5": "2a6f536ed9057bb8e2a813b7755cc534"
+     },
+     {
+      "path": "assets/world/modular_wooden_pier/textures/modular_wooden_pier_planks_nor_gl_1k.jpg",
+      "role": "texture",
+      "md5": "b752108fe7504d5dd4ae0f4701b1218b"
+     }
+    ]
+   },
+   {
+    "id": "coast_rocks_05",
+    "kind": "model",
+    "name": "Coast Rocks 05",
+    "source": "https://polyhaven.com/a/coast_rocks_05",
+    "license": "CC0-1.0",
+    "author": "Rob Tuytel",
+    "resolution": "1k",
+    "files": [
+     {
+      "path": "assets/world/coast_rocks_05/coast_rocks_05_1k.gltf",
+      "role": "model",
+      "md5": "4d4e9186fe053d2385913fd2bf7eddd9"
+     },
+     {
+      "path": "assets/world/coast_rocks_05/textures/coast_rocks_05_arm_1k.jpg",
+      "role": "texture",
+      "md5": "e1254e9d26745f5d06e7a266a1231360"
+     },
+     {
+      "path": "assets/world/coast_rocks_05/coast_rocks_05.bin",
+      "role": "buffer",
+      "md5": "9d4e639dd13128e96335a5d9828b3f47"
+     },
+     {
+      "path": "assets/world/coast_rocks_05/textures/coast_rocks_05_nor_gl_1k.jpg",
+      "role": "texture",
+      "md5": "e5f4c65b6fafd54885044cb25a783265"
+     },
+     {
+      "path": "assets/world/coast_rocks_05/textures/coast_rocks_05_diff_1k.jpg",
+      "role": "texture",
+      "md5": "f2b66bad46855efa031e21aa392f4349"
+     }
+    ]
+   },
+   {
+    "id": "rock_moss_set_01",
+    "kind": "model",
+    "name": "Rock Moss Set 01",
+    "source": "https://polyhaven.com/a/rock_moss_set_01",
+    "license": "CC0-1.0",
+    "author": "Kless Gyzen",
+    "resolution": "1k",
+    "files": [
+     {
+      "path": "assets/world/rock_moss_set_01/rock_moss_set_01_1k.gltf",
+      "role": "model",
+      "md5": "75113cc1c21806cca5d8badad4737af7"
+     },
+     {
+      "path": "assets/world/rock_moss_set_01/textures/rock_moss_set_01_nor_gl_1k.jpg",
+      "role": "texture",
+      "md5": "eb7ebd31ad08e78d0497900652ff1568"
+     },
+     {
+      "path": "assets/world/rock_moss_set_01/rock_moss_set_01.bin",
+      "role": "buffer",
+      "md5": "207a51c9f56d34732e9814bbf9cc07b1"
+     },
+     {
+      "path": "assets/world/rock_moss_set_01/textures/rock_moss_set_01_rough_1k.jpg",
+      "role": "texture",
+      "md5": "ed9d8a2c863262f76f881346e8047c6a"
+     },
+     {
+      "path": "assets/world/rock_moss_set_01/textures/rock_moss_set_01_diff_1k.jpg",
+      "role": "texture",
+      "md5": "b8742301e6b4bc5683d2de712e83f772"
+     }
+    ]
+   },
+   {
+    "id": "grass_medium_01",
+    "kind": "model",
+    "name": "Grass Medium 01",
+    "source": "https://polyhaven.com/a/grass_medium_01",
+    "license": "CC0-1.0",
+    "author": "Rob Tuytel, Rico Cilliers",
+    "resolution": "1k",
+    "files": [
+     {
+      "path": "assets/world/grass_medium_01/grass_medium_01_1k.gltf",
+      "role": "model",
+      "md5": "28dd8247f3faa749bf87a0b84be01e7e"
+     },
+     {
+      "path": "assets/world/grass_medium_01/textures/grass_medium_01_nor_gl_1k.jpg",
+      "role": "texture",
+      "md5": "fcf43dd1253f56e4c361079f34155c37"
+     },
+     {
+      "path": "assets/world/grass_medium_01/textures/grass_medium_01_diff_1k.jpg",
+      "role": "texture",
+      "md5": "6b18ed50d776fd20c1304d9994bd764e"
+     },
+     {
+      "path": "assets/world/grass_medium_01/textures/grass_medium_01_arm_1k.jpg",
+      "role": "texture",
+      "md5": "37ed2730a507b681af2e9f9f7ef3ae5e"
+     },
+     {
+      "path": "assets/world/grass_medium_01/grass_medium_01.bin",
+      "role": "buffer",
+      "md5": "e0527a0561c2dae5b7b5c1b478d8c6bf"
+     }
+    ]
+   },
+   {
+    "id": "shrub_02",
+    "kind": "model",
+    "name": "Shrub 02",
+    "source": "https://polyhaven.com/a/shrub_02",
+    "license": "CC0-1.0",
+    "author": "Rico Cilliers",
+    "resolution": "1k",
+    "files": [
+     {
+      "path": "assets/world/shrub_02/shrub_02_1k.gltf",
+      "role": "model",
+      "md5": "8f7254d279c0c49c0b3edfe260aa5c86"
+     },
+     {
+      "path": "assets/world/shrub_02/textures/shrub_02_arm_1k.jpg",
+      "role": "texture",
+      "md5": "28c218aeb7cab930d99ee16578984241"
+     },
+     {
+      "path": "assets/world/shrub_02/textures/shrub_02_nor_gl_1k.jpg",
+      "role": "texture",
+      "md5": "51a7f2db7e06a207171fd725585241d5"
+     },
+     {
+      "path": "assets/world/shrub_02/shrub_02.bin",
+      "role": "buffer",
+      "md5": "683b5475238310899eac1458520903e6"
+     },
+     {
+      "path": "assets/world/shrub_02/textures/shrub_02_diff_1k.jpg",
+      "role": "texture",
+      "md5": "3f4ae281928de030c7d4e41ad5b88a8b"
+     }
+    ]
+   },
+   {
+    "id": "concrete_road_barrier_02",
+    "kind": "model",
+    "name": "Concrete Road Barrier 02",
+    "source": "https://polyhaven.com/a/concrete_road_barrier_02",
+    "license": "CC0-1.0",
+    "author": "Amal Kumar",
+    "resolution": "1k",
+    "files": [
+     {
+      "path": "assets/world/concrete_road_barrier_02/concrete_road_barrier_02_1k.gltf",
+      "role": "model",
+      "md5": "4e6ba4903224a56a2dc3ce4126529c1e"
+     },
+     {
+      "path": "assets/world/concrete_road_barrier_02/concrete_road_barrier_02.bin",
+      "role": "buffer",
+      "md5": "205f6effdf30936bd1db4ea7d56e179c"
+     },
+     {
+      "path": "assets/world/concrete_road_barrier_02/textures/concrete_road_barrier_02_arm_1k.jpg",
+      "role": "texture",
+      "md5": "1da1c5b70aacf06c2aef3f7fe72d3bda"
+     },
+     {
+      "path": "assets/world/concrete_road_barrier_02/textures/concrete_road_barrier_02_nor_gl_1k.jpg",
+      "role": "texture",
+      "md5": "473dc2f984640804503c500ccf677ae4"
+     },
+     {
+      "path": "assets/world/concrete_road_barrier_02/textures/concrete_road_barrier_02_diff_1k.jpg",
+      "role": "texture",
+      "md5": "f2f6eea94258691bc344441b9e6a15fc"
+     }
+    ]
+   },
+   {
+    "id": "modular_chainlink_fence",
+    "kind": "model",
+    "name": "Modular Chainlink Fence",
+    "source": "https://polyhaven.com/a/modular_chainlink_fence",
+    "license": "CC0-1.0",
+    "author": "James Ray Cock, Amal Kumar",
+    "resolution": "1k",
+    "files": [
+     {
+      "path": "assets/world/modular_chainlink_fence/modular_chainlink_fence_1k.gltf",
+      "role": "model",
+      "md5": "8c8f0c91cf48ba68fb32178bcbd6351a"
+     },
+     {
+      "path": "assets/world/modular_chainlink_fence/modular_chainlink_fence.bin",
+      "role": "buffer",
+      "md5": "953d32ee509142cf2ceb1e6b278b2430"
+     },
+     {
+      "path": "assets/world/modular_chainlink_fence/textures/modular_chainlink_fence_posts_nor_gl_1k.jpg",
+      "role": "texture",
+      "md5": "e6b2e0015cef4bb58487f889efae88bf"
+     },
+     {
+      "path": "assets/world/modular_chainlink_fence/textures/modular_chainlink_fence_wire_arm_1k.jpg",
+      "role": "texture",
+      "md5": "0a53847d3ba9891c9a90c637151684e4"
+     },
+     {
+      "path": "assets/world/modular_chainlink_fence/textures/modular_chainlink_fence_wire_nor_gl_1k.jpg",
+      "role": "texture",
+      "md5": "bd794c542c0843354e0838ff4e05788b"
+     },
+     {
+      "path": "assets/world/modular_chainlink_fence/textures/modular_chainlink_fence_wire_diff_1k.jpg",
+      "role": "texture",
+      "md5": "fa424a20c04764d770826c865635b84c"
+     },
+     {
+      "path": "assets/world/modular_chainlink_fence/textures/modular_chainlink_fence_posts_arm_1k.jpg",
+      "role": "texture",
+      "md5": "839c6fce0c0583e8205b8f9281e853f8"
+     },
+     {
+      "path": "assets/world/modular_chainlink_fence/textures/modular_chainlink_fence_posts_diff_1k.jpg",
+      "role": "texture",
+      "md5": "f36646ffbf9f952747c3d4535b30c24a"
+     }
+    ]
+   },
+   {
+    "id": "facade001",
+    "kind": "surface",
+    "source": "https://ambientcg.com/view?id=Facade001",
+    "license": "CC0",
+    "author": "ambientCG (Lennart Demes)",
+    "files": [
+     {
+      "path": "assets/world/facade001/Facade001_1K-JPG_Color.jpg",
+      "role": "color",
+      "md5": "46a8e3d0b8db6b67cc9e1320ef549cfd"
+     },
+     {
+      "path": "assets/world/facade001/Facade001_1K-JPG_NormalGL.jpg",
+      "role": "normal",
+      "md5": "b0eb413fc41337a83137894641ac50cf"
+     },
+     {
+      "path": "assets/world/facade001/Facade001_1K-JPG_Roughness.jpg",
+      "role": "roughness",
+      "md5": "379bcf99d19c4a52760ba7eaaaee8907"
+     }
+    ]
+   },
+   {
+    "id": "facade005",
+    "kind": "surface",
+    "source": "https://ambientcg.com/view?id=Facade005",
+    "license": "CC0",
+    "author": "ambientCG (Lennart Demes)",
+    "files": [
+     {
+      "path": "assets/world/facade005/Facade005_1K-JPG_Color.jpg",
+      "role": "color",
+      "md5": "fb9e6a629b2683adba17b72e7f64277e"
+     },
+     {
+      "path": "assets/world/facade005/Facade005_1K-JPG_NormalGL.jpg",
+      "role": "normal",
+      "md5": "e24408b468f6dd94cac4d7089c36e6a5"
+     },
+     {
+      "path": "assets/world/facade005/Facade005_1K-JPG_Roughness.jpg",
+      "role": "roughness",
+      "md5": "0950762a72b46b0ecb69591caae10cd8"
+     }
+    ]
+   },
+   {
+    "id": "facade006",
+    "kind": "surface",
+    "source": "https://ambientcg.com/view?id=Facade006",
+    "license": "CC0",
+    "author": "ambientCG (Lennart Demes)",
+    "files": [
+     {
+      "path": "assets/world/facade006/Facade006_1K-JPG_Color.jpg",
+      "role": "color",
+      "md5": "48d957b5b24904dfbbd6419656b242ab"
+     },
+     {
+      "path": "assets/world/facade006/Facade006_1K-JPG_NormalGL.jpg",
+      "role": "normal",
+      "md5": "c3a1d032a185db78c5791d2a2c26442a"
+     },
+     {
+      "path": "assets/world/facade006/Facade006_1K-JPG_Roughness.jpg",
+      "role": "roughness",
+      "md5": "dd2c5b9b8967974cd00f3e79b0e79bb8"
+     }
+    ]
+   },
+   {
+    "id": "facade021a",
+    "kind": "surface",
+    "source": "https://ambientcg.com/view?id=Facade021A",
+    "license": "CC0",
+    "author": "ambientCG (Lennart Demes)",
+    "files": [
+     {
+      "path": "assets/world/facade021a/Facade021A_1K-JPG_Color.jpg",
+      "role": "color",
+      "md5": "2274182bc38f9817b80e074b192d09d5"
+     },
+     {
+      "path": "assets/world/facade021a/Facade021A_1K-JPG_NormalGL.jpg",
+      "role": "normal",
+      "md5": "6c2a959fcc2be55b994017d4e9e6a021"
+     },
+     {
+      "path": "assets/world/facade021a/Facade021A_1K-JPG_Roughness.jpg",
+      "role": "roughness",
+      "md5": "e6cbd9430911cc2abcb3b40c976917c2"
+     }
+    ]
+   }
+  ],
+  "lat": 35.6355,
+  "lon": 139.7405,
+  "utcOffset": "+09:19",
+  "hdri": "kloofendal_38d_partly_cloudy_puresky",
+  "shadow": {
+   "cascades": 3,
+   "far": 300
+  },
+  "north": 23,
+  "toon": {
+   "outline": 2,
+   "ink": "#20192a",
+   "fill": 1
+  }
+ },
+ "editOnsets": true,
+ "mix": {
+  "voice": {
+   "file": "input/narration.mp3",
+   "at": 69
+  },
+  "bed": {
+   "style": "steady",
+   "under": 19
+  },
+  "target": -21,
+  "tolerance": 1,
+  "cues": [
+   {
+    "frame": 8,
+    "synth": "steam",
+    "gain": -14
+   },
+   {
+    "frame": 34,
+    "synth": "whistle",
+    "gain": -20
+   },
+   {
+    "frame": 316,
+    "synth": "pop",
+    "gain": -16
+   },
+   {
+    "frame": 338,
+    "synth": "pop",
+    "gain": -16
+   },
+   {
+    "frame": 366,
+    "synth": "pop",
+    "gain": -16
+   },
+   {
+    "frame": 675,
+    "synth": "clack",
+    "gain": -8
+   },
+   {
+    "frame": 797,
+    "synth": "pencil",
+    "gain": -12
+   },
+   {
+    "frame": 1040,
+    "synth": "ping",
+    "gain": -16
+   },
+   {
+    "frame": 1199,
+    "synth": "strain",
+    "gain": -16
+   },
+   {
+    "frame": 1282,
+    "synth": "rub",
+    "gain": -12
+   },
+   {
+    "frame": 1309,
+    "synth": "click",
+    "gain": -14
+   },
+   {
+    "frame": 1388,
+    "synth": "pop",
+    "gain": -14
+   },
+   {
+    "frame": 1551,
+    "synth": "chime",
+    "gain": -16
+   },
+   {
+    "frame": 1677,
+    "synth": "step",
+    "gain": -14
+   },
+   {
+    "frame": 1690,
+    "synth": "step",
+    "gain": -14
+   },
+   {
+    "frame": 1703,
+    "synth": "step",
+    "gain": -14
+   },
+   {
+    "frame": 1716,
+    "synth": "step",
+    "gain": -14
+   },
+   {
+    "frame": 1868,
+    "synth": "bell",
+    "gain": -16
+   }
+  ]
+ },
+ "proof": {
+  "kind": "event",
+  "question": "Why would Japan's first railway leave dry land and run on a wall in the sea?",
+  "change": "The shoreline and the land around the line over time: the 1880s sea, the embankment offshore, reclamation that buried it, and the dry No. 7 gap today.",
+  "heldConstant": "One locked north-up map frame for all map shots, and one shared camera for frame 0 and the dry gap today (same position, height and lens at the cut).",
+  "result": "Flat land along the Tokaido coast was scarce and the former Satsuma estate and Ministry of War land were hard to acquire, so about 2.7 km of the line was laid on an embankment built in the sea (Agency for Cultural Affairs; Waseda). Minato City's local history museum says the Ministry of War refused to hand over the Takanawa land, citing national defence. Railway pioneer Inoue Masaru later credited Okuma Shigenobu's bold decision. Reclamation and new tracks buried the embankment until construction near Shinagawa Station exposed part of its stone wall in April 2019; the full excavation revealed the No. 7 bridge, one of the gaps left for boats, which is planned to go on show in spring 2028.",
+  "callback": "Opening image — Frame 0, held 2 s, low side view at water level: a small British-built tank locomotive and four-wheel coaches cross a narrow stone-faced causeway with open water on both sides. To the left, a shore of tiled roofs and a green hillside only a short distance away. Under the track, a gap between two dressed-stone abutments, spanned by a timber deck on piers (the No. 7 bridge), with a small fishing boat sliding toward it. The land is right there, yet the train is out in the water. Returning detail — The No. 7 bridge gap with a fishing boat sliding toward it in frame 0 returns at the end as two dry stone abutments in an excavation beside glass towers. The opening left for boats is the part kept in place and planned to go on show.",
+  "limits": "The 1872 bay, train, boat, houses and No. 7 bridge are reconstructions from dimensions and period sources; the landholder parcels are approximate (no surveyed boundaries); \"citing national defence\" is Minato City's paraphrase; which landholder mattered more is debated (Matsuyama 2022), and the closing line holds either way; the reclamation is an undated time-lapse; the 2019 trench, hoarding height and present-day towers are simplified illustrations.",
+  "take": "input/narration.mp3 (Joel, ElevenLabs export 2026-12-22 14:47:16, sha256 4fe2a72fdb04cb772bb30ebc0ad11103c53c4bbef61936c7ee1c8e01b93ff1aa), 61.47 s, used unaltered; voice starts at frame 69.",
+  "words": "Japan's first railway, Shimbashi to Yokohama, 1872. The shore's right there. Why put it on a wall in the sea? Shorter? Cheaper? Or just showing off? But look what lined the shore. The former Satsuma estate, and Ministry of War land. Both hard to get. According to Minato City's museum, the Ministry refused to hand over the Takanawa land, citing national defence. So from near Tamachi to Shinagawa, about 2.7 kilometres of the line went to sea. One railway pioneer later credited the sea route to a bold decision by Okuma Shigenobu. And the locals? They asked for gaps, so their boats could pass. Then land was reclaimed, more tracks were laid, and the wall was buried. In April 2019, construction near Shinagawa Station uncovered part of the old stone wall. A full excavation then revealed one of those gaps, bridge number seven. It's planned to go on show in spring 2028. The gap the locals asked for is dry now. Japan's first railway went to sea because it couldn't get the land, and then the land came out to meet it.",
+  "before": 433,
+  "test": 1199,
+  "after": 1277,
+  "reaction": 1712,
+  "sources": [
+   {
+    "claim": "Japan's first railway ran between Shimbashi and Yokohama and opened in 1872. / The shore was close: the sea embankment ran just off the Tokaido shore road ('The shore's right there'). / Part of the line ran on an embankment built in the sea ('a wall in the sea'). / The former Satsuma estate and Ministry of War land lay along the shore road ('what lined the shore'). / Both holdings were hard to get: the route avoided land that was hard to acquire. / One railway pioneer (named Inoue Masaru on the card) later credited the sea route to a bold decision by Okuma Shigenobu. / Local residents asked for gaps (bridges) in the embankment so their boats could pass. / Card: '2020 · full excavation (Minato City)', over the long north-south wall. / The gap is dry now: where the track ran is no longer sea (map label 'Shore on an 1880s survey map'). / Japan's first railway went to sea because it couldn't get the land.",
+    "publisher": "Agency for Cultural Affairs (文化庁), ぶんかる News 003: 高輪築堤跡（たかなわちくていあと）の史跡指定について",
+    "url": "https://www.bunka.go.jp/prmagazine/rensai/news/news_003.html",
+    "role": "mechanism",
+    "status": "verified",
+    "passage": "1．高輪築堤跡とは, paragraph 1: 明治5年（1872）9月12日、日本初の鉄道が新橋・横浜間に開業しました（この日は新暦10月14日であり、「鉄道の日」になっています）。 / 1．高輪築堤跡とは, caption to 図2 (歌川広重（三代）「東京品川海辺蒸気車鉄道之真景」): 蒸気機関車が海上の築堤を走っている。手前に人、人力車、馬車が見えるのが東海道。築堤の橋の下を船が通っている。 / 1．高輪築堤跡とは, paragraph 1: 東アジア初の鉄道の総延長は約29kmあり、そのうち約2.7kmは、海上に堤を築いてレールを敷き、その上を蒸気機関車が走りました。 / 1．高輪築堤跡とは, paragraph 2: 平坦地の少ない東海道（とうかいどう）沿いには旧薩摩（きゅうさつま）藩邸（はんてい）や兵部省（ひょうぶしょう）の軍用地があったのです（図1）。 / 1．高輪築堤跡とは, paragraph 2: なぜ海の上にレールを敷いたのでしょうか。それは、鉄道用地の取得が困難な地域を避けて鉄道を通すためです。 / 1．高輪築堤跡とは, paragraph 3: “鉄道の父”と称される井上勝（いのうえまさる）（初代鉄道頭（てつどうのかみ）、後の鉄道庁長官）は、鉄道建設に積極的だった大隈重信（おおくましげのぶ）の英断により海の上を線路が通ったと回顧しています。 / 1．高輪築堤跡とは, paragraph after 図2: 築堤に橋を設けて船が通れるようにしたのは、地元住民の要望によるものでした。船が通れないと、築堤が漁師の出漁を妨げてしまうからです。 / 2．発見から保存に至る経緯, paragraph 1: 令和2年（2020）、開発予定地の全面的な発掘調査が港区教育委員会により行われ、南北に長い高輪築堤跡が確認されたのです。 / 1．高輪築堤跡とは, caption to 図1: 図1　明治11年の古地図。現在の線路はすべて海だった。 / 1．高輪築堤跡とは, paragraph 2: それは、鉄道用地の取得が困難な地域を避けて鉄道を通すためです。",
+    "checkedOn": "2026-12-22",
+    "limits": "Only the year is narrated. 9/12 is the old-calendar date (14 October in the new calendar), so never say 12 September. 'First' is the Agency's own 日本初. Do not use its 'East Asia's first'. / No page gives a distance from shore. The closeness is read from the period print and the 1878 map. The print shows the Tokaido busy, so the empty road is staging inside the 'Reconstruction' label. / 'Wall' is figurative. Under 2．発見から保存に至る経緯 the Agency gives the 1872 single-track embankment as about 17.5 m wide and 3.8 m high, so model a broad, low embankment. Avoid 'Asia's first'. / No page gives parcel positions or extents, so the parcels are drawn as approximate with soft edges. In the same paragraph the Agency also cites opposition over the construction budget and scarce flat land. / The Agency gives the two holdings as its explanation for 'areas where railway land was hard to acquire' but does not literally say 'both'; this is a fair reading. The on-screen tag quotes 'hard to acquire' and names the Agency. / This is a recollection reported by the Agency, not quoted or dated, so it is paraphrased only. The card names Inoue, with no portraits. / The openings were bridges; 'gaps' is a plain-English rendering. Card: 'Gaps left at local residents' request'. / The excavation was by the Minato City Board of Education. The 2020 sentence confirms the long embankment and names no bridge, so the card sits over the long wall only and clears before the No. 7 label. / 'Dry' means only that it is no longer at sea, not that it is open to view. The site is a closed works site, so the shot is tagged 'Illustration' with no visitors or display. This 1878 map is the only dated period map read, so the shoreline is not labelled 1872. / This summarises the Agency's 'hard to acquire' and the Minato museum's 'refused', both attributed earlier in the script, and names no single actor. It is not the only factor: the Agency also cites budget opposition and scarce flat land.",
+    "shots": [
+     "causeway-frame0",
+     "shore-road-look",
+     "causeway-shrug",
+     "map-shorelines",
+     "map-landholders",
+     "okuma-card",
+     "embankment-close",
+     "boat-through-gap",
+     "excavation-overhead",
+     "gap-today",
+     "where-the-sea-was"
+    ],
+    "claims": [
+     "c01",
+     "c02",
+     "c03",
+     "c04",
+     "c05",
+     "c09",
+     "c10",
+     "c14",
+     "c17",
+     "c19"
+    ]
+   },
+   {
+    "claim": "According to Minato City's museum, the Ministry of War refused to hand over the Takanawa land, citing national defence. / That refusal is why the section was built in the sea ('So ... went to sea'). / The No. 7 bridge was one of those boat openings ('one of those gaps, bridge number seven'; 'The gap the locals asked for').",
+    "publisher": "Minato City Local History Museum (港区立郷土歴史館), flyer 「高輪築堤出土！」 (early 2021, announcing a 21 March 2021 site tour)",
+    "url": "https://www.minato-rekishi.com/pdf/tikutei_04.pdf",
+    "role": "mechanism",
+    "status": "verified",
+    "passage": "〇高輪築堤とは, paragraph 1: しかし、高輪周辺の土地は国防上必要であるとの理由で兵部省が鉄道当局への引き渡しを拒んだため、本芝から高輪海岸を経て品川停車場に至るまでの約 2.7km の区間は海上に築堤を建造し、その築堤の上に列車を走らせることとしました。 / 〇高輪築堤とは, paragraph 1: 兵部省が鉄道当局への引き渡しを拒んだため、本芝から高輪海岸を経て品川停車場に至るまでの約 2.7km の区間は海上に築堤を建造し / 〇高輪築堤とは, paragraph 2; caption 写真２: 今回発見された第７橋梁を含む第５～第８の４つの橋梁は、この地域の住民が漁業や商売品輸送のための舟を出入りさせられるように設置されたものです。 / 写真２ ４か所に水路のための橋脚が作られています。",
+    "checkedOn": "2026-12-22",
+    "limits": "'The Takanawa land' renders 高輪周辺の土地 (land around Takanawa). The flyer text names no issuer; it is hosted on the museum's official site. Attribute the refusal to the Ministry of War, never to Saigo. / The causal 'So' follows the flyer's own 拒んだため, straight after the attributed line. The Agency gives the broader 'hard to acquire' reason; Waseda says Okuma changed the route after the Ministry refused even surveys. / The sources name abutments (橋台) and piers (橋脚). None says arch or names the deck material, so there is no arch and no 'timber' caption.",
+    "shots": [
+     "causeway-frame0",
+     "map-gate-closes",
+     "map-line-offshore",
+     "boat-through-gap",
+     "excavation-overhead",
+     "gap-today"
+    ],
+    "claims": [
+     "c06",
+     "c07",
+     "c11"
+    ]
+   },
+   {
+    "claim": "From near Tamachi to Shinagawa, about 2.7 kilometres of the roughly 29 km line ran on the sea embankment (spoken: '2.7 kilometres of the line'; caption: 'about 2.7 km of a roughly 29 km line'). / Then land was reclaimed, more tracks were laid, and the embankment was buried. / And then the land came out to meet it: reclamation of Tokyo Bay brought land out over the embankment's line.",
+    "publisher": "Waseda University, Waseda Weekly: 渡邉義浩（早稲田大学歴史館 館長）「大隈重信と高輪築堤」 (page dated 2023/04/20)",
+    "url": "https://www.waseda.jp/inst/weekly/?p=106178",
+    "role": "mechanism",
+    "status": "verified",
+    "passage": "Article body, paragraph beginning 「そこで大隈は」: 高輪築堤は、新橋～横浜間の約29㎞のうち、現在の田町駅の北から旧品川停車場までの約2.7㎞区間について海上に堤を造り、その上に鉄道を走らせたものである。 / Article body, paragraph beginning 「やがて高輪築堤は」: やがて高輪築堤は、東京湾の埋め立ての進展と線路の複々線化などにより地中に埋没し、その姿を消した。 / Article body, paragraph beginning 「やがて高輪築堤は」: やがて高輪築堤は、東京湾の埋め立ての進展と線路の複々線化などにより地中に埋没し、その姿を消した。",
+    "checkedOn": "2026-12-22",
+    "limits": "'Shinagawa' is the old 1872 station, labelled as such on the map. 'Near Tamachi' renders 'north of today's Tamachi Station' (Honshiba in the Minato flyer). Both figures are approximate, and the Agency and the Minato flyer give the same 2.7 and 29 km. No dates are taken from this page. / No date is given for the burial, and none is narrated. 複々線化 means adding tracks, hence 'more tracks were laid'. Never show or say that the whole bay was filled. / A figurative description of documented reclamation, with no date. Water still lies to the east, so keep the framing at ground level.",
+    "shots": [
+     "map-line-offshore",
+     "map-reclamation",
+     "where-the-sea-was"
+    ],
+    "claims": [
+     "c08",
+     "c12",
+     "c20"
+    ]
+   },
+   {
+    "claim": "In April 2019, construction near Shinagawa Station uncovered part of the old stone wall.",
+    "publisher": "Minato City Local History Museum (港区立郷土歴史館), excavation notes PDF tikutei_05 (PDF created May 2021)",
+    "url": "https://www.minato-rekishi.com/pdf/tikutei_05.pdf",
+    "role": "event",
+    "status": "verified",
+    "passage": "〇出土の経緯, paragraph 1: 高輪築堤は、平成 31（2019）年 4 月、品川駅改良工事の際に石垣の一部が発見されました。",
+    "checkedOn": "2026-12-22",
+    "limits": "The Agency (2．発見から保存に至る経緯) gives the same date as 平成31年（2019）4月、品川駅周辺の工事で石垣が見つかりました. Do not say Takanawa Gateway station workers found it. There is no named finder, and the dig shot is labelled illustrative.",
+    "shots": [
+     "dig-2019"
+    ],
+    "claims": [
+     "c13"
+    ]
+   },
+   {
+    "claim": "A full excavation then revealed the No. 7 bridge (its abutments), undated. / Tag: 'National historic site since 2021' (No. 7 section).",
+    "publisher": "Impress Watch (加藤綾), 31 May 2023",
+    "url": "https://www.watch.impress.co.jp/docs/news/1504929.html",
+    "role": "event",
+    "status": "verified",
+    "passage": "Article body, paragraph beginning 「発掘調査の結果」: 発掘調査の結果、第7橋梁の橋台を含む開業当初の高輪築堤の遺構が残っていることが判明。 / Article body, paragraph beginning 「発掘調査の結果」: 2021年9月17日に第7橋梁部および公園部が、すでに指定されていた「旧新橋停車場跡」に追加する形で「旧新橋停車場跡及び高輪築堤跡」として史跡指定された。",
+    "checkedOn": "2026-12-22",
+    "limits": "No page read gives a year for the No. 7 find. The Agency first mentions No. 7 in the April 2021 preservation decision, and the Minato flyer of early 2021 says 今回発見された第７橋梁. Hence 'then' rather than 'In 2020'. What survives is the abutments; the deck is gone. / It was designated by being added to the existing Former Shimbashi Station Site. The tag applies to the No. 7 section shown.",
+    "shots": [
+     "excavation-overhead",
+     "gap-today"
+    ],
+    "claims": [
+     "c15",
+     "c18"
+    ]
+   },
+   {
+    "claim": "The No. 7 bridge section kept in place is planned to go on show in spring 2028.",
+    "publisher": "Impress Watch, 2 Oct 2026 18:52",
+    "url": "https://www.watch.impress.co.jp/docs/news/2145262.html",
+    "role": "event",
+    "status": "verified",
+    "passage": "Photo caption under the No. 7 bridge model photo, near the top of the article: 発見された高輪築堤の第7橋梁模型。28年春には、現地保存の築堤第7橋梁部を公開予定(26年3月撮影)",
+    "checkedOn": "2026-12-22",
+    "limits": "The only source is one news photo caption, and the photo dates from March 2026. The target has moved before (Impress 2023 gave FY2027). The fact checker read an NHK headline (16 Nov 2026) about missing embankment stones during works near the No. 7 bridge; nothing read changes spring 2028. Say 'planned', keep the card 'news report, Oct 2026', and recheck JR East before release.",
+    "shots": [
+     "excavation-plan-card"
+    ],
+    "claims": [
+     "c16"
+    ]
+   }
+  ]
+ }
+}

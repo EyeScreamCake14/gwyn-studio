@@ -1,0 +1,21 @@
+node_modules/
+out/
+review/
+*.mp4
+*.m4a
+*.wav
+*.mp3
+*.env
+*.jpg
+*.srt
+viewer.html
+
+__pycache__/
+*.pyc
+
+# Downloaded CC0 world assets: re-fetch with WORLD-ASSETS.md (sources and checksums are in assets/timing.json)
+assets/world/
+
+# Private take and its alignment, and extra render folders
+input/
+out-*/
