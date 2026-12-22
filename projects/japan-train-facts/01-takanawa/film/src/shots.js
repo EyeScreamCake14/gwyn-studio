@@ -293,12 +293,13 @@ function mapShot(kind) {
     if (order >= 1 && order <= 4) {
       // Labels sit clear of the 1872 line: Satsuma on the land side below Tamachi, the Ministry on the sea side.
       tag('Former Satsuma estate', [-341, -1301], { dy: 0, size: 16, fill: '#ffe3bd', alpha: satA })
-      tag('Ministry of War land', [-161, 946], { dy: 0, size: 16, fill: '#dcefcf', alpha: milA })
+      tag('Ministry of War land', [-161, 946], { dy: -20, size: 16, fill: '#dcefcf', alpha: milA })
     }
     if (order >= 1 && order <= 3) {
       const a = order === 3 ? cutOut : 1
       tag('approximate', [-341, -1238], { dy: 0, size: 12, alpha: satA * 0.9 * a })
-      tag('approximate', MC, { dx: 0, dy: 74, size: 12, alpha: milA * 0.9 * a })
+      // Beside its label over the open sea, so nothing readable sits in the bottom quarter (Shorts title area).
+      tag('approximate', [-161, 946], { dx: 126, dy: -20, size: 12, alpha: milA * 0.9 * a })
     }
     if (kind === 'landholders') tag('hard to acquire · Agency for Cultural Affairs', [160, -470], { size: 14, alpha: ease(wf('hard', shot), 8), width: 330 })
     if (kind === 'gate') tag('hard to acquire · Agency for Cultural Affairs', [160, -470], { size: 14, alpha: 1 - ease(sc.cut, 5), width: 330 })
@@ -328,7 +329,8 @@ function mapShot(kind) {
     dot(MD.stations['品川'], 4)
     const st = kind === 'offshore' ? ease(wf('shinagawa', shot), 8) : order > 3 ? 1 : 0
     if (st > 0) {
-      tag('Shinagawa station, 1872', MD.shinagawa_station_1872, { dx: 40, dy: 34, size: 16, fill: '#ffd8cc', alpha: st })
+      // Up and right of its dot, clear of the bottom quarter where the Shorts title and channel name sit.
+      tag('Shinagawa station, 1872', MD.shinagawa_station_1872, { dx: 112, dy: -36, size: 16, fill: '#ffd8cc', alpha: st })
       dot(MD.shinagawa_station_1872, 6, COL.line, st)
     }
     if (kind === 'offshore' || kind === 'okuma') {
@@ -442,7 +444,7 @@ function present(view) {
       const P = [lerp(15, 8.2, walk), FL + 0.06, lerp(-1.6, 0.3, walk)]
       fig(P[0], P[1], P[2], { j: GUIDE.j, dir: -1, walk: walk < 1 ? F * 0.34 : 0, em: 'calm' })
       corner('Illustration')
-      card('National historic site since 2021', 'Agency for Cultural Affairs', ease(wf('dry', shot), 8))
+      card('National historic site since 2021', 'Agency for Cultural Affairs', ease(wf('asked', shot), 8))
       later.push(() => sightline(cam, 'figure', [P[0], P[1] + 1.2, P[2]], 26, [site.rem, site.hoard]))
       later.push(() => sightline(cam, 'gap', [9.6, 0.3, 0], 24, [site.rem, site.hoard]))
     } else if (view === 'sea') {
