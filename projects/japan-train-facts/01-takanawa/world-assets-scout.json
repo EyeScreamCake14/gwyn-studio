@@ -1,0 +1,448 @@
+{
+ "hdri": [
+  {
+   "id": "kloofendal_38d_partly_cloudy_puresky",
+   "sunElevation": "38 deg (the '38d' in the asset name; the API info text gives no figure). My estimate from the info coords and date_taken: about 39.8 deg",
+   "weather": "partly cloudy (attribute partly_cloudy; categories midday, partly cloudy, high contrast)",
+   "why": "Best match. It sits inside the 31-40 deg band with broken cloud and a hard sun, which suits a bright October morning over the bay. Pure sky, 1k-24k in hdr and exr. Captured in South Africa at -26.14, 27.90, so rotate it to put the sun at az 130-145."
+  },
+  {
+   "id": "qwantani_mid_morning_puresky",
+   "sunElevation": "Not in the name or tags. Estimate from coords and date_taken: about 39.7 deg if the timestamp is local clock time, about 49 deg if it is UTC. The local reading is likely, because it puts its sibling qwantani_noon_puresky at the true solar maximum (about 49.6 deg).",
+   "weather": "clear (attribute clear; high contrast)",
+   "why": "The description says 'clear mid-morning' and the elevation is probably in the band. Use it as the clean, cloudless option. Pure sky, 1k-24k in hdr and exr. Captured in South Africa."
+  },
+  {
+   "id": "kloofendal_43d_clear_puresky",
+   "sunElevation": "43 deg from the '43d' in the name (3 deg above the band). Estimate from coords and date_taken: about 40.7 deg",
+   "weather": "clear, slight horizon haze",
+   "why": "Clear alternative to the 38d sky with soft horizon haze, which can read as bay air. Pure sky, 1k-24k in hdr and exr."
+  },
+  {
+   "id": "drakensberg_solitary_mountain_puresky",
+   "sunElevation": "Not in the name or tags. Estimate from coords and date_taken: about 37.3 deg (timestamp as local time) or about 41.7 deg (as UTC). Both readings fall within about 2 deg of the band.",
+   "weather": "clear, high contrast, soft horizon glow",
+   "why": "Safe clear fallback, because both timestamp readings agree on the elevation. Pure sky, 1k-24k in hdr and exr."
+  },
+  {
+   "id": "kloofendal_28d_misty_puresky",
+   "sunElevation": "28 deg from the '28d' in the name (3 deg below the band). Estimate from coords and date_taken: about 28.7 deg",
+   "weather": "misty or foggy morning (attribute fog; the category also lists partly cloudy), diffused sun, medium contrast",
+   "why": "Soft, hazy morning option for the 1872 shots. Use it only if a hazy bay is wanted; it gives softer shadows. Pure sky, 1k-24k."
+  }
+ ],
+ "surfaces": [
+  {
+   "id": "japanese_stone_wall",
+   "use": "Sea-wall face: dressed stone blocks on the sloping embankment and the No. 7 abutments (primary)",
+   "realSize": "1.90 x 1.90 m",
+   "why": "Described as a 'Japanese stone wall, rough weathered granite blocks with uneven faces, deep mortar joints'. It is the closest Poly Haven match to a coursed Japanese ishigaki. The texture has mortar joints. If the excavation photos show dry-laid joints, darken or tighten them. The stone type of the Takanawa wall is not verified here."
+  },
+  {
+   "id": "granite_wall",
+   "use": "Sea-wall alternative or variation layer",
+   "realSize": "1.90 x 1.90 m",
+   "why": "Coarse rough-hewn granite blocks with deep joints and brown-grey colour variation. Blend it with japanese_stone_wall to break up visible tiling."
+  },
+  {
+   "id": "rock_wall_08",
+   "use": "Greyer, more weathered sea-wall variant, upper courses",
+   "realSize": "1.80 x 1.80 m",
+   "why": "Grey timeworn blocks with chiselled faces, deep joints, light dirt and moss."
+  },
+  {
+   "id": "stone_block_wall",
+   "use": "Abutment faces or cut-stone variant",
+   "realSize": "2.10 x 2.10 m",
+   "why": "Brown stone blocks with chisel marks and visible joints. Gives an ashlar-like read."
+  },
+  {
+   "id": "rough_block_wall",
+   "use": "Large-block alternative for abutment ends",
+   "realSize": "3.04 x 3.00 m",
+   "why": "Jagged faces with pronounced chisel marks and deep joints. Larger repeat size."
+  },
+  {
+   "id": "rock_3",
+   "use": "Waterline band: wet, algae-stained stone (blend over the wall base)",
+   "realSize": "1.50 x 1.50 m",
+   "why": "Grey seaside rock with mossy patches and mineral stains. Poly Haven has no explicit seaweed or algae-on-masonry texture, so build the tide band as a masked blend."
+  },
+  {
+   "id": "mossy_stone_wall",
+   "use": "Waterline band on the dressed blocks (keeps the block pattern)",
+   "realSize": "2.00 x 2.00 m",
+   "why": "Moss-covered, damp stone blocks with rough mortar. Good for the green-dark band just above the water."
+  },
+  {
+   "id": "seaside_rock",
+   "use": "Wet stone sheen at and below the waterline; foot rubble",
+   "realSize": "2.00 x 2.00 m",
+   "why": "Dark grey-brown seaside rock with a 'subtle coastal wet sheen'."
+  },
+  {
+   "id": "concrete_moss",
+   "use": "Algae mask or colour source for the tide band",
+   "realSize": "3.00 x 3.00 m",
+   "why": "Dense green moss on a hard surface. Use its colour and roughness, not its concrete pattern."
+  },
+  {
+   "id": "damp_beach_sand",
+   "use": "Shallow seabed and tidal flat near the wall",
+   "realSize": "2.00 x 2.00 m",
+   "why": "Compacted damp fine sand with subtle ripples and a soft sheen."
+  },
+  {
+   "id": "sand_02",
+   "use": "Darker, dirtier shallow-bay seabed",
+   "realSize": "2.14 x 2.14 m",
+   "why": "Dark gritty coastal sand with wet patches and ripples."
+  },
+  {
+   "id": "damp_sand",
+   "use": "Seabed variation",
+   "realSize": "2.04 x 2.04 m",
+   "why": "Coarse moist sand with ripples and scattered pebbles."
+  },
+  {
+   "id": "brown_mud_03",
+   "use": "Muddy seabed patches near the shore",
+   "realSize": "1.30 x 1.30 m",
+   "why": "Wet brown mud with glossy patches and stones."
+  },
+  {
+   "id": "aerial_beach_02",
+   "use": "Far seabed or tidal flat seen through shallow water (large-scale, cuts visible tiling)",
+   "realSize": "20.00 x 20.00 m",
+   "why": "Flat coastal sand with moist patches and ripples, captured as an aerial texture."
+  },
+  {
+   "id": "grass_ground",
+   "use": "Coastal grass verge on the embankment top and on the shore",
+   "realSize": "2.51 x 2.51 m",
+   "why": "Worn grass on soil with brown-green variation, which suits mid-October."
+  },
+  {
+   "id": "withered_grass",
+   "use": "Dry autumn grass patches (blend)",
+   "realSize": "2.00 x 2.00 m",
+   "why": "Sun-bleached brown and tan blades."
+  },
+  {
+   "id": "sparse_grass",
+   "use": "Thin grass at the shore and wall edges",
+   "realSize": "2.00 x 2.00 m",
+   "why": "Sparse green tufts over damp soil."
+  },
+  {
+   "id": "wood_planks_grey",
+   "use": "Weathered sea-exposed timber: bridge deck, wave-break pile caps, boats",
+   "realSize": "1.50 x 1.50 m",
+   "why": "Grey planks with salt-streaked discoloration, rough and matte. The best read for timber exposed to sea air."
+  },
+  {
+   "id": "weathered_planks",
+   "use": "Darker deck planks and shore sheds",
+   "realSize": "2.00 x 2.00 m",
+   "why": "Dark brown cracked boards with nail holes, rough and matte."
+  },
+  {
+   "id": "wooden_planks",
+   "use": "Clean, newer deck boards (the line was new in 1872)",
+   "realSize": "2.00 x 2.00 m",
+   "why": "Dry, even flat boards with small gaps."
+  },
+  {
+   "id": "hinoki_planks",
+   "use": "Fresh timber option for the 1872 bridge deck or buildings",
+   "realSize": "1.89 x 1.89 m",
+   "why": "Straight-grained hinoki with a warm honey tone. Its satin sheen needs extra roughness for exterior use."
+  },
+  {
+   "id": "japanese_cedar_bark",
+   "use": "Unbarked round posts or piles (if the references show round piles)",
+   "realSize": "1.00 x 2.00 m",
+   "why": "Japanese cedar bark with vertical fibrous ridges. Non-square texture: set repeat for 1 m wide x 2 m tall."
+  },
+  {
+   "id": "terrain_red_01",
+   "use": "Track ballast",
+   "realSize": "2.00 x 2.00 m",
+   "why": "Coarse reddish-brown gravel. It is the only Poly Haven texture tagged 'railroad'. The 1872 ballast material is not verified, so recolour if the references show grey."
+  },
+  {
+   "id": "gravel_stones",
+   "use": "Grey ballast alternative",
+   "realSize": "2.00 x 2.00 m",
+   "why": "Coarse grey jagged gravel."
+  },
+  {
+   "id": "rocks_ground_09",
+   "use": "Ballast shoulder or fill edges",
+   "realSize": "3.00 x 3.00 m",
+   "why": "Gravelly ground with broken rock fragments."
+  },
+  {
+   "id": "grey_roof_tiles",
+   "use": "Roofs of Tokaido buildings (closest to grey kawara)",
+   "realSize": "3.00 x 3.00 m",
+   "why": "Grey overlapping ceramic tiles with moss. Poly Haven has no Japanese kawara texture. The colour is right, but the tile profile is generic, so check it against period prints or photos before close-ups."
+  },
+  {
+   "id": "roof_09",
+   "use": "Curved clay-tile alternative (desaturate to grey)",
+   "realSize": "4.00 x 4.00 m",
+   "why": "Overlapping curved ceramic tiles with grey staining. The rounded profile reads closer to pan-and-roll tiles than flat tiles do."
+  },
+  {
+   "id": "clay_roof_tiles_03",
+   "use": "Generic clay-tile fallback",
+   "realSize": "2.60 x 2.60 m",
+   "why": "Uneven terracotta tiles in overlapping rows. The colour is terracotta and would need recolouring."
+  },
+  {
+   "id": "white_stucco",
+   "use": "Lime plaster walls (shikkui-like) of shore buildings",
+   "realSize": "2.00 x 2.00 m",
+   "why": "Off-white matte plaster with fine grain."
+  },
+  {
+   "id": "white_plaster_rough_01",
+   "use": "Weathered white plaster with moss staining at the base",
+   "realSize": "1.00 x 1.00 m",
+   "why": "Rough but fairly even white plaster with worn patches and green staining."
+  },
+  {
+   "id": "clay_plaster",
+   "use": "Earthen walls of humbler buildings",
+   "realSize": "2.00 x 2.00 m",
+   "why": "Warm brown clay plaster with cracks."
+  },
+  {
+   "id": "japanese_wooden_wall",
+   "use": "Board-clad building walls (only if the period references show them)",
+   "realSize": "1.82 x 1.82 m",
+   "why": "Charred black horizontal boards with battens. Its use on Takanawa-area buildings in 1872 is not verified."
+  },
+  {
+   "id": "dirt",
+   "use": "The Tokaido shore road (1872 dirt road)",
+   "realSize": "2.00 x 2.00 m",
+   "why": "Dusty compacted earth with small rocks and faint footprints."
+  },
+  {
+   "id": "dry_mud_field_001",
+   "use": "Rutted road variant",
+   "realSize": "3.00 x 3.00 m",
+   "why": "Dry brown soil with compacted clumps and faint track marks."
+  },
+  {
+   "id": "raked_dirt",
+   "use": "Smoother road or yard surface",
+   "realSize": "2.00 x 2.00 m",
+   "why": "Compact sandy soil."
+  },
+  {
+   "id": "excavated_soil_wall",
+   "use": "Present day: excavation trench walls and spoil (2019 dig, gap-today)",
+   "realSize": "2.00 x 2.00 m",
+   "why": "Tagged 'excavation'. Dry sandy earth with grooves. The real soil colour on the site is not verified."
+  },
+  {
+   "id": "brown_mud_02",
+   "use": "Present day: wet excavation floor around the stones",
+   "realSize": "1.30 x 1.30 m",
+   "why": "Wet and compact brown mud with clods, stones and footprints."
+  },
+  {
+   "id": "muddy_tracks",
+   "use": "Present day: site haul roads with tyre tracks",
+   "realSize": "2.25 x 2.25 m",
+   "why": "Wet mud with deep tyre tracks."
+  },
+  {
+   "id": "aerial_mud_1",
+   "use": "Present day: wide overhead excavation (excavation-overhead)",
+   "realSize": "8.00 x 8.00 m",
+   "why": "Large-scale wet mud with ruts. Avoids visible tiling from above."
+  },
+  {
+   "id": "concrete_wall_009",
+   "use": "Present day: cast-in-place concrete walls, retaining walls, station base",
+   "realSize": "1.805 x 1.805 m",
+   "why": "Smooth formwork seams, tie-bolt holes and small air holes. Reads as typical modern cast concrete."
+  },
+  {
+   "id": "concrete_floor_worn_001",
+   "use": "Present day: slabs and walkways",
+   "realSize": "3.00 x 3.00 m",
+   "why": "Worn grey slab with fine scratches and stains."
+  },
+  {
+   "id": "corrugated_iron_03",
+   "use": "Present day: construction hoarding panels (normal and roughness map; set the base colour yourself)",
+   "realSize": "2.00 x 2.00 m",
+   "why": "Narrow corrugated galvanised steel. Japanese site hoarding is usually flat or ribbed light-coloured steel panels. Check against site photos, add no logos and copy no branded hoarding design."
+  },
+  {
+   "id": "painted_metal_shutter",
+   "use": "Present day: painted ribbed hoarding alternative",
+   "realSize": "2.00 x 2.00 m",
+   "why": "Painted corrugated metal with dirt and stains."
+  },
+  {
+   "id": "metal_plate_02",
+   "use": "Present day: flat steel plates on the site floor",
+   "realSize": "2.00 x 2.00 m",
+   "why": "Worn steel plate with scraped paint."
+  },
+  {
+   "id": "asphalt_02",
+   "use": "Present day: roads",
+   "realSize": "3.00 x 3.00 m",
+   "why": "Weathered grey asphalt with gritty aggregate and fine tar cracks."
+  },
+  {
+   "id": "clean_asphalt",
+   "use": "Present day: new road surfaces near the redevelopment",
+   "realSize": "2.10 x 2.10 m",
+   "why": "Clean dark-grey fine-grain asphalt."
+  },
+  {
+   "id": "concrete_tile_facade",
+   "use": "Present day: modern building panels on tower bases",
+   "realSize": "2.09 x 2.09 m",
+   "why": "Grooved concrete facade tiles with sharp joints. Poly Haven has no glass curtain-wall texture, so make glass procedurally (MeshPhysicalMaterial with a mullion grid, reflecting the HDRI)."
+  },
+  {
+   "id": "rectangular_facade_tiles_02",
+   "use": "Present day: second facade panel type",
+   "realSize": "2.105 x 2.105 m",
+   "why": "Rectangular concrete facade tiles with aggregate in a grid."
+  },
+  {
+   "id": "exterior_wall_cladding_03",
+   "use": "Present day: light painted cladding with horizontal grooves",
+   "realSize": "1.96 x 1.96 m",
+   "why": "Even beige painted concrete cladding with crisp grooves."
+  }
+ ],
+ "models": [
+  {
+   "id": "modular_wooden_pier",
+   "use": "Source for wave-break piles and No. 7 bridge piers or deck pieces. Use its separate 'poles' and 'planks' texture sets as pile and deck materials.",
+   "why": "CC0, a weathered pier with mossy pilings and uneven planks. Bounding box 3.10 x 19.03 x 7.52 m, 84,780 polys. Strip the ropes and scaffold supports unless the references show them. The pier layout is not the Takanawa design, so take only the pile and plank parts."
+  },
+  {
+   "id": "coast_rocks_05",
+   "use": "Rubble or rock at the wall foot on the sea side, waterline dressing",
+   "why": "Weathered boulder and ledge with seaweed patches. 3.04 x 2.82 x 1.0 m, but 1.45M polys, so decimate it or use only its textures."
+  },
+  {
+   "id": "sand_rocks_small_01",
+   "use": "Shoreline patch with stones and sand on the Tokaido side",
+   "why": "4.63 x 3.88 x 0.54 m sandy patch with boulders and pebbles. 1.39M polys, so decimate."
+  },
+  {
+   "id": "rock_moss_set_01",
+   "use": "Scattered loose stones (mossy) at the shore and wall foot",
+   "why": "Six weathered stones, 8.0 x 6.95 x 1.77 m set, 63k polys. Light enough for web use."
+  },
+  {
+   "id": "rock_moss_set_02",
+   "use": "More loose stones; set-aside blocks on the dig site (recolour)",
+   "why": "8.28 x 3.41 x 1.37 m set, 58k polys."
+  },
+  {
+   "id": "pine_sapling_small",
+   "use": "Small shore pines along the Tokaido (only if the period prints show pines)",
+   "why": "2.64 x 0.77 x 1.3 m bounding box, 398k polys. A generic pine: a Japanese black pine has a different, flatter and leaning crown."
+  },
+  {
+   "id": "pine_tree_01",
+   "use": "Tall background pine (use its lowest LOD only)",
+   "why": "Has LODs. The 26.72 x 1.30 x 17.58 m bounding box spans the whole file and LOD layout, not one tree. 17.4M polys at full detail, far too heavy for Three.js without LOD."
+  },
+  {
+   "id": "island_tree_02",
+   "use": "Windswept coastal tree silhouette for the shore background",
+   "why": "Twisted, weathered trunk and a wind-sculpted canopy. Has LODs. 8.49 x 4.08 x 3.41 m file bounding box, 1.76M polys. Broadleaf, so use it as a silhouette only."
+  },
+  {
+   "id": "grass_medium_01",
+   "use": "Grass tufts on the embankment top and shore verge",
+   "why": "Dense meadow tuft with LOD and scatter setup. 7.27 x 1.26 x 1.18 m file bounding box, 1.6M polys, so instance a decimated tuft."
+  },
+  {
+   "id": "grass_bermuda_01",
+   "use": "Low grass clumps",
+   "why": "3.14 x 1.07 x 1.06 m file, 224k polys."
+  },
+  {
+   "id": "shrub_02",
+   "use": "Low shrubs at the shore and road edge",
+   "why": "5.34 x 2.06 x 2.07 m file, 52k polys. Light."
+  },
+  {
+   "id": "weed_plant_02",
+   "use": "Weeds on the present-day dig edges and hoarding base",
+   "why": "2.13 x 0.29 x 0.08 m cluster file, 17k polys."
+  },
+  {
+   "id": "wicker_basket_01",
+   "use": "Fishing-basket stand-in on the beached boats (1872)",
+   "why": "0.38 x 0.30 x 0.12 m, 22k polys. Neutral woven form."
+  },
+  {
+   "id": "wooden_bucket_02",
+   "use": "Background bucket by the boats (only at distance)",
+   "why": "0.62 x 0.62 x 0.35 m, 7k polys. It has metal bands, while Japanese oke usually have bamboo hoops, so keep it far back or retexture the hoops."
+  },
+  {
+   "id": "wooden_barrels_01",
+   "use": "Background only, if at all",
+   "why": "4.44 x 3.34 x 0.96 m set, 33k polys. Western iron-hooped barrels and staves; Japanese taru look different. Not recommended in close 1872 shots."
+  },
+  {
+   "id": "wooden_crate_02",
+   "use": "Generic crate, present-day site or far background only",
+   "why": "1.17 x 0.53 x 0.46 m, 5k polys. A colonial chest with brass corners and rope handles, so it is not suited to 1872 Japan close-ups."
+  },
+  {
+   "id": "concrete_road_barrier_02",
+   "use": "Present day: concrete barriers inside the site",
+   "why": "1.57 x 0.44 x 1.11 m, 43k polys, plain weathered concrete (the _01 version has European checker paint)."
+  },
+  {
+   "id": "modular_chainlink_fence",
+   "use": "Present day: inner site fencing (as a second layer behind the hoarding)",
+   "why": "8.12 x 2.15 x 2.52 m kit, 89k polys."
+  },
+  {
+   "id": "flood_lights",
+   "use": "Present day: site lighting props on tripods",
+   "why": "4.61 x 2.11 x 1.81 m set, 77k polys."
+  },
+  {
+   "id": "rusted_spade_01",
+   "use": "Present day: dig tool beside the exposed stones (2019 dig)",
+   "why": "0.17 x 0.05 x 1.10 m, 11k polys."
+  },
+  {
+   "id": "picke_dirty_01",
+   "use": "Present day: dig tool",
+   "why": "0.55 x 0.07 x 1.12 m, 6k polys."
+  },
+  {
+   "id": "wooden_ladder_02",
+   "use": "Present day: ladder into the trench",
+   "why": "0.99 x 0.62 x 1.72 m, 6k polys. Step ladder."
+  },
+  {
+   "id": "dead_tree_trunk",
+   "use": "Option for a single rough log post or pile",
+   "why": "3.05 m long log, about 0.28 m across, 102k polys."
+  }
+ ],
+ "notes": "All IDs above were checked on 2026-12-22 with https://api.polyhaven.com/info/ID (generic User-Agent). Every call returned a record, and the realSize values come from the 'dimensions' field (millimetres, converted to metres). I downloaded no asset files. I only read the /files metadata, which confirms each HDRI pick ships at 1k-24k in hdr and exr, and that modular_wooden_pier has separate 'poles' and 'planks' texture sets. The Poly Haven license page (polyhaven.com/license) says the assets are CC0.\n\nHDRI sun elevations:\n- The API 'info' text never states a sun elevation. The 'NNd' in an asset name is the only explicit figure. Every other number is my own estimate from the info coords and date_taken.\n- Treating date_taken as local clock time reproduces the named elevations well: kloofendal 28d gives 28.7, 38d gives 39.8, 43d gives 40.7. It also puts qwantani_noon at its solar maximum (49.6).\n- It does not fit the older captures. kloofendal_48d gives 55.7 (33.1 if read as UTC), and syferfontein_18d gives 35.3 (15.8 as UTC). So the 2018-2019 timestamps are unreliable, and I left those two skies out.\n- Other skies that fit the range: qwantani_afternoon_puresky (about 40.7 deg estimated, clear, but an afternoon sky) and kloofendal_48d_partly_cloudy_puresky (48 deg by name, 8 deg high).\n\nSetting the sun direction:\n- All picks were captured in South Africa, so the sun sits in the northern sky in the raw files. Rotate each map (scene.environmentRotation, or rotate the equirect) so the sun is at azimuth 130-145 deg.\n- Find the sun's pixel in the downloaded file first; I could not do that without downloading.\n- For elevation 35.5 and azimuth 137.5 in this scene (-z north, +x east), the unit vector toward the sun is about (0.55, 0.58, 0.60). Point the key DirectionalLight from there.\n- Puresky files have no real ground below the horizon, so the sea and land planes must cover the lower half.\n- The weather on 14 Oct 1872 is not verified. Choosing a partly cloudy or clear sky is an art choice unless a source turns up.\n\nGaps on Poly Haven, to build procedurally:\n- No seaweed or algae-on-masonry texture: mask-blend mossy_stone_wall, rock_3 and concrete_moss into a tide band.\n- No Japanese kawara roof texture: grey_roof_tiles and roof_09 are the nearest, so check the profile against period prints.\n- No glass curtain wall: use a physical material with a mullion grid.\n- No Japanese construction hoarding panel: use corrugated_iron_03 or painted_metal_shutter for normal and roughness only, with no logos and no copied branded hoarding design.\n- No Japanese wooden boat and no 1872 locomotive or coaches: build these from the references in board-notes ideas[\"1\"].models.\n\nRejected models: ship_pinnace and the dutch_ship_* models (European vessels, wrong for Edo-Meiji fishing boats), lateral_sea_marker (modern), Barrel_01 (hazard marking), cement_bag and portable_generator (printed branding), and wooden_lantern_01 (Western style).\n\nModel 'dimensions' are the whole file's bounding box. For vegetation with LODs this spans the LOD layout, so it is not a single plant's size. Many nature models run from 1M to 17M polys and must be decimated or used at their lowest LOD.\n\nReal-subject uncertainties to settle from references before modelling:\n- The stone type and block size of the Takanawa wall. The Agency says only that some stone was reused from the Shinagawa Daiba forts.\n- Whether the joints are mortared or dry-laid.\n- The ballast material and colour.\n- Whether pines lined the 1872 shore.\n- The soil colour at the present-day dig.\n\nMemory: I used none of the stored notes and have nothing new to propose saving."
+}

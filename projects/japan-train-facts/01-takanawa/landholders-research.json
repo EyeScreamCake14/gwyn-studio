@@ -1,0 +1,66 @@
+{
+ "question": "Where were the 1870 Satsuma and Ministry of War parcels that blocked the land route?",
+ "checkedOn": "2026-12-22",
+ "satsuma": {
+  "what": "Kagoshima (Satsuma) domain Shiba-Tamachi estate (蔵屋敷), a purchased estate; still held by the domain in 1870 and never acquired",
+  "where": "north end of the sea section, around today's Tamachi Station between Route 15 and the sea",
+  "polygonLatLon": [
+   [
+    35.6478,
+    139.7489
+   ],
+   [
+    35.6476,
+    139.7503
+   ],
+   [
+    35.6447,
+    139.7482
+   ],
+   [
+    35.646,
+    139.7458
+   ]
+  ],
+  "confidence": "medium on location, low on edges"
+ },
+ "ministry": {
+  "what": "Ministry of War (兵部省) Takanawa land, quarters for the warship Fujiyama on the former Kawagoe domain jinya site",
+  "where": "south end, just north of Yatsuyama (today's Shinagawa)",
+  "polygonLatLon": [
+   [
+    35.6285,
+    139.7352
+   ],
+   [
+    35.6285,
+    139.7388
+   ],
+   [
+    35.6252,
+    139.739
+   ],
+   [
+    35.6252,
+    139.7355
+   ]
+  ],
+  "confidence": "medium on location, low on size and edges"
+ },
+ "wordingNotes": [
+  "'Former Satsuma estate' is today's label (Agency: 旧薩摩藩邸); in 1870 the domain still held it.",
+  "The Ministry's 1870 reply says the land was 'extremely necessary to this ministry'; 'national defence' is Minato City's paraphrase, which the narration attributes to Minato.",
+  "The cause is debated: Minato's 2022 leaflet says 'according to one theory'; Matsuyama dates the sea decision to mid-June 1870 and argues the Satsuma/Tamachi estates were decisive. The narration's 'couldn't get the land' covers both.",
+  "Do not draw the Satsuma upper residence (burned 1867) or the Takanawa lower residence; neither is linked to the railway."
+ ],
+ "sources": [
+  "https://meiji.repo.nii.ac.jp/record/17268/files/sundaishigaku_176_1.pdf (Table 2 nos. 19-20, sec. 3, Figs. 2 and 4, notes 71-79)",
+  "https://www.archives.go.jp/learning/archive_collection_3/collection_2/ (公00341100)",
+  "https://www.minato-rekishi.com/pdf/tikutei_04.pdf",
+  "https://www.minato-rekishi.com/pdf/tikutei_20220220.pdf",
+  "https://www.city.minato.tokyo.jp/documents/112106/20220610gaisetsutakanawachikuteigenkou.pdf",
+  "https://www.bunka.go.jp/prmagazine/rensai/news/news_003.html",
+  "https://www.tokyo-np.co.jp/article/290235"
+ ],
+ "limits": "Placements are estimates from small journal figures and geocoded anchors; JR East conservation PDFs returned HTTP 403. Journal figures are copyrighted and used for reference only."
+}
