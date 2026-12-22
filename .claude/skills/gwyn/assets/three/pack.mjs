@@ -44,8 +44,14 @@ let html = readFileSync('index.html', 'utf8').replace(
   data('assets/nunito-sans-latin-900-normal.woff2', 'font/woff2'),
 )
 html = html.replace(
+  './assets/montserrat-latin-800-normal.woff2',
+  data('assets/montserrat-latin-800-normal.woff2', 'font/woff2'),
+)
+html = html.replace(
   '<script type="module" src="./src/film.js"></script>',
   () => '<script type="module">' + (assets + js).replaceAll('</script', '<\\/script') + '</script>',
 )
-const licenses = ['assets/THREE-LICENSE.txt', 'assets/LICENSE'].map((f) => readFileSync(f, 'utf8')).join('\n')
+const licenses = ['assets/Montserrat-OFL.txt', 'assets/THREE-LICENSE.txt', 'assets/LICENSE']
+  .map((f) => readFileSync(f, 'utf8'))
+  .join('\n')
 writeFileSync('viewer.html', html + '\n<!--\n' + licenses + '\n-->')

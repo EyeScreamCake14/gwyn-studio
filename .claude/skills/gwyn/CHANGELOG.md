@@ -1,5 +1,26 @@
 # GWYN release history
 
+## 3.5 · 22 December 2026 · Production tools from Clyde, with GWYN's own defaults
+
+Clyde started as a copy of GWYN 3.3 and added production tools in its releases 3.4 to 3.6.4. GWYN 3.5 takes those tools. GWYN keeps its own defaults: stories on any factual subject, and the railroad analysis as its directing reference. The Clyde channel study is not included. Existing episodes and plans render as before, and every new tool is opt-in unless noted.
+
+- **Story length per idea.** Step 1 recommends 40–120 seconds for each story from its action, explanation and payoff, and shows the time and the reason beside every title. `facts.mjs init` starts a per-story board. Selecting an idea carries its runtime, reason, scene cuts and review ranges into the project. A requested length, a fixed format, saved boards and approved recordings keep their timing.
+- **Japan research, on request.** `facts.mjs init FILE --japan` adds scope, period, two distinct sources with locators and a reason for each top-three pick, following references/japan-facts.md. Without the flag a board covers any subject, as before.
+- **Camera.** Presets (`truck`, `crane`, `topDown`, `orbit`, `arc`, `pushThrough`, `whip`, seeded shake) and keyed camera tracks on the absolute clock with explicit stops. `scripts/camfit.mjs` fits camera endpoints from measured rectangles and a horizon, and `reframe.mjs` fits small corrections. See assets/three/STAGING.md and CAMERA_TRACK.md.
+- **Composition and cast continuity.** Guards for several subjects, landmarks, the horizon, edge clearance and caption overlap. One cast declaration builds each shot's rig from a shared identity, with poses, gaze and prop grip on the film clock, checked on both sides of a cut. See COMPOSITION.md and CONTINUITY.md.
+- **Lens and look.** Depth of field with tracked focus and pulls, a bounded shutter for motion blur, grading before the ink layer, a configurable vignette, glow lines, particles for steam, smoke, dust and sparks, rolling vehicles on curved track, 3D toon figures and an opt-in painted toon world (`world.look: "toon"`). Photoreal stays the default. See FOCUS.md and CINEMATOGRAPHY.md.
+- **Edits, captions and sound.** Dissolve length per cut and moving dissolves. `npm run captions` turns word timings into short caption cards. Caption styling controls and a bundled Montserrat ExtraBold font (SIL Open Font License). `npm run mix` builds the soundtrack from the approved take with a seeded quiet bed, original synth cues and loudness gates of −16 LUFS and −1 dBTP.
+- **Review.** `seek.mjs` checks that frames rendered out of order match the sequence. `staging-smoke.mjs` checks a cut, a missed composition and a missing focus target. The motion and revision guide adds checks for camera moves, focus and edits.
+- **Codex.** `.agents/skills/gwyn` links to this skill so Codex finds it in the repository. The scripts run through that link.
+- The 3.4 overlay check also works with styled captions: it measures the caption box the renderer actually lays out.
+- New skill tests check that the railroad analysis stays the directing reference, that Japan research stays opt-in, that every relative link and heading resolves, and that the board helper works through the link.
+
+### Checks
+
+Ran the skill tests (80), the classic starter tests (25) and the portrait starter tests (199) in a fresh project, after merging GWYN 3.4. All pass. Preflight checked 90 frames. Frames rendered out of order matched the sequential render. The staging smoke test caught a changed actor, a missed composition and a missing focus target. The 90-frame demo rendered in the photoreal world, and the master and phone MP4s both verified with 0 flags. A full photoreal production with the new tools remains untested.
+
+GWYN 3.4 (commit 324500c) is the rollback point.
+
 ## 3.4 · 22 December 2026 · Verifier fix and overlay check
 
 Two fixes found while revising a photoreal film.

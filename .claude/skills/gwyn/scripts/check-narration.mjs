@@ -1,7 +1,7 @@
 // Compare an ElevenLabs performance copy with its clean transcript, entirely offline.
 import { readFileSync } from 'node:fs';
 import { extname } from 'node:path';
-import { pathToFileURL } from 'node:url';
+import { isMain } from './is-main.mjs';
 
 const normalize = (value) => value.trim().replace(/\s+/gu, ' ');
 const cues = new Set([
@@ -38,7 +38,7 @@ export function checkNarration(clean, tagged) {
   return narrationReport(clean, tagged).count;
 }
 
-if (process.argv[1] && pathToFileURL(process.argv[1]).href === import.meta.url) {
+if (isMain(import.meta)) {
   try {
     const [source, copy, option] = process.argv.slice(2);
     if (!source || !copy) throw Error('Usage: node check-narration.mjs CLEAN.json|CLEAN.txt TAGGED.txt [--report]');

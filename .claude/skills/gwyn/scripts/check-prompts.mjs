@@ -1,7 +1,7 @@
 // Offline structural checks for the optional v3 prompt deliverable.
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { pathToFileURL } from 'node:url';
+import { isMain } from './is-main.mjs';
 
 const reference = readFileSync(new URL('../references/ricksclips-v3.md', import.meta.url), 'utf8');
 const schema = JSON.parse(reference.split('```json\n')[1].split('```')[0]);
@@ -76,7 +76,7 @@ export function checkPrompts(clips, clean) {
   assert.equal(normalize(words.join(' ')), normalize(clean), 'Voice-over differs from the recording copy');
 }
 
-if (process.argv[1] && pathToFileURL(process.argv[1]).href === import.meta.url) {
+if (isMain(import.meta)) {
   try {
     const [file, clean] = process.argv.slice(2);
     if (!file || !clean) throw Error('Usage: node check-prompts.mjs prompts.json|prompts.md clean.txt');

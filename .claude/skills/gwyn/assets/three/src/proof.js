@@ -58,12 +58,12 @@ export function checkProof(plan) {
 export function captionBounds(q, width) {
   return {x:239, y:q.y??636, half:Math.min(width,370)*.5+8, height:34}
 }
-export function proofWarnings(plan, f, guards, width) {
+export function proofWarnings(plan, f, guards, width, bounds) {
   if (!plan.proof) return []
   let found=[]
   const q=plan.captions!==false && plan.phrases.find(v=>f>=v.start && f<v.end)
   if(q) {
-    const {x,y,half,height}=captionBounds(q,width)
+    const {x,y,half,height}=bounds??captionBounds(q,width)
     if (!positive(width) || width>475 || x-half<32 || x+half>438 || y-height<90 || y+height>684)
       found.push({name:'Shorts clearance or text too long',text:q.text})
     for(const g of guards) if (!g.overlay && Math.abs(x-g.x)<half+(g.r||0) && Math.abs(y-g.y)<height+(g.r||0))

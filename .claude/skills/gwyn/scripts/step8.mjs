@@ -4,7 +4,7 @@
 import { createHash } from 'node:crypto'
 import { readFileSync, writeFileSync, openSync, readSync, closeSync } from 'node:fs'
 import { resolve, dirname, relative, basename } from 'node:path'
-import { fileURLToPath } from 'node:url'
+import { isMain } from './is-main.mjs'
 import assert from 'node:assert/strict'
 
 const load = (p) => JSON.parse(readFileSync(p, 'utf8'))
@@ -562,7 +562,7 @@ export function finish(file, output) {
   writeFileSync(output, lines.join('\n\n') + '\n', { flag: 'wx' })
   return open
 }
-if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+if (isMain(import.meta)) {
   const [cmd, a, b, ...args] = process.argv.slice(2)
   const baselines = []
   while (args.length >= 2 && args.at(-2) === '--compare') {

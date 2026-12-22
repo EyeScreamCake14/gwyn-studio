@@ -1,11 +1,24 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { checkWorld } from './src/worldplan.js'
+import { LOOKS, checkWorld } from './src/worldplan.js'
 import * as T from 'three'
 import { sunVector, hdriSun, clampSun } from './src/photoreal.js'
 
-const demo = JSON.parse(readFileSync('assets/timing.json', 'utf8'))
+// The shipped demo's world, frozen here so these checks hold whatever look and world the project's plan has.
+const demo = {
+  world: {
+    look: 'photoreal',
+    place: 'An invented small harbour pier for the installation test',
+    period: 'Present day',
+    sun: { elevation: 27, azimuth: 232 },
+    scale: 'metre',
+    reference:
+      'Late-afternoon harbour photographs: low warm key light from the left, glossy dark water, hazy blue-green far shore.',
+    reconstruction: 'Invented set with procedural surfaces. No photographic assets.',
+    assets: [],
+  },
+}
 const md5 = '0123456789abcdef0123456789abcdef'
 function sample() {
   return {
@@ -42,6 +55,12 @@ function sample() {
     },
   }
 }
+
+test("the project's own plan has a valid world record in any look, or none", () => {
+  // check.mjs checks the same record first, so this holds in every project that passes it.
+  const w = checkWorld(JSON.parse(readFileSync('assets/timing.json', 'utf8')))
+  assert.ok(w === null || LOOKS.includes(w.look))
+})
 
 test('demo, sample, stylized and legacy plans are accepted', () => {
   assert.equal(checkWorld(demo).look, 'photoreal')

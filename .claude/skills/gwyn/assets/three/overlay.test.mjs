@@ -60,3 +60,12 @@ test('overlays are not treated as framing subjects', () => {
   const proof = { proof: {}, phrases: [{ text: 'x', start: 0, end: 5 }] }
   assert.deepEqual(proofWarnings(proof, 1, [card(239, 636)], 100), [])
 })
+
+test('a laid-out caption box from the renderer replaces the computed one', () => {
+  // A styled caption moved to the top of the frame: the card at the default caption height is clear of it.
+  const styled = { x: 270, y: 200, half: 150, height: 40 }
+  const low = card(270, 695)
+  assert.ok(overlayWarnings([low], plan, 0, 300).some((w) => w.reason === 'overlay covers the caption'))
+  assert.ok(!overlayWarnings([low], plan, 0, 300, styled).some((w) => w.reason === 'overlay covers the caption'))
+  assert.ok(overlayWarnings([card(270, 210)], plan, 0, 300, styled).some((w) => w.reason === 'overlay covers the caption'))
+})

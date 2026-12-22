@@ -8,7 +8,7 @@ import { validate } from '../assets/three/src/rules.js'
 
 // Structure-only fixtures. No network access, history or scientific claims in these examples.
 function sample(duration) {
-  const board = newBoard(duration)
+  const board = newBoard(duration, 'general')
   board.top = [8, 2, 7]
   for (const row of board.ideas) {
     Object.assign(row, {
@@ -19,6 +19,15 @@ function sample(duration) {
       animation: 'Hold on the edge while the plane tilts.',
       replay: 'Look for the shadow under the table.',
     })
+    if (board.duration === 'per-story') {
+      row.duration = [40, 58, 75, 92, 49, 65, 83, 120, 61, 103][row.id - 1]
+      row.timingReason = 'Hold the tilt until disk ' + row.id + ' reaches the edge.'
+      const cuts = [0, 4, row.duration - 12, row.duration]
+      row.beats.forEach((beat, j) => {
+        beat.start = cuts[j]
+        beat.end = cuts[j + 1]
+      })
+    }
     row.beats.forEach((beat, j) => {
       beat.action = ['A disk rolls.', 'A tilt appears.', 'Check the horizon.'][j]
     })
@@ -36,16 +45,74 @@ function sample(duration) {
   return board
 }
 
-test('Generate a blank 65 s board and support explicit runtimes in all three beats', () => {
-  assert.equal(newBoard().duration, 65)
-  assert.throws(() => checkBoard(newBoard()), /Idea 1 title/)
+test('New boards leave each story length and beat split open for the author', () => {
+  const blank = newBoard()
+  assert.equal(blank.duration, 'per-story')
+  for (const row of blank.ideas) {
+    assert.equal(row.duration, null)
+    assert.equal(row.timingReason, '')
+    assert.deepEqual(row.beats, [
+      { start: 0, end: null, action: '' },
+      { start: null, end: null, action: '' },
+      { start: null, end: null, action: '' },
+    ])
+  }
+  assert.throws(() => checkBoard(blank), /Idea 1 title/)
+})
+
+test('Explicit runtimes still set all three beats, including lengths outside the default range', () => {
   for (const n of [3, 5, 25, 60, 65, 70, 150]) {
     const board = checkBoard(sample(n))
     assert.equal(board.ideas.length, 10)
     for (const item of board.ideas) assert.equal(item.beats[2].end, n)
+    assert.equal(selectIdea(board, 8).timing.durationInFrames, n * 30)
   }
-  assert.equal(new Set(newBoard().ideas.map((row) => row.beats[0].end)).size, 4)
+  assert.equal(new Set(newBoard(65).ideas.map((row) => row.beats[0].end)).size, 4)
   for (const n of [2, -1, '60', 65.5, Infinity, 1e21]) assert.throws(() => newBoard(n), /duration/)
+})
+
+test('Require whole seconds from 40 to 120 and a reason for every story, including unranked ones', () => {
+  for (const duration of [undefined, null, '45', 39, 120.5, 73.5, 121, Infinity, NaN]) {
+    const board = sample()
+    const row = board.ideas[3]
+    row.beats[1].end = row.beats[2].start = 30
+    row.duration = row.beats[2].end = duration
+    assert.throws(() => checkBoard(board), /Idea 4.*duration/i)
+  }
+  for (const reason of [undefined, null, '', '  ', 'TBD', '<reason>', 55]) {
+    const board = sample()
+    board.ideas[3].timingReason = reason
+    assert.throws(() => checkBoard(board), /Idea 4.*(timing|reason)/i)
+  }
+})
+
+test('Selection keeps each original runtime, rationale and beat boundaries after reordering', () => {
+  const board = sample()
+  board.ideas.reverse()
+  const md = renderBoard(board)
+  const [ranking, ...sections] = md.split(/(?=<a id="story-\d+"><\/a>)/)
+  assert.equal(sections.length, 10)
+  for (const row of board.ideas) {
+    const { duration, timingReason, id, beats } = row
+    const stamp = Math.floor(duration / 60) + ':' + String(duration % 60).padStart(2, '0')
+    const section = sections[id - 1]
+    assert.ok(section.split('\n').some((line) => line.startsWith('## ' + id + '. ') && line.includes(stamp)))
+    assert.ok(section.includes(timingReason))
+    if (board.top.includes(id)) {
+      const line = ranking.split('\n').find((s) => s.includes('](#story-' + id + ')'))
+      assert.ok(line?.includes(stamp))
+    }
+    const plan = selectIdea(board, id)
+    assert.equal(plan.duration, duration)
+    assert.equal(plan.timingReason, timingReason)
+    validate(plan.timing, ['opening', 'test', 'result'])
+    assert.equal(plan.timing.durationInFrames, duration * 30)
+    assert.deepEqual(plan.timing.scenes.map((s) => s.cut), beats.map((b) => b.start * 30))
+    assert.deepEqual(
+      plan.timing.review.map(({ start, end }) => [start, end]),
+      beats.map(({ start, end }) => [start * 30, end * 30]),
+    )
+  }
 })
 
 test('Reject duplicate, missing or malformed pitches, incomplete text and rankings', () => {
@@ -112,7 +179,7 @@ test('Require distinct incident and mechanism pages and reject placeholder or un
 })
 
 test('Rank without renumbering. Give each row its evidence, three durations and a selection prompt', () => {
-  const board = sample()
+  const board = sample(65)
   board.ideas.reverse()
   board.ideas[0].title = 'A <tiny> & [bright] clue'
   const md = renderBoard(board)
@@ -127,7 +194,7 @@ test('Rank without renumbering. Give each row its evidence, three durations and 
 })
 
 test('Selection remains a draft with source trace, voice direction and 30 fps starter-compatible timing', () => {
-  const board = sample()
+  const board = sample(65)
   board.ideas.reverse()
   const original = structuredClone(board)
   const plan = selectIdea(board, 8)
@@ -165,11 +232,17 @@ test('CLI exercises all four operations, refuses overwrite and leaves no output 
   assert.equal(JSON.parse(readFileSync(blank)).duration, 70)
   assert.throws(() => run('init', blank), /EEXIST/)
   assert.throws(() => run('select', blank, '3', draft), /Idea 1 title/)
-  writeFileSync(board, JSON.stringify(sample()))
+  const input = sample()
+  input.ideas[0].duration = input.ideas[0].beats[2].end = 43
+  writeFileSync(board, JSON.stringify(input))
   run('check', board)
+  assert.match(messages.at(-1), /0:43.*2:00/)
   assert.match(messages.at(-1), /Structure only/)
   run('board', board, join(dir, 'review.md'))
+  assert.match(readFileSync(join(dir, 'review.md'), 'utf8'), /^## 8\..*2:00/m)
   assert.throws(() => run('select', board, '01', draft), /Use facts.mjs/)
   run('select', board, '8', draft)
-  assert.equal(JSON.parse(readFileSync(draft)).id, 8)
+  const selected = JSON.parse(readFileSync(draft))
+  assert.equal(selected.id, 8)
+  assert.equal(selected.timing.durationInFrames, 3600)
 })
