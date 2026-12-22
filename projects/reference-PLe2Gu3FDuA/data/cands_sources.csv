@@ -1,0 +1,24 @@
+frame,time_s,members,sources
+126,4.233,126,scene
+163,5.466,163,scene
+355,11.866,355,scene
+359,12.000,359,blend
+527,17.600,527,ydif_plateau
+576,19.233,572 574 575 576 577 578,blend scene ydif ydif_plateau
+603,20.133,603 604 605 607,blend scene ydif
+718,23.966,717 718,blend ydif_plateau
+769,25.666,764 766 767 769,scene ydif_plateau
+784,26.166,784,scene
+840,28.033,840,pysd scdet scene ydif
+973,32.466,973,ydif_plateau
+978,32.633,978 979 980,scene ydif
+993,33.133,991 993,blend scene ydif_plateau
+1125,37.533,1124 1125,blend ydif_plateau
+1143,38.133,1143,scene
+1146,38.233,1146,ydif_plateau
+1169,39.000,1169,scene
+1172,39.100,1172,scene
+1177,39.266,1176 1177,scene ydif_plateau
+1222,40.766,1220 1222 1223,blend scene ydif ydif_plateau
+1268,42.300,1268,ydif_plateau
+1298,43.300,1298 1300 1302 1303 1304,blend scene ydif_plateau

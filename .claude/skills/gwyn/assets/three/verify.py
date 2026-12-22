@@ -11,6 +11,10 @@ def require(value, reason):
 movie=Path(sys.argv[1])
 plan=json.loads(Path(sys.argv[2] if len(sys.argv)>2 else 'assets/timing.json').read_text())
 areas=zones(plan)
+hands=None
+if any('gesture' in z for z in plan.get('review', [])):
+    import hand_review
+    hands=hand_review.selections(plan)
 n,fps=plan['durationInFrames'],plan['fps']
 dest=Path('review')/movie.stem
 dest.mkdir(exist_ok=True,parents=True)
@@ -73,7 +77,10 @@ flags.extend(findings(areas,metrics))
 # Keep every cut visible to reviewers even if it is an expected edit.
 boundaries=[{'frame':i,'seconds':round(i/fps,4),'delta':metrics[i]} for i in sorted(cuts) if i]
 report={'step8':{'state':'pending','fps':fps,'movie':movie.name},'windows':areas,'cuts':boundaries,'handleFrames':pad,'sheets':page,'sha256':hashlib.sha256(movie.read_bytes()).hexdigest(),'frames':n,'seconds':n/fps,'approvedAudio':digest,'reviewFrames':count,'flags':sorted(flags),'manual':'Pending visual and listening review. Inspect flagged frames with handles and document decisions separately.'}
+if hands is not None:
+    report['gestures']=hand_review.sheets(movie,dest,hands,report['sha256'])
+    print(report['gestures']['sheets'],'hand sheets for manual review in',dest/'gestures.json')
 (dest/'report.json').write_text(json.dumps(report,indent=2))
 for f,issue in sorted(flags):print(f'{f/fps:.3f}s  frame {f}  {issue}')
-print('Step 8 evidence ready in',dest/'report.json','· review decisions still pending')
+print('Step 9 evidence ready in',dest/'report.json','· review decisions still pending')
 print(movie,n,'frames verified.',len(flags),'review flags.',count,'review frames.',dest)

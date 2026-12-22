@@ -45,3 +45,21 @@ export function sightline(camera, name, position, r, blockers = [], margin = 12)
 export function contact(guard, grip, socket, tolerance) {
   return { ...guard, gap: point(grip).distanceTo(point(socket)), tolerance }
 }
+
+// Supply a real mesh on the feature. Invisible ancestors and absent material
+// count as hidden even when the projected position is inside the frame.
+export function visibleTarget(camera, name, mesh, r, blockers = [], local = [0, 0, 0]) {
+  if (!mesh?.isMesh) throw Error('Use the actual visible target mesh')
+  const at = mesh.localToWorld(point(local))
+  const guard = sightline(camera, name, at, r, blockers)
+  const mats = Array.isArray(mesh.material) ? mesh.material : [mesh.material]
+  guard.visible =
+    mesh.layers.test(camera.layers) && mats.some((m) => m?.visible && (!m.transparent || m.opacity > 0))
+  let attached = false
+  for (let a = mesh; a; a = a.parent) {
+    if (!a.visible) guard.visible = false
+    if (a.isScene) attached = true
+  }
+  guard.visible = guard.visible && attached
+  return guard
+}

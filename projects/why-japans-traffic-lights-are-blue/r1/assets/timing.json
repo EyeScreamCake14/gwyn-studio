@@ -1,0 +1,660 @@
+{
+ "title": "Why Japan's Traffic Lights Are Blue",
+ "fps": 30,
+ "durationInFrames": 3210,
+ "throughline": "A visitor is told to \"wait for blue\" at a light that looks green, and learns why both are true.",
+ "continuity": "Leo: teal jacket, striped cap (kid rig). Host: red jacket, grey-green hat. Modern go lamp is one teal (#14d8c0) everywhere; the 1930 lamp is pure green. Japanese horizontal signal order: go, yellow, red from left.",
+ "scenes": [
+  {
+   "shot": "curb",
+   "cut": 0,
+   "transitionIn": "cut",
+   "captionY": 760,
+   "action": "Leo waits at a Tokyo crossing beside his host under a horizontal signal showing red. The host says \"wait for blue\". A Japan locator pins Tokyo on the first mention.",
+   "camera": "Low three-quarter view along the zebra crossing, slow push toward the pair.",
+   "sound": "Street ambience bed, soft music in. Locator pop at Tokyo.",
+   "verify": "Both faces readable, red lamp visible, map inset clear of faces and caption."
+  },
+  {
+   "shot": "look",
+   "cut": 160,
+   "transitionIn": "cut",
+   "captionY": 760,
+   "action": "Leo looks up. His gaze crosses red (lit), then yellow, then the go lamp switches on: a cool blue-green. He squints: definitely green? He turns to camera.",
+   "camera": "Low angle from behind Leo up to the signal, then a reverse on his doubtful face.",
+   "sound": "Click as the go lamp switches on at frame 292.",
+   "verify": "The lamp being named is highlighted when it is spoken. Go lamp on by frame 292."
+  },
+  {
+   "shot": "word",
+   "cut": 392,
+   "transitionIn": "cut",
+   "captionY": 800,
+   "action": "Close on the lit go lamp. The word 青信号 (ao shingō) inks on; 青 is linked to \"blue\". Then a crane up over a city block where every signal glows the same colour.",
+   "camera": "Hold on the lamp, then a rising pull-back over the street grid from frame 575.",
+   "sound": "Brush swish for the kanji, gentle rise for the crane.",
+   "verify": "Kanji legible at phone size; all signals in the wide view share one go colour."
+  },
+  {
+   "shot": "colors",
+   "cut": 670,
+   "transitionIn": "cut",
+   "captionY": 800,
+   "action": "Old Japan by the sea. A colour ribbon shows ao covering blue through green. 青 tags land on the sky, the sea and fresh leaves as each is named.",
+   "camera": "Slow lateral drift along the shore from sky to sea to the tree.",
+   "sound": "Soft koto-like plucks on each tag.",
+   "verify": "Each tag lands on its subject within a few frames of the word."
+  },
+  {
+   "shot": "market",
+   "cut": 1008,
+   "transitionIn": "cut",
+   "captionY": 800,
+   "action": "A green 緑 midori card arrives late. Then a greengrocer stall: tags for 青りんご ao-ringo, 青葉 aoba and 青菜 aona pop over a green apple, spring leaves and leafy greens. Leo and the host browse.",
+   "camera": "Stall-front view, gentle push from apple to greens.",
+   "sound": "Light pop for each tag.",
+   "verify": "Each tag sits on its produce when spoken."
+  },
+  {
+   "shot": "hibiya",
+   "cut": 1384,
+   "transitionIn": "dissolve",
+   "captionY": 800,
+   "action": "1930, Hibiya: a sepia intersection. A schematic American-style signal on a centre pole switches on. Locator pins Hibiya, Tokyo. A U.S.A. crate; red, yellow and true green lamps glow as named.",
+   "camera": "Wide establishing view, then a push in to the pole signal.",
+   "sound": "Old-film crackle, a mechanical clunk at frame 1495, a tick per lamp.",
+   "verify": "The 1930 lamp is pure green, unlike the modern teal; signal labelled schematic in the plan."
+  },
+  {
+   "shot": "paper",
+   "cut": 1672,
+   "transitionIn": "cut",
+   "captionY": 800,
+   "action": "An official stamps a document reading 緑信号 midori. A newspaper slaps down on top; its headline colours read 赤 黄 青 as spoken.",
+   "camera": "Over-the-desk view, slight tilt down to the papers.",
+   "sound": "Stamp thud at 1774, paper whoosh at 1813, ticks for each colour.",
+   "verify": "Document and newspaper text readable; stamp on the word midori."
+  },
+  {
+   "shot": "law",
+   "cut": 1964,
+   "transitionIn": "cut",
+   "captionY": 800,
+   "action": "A crowd cheers. A 1947 law page: 緑 is struck out and a 青 stamp lands as \"officially\" is spoken.",
+   "camera": "Crowd wide, then down to the law page on a lectern.",
+   "sound": "Cheer swell, stamp thud at 2115.",
+   "verify": "Strike and stamp visible; year reads 1947."
+  },
+  {
+   "shot": "problem",
+   "cut": 2168,
+   "transitionIn": "cut",
+   "captionY": 800,
+   "action": "A green signal with a 青? tag. A hypothetical: the lamp turns deep blue and a driver stops, confused, sweating.",
+   "camera": "Close on the lamp, pull back to reveal the car.",
+   "sound": "Uncertain horn beep at 2425.",
+   "verify": "Hypothetical clearly framed with a WHAT IF tag."
+  },
+  {
+   "shot": "dial",
+   "cut": 2450,
+   "transitionIn": "cut",
+   "captionY": 850,
+   "action": "1973: a lamp on a workbench and a green-to-blue colour bar with the allowed green range. The slider travels to the bluest allowed green; ticks for \"green enough\" and \"blue enough\".",
+   "camera": "Front view of the bench, steady.",
+   "sound": "Slider ticks, a settle chime at 2632.",
+   "verify": "Slider stops at the edge of the allowed band at frame 2632; lamp colour follows."
+  },
+  {
+   "shot": "glow",
+   "cut": 2758,
+   "transitionIn": "cut",
+   "captionY": 800,
+   "action": "Dusk over Tokyo crossings, each go lamp glowing a cool blue-green.",
+   "camera": "Slow crane along the street.",
+   "sound": "Music swells gently.",
+   "verify": "Lamps read blue-green against the dusk."
+  },
+  {
+   "shot": "return",
+   "cut": 2872,
+   "transitionIn": "cut",
+   "captionY": 760,
+   "action": "Back at the first crossing. The light switches from red to the blue-green go lamp. The host smiles: \"Blue.\" Leo looks up, grins and nods.",
+   "camera": "Same framing as the opening shot, then a closer two-shot for the reaction.",
+   "sound": "Click at 2925, warm chime on the final words, music resolves through the tail.",
+   "verify": "Matches the opening framing; go lamp lit; final grin held to the end."
+  }
+ ],
+ "internalCuts": [
+  362,
+  2326
+ ],
+ "phrases": [
+  {
+   "start": 3,
+   "end": 31,
+   "text": "Wait for blue."
+  },
+  {
+   "start": 41,
+   "end": 64,
+   "text": "Leo has just"
+  },
+  {
+   "start": 64,
+   "end": 91,
+   "text": "landed in Tokyo,"
+  },
+  {
+   "start": 97,
+   "end": 124,
+   "text": "and his host says it"
+  },
+  {
+   "start": 124,
+   "end": 161,
+   "text": "at every crossing."
+  },
+  {
+   "start": 166,
+   "end": 193,
+   "text": "So he looks up."
+  },
+  {
+   "start": 203,
+   "end": 220,
+   "text": "Red."
+  },
+  {
+   "start": 229,
+   "end": 247,
+   "text": "Yellow."
+  },
+  {
+   "start": 257,
+   "end": 271,
+   "text": "And..."
+  },
+  {
+   "start": 291,
+   "end": 313,
+   "text": "green."
+  },
+  {
+   "start": 319,
+   "end": 355,
+   "text": "Definitely green."
+  },
+  {
+   "start": 369,
+   "end": 388,
+   "text": "Isn't it?"
+  },
+  {
+   "start": 397,
+   "end": 426,
+   "text": "Here's the twist."
+  },
+  {
+   "start": 431,
+   "end": 458,
+   "text": "In Japanese,"
+  },
+  {
+   "start": 458,
+   "end": 483,
+   "text": "the go light is"
+  },
+  {
+   "start": 483,
+   "end": 522,
+   "text": "called ao shingō."
+  },
+  {
+   "start": 530,
+   "end": 577,
+   "text": "And ao means blue."
+  },
+  {
+   "start": 580,
+   "end": 599,
+   "text": "So why would a"
+  },
+  {
+   "start": 599,
+   "end": 622,
+   "text": "whole country"
+  },
+  {
+   "start": 622,
+   "end": 673,
+   "text": "call a green light blue?"
+  },
+  {
+   "start": 676,
+   "end": 689,
+   "text": "The answer"
+  },
+  {
+   "start": 689,
+   "end": 724,
+   "text": "starts long ago,"
+  },
+  {
+   "start": 724,
+   "end": 759,
+   "text": "when Japanese had only a"
+  },
+  {
+   "start": 759,
+   "end": 804,
+   "text": "handful of colour words."
+  },
+  {
+   "start": 809,
+   "end": 839,
+   "text": "Ao stretched across"
+  },
+  {
+   "start": 839,
+   "end": 877,
+   "text": "a huge range."
+  },
+  {
+   "start": 880,
+   "end": 915,
+   "text": "The sky was ao."
+  },
+  {
+   "start": 919,
+   "end": 953,
+   "text": "The sea was ao."
+  },
+  {
+   "start": 959,
+   "end": 1008,
+   "text": "Fresh leaves were ao too."
+  },
+  {
+   "start": 1013,
+   "end": 1065,
+   "text": "Midori, the word for green,"
+  },
+  {
+   "start": 1066,
+   "end": 1100,
+   "text": "only became the everyday"
+  },
+  {
+   "start": 1100,
+   "end": 1136,
+   "text": "name much later."
+  },
+  {
+   "start": 1137,
+   "end": 1164,
+   "text": "And you can still hear"
+  },
+  {
+   "start": 1164,
+   "end": 1199,
+   "text": "the old habit today."
+  },
+  {
+   "start": 1201,
+   "end": 1229,
+   "text": "A green apple"
+  },
+  {
+   "start": 1229,
+   "end": 1261,
+   "text": "is an ao-ringo."
+  },
+  {
+   "start": 1268,
+   "end": 1286,
+   "text": "Fresh spring"
+  },
+  {
+   "start": 1286,
+   "end": 1321,
+   "text": "leaves are aoba."
+  },
+  {
+   "start": 1327,
+   "end": 1378,
+   "text": "Leafy greens are aona."
+  },
+  {
+   "start": 1388,
+   "end": 1435,
+   "text": "Now jump to 1930."
+  },
+  {
+   "start": 1437,
+   "end": 1463,
+   "text": "Japan's first"
+  },
+  {
+   "start": 1463,
+   "end": 1486,
+   "text": "electric traffic"
+  },
+  {
+   "start": 1486,
+   "end": 1507,
+   "text": "light switches"
+  },
+  {
+   "start": 1507,
+   "end": 1532,
+   "text": "on at Hibiya,"
+  },
+  {
+   "start": 1532,
+   "end": 1569,
+   "text": "in the heart of Tokyo."
+  },
+  {
+   "start": 1573,
+   "end": 1606,
+   "text": "It came from America,"
+  },
+  {
+   "start": 1606,
+   "end": 1628,
+   "text": "with red,"
+  },
+  {
+   "start": 1628,
+   "end": 1673,
+   "text": "yellow and green lamps."
+  },
+  {
+   "start": 1677,
+   "end": 1700,
+   "text": "On paper,"
+  },
+  {
+   "start": 1700,
+   "end": 1722,
+   "text": "officials followed"
+  },
+  {
+   "start": 1722,
+   "end": 1745,
+   "text": "the English."
+  },
+  {
+   "start": 1746,
+   "end": 1794,
+   "text": "The go light was midori."
+  },
+  {
+   "start": 1795,
+   "end": 1813,
+   "text": "Green."
+  },
+  {
+   "start": 1815,
+   "end": 1839,
+   "text": "But newspapers"
+  },
+  {
+   "start": 1839,
+   "end": 1858,
+   "text": "and drivers"
+  },
+  {
+   "start": 1858,
+   "end": 1890,
+   "text": "saw it differently."
+  },
+  {
+   "start": 1894,
+   "end": 1936,
+   "text": "Red, yellow..."
+  },
+  {
+   "start": 1941,
+   "end": 1960,
+   "text": "and ao."
+  },
+  {
+   "start": 1968,
+   "end": 2004,
+   "text": "And the people won."
+  },
+  {
+   "start": 2008,
+   "end": 2042,
+   "text": "In 1947,"
+  },
+  {
+   "start": 2042,
+   "end": 2089,
+   "text": "the law itself changed."
+  },
+  {
+   "start": 2090,
+   "end": 2113,
+   "text": "The green light"
+  },
+  {
+   "start": 2113,
+   "end": 2130,
+   "text": "officially"
+  },
+  {
+   "start": 2130,
+   "end": 2164,
+   "text": "became the blue light."
+  },
+  {
+   "start": 2175,
+   "end": 2202,
+   "text": "That left Japan with"
+  },
+  {
+   "start": 2202,
+   "end": 2239,
+   "text": "a strange problem."
+  },
+  {
+   "start": 2240,
+   "end": 2278,
+   "text": "A light called blue..."
+  },
+  {
+   "start": 2278,
+   "end": 2323,
+   "text": "that was clearly green."
+  },
+  {
+   "start": 2325,
+   "end": 2362,
+   "text": "And a go signal still"
+  },
+  {
+   "start": 2362,
+   "end": 2390,
+   "text": "had to be green,"
+  },
+  {
+   "start": 2390,
+   "end": 2421,
+   "text": "or drivers everywhere"
+  },
+  {
+   "start": 2421,
+   "end": 2452,
+   "text": "could be confused."
+  },
+  {
+   "start": 2455,
+   "end": 2499,
+   "text": "So in 1973,"
+  },
+  {
+   "start": 2499,
+   "end": 2525,
+   "text": "the government settled"
+  },
+  {
+   "start": 2525,
+   "end": 2569,
+   "text": "on a clever compromise."
+  },
+  {
+   "start": 2572,
+   "end": 2609,
+   "text": "Keep the light green."
+  },
+  {
+   "start": 2609,
+   "end": 2630,
+   "text": "But make it the"
+  },
+  {
+   "start": 2630,
+   "end": 2674,
+   "text": "bluest green allowed."
+  },
+  {
+   "start": 2677,
+   "end": 2692,
+   "text": "Green enough"
+  },
+  {
+   "start": 2692,
+   "end": 2719,
+   "text": "for the rules."
+  },
+  {
+   "start": 2720,
+   "end": 2760,
+   "text": "Blue enough for the name."
+  },
+  {
+   "start": 2762,
+   "end": 2783,
+   "text": "That's why so"
+  },
+  {
+   "start": 2783,
+   "end": 2803,
+   "text": "many Japanese"
+  },
+  {
+   "start": 2803,
+   "end": 2832,
+   "text": "crossings glow a"
+  },
+  {
+   "start": 2832,
+   "end": 2871,
+   "text": "cool blue-green."
+  },
+  {
+   "start": 2876,
+   "end": 2905,
+   "text": "Back at the curb,"
+  },
+  {
+   "start": 2905,
+   "end": 2923,
+   "text": "the little light"
+  },
+  {
+   "start": 2923,
+   "end": 2947,
+   "text": "switches on."
+  },
+  {
+   "start": 2953,
+   "end": 2998,
+   "text": "Leo's host smiles."
+  },
+  {
+   "start": 3004,
+   "end": 3019,
+   "text": "Blue."
+  },
+  {
+   "start": 3025,
+   "end": 3047,
+   "text": "This time,"
+  },
+  {
+   "start": 3047,
+   "end": 3076,
+   "text": "Leo looks up,"
+  },
+  {
+   "start": 3077,
+   "end": 3105,
+   "text": "and grins."
+  },
+  {
+   "start": 3109,
+   "end": 3125,
+   "text": "Blue..."
+  },
+  {
+   "start": 3125,
+   "end": 3146,
+   "text": "enough."
+  }
+ ],
+ "review": [
+  {
+   "start": 150,
+   "end": 175,
+   "reason": "Cut from the wide to the look-up"
+  },
+  {
+   "start": 280,
+   "end": 305,
+   "reason": "Go lamp switch-on",
+   "sightlines": [
+    "go lamp"
+   ]
+  },
+  {
+   "start": 560,
+   "end": 670,
+   "reason": "Crane up over the street grid, keep it smooth",
+   "continuous": true
+  },
+  {
+   "start": 1370,
+   "end": 1400,
+   "reason": "Dissolve into 1930"
+  },
+  {
+   "start": 1480,
+   "end": 1520,
+   "reason": "1930 switch-on and locator"
+  },
+  {
+   "start": 2600,
+   "end": 2670,
+   "reason": "Slider settles at the bluest allowed green",
+   "continuous": true
+  },
+  {
+   "start": 2900,
+   "end": 2960,
+   "reason": "Return switch-on matches opening",
+   "sightlines": [
+    "go lamp"
+   ]
+  },
+  {
+   "start": 3100,
+   "end": 3210,
+   "reason": "Final reaction and tail"
+  }
+ ]
+}

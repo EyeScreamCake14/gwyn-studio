@@ -1,5 +1,7 @@
 # Motion and revision guide for GWYN
 
+For hand feedback or a change of angle, compare the same character at body scale and close range using [the hand review](../assets/three/HANDS.md). Distinguish an aiming error, a disconnected joint, loss of contact and a change in drawing or material. Check all occurrences. Compare frames before and after each cut and at each hold. Preserve the approved recording and surrounding timing.
+
 For a change to a real place or object, follow [real maps and models](real-world.md). Recheck the locator, labels, profile views, recurring props and comparison shots against the latest approved references. Verify unchanged roles separately.
 
 Apply these lessons to the subject at hand. The times below identify examples in the railroad film. Choose fresh times, actors, props, viewpoints and tests for every new film. Keep the established portrait Three.js look, expressive inked faces and short outlined captions unless the brief says otherwise. Carry the same visual reasoning into existing 2D episodes at their own frame rate.
@@ -59,6 +61,6 @@ For a timestamp report, offer a short excerpt with context alongside the correct
 
 ## Recheck before the next production
 
-An in-frame subject can disappear behind the landscape in the final few frames before an edit. Test the center and the important edges against solid terrain and props through the last required frame. Check both sides of each cut. In the new Three.js starter declare `review[].sightlines` and run [preflight](../assets/three/README.md#preflight-and-step-8). It checks returned guards. It cannot see unregistered geometry or replace decoded playback review.
+An in-frame subject can disappear behind the landscape in the final few frames before an edit. Test the center and the important edges against solid terrain and props through the last required frame. Check both sides of each cut. In the new Three.js starter declare `review[].sightlines` and run [preflight](../assets/three/README.md#preflight-and-step-9). It checks returned guards. It cannot see unregistered geometry or replace decoded playback review.
 
-Preserve the original alert, adjacent frames, exact file digest and a reason for each decision in [Step 8](step8.md). Recheck any previous fix when its asset, camera, clock or adjacent transition changes. Reopen on a playback or access report even when local decoding passed.
+Preserve the original alert, adjacent frames, exact file digest and a reason for each decision in [Step 9](step8.md). Recheck any previous fix when its asset, camera, clock or adjacent transition changes. Reopen on a playback or access report even when local decoding passed.

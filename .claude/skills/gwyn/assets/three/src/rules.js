@@ -1,3 +1,6 @@
+import { checkGestures, gestureWarnings } from './gestures.js'
+import { checkProof } from './proof.js'
+import { checkWorld } from './worldplan.js'
 export function validate(plan, keys) {
   const { title, scenes, phrases, durationInFrames: n, fps } = plan
   const ok = (b, msg) => {
@@ -34,11 +37,14 @@ export function validate(plan, keys) {
     if (p.y !== undefined) ok(p.y >= 60 && p.y <= 868, 'Unsafe caption')
     last = p.end
   }
+  checkProof(plan)
+  checkWorld(plan)
   const cuts = new Set(scenes.map((sc) => sc.cut))
   for (const cut of plan.internalCuts ?? []) {
     ok(inside(cut) && cut > 0 && cut < n && !cuts.has(cut), 'Invalid or duplicate internal cut')
     cuts.add(cut)
   }
+  checkGestures(plan, cuts)
   for (let r of plan.review ?? []) {
     ok(inside(r.start) && inside(r.end) && r.start < r.end, 'Invalid review interval')
     if (r.sightlines !== undefined) {
@@ -102,6 +108,7 @@ export function framing(guards) {
 // A projected point alone can be on screen while completely hidden by scenery.
 export function frameWarnings(guards, plan, frame) {
   const issues = framing(guards)
+  issues.push(...gestureWarnings(guards, plan, frame))
   for (const zone of plan.review ?? []) {
     if (frame < zone.start || frame >= zone.end) continue
     for (const name of zone.sightlines ?? []) {

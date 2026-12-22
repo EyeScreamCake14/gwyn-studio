@@ -1,5 +1,7 @@
 # Optional vertical prompts
 
+For visible hands, repeat the character’s hand style and cuff in the existing visual fields, specify palm or back, anatomical side, wrist line, finger curl, visible goal and the approach, hold and release. Apply [hand continuity](../assets/three/HANDS.md) to close-ups without changing the JSON schema or claiming rendered verification.
+
 For real locations and factual subjects, apply [real maps and models](real-world.md) within the existing visual fields. Specify verified geography and exact models. Respect all text restrictions. Supply map geometry or a source separately when useful. Keep the JSON schema unchanged.
 
 Use only for an explicit request for Ricks Clips v3, its phases or the six matching vertical prompts. This is a writing and prompt delivery format. New rendered films use the [Three.js workflow](three.md) by default. Classic Remotion films retain their own settings. Do not change an episode, resize its shots, retime a recording or claim to have rendered a vertical film by writing prompts.

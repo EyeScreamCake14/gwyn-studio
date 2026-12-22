@@ -147,3 +147,44 @@ test('An invisible or transparent mesh does not satisfy a required solid terrain
   group.visible = false
   assert.equal(count(), 0)
 })
+
+import {checkProof, proofWarnings, fall, trialTime, matchedView} from './src/proof.js'
+const proof={kind:'explanation',question:'Which?',change:'air',heldConstant:'release',result:'tie',
+  callback:'line',limits:'illustration',take:'test',before:0,test:10,after:15,reaction:17,
+  sources:[{role:'mechanism',claim:'fall',publisher:'test',url:'https://example.org/g',status:'verified',checkedOn:'2026-12-01',passage:'Motion',limits:'Model',shots:['lab']}],words:'A ball.'}
+const proofPlan={scenes:[{shot:"lab"}],durationInFrames:23,proof,phrases:[{start:1,end:4,text:'A ball.'}],
+  review:[{start:9,end:16,continuous:true,sightlines:['ball']}]}
+test('Factual proof preserves evidence, review interval, read and reaction',()=>{
+  checkProof(proofPlan)
+  for (const diff of [{kind:'event'},{sources:[]},{after:16},{reaction:15},{before:10},{words:'X.'}])
+    assert.throws(()=>checkProof({...proofPlan,proof:{...proof,...diff}}))
+  assert.throws(()=>checkProof({...proofPlan,phrases:[{...proofPlan.phrases[0],y:658}]}))
+  assert.throws(()=>checkProof({...proofPlan,review:[]}))
+})
+test('Outlined captions protect the experiment and the right rail',()=>{
+  for(const width of [0,480,NaN])assert.equal(proofWarnings(proofPlan,2,[],width).length,1)
+  assert.equal(proofWarnings(proofPlan,2,[{name:'v',x:300,y:580,r:31}],300).length,1)
+  assert.equal(proofWarnings(proofPlan,2,[{name:'v',x:219,y:410,r:52}],360).length,0)
+})
+test('Matched camera, constant gravity, terminal drag, release and floor',()=>{
+  let calls=[];const lens={eye:[0,1,4],aim:[0,1,0],fov:45}
+  for(let i of [1,2]) matchedView((...a)=>calls.push(a),lens)
+  assert.deepEqual(calls[0],calls[1])
+  assert.throws(()=>matchedView(()=>{},{}))
+  assert.equal(trialTime(8,9),0)
+  assert.equal(fall(2,trialTime(60,30,2)),1.22625)
+  assert.ok(fall(2,.5,1)<.5)
+  assert.equal(fall(2,999,1),2)
+  assert.throws(()=>fall(-1,3))
+})
+test('An imported selection still needs the actual source read and final shot mapping',()=>{
+ const source={...proof.sources[0],status:'pending review'}
+ const q={...proofPlan,scenes:[{shot:'lab'}],proof:{...proof,sources:[source]}}
+ assert.throws(()=>checkProof(q))
+ Object.assign(source,{status:'verified',checkedOn:'2026-12-01',passage:'Evidence',limits:'Illustration',shots:['old']})
+ assert.throws(()=>checkProof(q))
+ source.shots=['lab']
+ checkProof(q)
+ assert.throws(()=>checkProof({...q,proof:{...q.proof,words:''}}))
+ checkProof({...q,captions:false,phrases:[]})
+})

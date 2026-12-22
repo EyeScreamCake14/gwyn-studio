@@ -1,10 +1,12 @@
-# Step 8 · Post-production analysis, continuous learning and self-improvement
+# Step 9 · Post-production analysis, continuous learning and self-improvement
 
-Run this step automatically after the final verification of every film or revision, before the delivery reply. The agent owns the review, corrections, learning, release and report. Both starter workflows identify evidence for Step 8. A local script cannot observe later chat, establish a root cause, judge creative intent or grant itself permission to install. Resume on relevant feedback at the next interaction, even for the same file. Do not wait for a separate learning request.
+For a visible gesture, log its hand and target, risky frame ranges, joint or contact warnings and the decoded wide-to-close comparison for each delivered encode. Inspect approach through release, including the thumb side, silhouette, outline, cuff, gaze and actual target. Record tested fixes and limits per [Hands, props and pointing](../assets/three/HANDS.md). The image sheets remain manual evidence. Automated results alone do not resolve visual feedback.
+
+Run this step automatically after the final verification of every film or revision, before the delivery reply. The agent owns the review, corrections, learning, release and report. Both starter workflows identify evidence for Step 9. A local script cannot observe later chat, establish a root cause, judge creative intent or grant itself permission to install. Resume on relevant feedback at the next interaction, even for the same file. Do not wait for a separate learning request.
 
 ### Capture usage during production
 
-At film kickoff, run `node <skill>/scripts/step8.mjs clock START.json` with a fresh project path. At the end of Step 7 run `node <skill>/scripts/step8.mjs clock START.json ELAPSED.json`. Copy the resulting object into `usage.time`. This measures elapsed seconds, including waits. Record the actual scope and method. Use a separate clock and a distinct scope for a revision or a partial job. Never time a reopened delivery check as a full film.
+At film kickoff, run `node <skill>/scripts/step8.mjs clock START.json` with a fresh project path. At the end of Step 8 run `node <skill>/scripts/step8.mjs clock START.json ELAPSED.json`. Copy the resulting object into `usage.time`. This measures elapsed seconds, including waits. Record the actual scope and method. Use a separate clock and a distinct scope for a revision or a partial job. Never time a reopened delivery check as a full film.
 
 Use `usage.tokens` only when actual usage counters for this production are available. Store `value` (integer total), `scope`, `method` (model, token accounting and cache policy) and `source` (safe log reference). Use one consistent definition such as total input and output tokens, including retries. Avoid double counting cached input or reasoning already included in a total. No estimates from characters, duration, context size, frame counts or billing. Leave missing readings null. Never store credentials or raw prompts.
 
@@ -63,7 +65,7 @@ For an earlier 2.7 or older record with no classification, review the original f
 
 Every final and revision gets a **Comparison with previous videos** table in the delivery reply and the saved review. Use the most recent relevant completed **different** film, plus an older one if it adds useful evidence. Select it from reviewed local history by production order and comparable work. Look up the original records behind any search results. A revision of this film is a separate comparison. Keep original records unchanged.
 
-Append `--compare path/to/earlier.json` to **begin** or **reopen** for each selected Step 8 review, after any media pairs. In the draft add one or more rows per film to `comparisons`. The following example shows the fields. Use actual reviewed facts.
+Append `--compare path/to/earlier.json` to **begin** or **reopen** for each selected Step 9 review, after any media pairs. In the draft add one or more rows per film to `comparisons`. The following example shows the fields. Use actual reviewed facts.
 
 ```json
 [{"baseline":1,"area":"Visibility","before":"Reported after delivery","now":"Caught in preview","result":"improved","reason":"Detected before delivery","from":"A1","to":"B2"}]

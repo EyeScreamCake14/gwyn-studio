@@ -5,6 +5,19 @@
   "durationInFrames": 90,
   "throughline": "A loose orange ball wakes a miniature harbor beacon.",
   "continuity": "Teal jacket, striped cap, orange ball, red beacon at right. Blue harbor behind.",
+  "world": {
+    "look": "photoreal",
+    "place": "An invented small harbour pier for the installation test",
+    "period": "Present day",
+    "sun": {
+      "elevation": 27,
+      "azimuth": 232
+    },
+    "scale": "metre",
+    "reference": "Late-afternoon harbour photographs: low warm key light from the left, glossy dark water, hazy blue-green far shore.",
+    "reconstruction": "Invented set with procedural surfaces. No photographic assets.",
+    "assets": []
+  },
   "scenes": [
     {
       "shot": "drop",
@@ -47,7 +60,9 @@
       "start": 0,
       "end": 46,
       "reason": "Continuous approach to switch",
-      "sightlines": ["ball"],
+      "sightlines": [
+        "ball"
+      ],
       "continuous": true
     },
     {

@@ -116,6 +116,17 @@
         </nav>
       </footer>
     </main>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "./node_modules/three/build/three.module.js",
+          "three/addons/": "./node_modules/three/examples/jsm/",
+          "three/examples/jsm/": "./node_modules/three/examples/jsm/",
+          "three-mesh-bvh": "./node_modules/three-mesh-bvh/src/index.js",
+          "three-gpu-pathtracer": "./node_modules/three-gpu-pathtracer/src/index.js"
+        }
+      }
+    </script>
     <script type="module" src="./src/film.js"></script>
   </body>
 </html>

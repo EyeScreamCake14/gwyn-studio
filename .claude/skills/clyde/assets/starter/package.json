@@ -1,0 +1,28 @@
+{
+  "name": "stickman-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prepare-story": "node scripts/prepare.mjs",
+    "studio": "npm run prepare-story && remotion studio src/index.tsx",
+    "check": "tsc --noEmit && node --test",
+    "render": "npm run prepare-story && node scripts/render.mjs",
+    "preview": "npm run render -- --preview",
+    "verify": "node scripts/verify.mjs"
+  },
+  "dependencies": {
+    "@fontsource/fredoka": "5.3.1",
+    "@fontsource/nunito-sans": "5.3.1",
+    "@remotion/cli": "4.0.549",
+    "kokoro-js": "1.2.1",
+    "onnxruntime-node": "1.21.0",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "remotion": "4.0.549"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "typescript": "~5.9.3"
+  }
+}

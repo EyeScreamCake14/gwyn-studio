@@ -1,2 +1,5 @@
 out/
 node_modules/
+# Raw recordings, mixes and word timings stay off GitHub
+projects/**/private/
+__pycache__/

@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>GWYN · Three.js</title>
+    <style>
+      @font-face {
+        font-weight: 900;
+        font-family: 'Nunito Sans';
+        src: url('./assets/nunito-sans-latin-900-normal.woff2');
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #17151f;
+        color: #fff3dc;
+        font-family: 'Nunito Sans', sans-serif;
+        text-align: center;
+      }
+      main {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        min-height: 100svh;
+        gap: 12px;
+        padding: 12px;
+      }
+      canvas {
+        height: min(calc(100svh - 144px), 165vw);
+        aspect-ratio: 9/16;
+        border-radius: 6px;
+        cursor: pointer;
+        box-shadow: 0 8px 34px #0f0d17;
+      }
+      header,
+      footer {
+        width: min(96vw, 480px);
+      }
+      header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        font-size: 14px;
+        letter-spacing: 0.09em;
+        text-transform: uppercase;
+      }
+      #badge {
+        font-size: 11px;
+        color: #e9ab68;
+      }
+      nav {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+      button,
+      select {
+        font: inherit;
+        font-size: 13px;
+        color: #fff2db;
+        border-radius: 5px;
+        background: #39333f;
+        border: 0;
+        padding: 9px;
+        cursor: pointer;
+        min-height: 37px;
+      }
+      button:hover,
+      select:hover {
+        background: #514354;
+      }
+      button[aria-pressed='true'],
+      #play {
+        background: #ffbc60;
+        color: #221521;
+      }
+      button {
+        min-width: 38px;
+      }
+      #play {
+        min-width: 65px;
+      }
+      input {
+        width: 100%;
+        margin: 0 0 12px;
+        accent-color: #ffbc60;
+      }
+      select {
+        flex: 1;
+        min-width: 64px;
+      }
+      #step {
+        font-size: 12px;
+        font-variant-numeric: tabular-nums;
+        letter-spacing: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header><span>GWYN</span><span id="badge">THREE.JS</span><span id="step">Loading…</span></header>
+      <canvas id="movie" aria-label="Railroad short. Click to play or pause."></canvas>
+      <footer>
+        <input type="range" id="seek" min="0" max="1" value="0" aria-label="Frame number" />
+        <nav>
+          <button id="play">Play</button>
+          <button id="back" title="Previous frame" aria-label="Previous frame">‹</button>
+          <button id="next" title="Next frame" aria-label="Next frame">›</button>
+          <select id="shot" aria-label="Jump to a scene"></select>
+          <button id="cc" aria-label="Captions" aria-pressed="true">CC</button>
+        </nav>
+      </footer>
+    </main>
+    <script type="module" src="./src/film.js"></script>
+  </body>
+</html>

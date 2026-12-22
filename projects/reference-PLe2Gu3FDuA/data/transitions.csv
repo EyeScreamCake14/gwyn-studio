@@ -1,0 +1,9 @@
+id,type,frames,mid_frame,mid_time_s,length_f,from,to,evidence
+D1,dissolve,355-361,359,12.00,7,S1 aerial over river,S2 top-down field,"E22,E28"
+D2,dissolve,713-720,717,23.93,8,S2 aerial at sunset,S3 tent interior,"E23,E28"
+P1,in-camera push-through (no edit),766-779,773,25.80,14,S3 tent,S3 night exterior,E24
+C1,hard cut,839|840,840,28.03,0,S3 exterior,S4 shop interior,"E15,E17,E25"
+D3,dissolve,991-997,993,33.13,7,S4 shop,S5 blueprint,"E25,E28"
+D4,dissolve,1140-1149,1144,38.17,9,S5 parted blueprint,S6 forge,"E26,E28"
+D5,dissolve,1220-1226,1223,40.80,7,S6 smith with tags,S7 king close,"E27,E28"
+D6,dissolve,1300-1306,1303,43.47,7,S7 shield-bearer close,S8 sign,"E27,E28"

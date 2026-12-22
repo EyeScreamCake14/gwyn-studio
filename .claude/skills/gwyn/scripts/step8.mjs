@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Local Step 8 evidence ledger. Only the two explicit output paths are written.
+// Local Step 9 evidence ledger (named step8.mjs for compatibility with earlier records). Only the two explicit output paths are written.
 // No remote calls, file discovery, generated code execution or edits to the installed skill.
 import { createHash } from 'node:crypto'
 import { readFileSync, writeFileSync, openSync, readSync, closeSync } from 'node:fs'
@@ -294,6 +294,9 @@ function duration(n) {
     .map((x) => String(x).padStart(2, '0'))
     .join(':')
 }
+// GWYN 3.2 inserted world generation as Step 4, so production now ends at Step 8.
+// A clock recorded before 3.2 as 'Production through Step 7' covers the same work.
+const sameScope = (scope) => (scope === 'Production through Step 7' ? 'Production through Step 8' : scope)
 function changes(add, current, baseline, title, historical) {
   const then = baseline ? readings(baseline) : {}
   const now = readings(current)
@@ -307,7 +310,7 @@ function changes(add, current, baseline, title, historical) {
     const show = (v) => (v ? fmt(v.value) + ' · ' + v.scope : 'Not measured')
     let assessment = 'Unavailable — missing measurement'
     if (a && b) {
-      if (a.method !== b.method || a.scope !== b.scope)
+      if (a.method !== b.method || sameScope(a.scope) !== sameScope(b.scope))
         assessment = 'Not comparable — scope or method differs'
       else {
         const delta = a.value - b.value
@@ -367,7 +370,7 @@ export function clock(start, output, stamp = new Date()) {
     assert(Number.isSafeInteger(seconds) && seconds >= 0, 'Check the production clock')
     data = {
       value: seconds,
-      scope: 'Production through Step 7',
+      scope: 'Production through Step 8',
       method: 'Elapsed wall clock (HH:MM:SS)',
       source: first.started + ' to ' + stamp.toISOString(),
     }
@@ -486,7 +489,7 @@ export function finish(file, output) {
   const open = checkRecord(d),
     r = d.release
   const lines = [
-    '# ' + d.episode + ' · Step 8 · review ' + d.revision,
+    '# ' + d.episode + ' · Step 9 · review ' + d.revision,
     ...(d.previous ? ['Follows ' + basename(d.previous.file) + ' · ' + d.previous.hash] : []),
     '## User feedback',
     d.feedback,

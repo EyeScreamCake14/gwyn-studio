@@ -1,0 +1,9 @@
+beat,actual_start,actual_end,v3_start,v3_end,v3_scaled_start,v3_scaled_end,delta_start_s,delta_end_s,words,wps,function
+HOOK,0.0,6.08,0,4,0.0,3.0,0.0,3.08,23,3.78,paradox premise: one maker sells both an all-piercing weapon and an unpierceable defence to two enemies
+SETUP,6.26,16.9,4,15,3.0,11.26,3.26,5.64,46,4.32,"stakes and a number (a long war), both sides march to one field"
+DOUBTERS,23.74,28.94,15,22,11.26,16.51,12.48,12.43,19,3.65,"reordered after TURN: each side secretly asks the maker one short quoted question (a doubt, not mockery)"
+FALSE WIN,,,22,30,16.51,22.52,,,0,,absent: no apparent win; a stalemate fills the slot instead
+TURN,17.08,23.54,30,42,22.52,31.52,-5.44,-7.98,19,2.94,"early: 'Then' + time jumps forward (a stand-off, then a week passes)"
+ESCALATION,29.22,32.76,42,52,31.52,39.03,-2.3,-6.27,14,3.95,merged/short: the maker gives both sides the same quoted dare
+REVEAL,32.98,43.22,52,60,39.03,45.03,-6.05,-1.81,37,3.61,"early: 'You see' logic of the paradox, then the hidden trick (both are ordinary)"
+STING,43.3,44.86,52,60,39.03,45.03,4.27,-0.17,7,4.49,"one-line payoff, hard end on the final image with no tail"

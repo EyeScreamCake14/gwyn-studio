@@ -1,0 +1,30 @@
+# Ricks Clips · direction for new Clyde films
+
+Use [Ricks Clips](https://www.youtube.com/@RicksClips3000) as the primary reference for staging, camera movement, editing, captions and sound. This study covers [one measured Short](https://www.youtube.com/shorts/PLe2Gu3FDuA). YouTube’s saved author metadata identifies that channel. The figures below describe this sample of 1,350 frames at 30 fps. Treat them as starting points for judgment. A channel-wide average, the creator’s production tools and the effect on retention are unknown.
+
+Develop original situations, characters, sets, lines, sounds and shot sequences. Use independent records for factual claims. Preserve the user’s format, approved take and existing edit. The [six-prompt v3 specification](vertical-prompts.md) applies only to an explicit prompt request.
+
+## What to carry into the next film
+
+| Observation in the sample | Direction for Clyde |
+|---|---|
+| The premise is visible on frame 0. Speech begins around 0.10 s and the first contact comes about 1.8 s in. | Establish the question in a single silent image. Place the key action and a hint of its consequence together. Let the voice draw attention to the puzzle. |
+| Eight shots in about 45 s. Median length 4.57 s. The opening lasts 11.97 s. There are 24 distinct camera beats. | A new thought can change the pose or the view within a take. Stay in the space while the viewer can still follow the action. Cut when a different view adds information. |
+| Around 61% of the running time is still or nearly still. The fastest lateral move measured 7.7 px per frame at 270 px wide. | Hold for the expression or comparison. Move to reveal scale, a cause or another participant, then settle before contact. Check speed in fractions of frame width when resolutions differ. |
+| Six dissolves, typically 7–9 frames, and one hard cut. An in-camera passage into a new space occurs inside a shot. All seven edit centres fall about 0.15–0.20 s after a spoken phrase begins. | Let the new phrase lead a change of place or time. Try an eight-frame dissolve at 30 fps. Cut cleanly when a blend would double a face or hide the proof. Keep a continuous camera move on one clock. |
+| Upright inked figures stay recognizable across steep views, different lighting and long poses. A pair of accent colours recurs across the painted settings. | Keep one cast identity, silhouette and accent palette. Ground the actor with contact shadows and grade the figure into the light. Check the face, hand, grip and prop from both sides of each edit. |
+| Captions are visible for 99.7% of frames. The median detected interval is 10 frames. The original study reports 94 of 124 starts within two frames of a word onset. | Start with one to three words per card using the clean transcript. Confirm actual word timing, reading time and contrast. Move the card if it covers eyes, hands or evidence. Leave silence clear. |
+| The read is about 3.66 words/s by automatic transcription. The mix measures −15.1 LUFS integrated, 2.3 LU range and −3.1 dBTP. The estimated music level is 18.6 LU below the voice. | Try the line aloud. Shorten dense phrasing. Keep the take intact, the bed quiet and steady, and effects sparse. Put a sound on the visible contact that needs emphasis. Listen through the final consonant. |
+| The last shot lasts 1.57 s. The last word and image finish close together. | Let the viewer see the result, then recognize something from the opening. The last image can answer the first without repeating it. |
+
+## Applying the study to a Japan story
+
+1. **Research and selection.** Follow the [Japan facts guide](japan-facts.md). After checking each claim, sketch its opening and ending as two stills. A strong pair lets the viewer point to the same local detail and explain why it matters after the test.
+2. **Script and performance.** Write a question, a plausible first guess and a visible way to distinguish the explanations. Use [Clyde’s factual plan](factual-shorts.md) to fit the words, demonstration and pauses to the runtime chosen in Step 1. Let the recording decide the actual holds and edit times. The three pitch beats can each contain several shots.
+3. **Scene and camera.** Stage the inked cast in the photoreal world by default. Use the [painted toon look](world.md#toon-look) on request. For each [camera move](three.md#camera-presets), name what comes into view, its first readable frame and the end of the hold. Use [timed camera keys](../assets/three/CAMERA_TRACK.md) with `"stop": true` to settle at an instant. Repeat the full pose to hold it over several frames. Check the [focal target](../assets/three/FOCUS.md) through a foreground crossing. Keep the changing detail and a fixed comparison edge readable together.
+4. **Edit to the recording.** Mark sentence and clause onsets. With a phrase starting at frame 300, a dissolve starting at 302 and lasting eight frames has its centre at 305.5. An equivalent hard cut could land at 305. Recheck against the sound. For a fresh plan use `"editOnsets": true` for [edit warnings](three.md#dissolves-and-edit-timing) when phrase times are meaningful. A caption boundary alone cannot establish a new clause.
+5. **Captions and mix.** Check [word-timed cards](three.md#captions-from-word-times) at phone size. Keep the factual dock within y 128–650 on the 540 × 960 logical canvas, starting at 636. Use the [mix tools](three.md#the-mix-step) with a bed about 19 LU below speech as a first pass. Keep the existing −16 LUFS delivery target unless directed otherwise.
+
+## Review the result
+
+Watch the opening and test muted. Can a viewer locate the clue, see what changed and infer the answer? Check a moving interval, its first settled frame and the reaction at delivery size. Play the edits with the take, then listen for accents that mask words. For a comparison, record shot count, median duration, held time, transition types, phrase offsets, caption coverage and mix levels where measured. Compare against this sample separately from technical pass criteria. Record missing measurements as unknown. Keep the source media out of the skill and release archive.

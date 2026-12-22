@@ -1,0 +1,16 @@
+item,kind,start_s,end_s,frames,position,notes,evidence
+burned-in captions,caption,0.03,44.90,0-1345,"centre x=0.50, y=0.70 of height (p5-p95 0.66-0.72)","bold rounded sans, white fill, thick black stroke, soft shadow; 1-3 words per card; ~125 cards, median 0.33 s; punctuation kept; on 99.7% of frames","E20,E39,E40"
+banners and floor emblem,icon,0.03,11.97,0-358,set,arrow icon (red) and disc icon (teal); no letters,"E20,E21"
+YEARS AT WAR + 3-digit flip counter (099->100),readable sign,6.5,11.0,195-330,set,counter flips 099->100 at f236-242,E21
+tally marks on wall,marks,6.5,45.0,195-330; 1303-1349,set,groups of five strokes,E42
+THE BORDER,readable map label,23.9,25.6,717-766,set (map on table),map uses icon blocks for armies,E41
+BLACKSMITH,readable shop sign,25.7,28.0,770-839,set,door signs use arrow and disc icons,E41
+SPEARS / SHIELDS,readable signs,28.0,33.1,840-992,set,plus split crest icon,"E25,E41"
+"blueprint title, byline, scale (partly cropped)",readable,33.1,35.0,993-1050,set (bottom of blueprint),reads SPEAR & SHIELD / BY: THE SMITH / SCALE 1:10 (cropped by frame edge),E25
+"dimension labels 180, 2100, 760 (with diameter sign), DETAIL A (2:1), FRONT VIEW, THE BORDER",readable,34.0,38.0,1020-1140,set,"technical-drawing annotations, stable across frames","E26,E41"
+PIERCES: ANYTHING / PIERCED BY: NOTHING,readable label cards,34.0,38.0,1020-1140,set (pop-in),pop in on narration,"E26,E41"
+IMPOSSIBLE,readable stamp,36.7,38.0,1100-1140,set (stamp slam),red rubber-stamp texture,"E26,E41"
+PLAIN OLD IRON $1 (two tags),readable price tags,40.2,40.8,1206-1222,set (drop-in),,"E27,E41"
+money bags with $,symbol,0.03,6.3; 43.4-45.0,0-190; 1303-1349,set,,E36
+DAYS OF PEACE + counter 001,readable sign,44.2,45.0,1325-1349,set (flip),board flips red/teal -> green; 100 -> 001,"E27,E42"
+title card / watermark / logo,none found,,,,,no static overlay: min per-pixel temporal std 23.3 (no pixel < 8),"E20,E52"

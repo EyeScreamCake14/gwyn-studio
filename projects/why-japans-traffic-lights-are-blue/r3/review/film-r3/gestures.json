@@ -1,0 +1,783 @@
+{
+  "movie": "film-r3.mp4",
+  "sha256": "c0a13d80ee77bc95bb23895697aa122e37352ba1b33bc78eb54fb7b4e444c820",
+  "signature": "a842e519a5e28761d43719233f92a6045463f2c469d4c7031e058eb209ab2b11",
+  "coordinates": [
+    540,
+    960
+  ],
+  "zoom": 2,
+  "sheets": [
+    {
+      "file": "gesture-001.jpg",
+      "zone": {
+        "start": 670,
+        "end": 908,
+        "continuous": true,
+        "reason": "Hand elder-right at rest or swinging",
+        "gesture": {
+          "id": "elder-right",
+          "kind": "pose"
+        }
+      },
+      "samples": [
+        {
+          "frame": 670,
+          "phase": "Start",
+          "tip": [
+            266.56126542683194,
+            826.0954635992694
+          ],
+          "target": null,
+          "style": "[\"ink\",\"#181d32\",\"#fffefa\",\"#bed6e9\",\"#c0462f\",\"#7e2a1e\",null]",
+          "handBox": [
+            167,
+            736,
+            347,
+            916
+          ]
+        },
+        {
+          "frame": 789,
+          "phase": "Active midpoint",
+          "tip": [
+            246.269767503329,
+            843.2078235333481
+          ],
+          "target": null,
+          "style": "[\"ink\",\"#181d32\",\"#fffefa\",\"#bed6e9\",\"#c0462f\",\"#7e2a1e\",null]",
+          "handBox": [
+            146,
+            753,
+            326,
+            933
+          ]
+        },
+        {
+          "frame": 907,
+          "phase": "Last",
+          "tip": [
+            201.31855649480195,
+            892.6250328476191
+          ],
+          "target": null,
+          "style": "[\"ink\",\"#181d32\",\"#fffefa\",\"#bed6e9\",\"#c0462f\",\"#7e2a1e\",null]",
+          "handBox": [
+            99,
+            780,
+            279,
+            960
+          ]
+        }
+      ]
+    },
+    {
+      "file": "gesture-002.jpg",
+      "zone": {
+        "start": 908,
+        "end": 966,
+        "continuous": true,
+        "reason": "Hand elder-right points at sea",
+        "gesture": {
+          "id": "elder-right",
+          "kind": "point",
+          "target": "sea",
+          "active": [
+            920,
+            952
+          ]
+        }
+      },
+      "samples": [
+        {
+          "frame": 908,
+          "phase": "Start",
+          "tip": [
+            200.93184789590515,
+            892.872814553604
+          ],
+          "target": [
+            395.3549958038224,
+            698.775792142674,
+            22
+          ],
+          "style": "[\"ink\",\"#181d32\",\"#fffefa\",\"#bed6e9\",\"#c0462f\",\"#7e2a1e\",null]",
+          "handBox": [
+            99,
+            780,
+            279,
+            960
+          ],
+          "targetBox": [
+            305,
+            609,
+            485,
+            789
+          ]
+        },
+        {
+          "frame": 936,
+          "phase": "Active midpoint",
+          "tip": [
+            349.67438173615926,
+            718.9632776343443
+          ],
+          "target": [
+            394.5486637803237,
+            697.6055448944868,
+            22
+          ],
+          "style": "[\"ink\",\"#181d32\",\"#fffefa\",\"#bed6e9\",\"#c0462f\",\"#7e2a1e\",null]",
+          "handBox": [
+            234,
+            648,
+            414,
+            828
+          ],
+          "targetBox": [
+            305,
+            608,
+            485,
+            788
+          ]
+        },
+        {
+          "frame": 965,
+          "phase": "Last",
+          "tip": [
+            185.53128698365805,
+            910.629824316659
+          ],
+          "target": [
+            393.92792069531924,
+            696.6893719786012,
+            22
+          ],
+          "style": "[\"ink\",\"#181d32\",\"#fffefa\",\"#bed6e9\",\"#c0462f\",\"#7e2a1e\",null]",
+          "handBox": [
+            83,
+            780,
+            263,
+            960
+          ],
+          "targetBox": [
+            304,
+            607,
+            484,
+            787
+          ]
+        }
+      ]
+    },
+    {
+      "file": "gesture-003.jpg",
+      "zone": {
+        "start": 966,
+        "end": 1008,
+        "continuous": true,
+        "reason": "Hand elder-right at rest or swinging",
+        "gesture": {
+          "id": "elder-right",
+          "kind": "pose"
+        }
+      },
+      "samples": [
+        {
+          "frame": 966,
+          "phase": "Start",
+          "tip": [
+            182.4873429085933,
+            908.2638150995367
+          ],
+          "target": null,
+          "style": "[\"ink\",\"#181d32\",\"#fffefa\",\"#bed6e9\",\"#c0462f\",\"#7e2a1e\",null]",
+          "handBox": [
+            80,
+            780,
+            260,
+            960
+          ]
+        },
+        {
+          "frame": 987,
+          "phase": "Active midpoint",
+          "tip": [
+            178.93941658737484,
+            908.5865650374294
+          ],
+          "target": null,
+          "style": "[\"ink\",\"#181d32\",\"#fffefa\",\"#bed6e9\",\"#c0462f\",\"#7e2a1e\",null]",
+          "handBox": [
+            76,
+            780,
+            256,
+            960
+          ]
+        },
+        {
+          "frame": 1007,
+          "phase": "Last",
+          "tip": [
+            177.82905030503454,
+            916.3866688130327
+          ],
+          "target": null,
+          "style": "[\"ink\",\"#181d32\",\"#fffefa\",\"#bed6e9\",\"#c0462f\",\"#7e2a1e\",null]",
+          "handBox": [
+            75,
+            780,
+            255,
+            960
+          ]
+        }
+      ]
+    },
+    {
+      "file": "gesture-004.jpg",
+      "zone": {
+        "start": 1008,
+        "end": 1196,
+        "continuous": true,
+        "reason": "Hand host-right at rest or swinging",
+        "gesture": {
+          "id": "host-right",
+          "kind": "pose"
+        }
+      },
+      "samples": [
+        {
+          "frame": 1008,
+          "phase": "Start",
+          "tip": [
+            425.32996241052115,
+            639.5253322755133
+          ],
+          "target": null,
+          "style": "[\"ink\",\"#181d32\",\"#fffefa\",\"#bed6e9\",\"#c0462f\",\"#7e2a1e\",null]",
+          "handBox": [
+            340,
+            547,
+            520,
+            727
+          ]
+        },
+        {
+          "frame": 1102,
+          "phase": "Active midpoint",
+          "tip": [
+            425.32996241052115,
+            639.6719797096231
+          ],
+          "target": null,
+          "style": "[\"ink\",\"#181d32\",\"#fffefa\",\"#bed6e9\",\"#c0462f\",\"#7e2a1e\",null]",
+          "handBox": [
+            340,
+            547,
+            520,
+            727
+          ]
+        },
+        {
+          "frame": 1195,
+          "phase": "Last",
+          "tip": [
+            428.238168577406,
+            639.6737124280099
+          ],
+          "target": null,
+          "style": "[\"ink\",\"#181d32\",\"#fffefa\",\"#bed6e9\",\"#c0462f\",\"#7e2a1e\",null]",
+          "handBox": [
+            343,
+            547,
+            523,
+            727
+          ]
+        }
+      ]
+    },
+    {
+      "file": "gesture-005.jpg",
+      "zone": {
+        "start": 1196,
+        "end": 1268,
+        "continuous": true,
+        "reason": "Hand host-right points at apples",
+        "gesture": {
+          "id": "host-right",
+          "kind": "point",
+          "target": "apples",
+          "active": [
+            1208,
+            1256
+          ]
+        }
+      },
+      "samples": [
+        {
+          "frame": 1196,
+          "phase": "Start",
+          "tip": [
+            428.3197108150152,
+            639.9019241289255
+          ],
+          "target": [
+            189.13806190503175,
+            512.1535563355044,
+            18
+          ],
+          "style": "[\"ink\",\"#181d32\",\"#fffefa\",\"#bed6e9\",\"#c0462f\",\"#7e2a1e\",null]",
+          "handBox": [
+            344,
+            547,
+            524,
+            727
+          ],
+          "targetBox": [
+            99,
+            422,
+            279,
+            602
+          ]
+        },
+        {
+          "frame": 1232,
+          "phase": "Active midpoint",
+          "tip": [
+            347.00232705689683,
+            541.6021830144117
+          ],
+          "target": [
+            187.83870823215938,
+            510.64536484674767,
+            18
+          ],
+          "style": "[\"ink\",\"#181d32\",\"#fffefa\",\"#bed6e9\",\"#c0462f\",\"#7e2a1e\",null]",
+          "handBox": [
+            272,
+            457,
+            452,
+            637
+          ],
+          "targetBox": [
+            98,
+            421,
+            278,
+            601
+          ]
+        },
+        {
+          "frame": 1267,
+          "phase": "Last",
+          "tip": [
+            433.1982566136149,
+            640.4214075277491
+          ],
+          "target": [
+            186.40171642755038,
+            508.9790055978469,
+            18
+          ],
+          "style": "[\"ink\",\"#181d32\",\"#fffefa\",\"#bed6e9\",\"#c0462f\",\"#7e2a1e\",null]",
+          "handBox": [
+            349,
+            547,
+            529,
+            727
+          ],
+          "targetBox": [
+            96,
+            419,
+            276,
+            599
+          ]
+        }
+      ]
+    },
+    {
+      "file": "gesture-006.jpg",
+      "zone": {
+        "start": 1268,
+        "end": 1384,
+        "continuous": true,
+        "reason": "Hand host-right at rest or swinging",
+        "gesture": {
+          "id": "host-right",
+          "kind": "pose"
+        }
+      },
+      "samples": [
+        {
+          "frame": 1268,
+          "phase": "Start",
+          "tip": [
+            435.6555259624123,
+            639.9722560248556
+          ],
+          "target": null,
+          "style": "[\"ink\",\"#181d32\",\"#fffefa\",\"#bed6e9\",\"#c0462f\",\"#7e2a1e\",null]",
+          "handBox": [
+            351,
+            547,
+            531,
+            727
+          ]
+        },
+        {
+          "frame": 1326,
+          "phase": "Active midpoint",
+          "tip": [
+            441.2333791681193,
+            640.2925415269093
+          ],
+          "target": null,
+          "style": "[\"ink\",\"#181d32\",\"#fffefa\",\"#bed6e9\",\"#c0462f\",\"#7e2a1e\",null]",
+          "handBox": [
+            357,
+            547,
+            537,
+            727
+          ]
+        },
+        {
+          "frame": 1383,
+          "phase": "Last",
+          "tip": [
+            442.9521694518919,
+            641.4729802170929
+          ],
+          "target": null,
+          "style": "[\"ink\",\"#181d32\",\"#fffefa\",\"#bed6e9\",\"#c0462f\",\"#7e2a1e\",null]",
+          "handBox": [
+            359,
+            548,
+            539,
+            728
+          ]
+        }
+      ]
+    },
+    {
+      "file": "gesture-007.jpg",
+      "zone": {
+        "start": 1008,
+        "end": 1262,
+        "continuous": true,
+        "reason": "Hand leo-right at rest or swinging",
+        "gesture": {
+          "id": "leo-right",
+          "kind": "pose"
+        }
+      },
+      "samples": [
+        {
+          "frame": 1008,
+          "phase": "Start",
+          "tip": [
+            129.90348183927276,
+            646.6007944667072
+          ],
+          "target": null,
+          "style": "[\"ink\",\"#181d32\",\"#fffefa\",\"#bed6e9\",\"#2f9a86\",\"#1d6458\",null]",
+          "handBox": [
+            35,
+            554,
+            215,
+            734
+          ]
+        },
+        {
+          "frame": 1135,
+          "phase": "Active midpoint",
+          "tip": [
+            129.88514414190723,
+            643.7579434533748
+          ],
+          "target": null,
+          "style": "[\"ink\",\"#181d32\",\"#fffefa\",\"#bed6e9\",\"#2f9a86\",\"#1d6458\",null]",
+          "handBox": [
+            35,
+            551,
+            215,
+            731
+          ]
+        },
+        {
+          "frame": 1261,
+          "phase": "Last",
+          "tip": [
+            121.28698331348753,
+            649.114685611046
+          ],
+          "target": null,
+          "style": "[\"ink\",\"#181d32\",\"#fffefa\",\"#bed6e9\",\"#2f9a86\",\"#1d6458\",null]",
+          "handBox": [
+            26,
+            556,
+            206,
+            736
+          ]
+        }
+      ]
+    },
+    {
+      "file": "gesture-008.jpg",
+      "zone": {
+        "start": 1262,
+        "end": 1322,
+        "continuous": true,
+        "reason": "Hand leo-right points at twig",
+        "gesture": {
+          "id": "leo-right",
+          "kind": "point",
+          "target": "twig",
+          "active": [
+            1274,
+            1322
+          ]
+        }
+      },
+      "samples": [
+        {
+          "frame": 1262,
+          "phase": "Start",
+          "tip": [
+            121.18731765654493,
+            648.9330822885636
+          ],
+          "target": [
+            261.0155924369557,
+            493.1188617473133,
+            18
+          ],
+          "style": "[\"ink\",\"#181d32\",\"#fffefa\",\"#bed6e9\",\"#2f9a86\",\"#1d6458\",null]",
+          "handBox": [
+            26,
+            556,
+            206,
+            736
+          ],
+          "targetBox": [
+            171,
+            403,
+            351,
+            583
+          ]
+        },
+        {
+          "frame": 1298,
+          "phase": "Active midpoint",
+          "tip": [
+            187.08633889155493,
+            530.0483743159396
+          ],
+          "target": [
+            260.8665904743889,
+            491.2210432498653,
+            18
+          ],
+          "style": "[\"ink\",\"#181d32\",\"#fffefa\",\"#bed6e9\",\"#2f9a86\",\"#1d6458\",null]",
+          "handBox": [
+            85,
+            449,
+            265,
+            629
+          ],
+          "targetBox": [
+            171,
+            401,
+            351,
+            581
+          ]
+        },
+        {
+          "frame": 1321,
+          "phase": "Last",
+          "tip": [
+            186.94165807221106,
+            527.6119755255854
+          ],
+          "target": [
+            260.78774903485333,
+            490.21713435846084,
+            18
+          ],
+          "style": "[\"ink\",\"#181d32\",\"#fffefa\",\"#bed6e9\",\"#2f9a86\",\"#1d6458\",null]",
+          "handBox": [
+            85,
+            447,
+            265,
+            627
+          ],
+          "targetBox": [
+            171,
+            400,
+            351,
+            580
+          ]
+        }
+      ]
+    },
+    {
+      "file": "gesture-009.jpg",
+      "zone": {
+        "start": 1322,
+        "end": 1334,
+        "continuous": true,
+        "reason": "Hand leo-right at rest or swinging",
+        "gesture": {
+          "id": "leo-right",
+          "kind": "pose"
+        }
+      },
+      "samples": [
+        {
+          "frame": 1322,
+          "phase": "Start",
+          "tip": [
+            186.94618195349864,
+            527.4981082098436
+          ],
+          "target": null,
+          "style": "[\"ink\",\"#181d32\",\"#fffefa\",\"#bed6e9\",\"#2f9a86\",\"#1d6458\",null]",
+          "handBox": [
+            85,
+            447,
+            265,
+            627
+          ]
+        },
+        {
+          "frame": 1328,
+          "phase": "Active midpoint",
+          "tip": [
+            192.88518624229542,
+            539.5619072850341
+          ],
+          "target": null,
+          "style": "[\"ink\",\"#181d32\",\"#fffefa\",\"#bed6e9\",\"#2f9a86\",\"#1d6458\",null]",
+          "handBox": [
+            90,
+            457,
+            270,
+            637
+          ]
+        },
+        {
+          "frame": 1333,
+          "phase": "Last",
+          "tip": [
+            195.48863825465585,
+            547.450646049603
+          ],
+          "target": null,
+          "style": "[\"ink\",\"#181d32\",\"#fffefa\",\"#bed6e9\",\"#2f9a86\",\"#1d6458\",null]",
+          "handBox": [
+            92,
+            464,
+            272,
+            644
+          ]
+        }
+      ]
+    },
+    {
+      "file": "gesture-010.jpg",
+      "zone": {
+        "start": 1334,
+        "end": 1384,
+        "continuous": true,
+        "reason": "Hand leo-right points at greens",
+        "gesture": {
+          "id": "leo-right",
+          "kind": "point",
+          "target": "greens",
+          "active": [
+            1334,
+            1384
+          ]
+        }
+      },
+      "samples": [
+        {
+          "frame": 1334,
+          "phase": "Start",
+          "tip": [
+            195.5255055954997,
+            547.8167376885028
+          ],
+          "target": [
+            395.02512851457647,
+            493.71125837894914,
+            18
+          ],
+          "style": "[\"ink\",\"#181d32\",\"#fffefa\",\"#bed6e9\",\"#2f9a86\",\"#1d6458\",null]",
+          "handBox": [
+            92,
+            464,
+            272,
+            644
+          ],
+          "targetBox": [
+            305,
+            404,
+            485,
+            584
+          ]
+        },
+        {
+          "frame": 1359,
+          "phase": "Active midpoint",
+          "tip": [
+            194.81063021815905,
+            549.243736437481
+          ],
+          "target": [
+            395.5834875260093,
+            493.2067652406471,
+            18
+          ],
+          "style": "[\"ink\",\"#181d32\",\"#fffefa\",\"#bed6e9\",\"#2f9a86\",\"#1d6458\",null]",
+          "handBox": [
+            91,
+            466,
+            271,
+            646
+          ],
+          "targetBox": [
+            306,
+            403,
+            486,
+            583
+          ]
+        },
+        {
+          "frame": 1383,
+          "phase": "Last",
+          "tip": [
+            195.02877171680586,
+            547.4556062598498
+          ],
+          "target": [
+            395.64623098496213,
+            493.1500800452719,
+            18
+          ],
+          "style": "[\"ink\",\"#181d32\",\"#fffefa\",\"#bed6e9\",\"#2f9a86\",\"#1d6458\",null]",
+          "handBox": [
+            91,
+            464,
+            271,
+            644
+          ],
+          "targetBox": [
+            306,
+            403,
+            486,
+            583
+          ]
+        }
+      ]
+    }
+  ],
+  "manual": "Compare shape, wrist, target and matching appearance across shots and inserts."
+}

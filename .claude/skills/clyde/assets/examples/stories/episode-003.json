@@ -1,0 +1,176 @@
+{
+  "title": "My Shadow Quit",
+  "duration": 150,
+  "scenes": [
+    {
+      "at": 0.0,
+      "shot": "shadow-quit",
+      "line": "My shadow quit on Tuesday."
+    },
+    {
+      "at": 3.5,
+      "shot": "shadow-loose",
+      "line": "He peeled himself right off my sneakers,"
+    },
+    {
+      "at": 7.0,
+      "shot": "shadow-bow",
+      "line": "took a bow, and caught the number seven bus."
+    },
+    {
+      "at": 12.0,
+      "shot": "shadow-lone",
+      "line": "I tried making another one."
+    },
+    {
+      "at": 15.5,
+      "shot": "shadow-sun",
+      "line": "I stood in the sun. I stood under a lamp."
+    },
+    {
+      "at": 20.0,
+      "shot": "shadow-jump",
+      "line": "I even jumped. Nothing landed with me."
+    },
+    {
+      "at": 24.0,
+      "shot": "shadow-chase",
+      "line": "So I ran after that bus."
+    },
+    {
+      "at": 27.5,
+      "shot": "shadow-street",
+      "line": "At every stop, I saw him through the window,"
+    },
+    {
+      "at": 32.0,
+      "shot": "shadow-taps",
+      "line": "tapping twice, then sliding to the left."
+    },
+    {
+      "at": 36.0,
+      "shot": "shadow-memory",
+      "line": "He'd been doing that little shuffle for weeks."
+    },
+    {
+      "at": 40.0,
+      "shot": "shadow-haste",
+      "line": "Every morning, I'd tug him along. We were late for school."
+    },
+    {
+      "at": 45.0,
+      "shot": "shadow-marquee",
+      "line": "The bus stopped outside the old Star Theater."
+    },
+    {
+      "at": 49.5,
+      "shot": "shadow-poster",
+      "line": "There, on a poster, was my shadow."
+    },
+    {
+      "at": 53.5,
+      "shot": "shadow-name",
+      "line": "And right beside him, a big question mark."
+    },
+    {
+      "at": 58.0,
+      "shot": "shadow-door",
+      "line": "I slipped inside just as the curtains opened."
+    },
+    {
+      "at": 62.5,
+      "shot": "shadow-solo",
+      "line": "He tapped twice. He slid to the left."
+    },
+    {
+      "at": 67.5,
+      "shot": "shadow-hand",
+      "line": "Then he held out his hand."
+    },
+    {
+      "at": 71.0,
+      "shot": "shadow-space",
+      "line": "The spotlight beside him was empty."
+    },
+    {
+      "at": 75.0,
+      "shot": "shadow-seats",
+      "line": "Somebody in the back row coughed."
+    },
+    {
+      "at": 78.5,
+      "shot": "shadow-again",
+      "line": "He tried the whole thing again. A little slower."
+    },
+    {
+      "at": 84.0,
+      "shot": "shadow-shake",
+      "line": "This time, I saw his hand shaking."
+    },
+    {
+      "at": 88.0,
+      "shot": "shadow-partner",
+      "line": "He'd been practicing a duet."
+    },
+    {
+      "at": 92.5,
+      "shot": "shadow-lesson",
+      "line": "And every single morning, I'd walked out of rehearsal."
+    },
+    {
+      "at": 98.0,
+      "shot": "shadow-aisle",
+      "line": "I squeezed past six knees and a bucket of popcorn."
+    },
+    {
+      "at": 103.0,
+      "shot": "shadow-stage",
+      "line": "My sneakers squeaked all the way up the stairs."
+    },
+    {
+      "at": 108.0,
+      "shot": "shadow-meet",
+      "line": "He looked at me. I held out my hand."
+    },
+    {
+      "at": 112.5,
+      "shot": "shadow-misstep",
+      "line": "Two taps. One slide. I went the wrong way."
+    },
+    {
+      "at": 118.0,
+      "shot": "shadow-laugh",
+      "line": "He laughed so hard, he folded in half."
+    },
+    {
+      "at": 122.5,
+      "shot": "shadow-retry",
+      "line": "Then he showed me how to do it."
+    },
+    {
+      "at": 126.5,
+      "shot": "shadow-duet",
+      "line": "Two taps. One slide. And this time, we spun!"
+    },
+    {
+      "at": 133.0,
+      "shot": "shadow-ovation",
+      "line": "The whole theater shook."
+    },
+    {
+      "at": 136.5,
+      "shot": "shadow-dawn",
+      "line": "On Wednesday, he was back at my feet."
+    },
+    {
+      "at": 141.0,
+      "shot": "shadow-stop",
+      "line": "At the corner, I stopped and waited."
+    },
+    {
+      "at": 145.0,
+      "shot": "shadow-follow",
+      "line": "He took the first step. I followed."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Three Flashes",
+  "scenes": [
+    {"at": 0, "shot": "tower", "line": "Dad and I had a secret code."},
+    {"at": 4, "shot": "boat", "line": "Every night, he flashed his boat light three times."},
+    {"at": 9, "shot": "wave", "line": "One for each word. I love you."},
+    {"at": 13.5, "shot": "storm", "line": "Then one night, lightning knocked out our lighthouse."},
+    {"at": 18, "shot": "run", "line": "Dad was out there, somewhere beyond the rocks."},
+    {"at": 23, "shot": "bike", "line": "In the corner stood his old exercise bike."},
+    {"at": 27.5, "shot": "wheel", "line": "He'd rigged it to power the lamp in an emergency."},
+    {"at": 32.5, "shot": "pedal", "line": "I could barely reach the pedals."},
+    {"at": 36.5, "shot": "sprint", "line": "My legs burned. I kept going."},
+    {"at": 41, "shot": "beam", "line": "Finally, a ribbon of gold cut through the rain."},
+    {"at": 46, "shot": "reply", "line": "Three little flashes answered me."},
+    {"at": 50.5, "shot": "fleet", "line": "Then three more. And three more."},
+    {"at": 55, "shot": "dawn", "line": "Dad had brought the whole fleet home."}
+  ]
+}
