@@ -534,7 +534,7 @@
   }
  ],
  "world": {
-  "look": "toon",
+  "look": "photoreal",
   "place": "Takanawa Embankment (高輪築堤), the sea embankment of the Shimbashi–Yokohama railway between north of present-day Tamachi Station and the old Shinagawa station, Minato City, Tokyo; present-day scenes at the Takanawa Gateway redevelopment on the same site",
   "period": "1872 (opening of the line) for the sea scenes; 2019–2026 for the excavation and present-day scenes",
   "date": "1872-10-14",
@@ -1367,11 +1367,10 @@
    "far": 300
   },
   "north": 23,
-  "toon": {
-   "outline": 2,
-   "ink": "#20192a",
-   "fill": 1
-  }
+  "cartoon": true,
+  "environment": 1.05,
+  "sunIntensity": 8,
+  "exposure": 0.9
  },
  "editOnsets": true,
  "mix": {

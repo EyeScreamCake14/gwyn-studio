@@ -35,6 +35,10 @@ import {
   painter,
 } from './world.js'
 import { drawToon } from './toonpost.js'
+import { paintedSet, cartoonTint, cartoonModelMaterial, cartoonize, skyDome } from './cartoon.js'
+// Story 1 cartoon remake: world.cartoon swaps photographed surfaces, scanned-model textures and the photographed sky
+// for clean painted ones, and lifts flat colours. Lighting, shadows and post stay physically based.
+const cartoonOn = () => plan?.world?.cartoon === true
 import { TOON } from './worldplan.js'
 
 let renderer = null,
@@ -153,7 +157,7 @@ export function realWorld(opt = {}) {
     cam = new T.PerspectiveCamera(opt.fov ?? 50, 9 / 16, opt.near ?? 0.05, opt.far ?? 6000),
     dir = sunVector(sunSpec.elevation, sunSpec.azimuth)
   // Sky and image-based light. A matching HDRI can replace both.
-  const hdri = opt.hdri ?? w.hdri
+  const hdri = cartoonOn() ? null : (opt.hdri ?? w.hdri)
   const dome = new Sky()
   dome.name = 'sky'
   dome.scale.setScalar(5000)
@@ -204,6 +208,17 @@ export function realWorld(opt = {}) {
     scene.backgroundRotation.set(0, turn, 0)
     scene.environmentRotation.set(0, turn, 0)
     scene.backgroundIntensity = opt.backgroundIntensity ?? w.backgroundIntensity ?? 1
+  } else if (cartoonOn()) {
+    const painted = skyDome(w.cartoonSky)
+    painted.scale.setScalar(4000)
+    scene.add(painted)
+    scene.environment = environment('cartoon-sky:' + JSON.stringify(w.cartoonSky ?? {}), () => {
+      const s = new T.Scene(),
+        d = skyDome(w.cartoonSky)
+      d.scale.setScalar(100)
+      s.add(d)
+      return s
+    })
   } else {
     scene.add(dome)
     scene.environment = environment('sky:' + [dir.toArray(), Object.values(sky)].join(), () => {
@@ -485,6 +500,7 @@ export function present(scene, cam, f, dof) {
   renderer.shadowMap.enabled = true
   for (const fn of cfg.ticks) fn(f)
   if (still) return pathTrace(scene, cam, cfg)
+  if (cartoonOn()) cartoonize(scene)
   if (cfg.csm) cascade(scene, cam, cfg)
   if (!cfg.post && !dof) return renderer.render(scene, cam)
   return compose(scene, cam, cfg.post || {}, dof, f)
@@ -851,7 +867,9 @@ export function surface(source, opt = {}) {
   const repeat = opt.repeat ?? [1, 1],
     r = Array.isArray(repeat) ? repeat : [repeat, repeat]
   let maps
-  if (files.has(source + ':color')) {
+  const paintedMaps = cartoonOn() ? paintedSet(source) : null
+  if (paintedMaps) maps = paintedMaps
+  else if (files.has(source + ':color')) {
     const arm = file(source, 'arm', false)
     maps = {
       map: file(source, 'color'),
@@ -873,7 +891,7 @@ export function surface(source, opt = {}) {
     t.needsUpdate = true
     m[k] = t
   }
-  if (opt.tint) m.color.set(opt.tint)
+  if (opt.tint) paintedMaps ? m.color.copy(cartoonTint(opt.tint)) : m.color.set(opt.tint)
   if (opt.normalScale) m.normalScale.setScalar(opt.normalScale)
   if (opt.metalness !== undefined) m.metalness = opt.metalness
   return opt.noTile ? noTile(m, opt.noTile === true ? undefined : opt.noTile) : m
@@ -1130,9 +1148,11 @@ export function water(parent, world, opt = {}) {
 
 // A copy of a declared glTF model with shadows enabled. Scale is in metres.
 export function model(id, opt = {}) {
-  const root = file(id, 'model').scene.clone(true)
+  const root = file(id, 'model').scene.clone(true),
+    flat = cartoonOn() ? cartoonModelMaterial(id) : null
   root.traverse((o) => {
     if (o.isMesh) {
+      if (flat) o.material = flat
       o.castShadow = opt.castShadow ?? true
       o.receiveShadow = true
     }
@@ -1143,7 +1163,8 @@ export function model(id, opt = {}) {
 
 // Separate a model (or a list of meshes) into variants that sit on y = 0 at their own origin.
 function variants(source) {
-  const list = []
+  const list = [],
+    flat = cartoonOn() && typeof source === 'string' ? cartoonModelMaterial(source) : null
   const add = (mesh) => {
     mesh.updateWorldMatrix(true, false)
     const g = mesh.geometry.clone()
@@ -1155,7 +1176,7 @@ function variants(source) {
     g.computeBoundingBox()
     const b = g.boundingBox
     g.translate(-(b.min.x + b.max.x) / 2, -b.min.y, -(b.min.z + b.max.z) / 2)
-    list.push({ geometry: g, material: mesh.material })
+    list.push({ geometry: g, material: flat ?? mesh.material })
   }
   if (typeof source === 'string') {
     const root = file(source, 'model').scene
