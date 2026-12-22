@@ -1,8 +1,7 @@
 #!/usr/bin/env node
 // Optional production-side manifest. Never mutates story, voice or timeline.
 import { readFileSync } from 'node:fs'
-import { resolve } from 'node:path'
-import { fileURLToPath } from 'node:url'
+import { isMain } from './is-main.mjs'
 import assert from 'node:assert/strict'
 export function checkReferences(record, timing) {
   const shots = new Set(timing.scenes.map((s) => s.shot))
@@ -60,7 +59,7 @@ export function checkReferences(record, timing) {
   assert(ids.size, 'Empty reference list')
   return ids.size
 }
-if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+if (isMain(import.meta)) {
   const [refs, timing] = process.argv.slice(2)
   assert(refs && timing, 'Usage: node check-references.mjs REFERENCES.json TIMING.json')
   const load = (file) => JSON.parse(readFileSync(file, 'utf8'))

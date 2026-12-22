@@ -43,6 +43,14 @@ The previous general checker accepted the edit at frame 1820 because it was list
 - **Effects.** Emit sparks at their physical origin, let them fade at the end of their own lifetimes and taper old smoke as new smoke develops. Avoid a whole particle system resetting on a single frame. Keep effects subordinate to the contact and time sound to the actual event.
 - **Editing.** The side view begins at frame 1888, after the viewer has seen the bend. A clean cut keeps the engine from appearing twice. Preserve the later reaction, narration and audio tail.
 
+## Camera, focus and edits with the 3.4 tools
+
+When a film uses camera tracks, focus pulls or dissolves from the [shot staging guide](../assets/three/STAGING.md), add these checks.
+
+**Move and landing.** Check the path, aim, field of view and roll together. A single smooth move can carry several poses. If a reversal loses the subject, try an insert. Check extremities as well as centres. A foreground crossing should have a clear entry and exit. Watch the focal plane during the crossing and after the camera settles.
+
+**Edit and payoff.** Put a frame marker on the actual phrase onset and another at the centre of the edit. Listen to the relationship between the two. Check every planned edit for lost contact or doubled silhouettes. Hold a matched angle for the proof. Return to the clue after the result and watch through the final syllable.
+
 ## Practical checks for every production
 
 1. Use the [starter's review controls](../assets/three/README.md#motion-and-contact) during planning. Mark uninterrupted moves with `continuous`. Use a small detailed `still` region where a fixed background is expected. Mark normal cuts separately. Include fast moves, overlaps, deforming surfaces, close passes, releases, transitions and the last action through its recovery. A change of caption alone is no reason for a camera cut.
