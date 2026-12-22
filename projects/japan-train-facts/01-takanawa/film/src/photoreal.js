@@ -491,7 +491,9 @@ export function present(scene, cam, f, dof) {
 }
 function compose(scene, cam, post, dof, frame) {
   const quality = lensQuality(dof)
-  if (pipe?.scene !== scene || pipe.cam !== cam || pipe.quality !== quality) {
+  // Key the pipe on the shot's own post settings too: a pipe kept from an earlier shot would carry that shot's
+  // AO and bloom, so a frame's look would depend on where the render started.
+  if (pipe?.scene !== scene || pipe.cam !== cam || pipe.quality !== quality || pipe.post !== post) {
     disposeComposition()
     const cutouts = new Map()
     const [w, h] = size,
@@ -524,7 +526,7 @@ function compose(scene, cam, post, dof, frame) {
     }
     if (post.bloom) composer.addPass(new UnrealBloomPass(new T.Vector2(w, h), post.bloom, 0.4, 0.92))
     composer.addPass(new OutputPass())
-    pipe = { scene, cam, composer, lens, quality, cutouts }
+    pipe = { scene, cam, composer, lens, quality, cutouts, post }
   }
   // Re-evaluate after every shot update and world tick, including fractional shutter samples.
   if (pipe.lens) {
@@ -667,14 +669,23 @@ function cascade(scene, cam, cfg) {
       )
         if (!cfg.lit.has(m)) {
           cfg.lit.add(m)
+          // A material can be shared by several shots (a set's material cache), each with its own CSM.
+          // setupMaterial() replaces onBeforeCompile, which would drop the shader edits hooked on earlier
+          // (the cascade chunks, anti-tiling); a program built from that loses the cascades and takes the
+          // full sun from every cascade light. Keep the hook runner and point it at this shot's CSM instead.
+          const runner = m.onBeforeCompile
           csm.setupMaterial(m)
-          const uniforms = m.onBeforeCompile
+          m.userData.csmUniforms = m.onBeforeCompile
+          m.onBeforeCompile = runner
           hook(m, 'csm', (shader, r) => {
-            uniforms(shader, r)
+            m.userData.csmUniforms(shader, r)
+            m.userData.csmShader = shader
             for (const k of ['lights_fragment_begin', 'lights_pars_begin'])
               for (const stage of ['vertexShader', 'fragmentShader'])
                 shader[stage] = shader[stage].replace('#include <' + k + '>', CSMShader[k])
           })
+          // A program compiled in an earlier shot keeps its uniforms: let this shot's CSM update them.
+          if (m.userData.csmShader) csm.shaders.set(m, m.userData.csmShader)
         }
   })
   for (const l of csm.lights) {

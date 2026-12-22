@@ -344,7 +344,7 @@ export function groundAt(x, z) {
     north = clamp((-z + 100) / 500),
     rise = (14 + 10 * north) * clamp(d / 260) ** 1.3 + 6 * clamp((d - 260) / 300)
   const n = sin(z * 0.013 + x * 0.007) * 1.6 + sin(z * 0.031 - x * 0.019) * 0.8
-  return TP.road + 0.4 + rise + n * clamp(d / 80)
+  return TP.road + 0.4 * clamp(d / 8) + rise + n * clamp(d / 80)
 }
 export function shore(parent, { z0 = -700, z1 = 700, buildings = true, hills = true } = {}) {
   const m = materials(),
@@ -703,8 +703,8 @@ export function locomotive(parent) {
     box(g, body, s * 0.88, y + 1.55, -0.1, 0.45, 1.0, 3.8)
     box(g, line, s * 1.105, y + 1.55, -1.05, 0.01, 0.82, 1.62)
     box(g, line, s * 1.105, y + 1.55, 0.85, 0.01, 0.82, 1.62)
-    box(g, body, s * 1.11, y + 1.55, -1.05, 0.01, 0.74, 1.54)
-    box(g, body, s * 1.11, y + 1.55, 0.85, 0.01, 0.74, 1.54)
+    box(g, body, s * 1.13, y + 1.55, -1.05, 0.01, 0.74, 1.54)
+    box(g, body, s * 1.13, y + 1.55, 0.85, 0.01, 0.74, 1.54)
     // Square sandboxes in front of the tanks.
     box(g, body, s * 0.8, y + 1.25, -2.25, 0.3, 0.35, 0.4)
   }
@@ -754,11 +754,11 @@ export function coach(parent, seed = 0) {
       g.add(w)
       box(g, black, s * (W / 2 + 0.01), y + 1.6, -L / 2 + 0.75 + i * 1.1, 0.01, 0.03, 0.62)
     }
-  const r = new T.Mesh(new T.CylinderGeometry(1.35, 1.35, L + 1.2, 24, 1, false, -0.62, 1.24), roof)
-  r.rotation.x = PI / 2
-  r.rotation.z = PI / 2
-  r.position.set(0, y + 3.0 - 1.35 + 0.18, 0)
-  r.scale.set(1, 1, 1)
+  // Roof: a shallow arc laid along the coach (radius 3 m, 2.4 m wide, 0.25 m rise), open-ended so no caps.
+  roof.side = T.DoubleSide
+  const r = new T.Mesh(new T.CylinderGeometry(3.0, 3.0, L + 1.2, 24, 1, true, -0.41, 0.82), roof)
+  r.rotation.x = -PI / 2
+  r.position.set(0, y + 3.0 - 3.0 * Math.cos(0.41), 0)
   g.add(r)
   // Open end platforms with railings and steps.
   for (const e of [-1, 1]) {
@@ -830,6 +830,8 @@ export function boat(parent) {
   finish(hg)
   const hullMat = wood.clone()
   hullMat.side = T.DoubleSide
+  // Lighter than the stock planks so the hull still reads as wood when backlit or in shade.
+  hullMat.color = new T.Color('#efe2cc')
   const hull = new T.Mesh(hg, hullMat)
   hull.castShadow = hull.receiveShadow = true
   g.add(hull)
@@ -953,7 +955,7 @@ function blockMaterials() {
   }
   // CC0 photo facades from ambientCG; tile sizes in metres are estimated from the storey count in each tile.
   blockMats = {
-    curtain: surface('facade001', { repeat: [1 / 21, 1 / 26], material: { metalness: 0.45, envMapIntensity: 1.2 } }),
+    curtain: surface('facade001', { repeat: [1 / 21, 1 / 26], material: { metalness: 0.3, envMapIntensity: 0.7 } }),
     pale: surface('facade006', { repeat: [1 / 42, 1 / 25] }),
     warm: surface('facade021a', { repeat: [1 / 36, 1 / 36] }),
     dark: surface('facade005', { repeat: [1 / 24, 1 / 24], material: { metalness: 0.3 } }),
@@ -1050,7 +1052,7 @@ export function groundNow(parent, p = NOW.pit) {
           B = [p.x1 + s, y, zz],
           C = [p.x1, f, zf],
           D = [p.x0, f, zf]
-        const tri = back ? [A, C, B, A, D, C] : [A, B, C, A, C, D]
+        const tri = back ? [A, B, C, A, C, D] : [A, C, B, A, D, C]
         for (const v of tri) {
           pts.push(...v)
           uv.push(v[0], v[1] + (v[2] - zz))
@@ -1175,5 +1177,16 @@ export function crane(parent, x, z, h = 48, turn = 0) {
   box(jib, y, -8, 0.5, 0, 12, 1.0, 1.2)
   box(jib, new T.MeshStandardMaterial({ color: '#777', roughness: 0.8 }), -12, -0.6, 0, 3, 2.4, 2.4)
   box(jib, y, 0, 3, 0, 1, 6, 1)
+  return g
+}
+// A light steel edge barrier along a pit lip (x fixed, from z0 to z1): posts every 2 m, two rails.
+export function barrier(parent, x, z0, z1) {
+  const g = group(parent),
+    rail = new T.MeshStandardMaterial({ color: '#e7e2d4', roughness: 0.5, metalness: 0.4 }),
+    post = new T.MeshStandardMaterial({ color: '#8d9093', metalness: 0.6, roughness: 0.5 }),
+    n = Math.max(1, Math.round((z1 - z0) / 2))
+  for (let i = 0; i <= n; i++) box(g, post, x, NOW.ground + 0.55, z0 + ((z1 - z0) * i) / n, 0.06, 1.1, 0.06)
+  for (const h of [0.55, 1.05]) box(g, rail, x, NOW.ground + h, (z0 + z1) / 2, 0.05, 0.08, z1 - z0)
+  g.traverse((o) => o.isMesh && (o.castShadow = o.receiveShadow = true))
   return g
 }

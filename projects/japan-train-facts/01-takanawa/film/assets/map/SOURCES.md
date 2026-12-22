@@ -40,6 +40,7 @@ ODbL notes: the map frames in the film are a Produced Work, which needs the OSM 
   - `nwr[natural=water]`, `way[waterway~canal|river|riverbank|dock]`, `nwr[natural=bay]`, `nwr[landuse~basin|reservoir]`, plus the multipolygons 15635212 (京浜運河) and 5726955. `way[natural=coastline]` in 35.610-35.658 N, 139.725-139.775 E found no coastline inside the map box, because Tokyo Bay proper lies east of 139.752 E. Inside the box, today's open water is the canal network.
   - `way[highway][ref=15]`.
 - Processing: clipped to the box, then simplified by about 1 m (1.2e-5 degrees). The derived Route 15 centreline is the midline between the two one-way carriageways, sampled every 10 m.
+- East strip, added after the frame review: the map frame reaches about 139.760 E on its right edge, past the main box, so canals, rail and Route 15 stopped on a straight line. One more query through the same mirror on 2026-12-22, bbox `35.612,139.749,35.656,139.760`, for the same water, rail and `ref=15` road filters, with a generic User-Agent. Raw response: `osm-east-strip-2026-12-22.json`. `tools/extend_osm_strip.py` clips it to scene x 600-1150 and writes the separate keys `waterEast`, `railsEast` and `route15East` into `src/map-data.js`. Same source and licence: OpenStreetMap, ODbL 1.0.
 - Route 15 follows the Edo-period Tokaido, the main road along the shore: 「現在の第一京浜国道は、江戸時代、東海道として知られており海岸線を通る主要幹線道でした」 (Minato City Board of Education leaflet, 2022-02-20, below).
 
 ## 2. Old shoreline (1870s-1880s)

@@ -9,7 +9,7 @@ import { vignette, gradePixels, shutterTimes } from './finish.js'
 import { proofWarnings } from './proof.js'
 import { viewer } from './viewer.js'
 import { gestureSamples } from './gestures.js'
-import { T, I, camera, posedHands, canvas, scene, cam, fx, frame, release, clamp } from './world.js'
+import { T, I, camera, posedHands, canvas, scene, cam, fx, top, frame, release, clamp } from './world.js'
 import { shots } from './shots.js'
 import { frameWarnings, dissolveLength, dissolveAlpha } from './rules.js'
 import { bindRenderer, preloadWorld, present, supersampling } from './photoreal.js'
@@ -173,6 +173,13 @@ function paint(f) {
     c.scale(w / 540, w / 540)
     I.ink(c, f, film)
     I.subtitle(f)
+    c.restore()
+  }
+  // Marks that must stay readable over captions (a moving map head), drawn last.
+  if (top.length) {
+    c.save()
+    c.scale(w / 540, w / 540)
+    top.forEach((a) => a(c))
     c.restore()
   }
   if (query.has('offline')) return movie.toDataURL('image/jpeg', 0.96).split(',')[1]

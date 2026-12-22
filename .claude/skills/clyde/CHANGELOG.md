@@ -1,5 +1,19 @@
 # CLYDE release history
 
+## 3.6.4 · 22 December 2026 · Hand evidence in films with a Step 4 world
+
+`verify.py` could not verify any film whose project has a Step 4 world. `hand-pass.mjs` signs the plan, the renderer, the shot code and every file under `assets/world`. `hand_review.py` signed the same files except the world, so the two signatures never matched when `assets/world` held files. Every verification then stopped with "Failed or stale hand evidence. Run full preflight again", even straight after a full preflight. Running the preflight again could not fix it. Found while verifying the Takanawa film, whose world holds 23 licensed assets.
+
+`hand_review.py` now signs the files under `assets/world` in sorted order, between `hand-pass.mjs` and the shot code, the same as `hand-pass.mjs`. A new starter test, `handreview.test.mjs`, computes both signatures in temporary projects with no world, with a nested world, and with one world file changed. Both signatures must match in every case, and the world must change them. The test failed on 3.6.3 and passes on 3.6.4. It skips itself where Python or Pillow is missing.
+
+Checks run on the staged release:
+- The skill suite: 80 of 80.
+- A fresh portrait project: `npm run check`, 192 of 192 including the new test, `motion_test.py`, the demo, the preflight, the render, both encodes, `verify.py` on both copies with a file under `assets/world`, and the viewer.
+- The same demo rendered on 3.6.3 and 3.6.4: all 90 frames are identical, the decoded audio is identical and the length is unchanged.
+- A classic `init-examples` project: 27 of 27.
+
+No rendering, timing, caption, mix or encoding code changed. Projects made from 3.6.3 can copy the new `hand_review.py` into place.
+
 ## 3.6.3 · 21 December 2026 · Story length in Step 1
 
 Each new pitch gets its own runtime of 40–120 seconds based on the action, explanation and payoff. The [story board](references/facts-cli.md) shows the estimate beside each title and in the top three. Each pitch explains why the time fits.

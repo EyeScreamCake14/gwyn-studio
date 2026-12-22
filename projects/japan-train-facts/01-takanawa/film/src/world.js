@@ -21,6 +21,7 @@ export let scene,
   px = 1,
   sy = 1,
   fx = [],
+  top = [],
   basis = V(),
   sunset = false
 import { shake as cameraShake } from './cameras.js'
@@ -37,6 +38,7 @@ export function frame(f, spec, pose, optics) {
   F = f
   t = f / 30
   fx = []
+  top = []
   posedHands.length = 0
 }
 const shared = new Set()

@@ -1,7 +1,7 @@
 // The Railway on the Sea · locked top-down map, Tamachi to Shinagawa. North up, metres from 35.635 N, 139.745 E.
 // Layers: today's land and water (base), the 1880s sea (fades back for the reclamation), today's tracks,
 // the 1872 line (grows offshore), soft landholder parcels, and labels drawn crisp in the 2D layer.
-import { T, scene, fx, I, screen, F, s, clamp, sin, PI, min, max } from './world.js'
+import { T, scene, fx, top, I, screen, F, s, clamp, sin, PI, min, max } from './world.js'
 import { realWorld } from './photoreal.js'
 import MD from './map-data.js'
 
@@ -150,12 +150,14 @@ export function mapWorld() {
     q.fillStyle = COL.water
     for (const p of MD.waterToday) poly(q, p)
     for (const p of MD.water) poly(q, p)
+    for (const p of MD.waterEast ?? []) poly(q, p)
     q.strokeStyle = COL.water
     q.lineWidth = 8
     for (const r of MD.rivers) stroke(q, r)
     q.strokeStyle = COL.road
     q.lineWidth = 14
     for (const r of MD.route15) stroke(q, r)
+    for (const r of MD.route15East ?? []) stroke(q, r)
     grain(q, 0.05)
   })
   plane(base, 0, 1, { transparent: false })
@@ -167,6 +169,8 @@ export function mapWorld() {
       q.lineWidth = /Shinkansen|Yamanote|Keihin|Tokaido|Yokosuka/.test(k) ? 4 : 3
       for (const l of ls) stroke(q, l)
     }
+    q.lineWidth = 3
+    for (const l of MD.railsEast ?? []) stroke(q, l)
   })
   const trackLayer = plane(tracks, 2, 2)
   // The 1880s sea with its shoreline, and an alpha mask that sweeps the water back from west to east.
@@ -209,6 +213,18 @@ export function mapWorld() {
     for (const c of MD.coastToday) stroke(q, c)
   })
   const coastLayer = plane(coastTex, 6, 4)
+  const glowTex = canvasTexture((q) => {
+    q.filter = 'blur(6px)'
+    q.strokeStyle = 'rgba(255,214,107,0.95)'
+    q.lineWidth = 30
+    stroke(q, MD.shore_1880s_gsi)
+    q.filter = 'none'
+    q.strokeStyle = '#ffe9a8'
+    q.lineWidth = 9
+    stroke(q, MD.shore_1880s_gsi)
+  })
+  const shoreGlow = plane(glowTex, 5, 3.5)
+  shoreGlow.material.opacity = 0
   // Takanawa Gateway station footprint: the fixed reference edge on every map shot.
   const stationTex = canvasTexture((q) => {
     q.fillStyle = 'rgba(32,25,42,0.32)'
@@ -237,6 +253,15 @@ export function mapWorld() {
       ring.forEach(([x, z], i) => (i ? q.lineTo(cx(x), cy(z)) : q.moveTo(cx(x), cy(z))))
       q.closePath()
       q.stroke()
+      q.setLineDash([])
+      q.globalCompositeOperation = 'destination-out'
+      q.fillStyle = '#000'
+      for (const p of MD.sea1880) poly(q, p)
+      q.strokeStyle = '#000'
+      q.lineWidth = 44
+      stroke(q, LINE)
+      stroke(q, MD.approach_to_shinagawa_station_1872)
+      q.globalCompositeOperation = 'source-over'
     })
     const o = plane(tex, 7, 5)
     o.material.opacity = 0
@@ -245,12 +270,20 @@ export function mapWorld() {
   const satsuma = parcel(MD.parcel_satsuma, 'rgba(214,140,46,0.62)', '#7a4a10'),
     ministry = parcel(MD.parcel_ministry, 'rgba(84,122,62,0.62)', '#2c4a22')
   // The 1872 line: a red ribbon with a pale casing, grown from the north end.
+  // The faint ghost keeps the old pale casing, so it still reads against the dark shoreline stroke.
+  const ghostCasing = ribbon(LINE, 30, '#fff8e8', 10.5, 6.4)
+  ghostCasing.material.opacity = 0.25
+  ghostCasing.userData.grow(1)
+  const ghost = ribbon(LINE, 18, COL.line, 11, 6.5)
+  ghost.material.opacity = 0.28
+  ghost.userData.grow(1)
+  ghost.userData.casing = ghostCasing
   const casing = ribbon(LINE, 30, '#fff8e8', 10, 6),
     line = ribbon(LINE, 18, COL.line, 12, 7),
     buried = ribbon(LINE, 18, COL.line, 12, 7, 36)
   buried.visible = false
   const approach = ribbon(dense(MD.approach_to_shinagawa_station_1872), 14, COL.line, 12, 7, 30)
-  return { set, trackLayer, seaLayer, fill, coastLayer, casing, line, buried, approach, mask, satsuma, ministry }
+  return { set, trackLayer, seaLayer, fill, coastLayer, shoreGlow, ghost, casing, line, buried, approach, mask, satsuma, ministry }
 }
 
 // Project a map point to the virtual 540 x 960 frame.
@@ -268,10 +301,10 @@ export function tag(text, p, { dx = 0, dy = -26, size = 17, fill = '#ffffff', al
     I.end()
   })
 }
-export function dot(p, r = 6, color = COL.ink, alpha = 1) {
+export function dot(p, r = 6, color = COL.ink, alpha = 1, over = false) {
   if (alpha <= 0) return
   const q = at(p)
-  fx.push((c) => {
+  ;(over ? top : fx).push((c) => {
     c.save()
     c.globalAlpha *= alpha
     c.fillStyle = color
