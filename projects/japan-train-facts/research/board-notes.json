@@ -1,0 +1,1010 @@
+{
+  "board": "/home/user/gwyn-studio/projects/japan-train-facts/pitches.json",
+  "editedOn": "2026-12-22",
+  "method": "Every cited page was fetched by the editor on 2026-12-22 (curl, or WebFetch where curl was refused); passages were checked against the extracted text after NFKC normalisation and whitespace removal. readOk is true only where the editor saw the passage.",
+  "ideas": {
+    "1": {
+      "key": "A",
+      "title": "Japan's first railway ran on a wall in the sea: the Takanawa Embankment, buried and found again in 2019",
+      "kind": "event",
+      "duration": 72,
+      "scriptSafeClaims": [
+        "Japan's first railway opened between Shimbashi and Yokohama on 14 October 1872. [Agency]",
+        "About 2.7 km of the roughly 29 km line ran on an embankment built in the sea, from north of today's Tamachi Station to the old Shinagawa station. [Agency; Waseda]",
+        "The route avoided land that was hard to acquire: the former Satsuma estate and Ministry of War land along the Tokaido. [Agency]",
+        "Minato City's local history museum says the Ministry of War refused to hand over the Takanawa land, citing national defence. [Minato flyer]",
+        "According to a Waseda University history, the Ministry of War refused even to let the route be surveyed. [Waseda]",
+        "Railway pioneer Inoue Masaru later recalled that the track went over the sea thanks to Okuma Shigenobu's bold decision. [Agency]",
+        "Some of the wall stone was reused from the Shinagawa Daiba forts. [Agency]",
+        "Openings were left so boats could pass under the line, at local residents' request; four of them were waterway bridges for fishing and trade boats. [Agency; Minato flyer]",
+        "Land reclamation in Tokyo Bay and later track widening buried the embankment. [Waseda]",
+        "In April 2019, construction work around Shinagawa Station uncovered its stone walls, and Minato City fully excavated the site in 2020. [Agency]",
+        "In 2021 the No. 7 bridge section and a second stretch were added to a national historic site, renamed the Former Shimbashi Station Site and Takanawa Embankment Site. [Impress 2023]",
+        "In October 2026 JR East said it would change its building plans to keep two more stretches, about 50 m and about 110 m, reburied in the ground rather than on display. JR East had at first said keeping them would be difficult. [Kyodo/Kumanichi; Impress 2026]",
+        "The No. 7 bridge section kept in place is planned to go on show in spring 2028, according to a news report. [Impress 2026 caption]"
+      ],
+      "doNotSay": [
+        "Saigo Takamori personally blocked the railway (Waseda alone; say 'the Ministry of War, according to Waseda's account').",
+        "The No. 7 bridge was an arch or a stone arch (no page says so; the records name abutments, and the Minato flyer shows piers).",
+        "The long wall and the No. 7 bridge were found in 2019 (walls were found in April 2019; the full 2020 excavation revealed the long wall and the No. 7 bridge abutments).",
+        "The embankment was 6.4 m wide (conflicts with the Agency's about 17.5 m in 1872; omit or use the Agency figure).",
+        "The line was 23.8 km long (use about 29 km).",
+        "It opened on 12 September 1872 (that is the old-calendar date; the Agency gives 14 October in the new calendar).",
+        "Locomotive No. 1 pulled the first train (not on any page read).",
+        "Workers building Takanawa Gateway station dug it up (the record says construction around Shinagawa Station; say 'redevelopment near Shinagawa').",
+        "It opens to the public in 2027 (superseded; the October 2026 report says the No. 7 bridge is planned for spring 2028; recheck before narrating).",
+        "The newly kept 50 m and 110 m will be on display (Kyodo: 埋め戻して保存, reburied).",
+        "Exactly 50 m and 110 m, or the final extent is settled (both are approximate, and Impress says the Block 5/6 extent may widen).",
+        "About 150 m will be shown / 770 m was unearthed (unverified or Wikipedia-only).",
+        "The whole embankment has been preserved (most other sections are recorded and removed).",
+        "Asia's first railway (the Agency says East Asia's first; avoid the superlative or attribute it).",
+        "Any date taken from the Waseda page (it labels the 2020 excavation 令和2（2021）年)."
+      ],
+      "models": "1872 Shimbashi–Yokohama train: British-built 150-class tank locomotive type (No. 1 is preserved at the Railway Museum, Saitama; verify dimensions and livery against the museum record) with four-wheel coaches. Do not label the engine as the specific first-train locomotive. Stone-faced embankment with wave-break piles on the sea side; the No. 7 bridge as a waterway gap between dressed-stone abutments with a timber deck on piers (not an arch), checked against the Agency's 写真2/図2, the Minato City museum flyer's photo 2 (four waterway bridges with piers) and the nishiki-e 三代広重「東京品川海辺蒸気車鉄道之真景」. Real map of the 1872 and present-day shoreline from Tamachi to Shinagawa (Minato City). Present day: JR East E235 series Yamanote Line train, Takanawa Gateway station (verify the roof form from photos) and Takanawa Gateway City towers.",
+      "staging": "The 1872 scenes are reconstructions based on the Agency's description, the Minato flyer's photos and the period prints (錦絵) it mentions. The surveyor turned away is an illustration of Waseda's account and must be labelled. The 2019 discovery moment is illustrative: there is no record of who first hit the stones. No likenesses of Okuma, Saigo or Inoue. The 2026 stretches are reburied, so never show them on display.",
+      "passages": {
+        "https://www.bunka.go.jp/prmagazine/rensai/news/news_003.html": "明治5年（1872）9月12日、日本初の鉄道が新橋・横浜間に開業しました（この日は新暦10月14日であり、「鉄道の日」になっています） / 東アジア初の鉄道の総延長は約29kmあり、そのうち約2.7kmは、海上に堤を築いてレールを敷き、その上を蒸気機関車が走りました。 / なぜ海の上にレールを敷いたのでしょうか。それは、鉄道用地の取得が困難な地域を避けて鉄道を通すためです。 / 平坦地の少ない東海道（とうかいどう）沿いには旧薩摩（きゅうさつま）藩邸（はんてい）や兵部省（ひょうぶしょう）の軍用地があったのです / 鉄道建設に積極的だった大隈重信（おおくましげのぶ）の英断により海の上を線路が通ったと回顧しています。 / 品川台場 / の石などが再利用されました。 / 築堤に橋を設けて船が通れるようにしたのは、地元住民の要望によるものでした。 / 平成31年（2019）4月、品川駅周辺の工事で石垣が見つかりました。",
+        "https://www.minato-rekishi.com/pdf/tikutei_04.pdf": "しかし、高輪周辺の土地は国防上必要であるとの理由で兵部省が鉄道当局への引き渡しを拒んだため、本芝から高輪海岸を経て品川停車場に至るまでの約2.7kmの区間は海上に築堤を建造し、その築堤の上に列車を走らせることとしました。 / 今回発見された第７橋梁を含む第５～第８の４つの橋梁は、この地域の住民が漁業や商売品輸送のための舟を出入りさせられるように設置されたものです。 / ４か所に水路のための橋脚が作られています。 / 浮世絵にも同様の橋脚が描かれていることが確認できます。",
+        "https://www.waseda.jp/inst/weekly/?p=106178": "何よりも難渋したのは、ルート上に土地を持つ兵部省が、西郷の意向を受けて土地の測量さえも拒んだことであった。 / そこで大隈は、この土地を避けて、海上に通すルートに変更した。 / 新橋～横浜間の約29㎞のうち、現在の田町駅の北から旧品川停車場までの約2.7㎞区間について海上に堤を造り、その上に鉄道を走らせたものである。 / やがて高輪築堤は、東京湾の埋め立ての進展と線路の複々線化などにより地中に埋没し、その姿を消した。",
+        "https://www.watch.impress.co.jp/docs/news/1504929.html": "2021年9月17日に第7橋梁部および公園部が、すでに指定されていた「旧新橋停車場跡」に追加する形で「旧新橋停車場跡及び高輪築堤跡」として史跡指定された。 / 2027年度の公開を予定している。",
+        "https://www.watch.impress.co.jp/docs/news/2145262.html": "「信号機跡を含む5・6街区間の高輪築堤」(約50m)、「6街区南部の高輪築堤」(約110m)の2カ所を現状のままで土中保存する / 現状のままで土中保存する箇所以外は、関係各所と連携し、これまでの高輪築堤調査で得られた知見を踏まえた詳細かつ慎重な記録保存調査を実施する。 / 28年春には、現地保存の築堤第7橋梁部を公開予定",
+        "https://kumanichi.com/articles/2042249": "ＪＲ東日本は２日、東京都港区の高輪ゲートウェイ駅周辺で進める再開発事業で出土した鉄道遺構「高輪築堤」を巡り、新たに駅南側の信号機跡を含む約５０メートルと、約１１０メートルの築堤を埋め戻して保存すると明らかにした。ＪＲ東は当初保存は困難としていたが、専門家や自治体などとの協議を踏まえ、工事計画を変更する。 / 計約１２０メートルが国史跡に指定され保存が決まった。"
+      },
+      "sourceChecks": [
+        {
+          "url": "https://www.bunka.go.jp/prmagazine/rensai/news/news_003.html",
+          "role": "event",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22 (curl; every passage fragment matched in the extracted page text)"
+        },
+        {
+          "url": "https://www.minato-rekishi.com/pdf/tikutei_04.pdf",
+          "role": "mechanism",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22; NEW source; passages matched in pdftotext -raw output (the layout mode interleaves columns)"
+        },
+        {
+          "url": "https://www.waseda.jp/inst/weekly/?p=106178",
+          "role": "mechanism",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22 (curl; every passage fragment matched in the extracted page text)"
+        },
+        {
+          "url": "https://www.watch.impress.co.jp/docs/news/1504929.html",
+          "role": "event",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22 (curl; every passage fragment matched in the extracted page text)"
+        },
+        {
+          "url": "https://www.watch.impress.co.jp/docs/news/2145262.html",
+          "role": "event",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22 (curl; every passage fragment matched in the extracted page text)"
+        },
+        {
+          "url": "https://kumanichi.com/articles/2042249",
+          "role": "event",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22; NEW source (Kyodo report, 2 Oct 2026 16:39) for the reburial wording and the plan change; passages matched"
+        }
+      ],
+      "recheckVerdict": {
+        "verdict": "fix",
+        "drafts": 1,
+        "reason": "Core claims check out (2.7 of about 29 km in the sea, Satsuma and Ministry of War land, Inoue and Okuma, Daiba stones, boat bridges, April 2019, the 2020 excavation, 80/40/30 m, the 2021 dates, the October 2026 50 m and 110 m in-ground preservation); fixes were an invented arch, the 2019/2020 discovery label, the 30 m claim wording, the Impress 2026 locator, an unattributed \"more\" and a long hook.",
+        "fixesApplied": [
+          "Removed \"arched\" everywhere; the No. 7 bridge is a waterway gap between dressed-stone abutments with a timber deck on piers (Minato flyer photo 2, Agency 写真2/図2).",
+          "Overhead reveal labelled 2020 (full excavation); walls found April 2019.",
+          "Added 14 October 1872 (new calendar) from the Agency page.",
+          "Daiba line reworded: some of the wall stone was reused from the Shinagawa Daiba forts.",
+          "October 2026 card: two more stretches, about 50 m and about 110 m, reburied rather than displayed, citing the Kyodo report (new source) for the plan change and the reburial.",
+          "Impress 2026 locator corrected; it is not cited for \"more\".",
+          "Added the Minato City museum flyer as an independent mechanism source (Ministry of War refusal; four waterway bridges).",
+          "Waseda author and date added; no dates taken from Waseda.",
+          "Hook cut to about 15 words; beats 0–9/9–40/40–72."
+        ]
+      }
+    },
+    "2": {
+      "key": "F",
+      "title": "Why Tokyo's oldest subway line used to end on a third floor: the Ginza Line at Shibuya",
+      "kind": "explanation",
+      "duration": 58,
+      "scriptSafeClaims": [
+        "The Ginza Line's first stretch, Ueno to Asakusa, opened in 1927. [Tokyu]",
+        "The Shibuya end was built by a rival company, the Tokyo Rapid Railway, and reached Shibuya in December 1938. [Tokyu; Norimono]",
+        "Shibuya is a valley-floor town, where the Uda and Shibuya rivers cut into the Musashino plateau. [Nikkenren]",
+        "Omotesando station sits 32.3 m above sea level; Shibuya station sits 14.7 m. [Norimono]",
+        "Near Omotesando the tunnel is only about 8 m down, so heading on toward Shibuya the track comes out into the air. [Norimono]",
+        "The plan was to come out halfway down Miyamasu-zaka and cross the Toyoko and Yamanote lines on a viaduct. [Tokyu]",
+        "The Tamaden Building put the subway on its third floor, the Tamagawa Line on the second and the city tram on the ground floor. [Tokyu]",
+        "That platform, 12 m above the street, served for 81 years, until 27 December 2019. [Norimono]",
+        "Today's Ginza Line station is still in the air, built over Meiji-dori about 130 m east of the old one. [Railway Gazette]"
+      ],
+      "doNotSay": [
+        "Asia's first subway or the first subway in the Orient, unqualified (definitions vary; Tokyu's history says 'Asia's first passenger subway', so attribute it if used).",
+        "Hayakawa's Tokyo Underground Railway built the Shibuya station (it was the rival Tokyo Rapid Railway).",
+        "The tunnel is perfectly level, or it never had to climb (the reported numbers do not make a level line: about 24 m near Omotesando against about 27 m at the old platform; never print a computed track height).",
+        "Today the subway still arrives on the third floor of a department store (that platform closed in December 2019).",
+        "It was built that way to bring shoppers into Tokyu's store (no motive of that kind is recorded on the pages read).",
+        "The 1938 Shibuya cars were yellow (unverified; the lemon-yellow car was the 1927 Tokyo Underground Railway 1000-type).",
+        "It moved 50 m or 350 m (use about 130 m east, per Railway Gazette).",
+        "Mixing Railway Gazette's 28 December with Norimono's 27 December (use 27 December for the last day of the old platform).",
+        "Opening-day ridership figures (40,000 or 100,000) and two-hour queues (not on the pages read here).",
+        "Tokyo Metro built it in 1938 (it was the Tokyo Rapid Railway).",
+        "Quoting the ACe line 崖から中空に飛び出る (it is in the PDF's text layer but did not render on the page image; check the printed page first)."
+      ],
+      "models": "Tokyo Rapid Railway 100-type subway car of 1938: keep the body colour neutral in planning until period photos confirm it (the lemon-yellow car was the 1927 Tokyo Underground Railway 1000-type). Present Tokyo Metro Ginza Line 1000 series (verify livery). Tamaden Building as completed in 1938 at four storeys (Tokyu: planned seven, held at four), with the subway on the 3rd floor, the Tamagawa Line on the 2nd and the city tram at street level. Period Toyoko Line and Yamanote Line tracks, Miyamasu-zaka slope and Meiji-dori. 2020 Ginza Line Shibuya station over Meiji-dori with the M-shaped roof and a 12 m island platform. Real topographic profile Omotesando–Shibuya.",
+      "staging": "The cross-section is an illustrated diagram using the reported elevations; the track line is schematic. The 1938 street scene and building are reconstructions; verify the building form, street layout and car livery with period photographs before modelling.",
+      "passages": {
+        "https://www.tokyu.co.jp/history/chapter01_3_2/": "早くも1935年1月に東京高速鉄道は東横と玉電に渋谷の駅施設使用等について協力を依頼している / 東京高速鉄道は宮益坂の中腹から地上に出て、高架で東横線と山手線を越えて道玄坂の車庫に至る計画で、 / こうして玉電ビルは3階に地下鉄、2階に玉川線の駅を設け、1階に市電を取り込んで、 / 1938年11月18日に最初の開業区間である青山六丁目（現、表参道）～虎ノ門間が開業し、翌月には渋谷まで乗り入れた。 / 東京地下鉄道は資金難に苦しみながらも1927（昭和2）年に上野〜浅草間を開業した。",
+        "https://trafficnews.jp/post/92325/": "地上12mのホームに到着するのはなぜなのでしょうか。 / 隣り合う表参道と渋谷の標高を比較すると、表参道駅が海抜32.3mなのに対し、渋谷駅は海抜14.7m。 / 表参道付近のトンネルは地下8mですから、そのまま渋谷方面に向かえば、自然と空中に飛び出てしまうというわけです。 / 地上に飛び出た線路は高さをいかし、そのまま明治通りとJRの線路を乗り越え、東急百貨店東横店西館3階に設けられたホームに到着します。 / 1938（昭和13）年12月に開業し、長らく渋谷と都心の橋渡し役を担ってきた東京メトロ銀座線渋谷駅の現行ホームが、まもなく81年の歴史に幕を下ろします。",
+        "https://www.nikkenren.com/publication/ACe/ce/ace1508/pdf/ACe1508-38-43.pdf": "東京・渋谷は武蔵野台地を侵食して走る宇田川と渋谷川の合流地点に形成された、文字通り谷底の街だ。 / 上空には銀座線が走る。",
+        "https://www.railwaygazette.com/metro/shibuya-station-shift-sorted/55471.article": "The elevated metro station has been built above the bus terminal and Meiji Dori street / approximately 130 m east of the old Ginza Line terminus / which was incorporated into Tokyu Railway’s Toyoko department store. / The new station has a 12 m wide island platform replacing the 6 m side platforms at the old station. / The new structure is topped off by a dramatic M-shaped roof"
+      },
+      "sourceChecks": [
+        {
+          "url": "https://www.tokyu.co.jp/history/chapter01_3_2/",
+          "role": "mechanism",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22 (curl; every passage fragment matched in the extracted page text)"
+        },
+        {
+          "url": "https://trafficnews.jp/post/92325/",
+          "role": "mechanism",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22 (curl; every passage fragment matched in the extracted page text)"
+        },
+        {
+          "url": "https://www.nikkenren.com/publication/ACe/ce/ace1508/pdf/ACe1508-38-43.pdf",
+          "role": "mechanism",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22 (curl; every passage fragment matched in the extracted page text)"
+        },
+        {
+          "url": "https://www.railwaygazette.com/metro/shibuya-station-shift-sorted/55471.article",
+          "role": "mechanism",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22 (curl; every passage fragment matched in the extracted page text)"
+        }
+      ],
+      "recheckVerdict": {
+        "verdict": "fix",
+        "drafts": 1,
+        "reason": "Every passage verbatim (Tokyu, Norimono, Nikkenren, Railway Gazette); fixes were the replay wording, a computed track height, the car colour, the Nikkenren locator and date mixing.",
+        "fixesApplied": [
+          "Replay reworded to \"a tunnel that stayed near the same height\"; the track line is labelled schematic.",
+          "Only reported figures shown (32.3 m, 14.7 m, about 8 m down, platform about 12 m above the street); no computed track height.",
+          "Car colour kept neutral (the lemon-yellow car is the 1927 1000-type).",
+          "Nikkenren locator set to p.38 lead and p.39 caption.",
+          "Norimono passage adds the 12 m question sentence; Tokyu passage adds the January 1935 request.",
+          "Railway Gazette's \"after December 28\" kept separate from Norimono's 27 December (doNotSay)."
+        ]
+      }
+    },
+    "3": {
+      "key": "H",
+      "title": "Why the Seikan Tunnel runs 240 m below sea level: the Toya Maru disaster and a longer, shallower route",
+      "kind": "event",
+      "duration": 60,
+      "scriptSafeClaims": [
+        "On the night of 26 September 1954, Typhoon No. 15 capsized the Seikan train ferry Toya Maru at Hakodate; 1,155 people died. [JMAT]",
+        "The ship carried railway wagons through a large opening at its stern, and storm waves flooded in through that opening. [JMAT; National Archives]",
+        "About a month later, on 21 October 1954, a House of Representatives committee resolution included an undersea tunnel among its proposals, and the tunnel plan took concrete shape after the disaster. [National Archives]",
+        "Geological surveys for the tunnel had begun in April 1946, eight years before the sinking. [JR Hokkaido 03_01]",
+        "The tunnel keeps at least 100 metres of ground between the seabed and the bore, and its route crosses where the strait is at most 140 metres deep. [JR Hokkaido 02]",
+        "Choosing that shallower route made the undersea section 4.3 km longer than the strait's shortest 19 km crossing. [JR Hokkaido 02]",
+        "The tunnel is 53.85 km long, 23.3 km of it under the sea. [JR Hokkaido 02; JSCE]",
+        "It opened on 13 March 1988, and regular Seikan ferry service ended that month, after 80 years. [JR Hokkaido 03_02; nippon.com]",
+        "At its deepest it reaches 240 metres below sea level; Guinness World Records lists it as the lowest railway line. [JSCE; Guinness]",
+        "It was built with three-rail track so Shinkansen trains could also use it; the Hokkaido Shinkansen opened in March 2016. [JR Hokkaido 02; 03_02]"
+      ],
+      "doNotSay": [
+        "'The disaster gave birth to the tunnel idea' or 'dug because of one night': surveys began in April 1946. Say the disaster made the plan concrete.",
+        "The tunnel runs under the spot where the Toya Maru sank (she capsized in about 12.4 m of water in Hakodate Bay off Nanaehama, well east of the tunnel line between Imabetsu and Shiriuchi).",
+        "Japan's undersea railway, or Japan's only undersea rail tunnel (the Kanmon Railway Tunnel under the Kanmon Strait is also undersea).",
+        "'At least 100 metres of rock' (土かぶり means cover or ground; say 'ground').",
+        "The last ferry sailed on 13 March 1988 (regular service ended then, but a temporary service ran from 3 June to 18 September 1988).",
+        "'34 workers died' or 'no one died building it': there is no official figure here; 34 appears only in secondary sources.",
+        "Guinness's 'trains stop mid-tunnel for two minutes for photos': the undersea stations closed in March 2014.",
+        "'The world's longest undersea tunnel': the Channel Tunnel has the longer undersea section, and nippon.com's 'world's longest until the Channel Tunnel' depends on scope. Also not 'the longest tunnel in the world today' (Gotthard, 57 km, 2016).",
+        "'The world's deepest tunnel': 'lowest railway line' means below sea level. Alpine tunnels lie far deeper under rock.",
+        "Typhoon-wide death tolls (about 1,361 or about 1,430) mixed with the Toya Maru's 1,155.",
+        "'140 m of water plus 100 m of ground equals 240 m at one spot' as a measured section: cite 240 m from JSCE or Guinness. JR Hokkaido's figures are a maximum and a minimum.",
+        "Any depth or location for the straight 19 km route (not sourced; sources disagree on where it is).",
+        "Blame or motives for the captain or JNR. The tribunal ruling exists, but the story does not need to assign blame."
+      ],
+      "models": "Toya Maru (洞爺丸): JNR Seikan train ferry, twin steam turbines, 4,337 GT, 113.68 m by 15.85 m, large stern vehicle opening onto a car deck with rails (12 wagons aboard that night per JMAT); September 1954 night storm in Hakodate Bay off Nanaehama with the breakwater lighthouse; she capsized in about 12.4 m of water about 0.6 nautical miles offshore. Seikan Tunnel: horseshoe double-track Shinkansen-type section 9.7 m wide by 7.85 m high, three-rail slab track, 12‰ grade with no level stretch, three pump rooms in the tunnel with seepage collected at the lowest point near the middle (JR Hokkaido). Maps: real Tsugaru Strait with endpoints Hamana (Imabetsu, Aomori) and Yunosato (Shiriuchi, Hokkaido); the 113 km Aomori–Hakodate ferry route; the 19 km shortest crossing shown only as a length bar. 1988 train: a March 1988 Kaikyo Line service (for example the Hokutosei sleeper, which began then); verify the locomotive (ED79) and coach livery from a 1988 photo. Optional present-day ending: Hokkaido Shinkansen H5 and E5 series in current liveries. Stick figures only.",
+      "staging": "The 1954 storm and ship are reconstructions from the Marine Accident Tribunal's specifications, shown at a distance with no victims. The ferry and the tunnel are in different places: keep them in a split frame and never stack the ship over the bore. The route test is schematic: no source places or profiles the 19 km shortest crossing, so give it no depth and do not draw it on the real map. Stick figures only.",
+      "passages": {
+        "https://www.jrhokkaido.co.jp/network/seikan/02.html": "その総延長は53.85kmあり、英仏海峡トンネルを越えるトンネルです。総延長のうち23.3kmが海底部にあたり、海底からトンネルまでの最小土かぶりは100m、最大水深が140mと海底の浅いところを選んで掘ったため、津軽海峡の最短距離19kmより4.3km長くなっています。 / トンネルの断面は複線新幹線型。幅9.7m、高さ7.85mの馬蹄型で、コンクリート板の上に3本のレールが敷設可能な三線式スラブ軌道を採用し、将来は在来線に加え新幹線も通ることを想定して造られました。 / 地下水を中央近くの最低地点に集めて地上に排水するため、トンネル内に3ヵ所のポンプ室が設けられています。 / 最急勾配は将来新幹線が高速運転できるよう12/1000で作られており、水平なところがありません。",
+        "https://www.mlit.go.jp/jmat/monoshiri/judai/20s/20s_toya.htm": "昭和２９年９月２６日夜半、台風１５号が北海道南端付近に達し、これに遭遇した総トン数４，３３７トンの青函連絡船洞爺丸(乗客、乗組員等１，３１４人乗船)が北海道函館港において転覆し、１５９人は救助されたが、乗客１，０４１人、乗組員７３人、その他の者４１人の計１，１５５人が死亡した。 / 水深12.4メートル底質砂の地点において、後部船尾に三回ばかり軽い底触を感じ / 函館港防波堤灯台から337度2,500メートルの地点に右舷側に約135度傾斜し船底を海上に現したまま / 洞爺丸は、車両輸送のため船尾に大開口を有し、これにしゃ浪の設備がなく、車両甲板に機械室及び缶室等に通ずる多数の諸開口を有して",
+        "https://www.archives.go.jp/exhibition/digital/high-growth/contents/09/index.html": "昭和29年（1954）9月26日夜半、北海道南端付近に達した台風15号に遭遇した青函連絡船（せいかんれんらくせん）洞爺丸（総トン数4337トン）は、北海道函館湾内七重浜（ななえはま）沖において転覆し、乗客・乗員1314名のうち、乗客1041名を含む合計1155名が死亡しました。洞爺丸は激しい風浪により、船尾車両積載口から浸水し、機関室等が漏水、石炭が流出して航行不能となった / 資料は、事件から約1ヶ月後の10月21日、同事件に関する衆議院運輸委員会の決議です。事故再発防止への提言の中で触れられているように、「本州と北海道との間の輸送の増強並びに客貨の安全等をはかる」ための青函間海底トンネルの建設もまた、この事故を契機として具体化したのでした。",
+        "https://www.jrhokkaido.co.jp/network/seikan/03_01.html": "昭和21年４月 地質調査開始 / 昭和29年９月 洞爺丸事故 / 昭和46年９月 本工事着手 / 昭和60年３月 本坑全貫通 / 昭和62年11月 青函トンネル完成",
+        "https://www.jrhokkaido.co.jp/network/seikan/03_02.html": "昭和63年３月 青函トンネル開業 / 青函連絡航路（113ｋｍ）運輸営業廃止 / 平成26年3月 吉岡海底駅・竜飛海底駅・知内駅 営業廃止 / 平成28年3月26日には北海道新幹線新青森〜新函館北斗間が開業しました。",
+        "https://www.jsce.or.jp/journal/student/nihonichi/200912.pdf": "海面下の最大深度：240m / 全長：53.85km / 完成：1988年",
+        "https://www.guinnessworldrecords.com/world-records/62985-lowest-railway-line": "The Seikan Tunnel, which crosses the Tsugaro Strait between Honshu and Hokkaido, Japan, reaches a depth of 240m 786ft below sea level. The tunnel was opened on 13 Mar 1988 and is 53.85km 33.46miles long.",
+        "https://www.nippon.com/ja/japan-topics/today0313/": "青森と北海道・函館を鉄道で結ぶ青函トンネルが開通。 / 津軽海峡の海底下100メートルを掘削し、全長53.85キロ、海底部だけでも23.30キロ / 青函連絡船は80年の歴史に幕を閉じた。"
+      },
+      "sourceChecks": [
+        {
+          "url": "https://www.jrhokkaido.co.jp/network/seikan/02.html",
+          "role": "mechanism",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22 (curl; every passage fragment matched in the extracted page text)"
+        },
+        {
+          "url": "https://www.mlit.go.jp/jmat/monoshiri/judai/20s/20s_toya.htm",
+          "role": "event",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22 (curl; every passage fragment matched in the extracted page text)"
+        },
+        {
+          "url": "https://www.archives.go.jp/exhibition/digital/high-growth/contents/09/index.html",
+          "role": "mechanism",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22 (curl; every passage fragment matched in the extracted page text)"
+        },
+        {
+          "url": "https://www.jrhokkaido.co.jp/network/seikan/03_01.html",
+          "role": "event",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22 (curl; every passage fragment matched in the extracted page text)"
+        },
+        {
+          "url": "https://www.jrhokkaido.co.jp/network/seikan/03_02.html",
+          "role": "event",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22 (curl; every passage fragment matched in the extracted page text)"
+        },
+        {
+          "url": "https://www.jsce.or.jp/journal/student/nihonichi/200912.pdf",
+          "role": "mechanism",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22; NEW source; DATA box matched (the text layer has a control character between label and value)"
+        },
+        {
+          "url": "https://www.guinnessworldrecords.com/world-records/62985-lowest-railway-line",
+          "role": "mechanism",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22 (curl; every passage fragment matched in the extracted page text)"
+        },
+        {
+          "url": "https://www.nippon.com/ja/japan-topics/today0313/",
+          "role": "event",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22 (curl; every passage fragment matched in the extracted page text)"
+        }
+      ],
+      "recheckVerdict": {
+        "verdict": "fix",
+        "drafts": 1,
+        "reason": "Passages match (JMAT and National Archives after CP932 decoding); 1946 survey nuance, 1,155 toll and 100/140/19/4.3 km figures correct. The core visual placed the tunnel under the sinking site, and several wordings overreached.",
+        "fixesApplied": [
+          "Frame 0 split into \"Hakodate Bay, 1954\" and \"Tsugaru Strait, 1988\" with a locator map; the ferry sank in about 12.4 m of water off Nanaehama, east of the tunnel (JMAT passage added).",
+          "Final hold is over the strait above the tunnel route, not the sinking site.",
+          "Replay reworded: the rail link the ferry carried now runs under the strait, as low as 240 m below sea level.",
+          "\"Ground\", not \"rock\", for 土かぶり; \"regular Seikan ferry service ended that month\".",
+          "Two-route test drawn as abstract length bars and a schematic profile.",
+          "Added JSCE 2009 (new, verified) for the 240 m depth alongside Guinness; added nippon.com's 海底下100メートル line.",
+          "doNotSay adds the 13 Mar 1988 \"last ferry\" error and \"Japan's undersea railway\" (Kanmon)."
+        ]
+      }
+    },
+    "4": {
+      "key": "G",
+      "title": "Doai, the 'mole station': why the Niigata-bound platform is 486 steps below the exit",
+      "kind": "explanation",
+      "duration": 62,
+      "scriptSafeClaims": [
+        "At Doai Station on JR East's Joetsu Line, the Niigata-bound platform is about 70 m underground, 486 steps from the station building. [JR East]",
+        "JR East's own travel site calls it Japan's number-one 'mole station'. [JR East]",
+        "The Joetsu Line opened in 1931; Doai station was added in 1936, with its platform on the surface. [Norimono 2022]",
+        "After the war, more trains ran than one track could handle, so the line was double-tracked. [Norimono 2022]",
+        "The last piece was a second tunnel, the Shin-Shimizu Tunnel, about 13.5 km long, which opened on 28 September 1967 and completed double-tracking of the Joetsu Line. [Norimono 2021; Norimono 2022]",
+        "The old tunnel became Tokyo-bound only; Niigata-bound trains use the new one, and Doai's platform for them is inside it. [toretabi; Norimono 2022]",
+        "The main staircase is 338 m long with 462 steps; with the passage it is 486 steps, about 10 minutes. [GIGAZINE]",
+        "A marker at step 462 reads 1967-9, the month the underground platform opened. [GIGAZINE]",
+        "Doai isn't alone: at Yubiso, the Niigata-bound platform is underground too. [toretabi]",
+        "On its autumn 2025 runs, JR East's 'Tanigawadake Mogura' express waited at Doai from 10:03 to 10:33. [JR East]"
+      ],
+      "doNotSay": [
+        "Doai's platform has been underground since 1931, or Doai opened with the line in 1931 (the station was added in 1936 with a surface platform).",
+        "It's the only underground platform of its kind (Yubiso's down platform is underground too).",
+        "Japan's deepest station (no page read compares depths; 'mole station' is a nickname).",
+        "Northbound or southbound (English sources conflict; say Niigata-bound and Tokyo-bound).",
+        "The staircase shaft was dug to haul out spoil (not on any page read).",
+        "Exactly 70 m (say about 70 m; 70.7 m is the sign-based difference reported by GIGAZINE).",
+        "Engineers dug the new tunnel deeper in order to... (no page read gives the reason the new tunnel runs lower).",
+        "The tunnel is 13,490 m unless toretabi is named (Norimono gives about 13,500 m).",
+        "Citing Norimono's 2022 article alone for the tunnel's opening date (it gives 28 Sept 1967 for the underground platform; the 2021 article gives the tunnel date).",
+        "Every 'Tanigawadake' train stops for 30 minutes (the 10:03–10:33 window is for the 2025 down 'Mogura'; the 2026 stop length was not stated, and the up train uses the surface platform).",
+        "'Mogura' riders start their visit at the surface (they get off on the underground platform and climb up).",
+        "There is no lift or escalator (only an older 2017 caption says so, and GIGAZINE says a space beside the stairs was once meant for one; recheck before narrating)."
+      ],
+      "models": "JR East E257 series 5-car set used for 'Tanigawadake Mogura' in 2026 (verify the set's livery). Joetsu Line local stock serving Doai (verify the current type, e.g. E129 series, before modelling). Doai station building (verify the triangular-roof design from photos). The straight inclined staircase with a landing every 5 steps and step markers every 10, including the '1967-9' marker at step 462 (verify current state). Down platform inside the single-track Shin-Shimizu Tunnel, widened in 2008 onto the former through track; up platform on the surface. Real map of Minakami, Mt Tanigawa and the Gunma–Niigata border, with the loop on the up line near Yubiso.",
+      "staging": "The cutaway is an illustrated diagram: elevations come from the station signs as reported by GIGAZINE (2018), and the loop position is schematic. The climb is time-compressed and labelled. The down platform was built on a passing loop and widened onto the former through track in 2008 (Norimono), so check from photographs whether the staircase foot is visible from the platform or reached by a short passage, and stage frame 0 at the real sightline. Verify step markers, landings and signage against current photographs.",
+      "passages": {
+        "https://media.jreast.co.jp/articles/5063": "土合駅は日本一のモグラ駅 / ホームが地下深くにあるため「モグラ駅」として知られています。 / 土合駅は地上の駅舎から486段の階段を下りてホームに向かう、ユニークな駅です。 / 地下約70mにあるホームまで階段を降りる体験は、まるで地底探検のようです。 / 【設置場所】土合駅下りホーム / 【設置時間】特急「谷川岳もぐら」停車中（10時03分～10時33分）",
+        "https://trafficnews.jp/post/122104": "今から55年前の1967年9月28日、地中深くにある上越線の土合駅下りホームが開業しました。 / 新清水トンネル（延長1万3500m）の途中にあります。地表面の改札口に到達するまで、標高差約70m、合計486段の階段が待ち構えています。 / 当時世界有数の長さを誇った清水トンネル（延長9702m）とともに、上越線が開業しました。 / そのルートは現在の上り線（東京方面）です。ここに土合駅が設置されたのは、上越線の開業5年後の1936年でした。このホームは地上にあり、何の変哲もない駅です。 / さて、戦後いよいよ列車本数が増加し、複線化しないと対処できなくなってきました。 / 1950年後半から県境区間は段階的に工事が進められ、最後の区間である、新清水トンネルの開通をもって、複線化が完了します。 / 2008年に待避設備は廃止され、通過線だった線路の位置までホームが拡幅されています。",
+        "https://trafficnews.jp/post/43559": "1967（昭和42）年の9月28日。群馬・新潟県境を越える新清水トンネルが開通し、上越線の全区間が複線化されました。",
+        "https://www.toretabi.jp/history/vol11/01.html": "清水トンネルは複線化のため、1967（昭和42）年に新清水トンネル（全長13490メートル）が開通すると上り線専用となりました。 / 新清水トンネルには2つのトンネル駅が存在。土合はモグラ駅として有名だが、湯檜曾（ゆびそ）も下りホームが地中にある",
+        "https://gigazine.net/news/20181125-doai-station-gunma/": "下りホームの標高は海抜583メートル、駅舎の標高は653.7メートル、標高差70.7メートル。 / 階段は338メートル、462段あります。 / 地下のホームから地上の駅舎まで約10分、合計486段の階段を上らないといけません。 / 10段ごとに段数の表示あり。 / 462段目にあった「1967-9」という表記は、下りの地下ホームが運用開始された年月でした。 / 階段隣のスペースはエレベーター設置の予定があったそうです。",
+        "https://trafficnews.jp/post/664435": "越後湯沢発・新宿行きの特急「谷川岳ループ」は、急勾配を緩和するために線路を一周させた「ループ線」を楽しめる列車です。 / 土合駅にも停車しますが、「谷川岳もぐら」が発着する下り地下ホームではなく、上り地上ホームに発着します。 / 使用車両はE257系5両編成で、全車指定席で運転されます。"
+      },
+      "sourceChecks": [
+        {
+          "url": "https://media.jreast.co.jp/articles/5063",
+          "role": "mechanism",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22 (curl; every passage fragment matched in the extracted page text)"
+        },
+        {
+          "url": "https://trafficnews.jp/post/122104",
+          "role": "mechanism",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22 (curl; every passage fragment matched in the extracted page text)"
+        },
+        {
+          "url": "https://trafficnews.jp/post/43559",
+          "role": "mechanism",
+          "readOk": true,
+          "verifiedBy": "editor WebFetch 2026-12-22 (curl returned 403); NEW source replacing the 2022 article as the citation for the tunnel opening date"
+        },
+        {
+          "url": "https://www.toretabi.jp/history/vol11/01.html",
+          "role": "mechanism",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22 (curl; every passage fragment matched in the extracted page text)"
+        },
+        {
+          "url": "https://gigazine.net/news/20181125-doai-station-gunma/",
+          "role": "mechanism",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22 (curl; every passage fragment matched in the extracted page text)"
+        },
+        {
+          "url": "https://trafficnews.jp/post/664435",
+          "role": "mechanism",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22 (curl; every passage fragment matched in the extracted page text)"
+        }
+      ],
+      "recheckVerdict": {
+        "verdict": "fix",
+        "drafts": 1,
+        "reason": "Every page opened and passage found; fixes were the 1936 surface-station history, the tunnel-date citation, the step-count wording, the staging sightline and the Mogura riders' direction.",
+        "fixesApplied": [
+          "Title says \"Niigata-bound platform\" and \"486 steps\" (462 on the main staircase stated separately).",
+          "Station added 1936 with a surface platform (Norimono 2022 passage added); line opened 1931.",
+          "Tunnel opening 28 Sept 1967 now cited to Norimono 2021 (new, verified by WebFetch); 13,490 m only with toretabi.",
+          "Frame 0 staged at the foot of the staircase at the verified sightline; 2008 widening noted.",
+          "Ending: Mogura riders get off underground and climb up.",
+          "Yubiso as a caption only; JR East passages add the mole-station heading and 設置場所 line; GIGAZINE adds the lift-space sentence."
+        ]
+      }
+    },
+    "5": {
+      "key": "B",
+      "title": "The 500 Series' 15-metre nose: a tunnel boom, a kingfisher and a pipe test",
+      "kind": "explanation",
+      "duration": 65,
+      "scriptSafeClaims": [
+        "JR West's 500 Series entered service in 1997 and was the first train in Japan to run at 300 km/h in service, on the Sanyo Shinkansen. [JR West page]",
+        "In its day it matched the world's fastest service trains. [JR West page]",
+        "JR West says it gave the 500 Series a sharp nose and a round body cross-section to keep noise down. [JR West page]",
+        "When a train rushes into a tunnel, it pushes a pressure wave that crosses the tunnel at the speed of sound and bursts out of the far end as a pulse. [JR Central EIA; JFS]",
+        "When the pulse is large, it can be heard near the portal as a boom, and it can rattle the windows and doors of nearby houses. [JR Central EIA]",
+        "About half of the Sanyo Shinkansen between Osaka and Hakata is tunnel, according to engineer Eiji Nakatsu. [JFS]",
+        "During high-speed testing, complaints about the boom came from residents as far as 400 metres away, and test runs above 350 km/h were given up, Nakatsu said. [JFS]",
+        "Nakatsu, a member of the Wild Bird Society of Japan, thought of the kingfisher, which dives from air into water with hardly a splash. [JFS]",
+        "Engineers fired bullets of different shapes into a thin pipe and measured the pressure waves, then ran tunnel simulations on a supercomputer. [JFS]",
+        "The ideal shape they found came out very close to a kingfisher's. [JFS]",
+        "Railway researchers have spent decades shaping train noses to lower the peak of the waves that burst out of tunnel exits. [RTRI]",
+        "Hoods built onto tunnel entrances help too: they smooth the pressure change as a train enters. [JR Central EIA]",
+        "The 500 Series' tapering nose section is about 15 metres long, with a nearly round cross-section. [JFS]",
+        "Nakatsu says that, compared with the earlier model, it cut air resistance by about 30 percent and power use by 15 percent while running about 10 percent faster. [JFS]",
+        "JR West also took cues from birds for the 500 Series' wing-shaped pantograph. [JR West page]",
+        "Regular 500 Series runs end in January 2027, and JR West plans to retire the 500 Series in July 2027. [JR West page; exact dates in board-notes context source]"
+      ],
+      "doNotSay": [
+        "Do not say it was the world's first 300 km/h train. JR West says Japan's first, matching the world's fastest service trains at the time; France's TGV ran 300 km/h in service earlier.",
+        "Do not say the engineers simply copied a kingfisher's beak. The bird inspired the idea, and pipe tests and simulations produced a shape very close to it.",
+        "Do not say '30% less air pressure'. The Japanese original says 30% less air resistance (空気抵抗); the English JFS translation says 'air pressure'. The baseline is only 'the earlier model', so do not name the 300 Series.",
+        "Do not say the nose eliminated or silenced the tunnel boom. No measurement is given; say it was shaped to reduce it.",
+        "Do not credit the nose alone. Tunnel-portal hoods (緩衝工) also lower the peak of the wave (JR Central EIA p.環4-3-1).",
+        "Do not say 'his team fired' or name who ran the pipe tests: the JFS text is in the passive voice.",
+        "Do not use any decibel figure (70 dB or 75 dB). Neither appears in the primary interview.",
+        "Do not say the 500 Series or the WIN350 caused the complaints, and do not give a year. The interview names no test train or year.",
+        "Do not say the 500 Series retires on 13 January 2027. That date ends regular service; retirement is planned for July 2027.",
+        "Do not give the exact debut date 22 March 1997. The pages read say only March 1997.",
+        "Do not present the pipe-test traces, ripple sizes, pressure ring or the house scene as real data. They are illustrations.",
+        "Do not light real tunnel sections on the map: no tunnel-location source is listed.",
+        "Do not use the 13% power-saving figure versus the 300 Series (Trellis, unchecked)."
+      ],
+      "models": "500 Series W set (16 cars, JR West, 1997 era: light grey body with blue window band, very long round-section nose, T-shaped wing pantographs with serrations) for the debut shot. 500 Series V set (8 cars, Kodama service 2008–2027) for the farewell shot; the V sets are reported to have single-arm pantographs, so verify against photos. A generic unnamed Shinkansen silhouette for the pre-1997 test runs, since the interview names no train. A generic double-track slab-track Sanyo Shinkansen tunnel portal (no named tunnel). Common kingfisher (Alcedo atthis, カワセミ) dive. Test pipe and projectiles (illustrative). Stylised map of the Sanyo Shinkansen, Shin-Osaka–Hakata, without tunnel positions.",
+      "staging": "Label as illustration: the house, tea glass and ripple sizes, the pressure ring, the boom-before-train timing image, the pipe-test traces, and the blunt and tapered bullets. Never show the tea flat after the 500 Series: the record does not say the boom was silenced. The engineer is a generic stick figure with no likeness of Eiji Nakatsu and no invented dialogue.",
+      "passages": {
+        "https://www.jr-odekake.net/navi/the_last_run/project-500k/": "山陽新幹線区間で日本初の最高時速300km運転を実現し、当時世界最速に並ぶ営業列車となりました。騒音を抑えるため、鋭い先頭形状や丸い車体断面を採用。鳥を参考にした「翼型パンタグラフ」も注目を集めました。 / 1997年3月から山陽新幹線「のぞみ」に投入され / 2027年 1月 500系V編成、定期列車から引退予定 / 2027年 7月 500系V編成、全編成が引退予定",
+        "https://www.japanfs.org/ja/news/archives/news_id027305.html": "大阪と博多の間を結ぶ山陽新幹線は、全線の半分がトンネルです。列車が高速で狭いトンネルに突入すると、空気の圧力波が立ち上がり、これが成長して津波のように音速で伝わり出口側でドスン、という低周波振動が発生します。これは400メートル先から苦情が来るほどの大きな音と空力振動です。結果時速350キロ以上の試験はあきらめることになったほどです。 / そこで実際に、弾丸の形状を様々に変えて細いパイプに打ち込み、発生する圧力波を測る試験や、宇宙研究用のスーパーコンピューターによる徹底的なトンネル内走行シミュレーションが行なわれました。データ解析の結果が示した理想的形状が、まさにカワセミの形状に極めて近似したのです。 / 先頭車の変化部分は長さ15メートルに及ぶ流線型で円形断面に近づいた500系新幹線は、従来モデルと比べ空気抵抗が３割も減り、電力消費量も（時速が１割増加したにもかかわらず）15％下回りました。",
+        "https://www.jstage.jst.go.jp/article/rtriqr/64/2/64_135/_article": "The shapes of train noses have been optimized for several decades to reduce the peak values of the micro-pressure waves radiating from tunnel portals of high-speed railways. / Model experiments were performed to measure the maximum pressure gradients of compression waves generated by each train nose entering a tunnel for offset running.",
+        "https://company.jr-central.co.jp/chuoshinkansen/assessment/prestatement/tokyo/_pdf/tokyos51-04.pdf": "微気圧波とは、列車のトンネル突入により生じた圧縮波がトンネル内を音速で伝播し、反対側の坑口（出口）や非常口からパルス状の圧力波となって放射される現象である。 / 微気圧波が大きくなると、坑口や非常口周辺で衝撃音（ドン音）が聞こえたり、周辺家屋の窓枠や戸が振動したりすることが知られている。 / 緩衝工はトンネルの坑口に設置する設備であり、列車のトンネル突入に伴う圧力変化を滑らかに行わせて入口側における圧縮波の形成を抑制する効果がある。 / 緩衝工設置により微気圧波最大値が低減し"
+      },
+      "sourceChecks": [
+        {
+          "url": "https://www.jr-odekake.net/navi/the_last_run/project-500k/",
+          "role": "mechanism",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22 (curl; every passage fragment matched in the extracted page text)"
+        },
+        {
+          "url": "https://www.japanfs.org/ja/news/archives/news_id027305.html",
+          "role": "mechanism",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22 (curl; every passage fragment matched in the extracted page text)"
+        },
+        {
+          "url": "https://www.jstage.jst.go.jp/article/rtriqr/64/2/64_135/_article",
+          "role": "mechanism",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22 (curl; every passage fragment matched in the extracted page text)"
+        },
+        {
+          "url": "https://company.jr-central.co.jp/chuoshinkansen/assessment/prestatement/tokyo/_pdf/tokyos51-04.pdf",
+          "role": "mechanism",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22 (curl; every passage fragment matched in the extracted page text)"
+        }
+      ],
+      "recheckVerdict": {
+        "verdict": "fix",
+        "drafts": 1,
+        "reason": "Every URL opened and passage found; fixes were the RTRI paraphrase, the JR West 2026 release role, visual overclaims (dust, flat tea, lit tunnel map) and wording that credited the nose alone.",
+        "fixesApplied": [
+          "Translucent labelled pressure ring replaces dust; tea \"ripples less (illustration)\", never flat.",
+          "Map is a stylised \"about half in tunnels (Nakatsu)\" graphic; no tunnel sections lit.",
+          "RTRI claim: measured the compression wave as model noses entered a tunnel.",
+          "Wording: \"When the pulse is large\", \"Engineers fired\" (passive in source, no \"his team\"), complaints \"as far as 400 m away\".",
+          "Added the JR Central EIA 緩衝工 sentences; doNotSay: do not credit the nose alone.",
+          "JR West 26 Oct 2026 release moved from board sources to contextSources (role mismatch); retirement dates cited to the jr-odekake page."
+        ]
+      },
+      "contextSources": [
+        {
+          "publisher": "JR West news release, 26 October 2026 (〜ありがとう500系＆ドクターイエロー〜)",
+          "url": "https://www.westjr.co.jp/press/article/2026/10/26/items/261026_00_press_lastrun.pdf",
+          "passage": "1月13日に定期運行を終了する新大阪駅発博多行き500系にご乗車いただけるプランです。 / 1月16日（土）から姫路⇔博多間において、500系による全席指定席の臨時のぞみ（のぞみ626号、のぞみ627号）を土休日を中心に運転します。 / 2027年7月引退予定の500系に乗って、ぜひおでかけください。",
+          "note": "Context only: regular 500 Series runs end 13 January 2027; temporary Nozomi 626/627 from 16 January 2027; retirement planned July 2027. Verified by editor fetch 2026-12-22."
+        }
+      ]
+    },
+    "6": {
+      "key": "D",
+      "title": "Toki 325, 2004: a bullet train derailed at 200 km/h and stayed close to the rails",
+      "kind": "event",
+      "duration": 70,
+      "scriptSafeClaims": [
+        "At about 17:56 on 23 October 2004, Toki 325, a 10-car Joetsu Shinkansen train of 200 Series cars, was running at about 200 km/h just after leaving the Takiya tunnel when the Niigata Chuetsu earthquake struck. [JTSB p.1, p.11 Table 2, p.21]",
+        "The epicentre was about 11 kilometres south of where the train stopped. The quake was magnitude 6.8 and reached the top intensity of 7. [JTSB p.1, p.13]",
+        "The quake began at 17:56:00.3, and the first P-wave reached the line about two and a half seconds later. [JTSB p.13]",
+        "Power was cut at 17:56:03.2, with the train doing 204 km/h, and the brake signal followed at 17:56:04.7. [JTSB p.12]",
+        "The strong S-wave arrived at about 17:56:05, and the lead axle came off the rails about a second later. [JTSB p.13, p.25]",
+        "Eight of the ten cars, 22 of 40 axles, left the rails, and the emergency braking came with large jolts. [JTSB p.1]",
+        "Under the lead car, the left rail was trapped between the wheel and the gear case, and the right rail between the wheel and the obstacle deflector. [JTSB p.1]",
+        "All ten cars stayed coupled, and the train did not overturn. [JTSB p.28]",
+        "The last car dropped into the snow-melt channel between the tracks and leaned about 30 degrees onto the opposite track. No train was coming the other way, and that track's power was already off. [JTSB p.28]",
+        "There were 154 people aboard, 151 passengers, two crew and one cabin attendant, and no one was hurt. [JTSB p.1]",
+        "With only emergency lights on, passengers waited; from about 21:50 they walked in a line along the viaduct for about two hours to Nagaoka. [JTSB p.16–17]",
+        "It was the first time a Shinkansen had derailed in service. [MLIT 2006-03; JTSB p.28]",
+        "The safety board concluded that measures keeping a derailed train close to the rails limit the damage. [JTSB p.25]",
+        "Afterwards the transport ministry set a goal: if a train does derail, keep it close to the track, to reduce the damage from hitting an oncoming train or a solid structure. [MLIT 2006-03]",
+        "JR East's answer was an inverted L-shaped guide on the bogie that catches the rail if a car derails. [MLIT 2006-10; The Japan News]",
+        "JR East began fitting the guides in January 2007, along with stronger rail joints and devices that stop rails from overturning. [MLIT 2007-12]",
+        "JR Central chose a different pairing: guards on the track and stoppers on the cars. [MLIT 2007-12]",
+        "The guides are not meant to stop a derailment. They keep a derailed car close to the rails. [The Japan News]",
+        "JR East also began fitting a detector that starts emergency braking about one second sooner when power is cut. [MLIT 2007-12; JTSB p.30]"
+      ],
+      "doNotSay": [
+        "Do not call it 'the only Shinkansen derailment'. A Tohoku Shinkansen train derailed in service in 2022 (The Japan News: the second time).",
+        "Do not say the train 'stopped smoothly'. The JTSB says large jolts; 'without large jolts' is one passenger's account.",
+        "Do not say it 'stopped 2.1 km after braking'. 2.1 km is from the tunnel exit; the stop was about 1.7 km after the ATC brake signal.",
+        "Do not say the warning system stopped or slowed the train before the shaking. Power was cut about 1.8 s, and the ATC brake signal came about 0.3 s, before the estimated S-wave arrival (17:56:03.2 and 17:56:04.7 against 17:56:05.03); the lead axle derailed about a second after that.",
+        "Do not say the gear case was designed to catch rails. It was luck; the deliberate design came afterwards.",
+        "Do not say the L-guide was copied from the gear case. No record says so; cite the JTSB conclusion (p.25, 3.3.4) that keeping a derailed train close to the rails limits damage.",
+        "Do not say 'every Shinkansen in Japan has L-guides'. JR Central uses guards plus stoppers; MLIT lists L-guides for JR Hokkaido, JR East and JR West (Hokuriku).",
+        "Do not give a completion year for fitting L-guides from JR East's 2018 release (not opened). The JTSB's 2013 report on the 2011 Sendai test-train derailment (idea 8 sources) says JR East had by then attached the guide to all its Shinkansen vehicles; cite that if needed.",
+        "Do not say L-guides prevent derailment or guarantee no injuries.",
+        "Do not show dusk, normal cabin lighting or snow on the ground: it was after dark in late October and only emergency lights were on.",
+        "Do not put the tunnel portal beside the stopped train: the exit is about 2 km behind it.",
+        "Do not use magnitude 6.6, the date 27 October, or a 28 December 2004 reopening (unverified).",
+        "Do not put invented dialogue in the mouths of the driver, crew or passengers."
+      ],
+      "models": "200 Series Shinkansen, 10-car set running as Toki 325: lead car 222-1505, tail car 221-1505, other cars 215-31, 226-1033, 225-482, 226-1009, 225-1004, 226-1032, 225-1013, 226-1043; built 1982–1984 (JTSB Table 2). Verify the set's 2004 livery from dated photographs (a Wikipedia lead names the set as refurbished K25, unverified), and the gear case and obstacle deflector ('life guard', 排障器) geometry. Joetsu Shinkansen double-track slab-track viaduct (Nakajima and Katada viaducts) with snow-melting sprinklers, the central drainage channel between the tracks and catenary poles; Takiya tunnel exit only in the side-on run. Inverted L-shaped vehicle guide on a JR East bogie, drawn from the MLIT 2006 diagram. Real map of Niigata showing Urasa, Nagaoka and the epicentre.",
+      "staging": "Mark the clock overlay, the side-on derailment run, the cutaway, the foreground highlight and the luck-versus-design split screen as reconstruction or diagram. It was after dark: cabins on emergency lighting only, and the emergency lights in car 10 were off. The Takiya tunnel exit is about 2 km behind the stopped train, so it appears only in the side-on run. Crew and passengers are generic stick figures with no likenesses and no invented lines. Do not show an oncoming train, because none was present.",
+      "passages": {
+        "https://jtsb.mlit.go.jp/eng-rail_report/English/RA2007-8-1e.pdf": "When the train was running at about 200 km/h in the straight track, after the head of the train got out of exit of Takiya tunnel, 205,701 m from the origin in Omiya station, the emergency brake had automatically acted with large jolts / the left rail had been sandwiched by the left wheel and the gear case, and the right rail had been sandwiched by the right wheel and the life guard. In addition, all the vehicles had been coupled with each other. / There were total 154 persons, i.e., 151 passengers, 2 train crews and a cabin attendant, onboard the train, but there was no casualty. / Power failed, when running in powering operation at 204 km/h / Output ATC brake signal, when running at 204 km/h / the vehicle body fell into the channel for the evacuation of melting snow between up and down tracks. On the other hand, the vehicle body of the 10th vehicle leaned to right by about 30 degrees / However, there was no inbound train / Although only the emergency lights were lighting in the passenger room, passengers were calm. / It was about 21:50 when the passengers started to get off the train. The passengers walked in a line along the passage in the right edge of the viaduct, for about 2 hours to Nagaoka station / Therefore, the measures from the view points of the railway facilities and the vehicles are effective to prevent enlargement of damages by the large deviation of the vehicles from rail, even when the train derails. / Installation of the vehicle guide mechanism to prevent large deviation from rail for the vehicle after derailed.",
+        "https://www.mlit.go.jp/kisha/kisha06/08/080329/01.pdf": "平成16年10月23日の新潟県中越地震において営業中の新幹線が初めて脱線したことを踏まえ、新幹線脱線対策協議会を設置した。 / 新幹線が地震に遭遇して脱線した場合にも、車両が軌道から大きく逸脱しないような対策を講じることにより、対向する列車との衝突、又は堅固な構造物への衝突による被害の軽減を図る。 / （ア）Ｌ型車両ガイドによる逸脱防止対策 車両側の対策としてＬ型車両ガイドを設置する。",
+        "https://www.mlit.go.jp/kisha/kisha06/08/081020/02.pdf": "台車に逆Ｌ型をした車両ガイド機構を設置し、車両が脱線した場合は、ガイド機構により一定以上車輪が横方向に移動することを防止します。 / Ｌ形ガイドがレールに掛かり、車両の逸脱を防止する。",
+        "https://www.mlit.go.jp/kisha/kisha07/08/081207_2/03.pdf": "ＪＲ東日本において、平成 19 年 1 月より車両側の対策としてＬ型車両ガイドを設置。また、地上側の対策として平成 19 年 2 月よりレール継目部の強化を実施するとともに、平成 19 年 10 月よりレール転倒防止装置を設置し、機能確認等を実施中。 / ＪＲ東海において、平成 18 年 10 月より地上側の対策として脱線防止ガード及び車両側の対策として逸脱防止ストッパを設置し / 車両に新たに停電検知装置を設け、非常ブレーキの動作に要する時間を約1秒短縮（実施中）",
+        "https://www.nationthailand.com/international/40013554": "After the Chuetsu Earthquake, JR East introduced L-shaped guides on train wheel hubs and anchoring devices on rails as part of efforts to prevent the body of a train from hitting trackside walls or other structures, thereby reducing the risk of injury to passengers. But the devices are not intended to prevent derailments. The L-shaped guides are to prevent train cars from moving too far from the tracks as the guides catch on the rails if a train car derails.",
+        "https://www.mlit.go.jp/tetudo/content/001581524.pdf": "列車の（脱線）逸脱防止 ： 列車が脱線、もしくは大きく逸脱しないようにすること / ※図はJR北海道、東日本、西日本（北陸）で採用されている対策 / ○逸脱防止装置の一部の外れ"
+      },
+      "sourceChecks": [
+        {
+          "url": "https://jtsb.mlit.go.jp/eng-rail_report/English/RA2007-8-1e.pdf",
+          "role": "event",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22 (curl; every passage fragment matched in the extracted page text)"
+        },
+        {
+          "url": "https://www.mlit.go.jp/kisha/kisha06/08/080329/01.pdf",
+          "role": "mechanism",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22; passages matched; one sentence is split by the page number 「-1-」 in the text layer"
+        },
+        {
+          "url": "https://www.mlit.go.jp/kisha/kisha06/08/081020/02.pdf",
+          "role": "mechanism",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22 (curl; every passage fragment matched in the extracted page text)"
+        },
+        {
+          "url": "https://www.mlit.go.jp/kisha/kisha07/08/081207_2/03.pdf",
+          "role": "mechanism",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22 (curl; every passage fragment matched in the extracted page text)"
+        },
+        {
+          "url": "https://www.nationthailand.com/international/40013554",
+          "role": "mechanism",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22 (curl; every passage fragment matched in the extracted page text)"
+        },
+        {
+          "url": "https://www.mlit.go.jp/tetudo/content/001581524.pdf",
+          "role": "mechanism",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22 (curl; every passage fragment matched in the extracted page text)"
+        }
+      ],
+      "recheckVerdict": {
+        "verdict": "fix",
+        "drafts": 1,
+        "reason": "JTSB, MLIT and The Japan News passages support the timeline, rail clamp, 154/0 outcome and the follow-up; fixes were staging errors (dusk, normal lights, snow, tunnel portal beside the stopped train), an implied copy from gear case to L-guide, and timing wording.",
+        "fixesApplied": [
+          "Night setting, emergency lights only, no snow on the ground; tunnel portal only in the side-on run.",
+          "Fixed edge: catenary poles and the central drainage channel.",
+          "\"200 Series\" cited to JTSB Table 2 (p.11) and p.21.",
+          "MLIT goal quoted as reducing damage from hitting an oncoming train or a solid structure.",
+          "Exact timing: power cut about 1.8 s and ATC signal about 0.3 s before the S-wave; derailment about 1 s later.",
+          "Added JTSB p.25 3.3.4 conclusion and p.16–17 evacuation (21:50 to about 0:20); replay framed as a functional comparison, not a copy.",
+          "MLIT 2022 locators corrected to PDF p.2 (printed 1) and p.3 (printed 2); 1-second detector cited to MLIT 2007-12 and JTSB p.30."
+        ]
+      }
+    },
+    "7": {
+      "key": "I",
+      "title": "Did a cat save a railway? Tama, stationmaster of Kishi Station (2007)",
+      "kind": "event",
+      "duration": 74,
+      "scriptSafeClaims": [
+        "The Kishigawa Line runs 14.3 kilometres from Wakayama Station to Kishi Station in Wakayama Prefecture. [MLIT white paper]",
+        "In September 2004, its owner, Nankai, filed to abandon it. [MLIT white paper]",
+        "Residents campaigned, local governments came to own the railway land, lent it free to a new operator and helped fund it, and the line survived. [MLIT white paper; Toyo Keizai; MLIT No.133]",
+        "To cut costs, Kishi Station was left unstaffed in April 2006. [AFPBB]",
+        "On opening day, 1 April 2006, the shop next door's cat shelter had to go; a company staffer said it stood on a public road and the city had told them to remove it. [Mynavi]",
+        "The company's president, Mitsunobu Kojima, made the cat stationmaster. He later said it was at first an excuse to keep her at the station. [Toyo Keizai; AP]",
+        "Asked what a cat stationmaster would actually do, the president is said to have answered: nothing, just be there. [Mynavi, company staffer]",
+        "Tama started on 5 January 2007, with her own cap. Japan's transport ministry calls her the country's first cat stationmaster at a private railway. [Mynavi; Toyo Keizai; MLIT No.133]",
+        "Her pay, AFP reported, came as food. [AFPBB]",
+        "With her pull added, annual ridership, which had fallen below 2 million, rose to more than 2.2 million. [MLIT No.133]",
+        "Economists led by Kansai University's Katsuhiro Miyamoto estimated her first year was worth about 1.1 billion yen to the area. [MLIT white paper; AFPBB]",
+        "She was promoted to 'super stationmaster' in January 2008. [MLIT white paper]",
+        "Tama died on 22 June 2015, aged 16. [MLIT No.133; Toyo Keizai]",
+        "Thousands of fans came to the station to pray and leave gifts. At her Shinto-style funeral there, the company's president called her 'a savior, a goddess.' [AP]",
+        "The ministry's own white paper credited the whole community, 'cats included', after naming three shop cats. [MLIT white paper]"
+      ],
+      "doNotSay": [
+        "Do not say Tama saved the line by herself. Residents, local government and the new operator saved it before her appointment (MLIT No.133; white paper; Toyo Keizai).",
+        "Do not say ¥11 billion. It is ¥1.1 billion (11億円), a first-year (2007) estimate, not her whole career.",
+        "Do not call her the first cat stationmaster in the world or in Japan without qualification. MLIT says the first at a private railway in Japan.",
+        "Do not say ridership rose 17% (Wikipedia only).",
+        "Do not say thousands attended the funeral, or give a number such as 3,000. AP's 'thousands' are fans who came to pray and left gifts.",
+        "Do not say local governments took over the railway land; say they came to own it (white paper: 自治体が鉄道用地を保有).",
+        "Do not say she became super stationmaster in January 2007 (an AFPBB slip; the white paper says January 2008).",
+        "Do not state a single cause for the shelter's removal beyond the company staffer's account; say 'had to go'.",
+        "Do not present 'cats included' as Tama alone: the white paper names three shop cats.",
+        "Do not name today's Kishi stationmaster or the successors' status in the script. The dossier says Nitama died on 20 November 2025 and Yontama has been stationmaster since January 2026; this board did not recheck that against the operator.",
+        "Do not put the cat-face station building or the Tama Densha into 2006–07 scenes. The Tama Densha ran from March 2009 (white paper); the rebuild came later (secondary sites say August 2010; unverified).",
+        "Do not attach years to the ridership numbers. MLIT gives none."
+      ],
+      "models": "Wakayama Electric Railway Kishigawa Line two-car EMU (believed 2270 series, ex-Nankai; verify) in a livery valid for January 2007 (check which themed cars existed then; the Tama Densha ran only from March 2009 per the white paper). Kishi Station's building as it stood in 2006–07 (before the cat-face rebuild; verify from photos), the adjoining shop (小山商店 per AFPBB) and the cat shelter. A calico cat with a small stationmaster's cap. Real map from Wakayama Station to Kishi (14.3 km). A yellow-jacketed resident volunteer as an illustrative figure.",
+      "staging": "Label the 2007 volunteer, the shelter notice and all dialogue as reconstruction. Quote only documented lines: the president's 'just be there', relayed by a company staffer, and 'a savior, a goddess' from AP. Show the funeral at a distance with generic stick figures; no likenesses of real people.",
+      "passages": {
+        "https://www.mlit.go.jp/kohoshi/book/133/book133/pageindices/index20.html": "廃線も検討された貴志川線が奇跡ともいえる存続を果たした背景には、こうした住民・行政・事業者の三位一体での取り組みがあったのだ。 / そこへ日本の民営鉄道では初となる猫の駅長、三毛猫の「たま駅長」が誕生。 / 年間200万人を切っていた乗客数は220万人以上に増加。 / つくる会の方はいつも黄色のジャンパーを着て貴志川線を支えている / たま駅長は取材後の平成27年6月22日ご逝去され、同年6月28日、最後の辞令により名誉永久駅長になられました。",
+        "https://www.mlit.go.jp/hakusyo/mlit/h20/hakusho/h21/html/k113d000.html": "和歌山電鐵貴志川線は、和歌山駅（和歌山市）と貴志駅（紀の川市）を結ぶ延長14.3kmの地方鉄道路線です。 / 平成16年9月には事業廃止の届出がなされました。 / 新たに設立された和歌山電鐵が事業を引き継ぐとともに、自治体が鉄道用地を保有し、事業者に無償で貸し付け、かつ、運営を補助することにより、路線が存続されることとなりました。 / 貴志駅に併設する商店の飼い猫であった「たま」「ミーコ」「ちび」の駅長や助役への任命が話題となったことによる路線の知名度向上など、地域（猫を含む）が一体となった取組みが功を奏し、事業継承後の利用者数は長年の減少傾向に歯止めを掛け、増加に転じています。 / 関西大学大学院の宮本勝浩教授らが「たま駅長」の就任1年間の経済波及効果を約11億円になるとの試算を発表している / なお、たま駅長は、その功績から、20年1月にスーパー駅長に昇進し、 / 21年3月からは、たま駅長をモチーフにした「たま電車」が運行されています。",
+        "https://toyokeizai.net/articles/print-tbt/76257": "Kishigawa Line was originally one of the lines operated by a private major, Nankai Railways, based in Osaka. / In fear of losing this transportation means vital for the existing users, a public-private partnership was formed in Wakayama to have this line transferred from Nankai to a newly established private company named Wakayama Electric Railways. / To be more specific, the municipalities representing the city of Wakayama and the town of Kishi acquired the railroad lands using the subsidy granted from the prefectural government of Wakayama, and are currently lending them out to Wakayama Electric Railways at free of charge / soon after he decided to unman the stations as a part of the company’s rationalization plan. When Tama officially assumed the said position on January 5, 2007 / On June 22, Tama ended her 16 years of a very dramatic cat life",
+        "https://www.afpbb.com/articles/-/2525187": "たまが駅長に就任した昨年1月以来、貴志川線の利用客数は通常見込まれる人数を5万5000人も上回った。 / たまによる2007年の経済効果は11億円に上った。 / たまの給料は「エサ」の形で支払われている / 経費削減のため貴志駅は2006年4月に無人化されたが",
+        "https://news.mynavi.jp/article/20140604-a187/": "和歌山電鐵貴志川線は2006年4月1日に開業したのですが、貴志駅隣の商店が、たま(現駅長)たちの猫小屋を公道に設置していました。そのため、市から撤去するように言われていて、その日がちょうど立ち退きの日でした。 / 「何もしなくてそこにいればいいよ」と答えたとのこと。 / たまは、2007年1月5日付けで、社長自ら発令された辞令によって駅長に就任。",
+        "https://ktar.com/world-news/cat-stationmaster-tama-mourned-in-japan-elevated-as-goddess": "gifts left by thousands of Tama fans who came to pray from around the country / Before Tama's arrival, the local Kishigawa Line was near-bankrupt; / the station was unmanned as it had lost its last staff. / Kojima said appointing Tama as stationmaster was initially an excuse to keep the cat at the station. / \"Tama-chan really emerged like a savior, a goddess.\" / During Sunday's Shinto-style funeral at the station where she served, Tama became a goddess."
+      },
+      "sourceChecks": [
+        {
+          "url": "https://www.mlit.go.jp/kohoshi/book/133/book133/pageindices/index20.html",
+          "role": "event",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22 (curl; every passage fragment matched in the extracted page text)"
+        },
+        {
+          "url": "https://www.mlit.go.jp/hakusyo/mlit/h20/hakusho/h21/html/k113d000.html",
+          "role": "mechanism",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22 (curl; every passage fragment matched in the extracted page text)"
+        },
+        {
+          "url": "https://toyokeizai.net/articles/print-tbt/76257",
+          "role": "mechanism",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22 (curl; every passage fragment matched in the extracted page text)"
+        },
+        {
+          "url": "https://www.afpbb.com/articles/-/2525187",
+          "role": "event",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22 (curl; every passage fragment matched in the extracted page text)"
+        },
+        {
+          "url": "https://news.mynavi.jp/article/20140604-a187/",
+          "role": "event",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22 (curl; every passage fragment matched in the extracted page text)"
+        },
+        {
+          "url": "https://ktar.com/world-news/cat-stationmaster-tama-mourned-in-japan-elevated-as-goddess",
+          "role": "event",
+          "readOk": true,
+          "verifiedBy": "editor WebFetch 2026-12-22 (curl returned 403); all six fragments quoted back verbatim"
+        }
+      ],
+      "recheckVerdict": {
+        "verdict": "fix",
+        "drafts": 1,
+        "reason": "Every page matches; key numbers correct; the one substantive error was the funeral crowd (AP's \"thousands\" came to pray and leave gifts), plus locators and an extra rescue-mechanism page.",
+        "fixesApplied": [
+          "Funeral line: thousands came to the station to pray and leave gifts; at her Shinto-style funeral there Kojima called her \"a savior, a goddess\".",
+          "\"Local governments came to own the railway land\" (white paper 保有; Toyo Keizai acquired).",
+          "Toyo Keizai made a mechanism source with its public-private partnership paragraphs.",
+          "Locators fixed: MLIT 133 sentence plus yellow-jumper caption; white paper paragraphs 1–4; AFPBB paragraphs 3–5; Toyo Keizai paragraphs 4–6 and \"Hope of survival\" paragraph 1.",
+          "\"Cats included\" presented as plural (three shop cats).",
+          "doNotSay: Nitama and Yontama (dossier) not narrated; ¥1.1bn is first-year; no +17%."
+        ]
+      }
+    },
+    "8": {
+      "key": "C",
+      "title": "Cut the power, stop the train: the coastal seismometer that braked the Tohoku Shinkansen on 11 March 2011",
+      "kind": "event",
+      "duration": 60,
+      "scriptSafeClaims": [
+        "On 11 March 2011 the earthquake began at 14:46 under the sea off Tohoku, magnitude 9.0. [JTSB 2.9.1; MLIT RB]",
+        "Two Tohoku Shinkansen trains were running at about 270 km/h between Sendai and Furukawa, the most strongly shaken stretch. [MLIT Tohoku p.86; JTSB Table 6]",
+        "A coastal seismometer at Kinkazan felt shaking above 120 gal at about 14:47:03, and the power was cut that same second. [JTSB 2.7.1; MLIT RB slide 9]",
+        "On JR East's Shinkansen, losing power makes the onboard ATC apply the emergency brake automatically. [JTSB 2.7]",
+        "Those two trains lost power 12 to 15 seconds before the shaking where they were passed the line's stop threshold. [MLIT Tohoku p.86]",
+        "From Fukushima Prefecture northward, 14 trains were running; 13 carried passengers, 4,442 people in all, and none of those 13 derailed. [MLIT Tohoku pp.86–87]",
+        "The transport ministry reported no derailment among the 26 trains in commercial service. [MLIT RB slide 2]",
+        "The only Tohoku Shinkansen derailment that day was a test train with no passengers aboard, at Sendai station; early braking had already slowed it from about 72 to about 14 km/h, and the 12 inspectors and the driver aboard were unhurt. [JTSB 3.2.1; MLIT RB slide 2]",
+        "In 2011 JR East's system used 97 seismometers: 16 on the coast and 81 along the lines. [JSCE; MLIT RB slide 9]",
+        "A 2012 PRESIDENT Online account, based on an interview with JR East's then head of Shinkansen operations, says a train near Sendai at about 270 km/h was down to about 100 km/h when the strongest shaking arrived. [PRESIDENT; attribute]"
+      ],
+      "doNotSay": [
+        "'Nobody died' or 'everyone was saved': the tsunami killed thousands. Say only that no Shinkansen passenger train derailed.",
+        "'The ground was still calm' or 'nothing was shaking yet' when power was cut: JMA's warning went out at 14:46:48.8, the main shock reached Sendai at about 14:47:05, and the trains received the ground motion while decelerating (JTSB 2.9.2, 3.4).",
+        "'Power off before the shaking' or 'the trains stopped before the earthquake hit': MLIT says power was lost 12–15 s before the shaking passed the 18.0-kine stop threshold.",
+        "'The P-wave alarm stopped the trains that day': JTSB says the Kinkazan P-wave estimate was below the power-stop level; the >120 gal trigger cut the power.",
+        "'The Shin-Sendai substation cut the power to those two trains' as a specific fact (unrecorded; power on all sections was stopped).",
+        "'The test train was empty' (13 people were aboard) or 'it derailed at walking pace' (about 14 km/h).",
+        "'The only Shinkansen to derail' without scope: say on the Tohoku Shinkansen that day.",
+        "Any '9 seconds' figure.",
+        "'A seismometer on the Oshika Peninsula' stated as fact (journalist's wording; JTSB names Kinkazan).",
+        "'UrEDAS saved the Tohoku trains': UrEDAS is the Tokaido (JR Central) system.",
+        "'270 to 100 km/h' as an official MLIT or JTSB figure, or as a quotation from the operations head: it is the journalist's narration about an unidentified train.",
+        "The 細川 control-room anecdote (unverified).",
+        "'The test train derailed at 72 km/h': it was at about 14 km/h when it derailed.",
+        "'A computer predicted the earthquake': the system measured shaking already happening at the coast.",
+        "Mixing train counts (13, 14, 26, 33, 53) without naming their scope.",
+        "Brake sparks, snow falling straight down, or a level cup (no record supports them; JTSB records wind and snow).",
+        "Deriving the 12–15 s gap from the 3–4 km/s wave speed.",
+        "'The 2023 upgrade' (announced December 2023 and used from 2024; not part of this story)."
+      ],
+      "models": "Real map of the Tohoku coast: hypocentre at 38°06.2'N 142°51.6'E, 24 km deep (JTSB), about 130 km ESE of the Oshika Peninsula (MLIT); the Kinkazan coastal seismometer (MLIT slide 9 map, 2010 year-end); Sendai, Furukawa and the Tohoku Shinkansen alignment. Trains: 3027B Hayate & Komachi 27 and 61B Yamabiko 61, both outbound at 271 km/h, stopped at about 356,980 m and 340,532 m (JTSB Table 6). In March 2011 Hayate & Komachi ran as a coupled E2-1000 (10-car J set) plus E3 (R set) pair in 2011 liveries; verify this pairing for 3027B against a March 2011 formation record. Yamabiko 61's set type is not recorded, so keep it distant or generic. Test train 7932B: 10-car E2-1000 set (cars E223-1019 to E224-1119 per JTSB) entering Sendai station on the viaduct in snow. A generic substation breaker. ATC cab signal display stepping to stop. Stick-figure passengers and crew only.",
+      "staging": "Label the cup, the ring and the timeline as illustration. Weather from JTSB 2.8 (Sendai at 14:40: snow, 5.0 °C, mean wind 6.0 m/s SSW), so the snow drifts. Do not imply that Shin-Sendai substation alone fed 61B and 3027B: power on all JR East Shinkansen sections was stopped. Crew and passengers are generic stick figures with no invented lines.",
+      "passages": {
+        "https://wwwtb.mlit.go.jp/tohoku/content/000175087.pdf": "東北新幹線は、当該時間には仙台・盛岡支社管内で 14 本の列車が運行しており、そのうちの 13 本の列車にお客さまが乗車していた。 / 最も揺れが激しかった仙台駅～古川駅間を約 270km/h で走行中だった２本の新幹線は、これらの列車が運転中止基準値 18.0 カインを超過する 12 ～ 15 秒前に送電が停止し、列車への電力供給を遮断したため、自動的に非常ブレーキが作動、全ての列車が緊急停車し、お客さまが乗車していた 13 本の列車に脱線はなかった。 / 合計 14 本の列車が運行しており、4,442 名のお客さまがご乗車していた。",
+        "https://jtsb.mlit.go.jp/eng-rail_report/English/RA2013-1-1e.pdf": "When the Pacific Coast of Tohoku Earthquake had occurred, the Kinkazan seismograph, one of the coastline seismographs of the Company, detected jolts over 120 Gal, i.e., 120 cm/s2, at about 14:47:03 / Based on this information the circuit breaker for power feeding system operated and stopped power feeding at about 14:47:03, in Shin-Sendai substation. / but the estimated value was lower than the level to stop power feeding system. / The system that the ATC onboard device activates the emergency brake automatically according to the detection of the power failure due to the instruction to stop power feeding, has been equipped onboard / the feeding system of all the Shinkansen sections of the Company was stopped by the urgent earthquake detection system. / Therefore, it is probable that the main shock of the Pacific Coast of Tohoku Earthquake arrived at around the accident site on about 14:47:05. / these trains also received the seismic ground motion by the Pacific Coast of Tohoku Earthquake while decelerating by the emergency brake operated automatically / Thus, it is probable that the accident train, running at about 72 km/h, had been decelerated to about 14 km/h when derailed / The train was operating as the test run, and 12 rolling stock inspectors and a driver were onboard, but no one was injured.",
+        "https://www.mlit.go.jp/common/000141656.pdf": "○営業運行中の２６列車に脱線なし。（試運転列車１台車の車輪（４輪）脱線） / 鉄道変電所から列車への送電を自動的に停止し、列車の非常ブレーキを動作させ減速停止させるシステム / Ｓ波(Secondary wave) 主要動 （ ３～４ km/s ） / ※2010年度末現在",
+        "https://www.jsce.or.jp/prize/tech/pd/2012_23.pdf": "The EW system has realized to issue an early warning to adequate areas by estimating an earthquake epicenter and magnitude from first break tremor using optically networked seismometers; 81 of the seismometers located along Shinkansen lines, and 16 of the seismometers located along coastlines. In the event of the 2011 off the Pacific coast of Tohoku Earthquake, thanks to the EW system, all commercial Tohoku Shinkansen trains stopped safely.",
+        "https://president.jp/articles/-/5797": "JR東日本の新幹線早期地震検知システムは、97カ所に設置した地震計を使用している。 / 仙台付近を時速270キロ程度で走行していた新幹線は、最大の揺れが到達した時点では、時速100キロ程度にまで速度が落ちており、安全に停止した。"
+      },
+      "sourceChecks": [
+        {
+          "url": "https://wwwtb.mlit.go.jp/tohoku/content/000175087.pdf",
+          "role": "event",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22; passages matched in pdftotext -raw output (two-column layout)"
+        },
+        {
+          "url": "https://jtsb.mlit.go.jp/eng-rail_report/English/RA2013-1-1e.pdf",
+          "role": "mechanism",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22; passages matched (one sentence interrupted by the page number 11 in the text layer)"
+        },
+        {
+          "url": "https://www.mlit.go.jp/common/000141656.pdf",
+          "role": "mechanism",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22 (curl; every passage fragment matched in the extracted page text)"
+        },
+        {
+          "url": "https://www.jsce.or.jp/prize/tech/pd/2012_23.pdf",
+          "role": "mechanism",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22 (curl; every passage fragment matched in the extracted page text)"
+        },
+        {
+          "url": "https://president.jp/articles/-/5797",
+          "role": "mechanism",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22 (curl; every passage fragment matched in the extracted page text)"
+        }
+      ],
+      "recheckVerdict": {
+        "verdict": "fix",
+        "drafts": 1,
+        "reason": "Sources real and passages match; but the title, opening and beat 1 claimed calm ground when power was cut (refuted by JTSB 2.9.2 and 3.4), the replay clue did not read on frame 0, and \"empty\", \"walking pace\" and the unscoped \"only Shinkansen\" needed fixing.",
+        "fixesApplied": [
+          "Retitled; no \"calm ground\": rippling cup, drifting snow, no brake sparks.",
+          "Frame 0 gains a large \"271\" readout; the replay clue is the flashing red Kinkazan dot on the inset.",
+          "Ring labelled \"shaking above the stop level (18.0 kine)\"; the 12–15 s gap is not derived from wave speed.",
+          "Breaker labelled \"substations, including Shin-Sendai\"; JTSB 2.7.2 all-sections line added.",
+          "Test train \"with no passengers (12 inspectors and a driver aboard)\"; no \"walking pace\"; \"only Tohoku Shinkansen derailment that day\".",
+          "ATC line scoped to JR East; PRESIDENT line attributed as journalist narration.",
+          "MLIT Tohoku publisher corrected (編集委員会, Sept 2012); trigger time from JTSB 14:47:03; JTSB 2.9.1 on p.13, added 2.9.2 and 3.4; MLIT slide 9 cited for Kinkazan."
+        ]
+      }
+    },
+    "9": {
+      "key": "E",
+      "title": "Sorry, we left 25 seconds early: JR West at Notogawa, 11 May 2018",
+      "kind": "event",
+      "duration": 58,
+      "scriptSafeClaims": [
+        "On Friday 11 May 2018, a JR West Special Rapid left Notogawa Station in Shiga at 7:11 and 35 seconds, about 25 seconds before its scheduled 7:12. [JR West release]",
+        "It was a 12-car train from Maibara to Nishi-Akashi with about 1,200 people aboard. [JR West release]",
+        "JR West said the conductor had mistaken the departure time and given the signal to depart. [JR West release]",
+        "Around 7:12, a passenger who could not board told station staff, and the company checked the times. [JR West release]",
+        "The train still reached its next stop, Omi-Hachiman, on time. [JR West release]",
+        "JR West published an apology the same day. [JR West release]",
+        "Article 22 of Japan's Railway Transport Regulations, a 1942 ordinance, says a railway may not dispatch a timetabled train before its listed time. [e-Gov]",
+        "The rule goes back to regulations first made in 1900. [Norimono p.2]",
+        "A 1925 commentary said a passenger train cannot leave a station even one minute early, because its departure time has been publicly announced and promised. [Norimono p.2]",
+        "As one rail writer puts it: a late train still comes if you wait, but an early one leaves behind the person who checked the time. [Norimono p.2]",
+        "For railways, the official departure time is when the train starts moving, not when the doors close. [Norimono p.3]",
+        "Rail writer Tatsuya Edakubo argues that an early departure means the crew missed the error, a safety warning sign railways cannot overlook. [Norimono p.3]",
+        "Six months earlier, Tsukuba Express apologised after a train left Minami-Nagareyama about 20 seconds early, even though nobody complained. [Norimono p.1; NPR/KPBS]"
+      ],
+      "doNotSay": [
+        "Do not quote JR West as saying 'truly inexcusable'. That is SoraNews24's English rendering; JR West's text reads 「お客様には大変ご迷惑をおかけし、誠に申し訳ございませんでした」.",
+        "Do not call early departure illegal, a crime or punishable. Article 22 is an ordinance provision, and no penalty is in the record.",
+        "Do not say early is legally worse than late. That is a writer's commentary, not law.",
+        "Do not present the 'warning sign' argument as operator practice; attribute it to Tatsuya Edakubo.",
+        "Do not call it a bullet train or a Shinkansen. It was a conventional Special Rapid (新快速).",
+        "Do not say several or many people were stranded. JR West records one passenger who could not board and reported it.",
+        "Do not say when that passenger arrived on the platform; the release does not say.",
+        "Do not say the conductor saw no one and chose not to reopen the doors (SoraNews24 relaying Asahi only).",
+        "Do not say the driver caused it. JR West names the conductor's departure signal.",
+        "Do not say the next train was 6 minutes later. Per the dossier, the next train left at 7:19, and 6 minutes is the arrival gap at Nishi-Akashi.",
+        "Do not imply passengers can see second-level departure times. Public timetables show minutes only (Norimono p.3).",
+        "Do not say the train was 8+4 cars; the release says only 12両編成.",
+        "Do not say TX plays a chime 15 seconds before departure (unverified).",
+        "Do not say Japanese trains never leave early. TX alone did so in 2016 and 2017.",
+        "Do not say the 1900 rule is still in force unchanged. The current text is the 1942 ordinance."
+      ],
+      "models": "JR West 223 series (2000 subseries) or 225 series (0/100 subseries) Special Rapid, 12 cars (coupling not reported), in the 2018 livery; the set was not reported, so keep set numbers off. Notogawa Station on the JR Biwako Line (Shiga) as of 2018: rebuild the platform, stairs and canopy from reference photos. LED departure board (発車標) reading 新快速 西明石 7:12 and a large digital platform clock showing seconds, both labelled illustrative. Real map of the Biwako Line beside Lake Biwa: Maibara, Notogawa, Omi-Hachiman. Inset: Tsukuba Express TX-1000 or TX-2000 at Minami-Nagareyama, set not reported.",
+      "staging": "Label the split screen, the clock and board and the commuter's arrival time as illustrative (JR West does not say when the passenger arrived, and public timetables show minutes only). Keep JR West's facts (times, one reporting passenger, on-time arrival at Omi-Hachiman) as documented. No likeness of staff.",
+      "passages": {
+        "https://www.westjr.co.jp/press/article/2018/05/page_12358.html": "お客様には大変ご迷惑をおかけし、誠に申し訳ございませんでした。 / 2 場所 琵琶湖線（東海道線） 能登川駅構内 / 3 列車名 下り 新快速列車 12両編成 米原駅（6時57分）発 西明石駅（9時14分）行 乗客数：約1,200名 / 調査の結果、午前7時12分0秒に発車のところ、約25秒早い午前7時11分35秒に発車していることが分かりました。 / ※注釈：能登川駅にて当該列車にご乗車できなかったお客様（1名）から申告がありました。 / ※注釈：次の停車駅である近江八幡駅には所定時刻に到着しております。 / ※注釈：他の列車に影響はありません / 車掌が発車時刻を勘違いし、出発合図を送ったためです。",
+        "https://laws.e-gov.go.jp/api/1/lawdata/317M10000800003": "鉄道ハ時刻表ニ指示シタル列車ヲ其ノ時刻前ニ出発セシムルコトヲ得ズ",
+        "https://trafficnews.jp/post/80623/2": "鉄道運輸規程はカナ書きの条文が示すように非常に歴史のある規程で、鉄道営業法と同時に1900（明治33）年に制定されたことから始まります。 / 1925（大正14）年に発行された『運転取扱心得解説（鉄道時報局）』は、旅客列車は「公衆に対して列車が何時何分に何停車場を発車す可きことを公示し約束してるのであるから、一分でも停車場を早く出発せしむる事が出来ない」と解説しています。 / 列車が遅れる分には待っていればいつか来ますが、時刻表より早く出発してしまったら時間を調べてきた人が乗車できなくなり、旅行の行程が狂ってしまうかもしれません。",
+        "https://trafficnews.jp/post/80623/3": "鉄道会社が定める発車時刻は「列車が動き出す時刻」ですが、利用者のなかには「ドアが閉まる時刻」を発車時刻と思っている人も多いようです。 / 秒単位の発車時刻は一般には公開されていませんから / 決められた時刻より早く列車を発車させたということは、ドアを閉めた車掌や、列車を発車させた運転士が間違いに気づかなかったということを意味します。 / 乗務員の安全意識を徹底するという観点からすれば見逃すことができない「予兆」であり",
+        "https://trafficnews.jp/post/80623": "TXを運営する首都圏新都市鉄道が謝罪文を発表したという「事件」がありました。 / 秋葉原発の守谷行き普通列車が、本来9時44分40秒に発車するところを、9時44分20秒に発車してしまったというのです。 / 乗客から苦情はなかったとのことですが、TXでは2016年6月27日にも北千住駅で上り快速列車が定刻より30秒早く発車。",
+        "https://www.kpbs.org/news/2017/11/16/after-tokyo-commuter-train-leaves-20-seconds": "After passengers had boarded, the crew didn't check the time, resulting in the slightly early departure \"around\" 9:44 a.m., the company said. / It was supposed to leave one minute later, at 9:44:40 — but instead, it left at 9:44:20. / In its online posting, the rail company says it didn't receive any complaints from passengers over the 20-second discrepancy. / would have had to wait just four minutes for the next northbound train, according to the line's timetable."
+      },
+      "sourceChecks": [
+        {
+          "url": "https://www.westjr.co.jp/press/article/2018/05/page_12358.html",
+          "role": "event",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22 (curl; every passage fragment matched in the extracted page text)"
+        },
+        {
+          "url": "https://laws.e-gov.go.jp/api/1/lawdata/317M10000800003",
+          "role": "mechanism",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22 (curl; every passage fragment matched in the extracted page text)"
+        },
+        {
+          "url": "https://trafficnews.jp/post/80623/2",
+          "role": "mechanism",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22 (curl; every passage fragment matched in the extracted page text)"
+        },
+        {
+          "url": "https://trafficnews.jp/post/80623/3",
+          "role": "mechanism",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22 (curl; every passage fragment matched in the extracted page text)"
+        },
+        {
+          "url": "https://trafficnews.jp/post/80623",
+          "role": "event",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22 (curl; every passage fragment matched in the extracted page text)"
+        },
+        {
+          "url": "https://www.kpbs.org/news/2017/11/16/after-tokyo-commuter-train-leaves-20-seconds",
+          "role": "event",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22 (curl; every passage fragment matched in the extracted page text)"
+        }
+      ],
+      "recheckVerdict": {
+        "verdict": "fix",
+        "drafts": 1,
+        "reason": "Every source matches the record; fixes were a timingReason that contradicted beat 2, an analogue clock that will not read muted, a reveal that recast a writer's argument as operator practice, two script lines and locators.",
+        "fixesApplied": [
+          "timingReason rewritten to the reading of JR West's account and the Article 22 card.",
+          "Large digital clock \"7:11:35\" beside the board's \"7:12\"; split screen compressed to about 8–10 s.",
+          "Reveal attributes the warning-sign argument to Tatsuya Edakubo; the one reporting passenger is not given an arrival time.",
+          "1925 line: \"a passenger train … publicly announced and promised\"; p.3 line: \"for railways, the official departure time is when the train starts moving\".",
+          "Models: 12 cars, coupling not reported.",
+          "Release locator adds 2 場所; passage adds ※注釈：他の列車に影響はありません; KPBS locator paragraphs 2–6; doNotSay adds that second-level times are not public."
+        ]
+      }
+    },
+    "10": {
+      "key": "J",
+      "title": "The Asa Seaside Railway's bus-train: pushed by rubber tyres, too light for track circuits",
+      "kind": "event",
+      "duration": 66,
+      "scriptSafeClaims": [
+        "On 25 December 2021, the Asa Seaside Railway began carrying passengers in DMVs, small buses that also run on rails; the operator calls it the world's first full-scale commercial DMV service. [operator page; operator leaflet]",
+        "Its route was built as about 10 kilometres by rail, between Awa-Kainan and Kannoura, with road sections at each end. [MLIT 2020 p.5; Kaiyo town]",
+        "JR Hokkaido began developing the DMV in 2002. [operator leaflet]",
+        "The mode change takes about 15 seconds, with passengers aboard. [Kaiyo town; operator leaflet 10–15 s]",
+        "On rails, steel guide wheels steer and lift the front tyres, and the rear rubber tyres press on the rail and drive. [Kaiyo town; 鉄道チャンネル]",
+        "On the track the steering wheel is locked, and the driver uses the accelerator and brake pedals, as on a bus. [operator leaflet p.2; Kaiyo town p.4]",
+        "The vehicle weighs about 6 tonnes, about a sixth of an ordinary railcar. [MLIT 2020 p.3]",
+        "That makes it hard to rely on its axles to short the track circuit, the railway's usual way of detecting a train, so a new safety system had to be proven. [MLIT 2020 p.3, p.27]",
+        "Instead, it reports its own position from axle-rotation pulses, sent over a mobile-phone link to a central unit. [MLIT 2020 p.20, operator slide]",
+        "Kaiyo town's figures put signal equipment at about 691 million yen, against about 421 million yen to build the vehicles. [Kaiyo town p.4; MLIT 2020 p.5 estimate]",
+        "Ridership had fallen from over 170,000 a year at opening to 40,000 by fiscal 2012. [Kaiyo town p.2]",
+        "Road-rail buses ran in Germany in the 1950s, but they were bus bodies jacked up onto separate rail bogies. [ITmedia]",
+        "Since 16 October 2026 all DMV services have been suspended after a fault on one vehicle, with the other two under inspection; the operator had announced no restart as of 22 December 2026. [operator notice]"
+      ],
+      "doNotSay": [
+        "'The world's first bus to carry passengers on road and rail' without attribution (Germany ran road-rail buses in scheduled service in the 1950s–60s). Keep any 'first' attributed to the operator and limited to full-scale commercial DMV service.",
+        "'Japan's first' as MLIT's verdict on the service: MLIT wrote 国内初 in January 2020, before service began; say 'described in advance as'.",
+        "Any present-tense service line (it runs, it carries, every day): services have been suspended since 16 October 2026 (an earlier suspension began 28 May 2026, and another in October 2024).",
+        "'Only the steel wheels touch the rail': the rear rubber tyres bear on the railhead and drive.",
+        "'Axle counting': that usually means trackside axle counters; say position from axle-rotation pulses on the vehicle.",
+        "'It navigates by GPS': position comes from on-board axle-pulse sensors over a mobile link; GPS appears only as a possible correction aid in the evaluation of JR Hokkaido's system (MLIT 2020 p.27).",
+        "'No level crossings on the line': MLIT's 踏切なし covers only the original 8.5 km; the Awa-Kainan–Kaifu section is unchecked.",
+        "'The operator's site says 18 seats' (not on the operator DMV page; the leaflet gives 22 = driver 1 + 18 seats + 3 standing).",
+        "'Uses only the accelerator and brake' (the source says pedals, not 'only').",
+        "'19 tunnels' (unsourced).",
+        "Ridership 'by 2012' (it is fiscal 2012).",
+        "Mixing the cost figures: Kaiyo town gives ¥691m and ¥421m; MLIT's January 2020 estimate gives ¥580m and ¥390m.",
+        "Calling the replacement a dedicated substitute bus: the notice directs passengers to regular route buses.",
+        "A white minibus, a bus-stop pole on the viaduct, a lineside signal, or the front tyre a set distance above the rail (all unverified).",
+        "'Sugiyama says it is the first practical passenger use' without his full wording (he calls it the world's first, which the 1950s German service contests)."
+      ],
+      "models": "DMV931 'Mirai e no Naminori' or DMV932 'Sudachi no Kaze' (operator leaflet; Toyota Coaster base; empty weights 5,860 and 5,870 kg; capacity 22 = driver 1 + 18 seats + 3 standing) in their real liveries, verified from photos; DMV933 'Asa Kaigan Ishin' only with its Ryoma art undetailed. Steel guide wheels front and rear (one axle each), rear tyres 235 mm wide on a 65 mm railhead, gauge 1,067 mm. Kannoura mode interchange on the viaduct with the road ramp (Kaiyo town p.5); Awa-Kainan station and interchange. Track form along the line to be verified from photos. KiHa 40 diesel railcar only as a generic weight-comparison figure. A regular route bus (Tokushima Bus Nanbu) at the Kaifu High School stop for the ending. Real map from Awa-Kainan to Kannoura and the Muroto coast.",
+      "staging": "Write every service line in the past or general tense: the DMVs have been suspended since 16 October 2026. Frame 0 is staged at Kannoura's mode interchange on the viaduct with the road ramp in view (Kaiyo town p.5); no bus-stop pole on the viaduct, no lineside signal (unverified under the DMV system), and no level crossings unless the Awa-Kainan–Kaifu section is checked. The track-circuit scene is a generic diagram, not a KiHa 40 at Awa-Kainan. Keep DMV933's Sakamoto Ryoma artwork undetailed if it appears; hero shots use DMV931 or DMV932. No likenesses of staff.",
+      "passages": {
+        "https://asatetu.com/archives/156/": "DMVは2021年12月25日より世界初本格営業運行しております。 / 令和3年12月25日、世界初DMVでの本格営業運行を開始いたしました。",
+        "https://asatetu.com/archives/3157/": "本日、DMV933 号車の走行中に車両不具合が発生し、車両点検を行う必要があることから、DMV933 号車の運用を停止することとなりました。 / 現在、DMV931 号車、DMV932 号車も点検・調整作業中であることから、運行に使用できる車両がないため、10月16日（金）以降当面の間、全ての便について運休を行うこととなりました / 今後の復旧の見通しについては、状況が判明次第、お知らせさせていただきます。",
+        "https://www.mlit.go.jp/tetudo/content/001325291.pdf": "従来の鉄道車両と比べて軽量（約６ｔ、従来車両の約１／６）なため、車軸による軌道回路の短絡が困難であり、独自の運転保安システムの安全性の検証が必要。 / 車両約3.9億円、駅舎約3.8億円、信号設備約5.8億円 / 全鉄道車両をDMV車両に置き換え、今後、鉄道車両の運行は行わない / DMV車両に搭載した車軸パルスセンサを用いた車上主体位置検知を用いる。携帯電話を用いた地上～車上間伝送を構築し、センター装置で列車の位置情報を管理する。 / 従来の軌道回路※による方式では、正確な位置検知が困難であるため",
+        "https://www.pref.tokushima.lg.jp/file/attachment/766351.pdf": "平成14年10月 JR北海道が、DMVの開発に着手 / 令和3年12月25日 阿佐東線で「世界初」の本格営業運行開始 / 線路上ではハンドルは固定され、バスと同様に足のアクセルとブレーキで操作します / モードチェンジは10〜15秒で完了",
+        "https://www.mlit.go.jp/sogoseisaku/soukou/soukou-magazine/135-1sougoukoutsu.pdf": "2012（平成24）年度には4万人まで減少し / わずか15秒ほどで行われる。 / 鉄車輪は線路上のガイド役となるとともに前輪のゴムタイヤを浮かせ、後ろのゴムタイヤが駆動輪となって線路上を走行する。 / 車両製作 約420,583千円 / 信号設備等 約691,164千円 / 高架鉄道と路面をつなぐ坂路が整備されている。ＭＩＣは高架上にある。",
+        "https://tetsudo-ch.com/11065486.html": "レール走行モードでの駆動は、後輪タイヤがレールに接地することで実現。 / 前輪タイヤは線路と接しず浮いたまま、前の鉄輪がレールに乗って軌道上を走る。 / タイヤの前後（前1軸＋後1軸）につく鉄車輪がおりてきて、鉄道モードに。",
+        "https://www.itmedia.co.jp/business/articles/2201/07/news038_2.html": "ドイツでは1950年代に鉄道と道路を直通するバス「シトラス・バス」が実用化されていた。 / 構造としてはバスの車体をジャッキアップして鉄道用台車を後付けする方式だ。1台で完結していない。 / ドイツでは13年間も運用されたけれども廃止。 / 現在のDMVの原型は06年にJR北海道が試作した「サラマンダー901」だ。"
+      },
+      "sourceChecks": [
+        {
+          "url": "https://asatetu.com/archives/156/",
+          "role": "event",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22 (curl --http1.1); page dated 2026年3月15日; passages matched"
+        },
+        {
+          "url": "https://asatetu.com/archives/3157/",
+          "role": "event",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22 (curl --http1.1); the notice body is images, read directly: image 1 dated 2026.10.15 and image 2 (bus connections); home-page news list checked, latest item 1 Nov 2026, no restart notice"
+        },
+        {
+          "url": "https://www.mlit.go.jp/tetudo/content/001325291.pdf",
+          "role": "mechanism",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22 (curl; every passage fragment matched in the extracted page text)"
+        },
+        {
+          "url": "https://www.pref.tokushima.lg.jp/file/attachment/766351.pdf",
+          "role": "mechanism",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22; three fragments matched exactly; the steering sentence is split across leaflet columns in the text layer (pieces present) and was confirmed whole by the recheck with pdfminer"
+        },
+        {
+          "url": "https://www.mlit.go.jp/sogoseisaku/soukou/soukou-magazine/135-1sougoukoutsu.pdf",
+          "role": "mechanism",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22; five fragments matched exactly; the Kannoura ramp sentence is split across columns in the text layer (pieces present) and was confirmed by the recheck"
+        },
+        {
+          "url": "https://tetsudo-ch.com/11065486.html",
+          "role": "mechanism",
+          "readOk": true,
+          "verifiedBy": "editor WebFetch 2026-12-22 (curl returned 403); passages quoted back verbatim; recommended and opened by the J recheck"
+        },
+        {
+          "url": "https://www.itmedia.co.jp/business/articles/2201/07/news038_2.html",
+          "role": "mechanism",
+          "readOk": true,
+          "verifiedBy": "editor fetch 2026-12-22 (curl; every passage fragment matched in the extracted page text)"
+        }
+      ],
+      "recheckVerdict": {
+        "verdict": "fix",
+        "drafts": 4,
+        "reason": "Four drafts, four \"fix\" verdicts; all opened pages support the mechanism (about 6 t, track circuits hard to short, axle-pulse position over a mobile link, rear tyres driving, about 15 s mode change). Fixes were the time-sensitive status (suspended since 16 Oct 2026), \"first\" framing, the replay error that only steel wheels touch the rail, \"axle counting\", frame-0 staging and minor citations.",
+        "fixesApplied": [
+          "Four drafts merged into one; kind event with the operator launch page and the operator suspension notice as event sources.",
+          "Frame 0 at Kannoura's viaduct interchange with the road ramp, real DMV931/932 livery, front tyre clear of the rail; no white minibus, bus-stop pole or signal.",
+          "Replay rewritten: the floating front tyre reads as a six-tonne road bus carried by its rear tyres and guide wheels, too light for track circuits (rear tyres do touch and drive).",
+          "\"Position from axle-rotation pulses\", not \"axle counting\"; GPS only a correction option in JR Hokkaido's evaluation.",
+          "Track-circuit diagram uses MLIT's KiHa 40 (40 t) vs DMV (6 t) as a generic illustration.",
+          "All service lines in past or general tense; suspension card dated, with no restart as of 22 Dec 2026; ending on a regular route bus (operator image 2).",
+          "\"First\" attributed to the operator and limited to full-scale commercial DMV; German 1950s precedent from ITmedia; MLIT 国内初 described as written in advance.",
+          "Added the leaflet steering sentence, 鉄道チャンネル (independent drive mechanism), \"fiscal 2012\", \"2002\" cited to the leaflet, Kaiyo locator PDF p.2."
+        ]
+      },
+      "contextSources": [
+        {
+          "publisher": "Traicy, 28 May 2026",
+          "url": "https://www.traicy.com/posts/20260528371524/",
+          "note": "Earlier suspension from 28 May 2026 (crack at DMV932 leaf-spring mount), opened by the recheck and fetched by the editor; context for doNotSay only."
+        }
+      ],
+      "status": "All DMV services suspended since Friday 16 October 2026 (operator notice of 15 October 2026); no restart notice on the operator site as of 22 December 2026 (latest news item 1 November 2026). Recheck before render."
+    }
+  },
+  "leftOut": [
+    {
+      "key": "K",
+      "reason": "Alternate not needed to reach ten and not clearly stronger: a third Tokaido/Sanyo Shinkansen operations story that overlaps E (punctuality, delay-avoidance motive), medical-emergency tone, the record names only \"an MLIT ordinance\", and the motive rests on media attribution to a JR Central spokesperson."
+    },
+    {
+      "key": "L",
+      "reason": "Alternate not needed and not clearly stronger given the spread: an 80 s, dialogue-heavy JTSB story that would make a third Shinkansen safety incident after C and D; real staff must stay anonymous and \"first serious incident\" rests on press."
+    },
+    {
+      "key": "J (three other drafts)",
+      "reason": "Four J drafts were merged into idea 10; their verified fixes were applied to the single pitch."
+    },
+    {
+      "key": "B source: JR West release 26 Oct 2026",
+      "reason": "Kept as context in board notes, not as a board source: it is a promotional release about final runs, and the retirement dates are cited to the jr-odekake page."
+    }
+  ]
+}

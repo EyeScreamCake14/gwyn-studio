@@ -1,0 +1,1145 @@
+{
+ "A": {
+  "key": "A",
+  "rankedId": "HIST-1",
+  "ranked": {
+   "id": "HIST-1",
+   "title": "Japan's first railway ran across the sea, and a new station dug it up",
+   "safeFact": "About 2.7 km of Japan's first railway, the roughly 29 km Shimbashi–Yokohama line that opened on 14 October 1872, ran on a stone embankment built in the shallow water of Tokyo Bay between today's Tamachi and Shinagawa. The shore land was hard to acquire because it was the former Satsuma estate and Ministry of War property, so Okuma Shigenobu backed sending the line into the sea. Later land reclamation buried the embankment.",
+   "safeIncident": "In April 2019, JR East's redevelopment work near Shinagawa, around the new Takanawa Gateway station, uncovered the stone walls, and Minato Ward excavated the site in 2020. In April 2021 it was decided to keep an 80 m section (including the No. 7 bridge abutment) and a 40 m section in place, and to move a 30 m section. On 17 September 2021 these were added to a national historic site, renamed 'Former Shimbashi Station Site and Takanawa Embankment Site'. ICOMOS issued a Heritage Alert on 15 February 2022. JR East plans to open the remains to the public in fiscal 2027.",
+   "keyNumbers": "Line opened 14 Oct 1872; about 29 km long, about 2.7 km on the sea; walls found April 2019; 80 m + 40 m kept in place, 30 m moved; designated 17 Sept 2021 (recommended 23 Aug 2021); ICOMOS alert 15 Feb 2022; public opening planned FY2027.",
+   "sources": [
+    "https://www.bunka.go.jp/prmagazine/rensai/news/news_003.html",
+    "https://www.waseda.jp/inst/weekly/?p=106178",
+    "https://www.watch.impress.co.jp/docs/news/1504929.html",
+    "https://www.icomos.org/news/heritage-alert-takanawa-chikutei/",
+    "https://www.jreast.co.jp/takanawachikutei/pdf/hozonkatsuyou_keikakusho02.pdf",
+    "https://www.jreast.co.jp/press/2026/20261002_ho02.pdf",
+    "https://nippon.com/en/japan-topics/b06911"
+   ],
+   "whySurprising": "Japan's first train did not run along the coast; it ran across the water on a stone causeway. The causeway lay forgotten under central Tokyo until workers building Tokyo's newest station hit it.",
+   "returningDetail": "The stone arch of the No. 7 bridge. In 1872 sea water flows under it; at the end it is a dry arch beside a 2020s station named 'Gateway', so the railway's first doorway turned up under its newest one.",
+   "hook": "Japan's first train didn't run along the coast. It ran across the sea.",
+   "complication": "The land along the shore belongs to the military, which won't hand it over (Waseda says it refused even surveys), and the project is already under political attack. Do you delay Japan's first railway, or build it in the water?",
+   "payoff": "Okuma sends the track onto a 2.7 km stone causeway. Reclamation buries it for about a century, and in 2019 the crews building Takanawa Gateway find it intact. Part of it is now a national historic site.",
+   "caveats": "Embankment width conflicts (6.4 m from nippon.com vs about 17.5 m in 1872 from the Agency for Cultural Affairs); omit or use the Agency figure. Use 29 km for the line, not nippon.com's 23.8 km. Saigo's personal role rests on Waseda alone, so say 'the Ministry of War'. Drop 'about 150 m to be shown' (unverified) and treat '770 m unearthed' as Wikipedia-only. Preservation is contested (ICOMOS, archaeologists), and a JR East release of October 2026 says the preserved extent may still widen, so re-check the lengths before narrating them. The designation was an addition to an existing historic site. The CULT-12 naming row (the name 'Takanawa Gateway' came 130th in a public poll) could be a one-line coda.",
+   "visualModels": "Real map comparing the 1872 Tokyo Bay shoreline with today's, Tamachi to Shinagawa, with the embankment drawn as a line in the water and Takanawa Gateway station on top. 1872 locomotive No. 1 (British-built; verify details). Stone-walled causeway with the arched No. 7 bridge opening. E235 Yamanote train at Takanawa Gateway (roof by Kengo Kuma; verify).",
+   "mergedFrom": [
+    "HIST-1"
+   ]
+  },
+  "research": [
+   {
+    "id": "HIST-1",
+    "title": "Japan's first railway ran on the sea",
+    "fact": "About 2.7 km of Japan's first railway, the Shimbashi–Yokohama line that opened on 14 October 1872, did not run along the shore. It ran on a stone embankment, the Takanawa Chikutei, built in the shallow water of Tokyo Bay between present-day Tamachi and Shinagawa. Later land reclamation buried it.",
+    "mechanism": "Land along the Tokaido coast road was hard to get. Flat land was scarce, and much of it belonged to the former Satsuma domain estate and the Ministry of War (Hyobusho). Waseda University's account says the Ministry, following Saigo Takamori's wishes, refused even to let the route be surveyed. Okuma Shigenobu, who backed the railway, moved the route out into the sea. A walled stone causeway let the track avoid the land problem completely. Railway pioneer Inoue Masaru later credited 'Okuma's bold decision' for the sea route.",
+    "incident": "In April 2019, JR East's redevelopment work near Shinagawa Station (the new Takanawa Gateway area) uncovered the stone walls. Minato Ward ran a full excavation in 2020, which found a long run of embankment including the abutment of the 'No. 7 bridge'. In April 2021 JR East agreed to keep an 80 m section, including the bridge, and a 40 m section in place, and to move a 30 m section with a signal foundation. These became a national historic site on 17 September 2021 (the Council for Cultural Affairs recommended it on 23 August 2021). ICOMOS issued a Heritage Alert in February 2022 over the destruction of the rest of the site. Jiji reported in 2023 that JR East plans to open about 150 m to the public in fiscal 2027.",
+    "sources": [
+     {
+      "url": "https://www.bunka.go.jp/prmagazine/rensai/news/news_003.html",
+      "title": "Agency for Cultural Affairs: Takanawa Chikutei site",
+      "says": "The route avoided land that was hard to acquire (former Satsuma estate, Ministry of War land). Inoue Masaru recalled Okuma's bold decision. About 2.7 km of the roughly 29 km line was a sea embankment, about 17.5 m wide in 1872 and 21 m+ after widening in 1899. Stone walls were found in April 2019 and fully excavated in 2020. The council recommended historic-site status on 23 Aug 2021. Kept in place: 80 m (No. 7 bridge) and 40 m; moved: 30 m."
+     },
+     {
+      "url": "https://www.waseda.jp/inst/weekly/?p=106178",
+      "title": "Waseda Weekly: Okuma and the Takanawa embankment",
+      "says": "The Ministry of War, which owned land on the route, refused even surveys at Saigo's wish. Okuma rerouted the line into the sea. The 2.7 km embankment ran from north of Tamachi to the old Shinagawa station. It reappeared in 2019."
+     },
+     {
+      "url": "https://nippon.com/en/japan-topics/b06911",
+      "title": "Nippon.com: Express Train to Industrialization",
+      "says": "The 2.7 km, 6.4 m wide embankment was built from 1870 in the shallow waters of Tokyo Bay because Ministry of War land was hard to obtain. Traces were found in April 2019 during JR East work at Shinagawa, and part is a national historic site. The line opened on 14 Oct 1872."
+     },
+     {
+      "url": "https://www.icomos.org/news/heritage-alert-takanawa-chikutei/",
+      "title": "ICOMOS Heritage Alert: Takanawa Chikutei",
+      "says": "In 2022 ICOMOS called on JR East to stop the excavation-recording-destruction cycle and fully preserve the remaining sections (per search summary)."
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Takanawa_Embankment",
+      "title": "Wikipedia: Takanawa Embankment (lead only)",
+      "says": "770 m of the 2.7 km embankment was unearthed in 2019, and about 120 m was designated a national historic site in September 2021."
+     },
+     {
+      "url": "https://www.jreast.co.jp/takanawachikutei/pdf/hozonkatsuyou_keikakusho02.pdf",
+      "title": "JR East Takanawa Chikutei preservation plan (PDF)",
+      "says": "Surfaced in a search whose summary gives the designation as 17 Sept 2021, added to the 'Former Shimbashi Station Site' and renamed. I did not open the PDF itself."
+     }
+    ],
+    "confidence": "high",
+    "storyAngle": "Hook: Japan's first train didn't run along the coast. It ran across the sea. Complication: the army won't sell the land, or even let surveyors in, and the budget is already under attack. Choice: Okuma sends the track into Tokyo Bay on a 2.7 km stone causeway. Payoff: reclamation buries it for a century, and in 2019 bulldozers building a brand-new station find it intact. It is now a national historic site.",
+    "conflicts": "Embankment width: 6.4 m (nippon.com) against about 17.5 m in 1872 (Agency for Cultural Affairs). These are probably different measurements (crest vs base, or single vs later track), so check before animating. Line length: 29 km (Agency) against 23.8 km (nippon.com). The claim that Saigo personally drove the refusal rests on the Waseda article alone; the Agency only says the land was military and hard to acquire. The Agency page shows the 23 Aug 2021 recommendation; the 17 Sept 2021 designation date comes from JR East and Minato documents seen through search. The amount preserved is disputed between JR East and archaeologists (ICOMOS, Japanese Archaeological Association).",
+    "numbers": "Opened 14 Oct 1872; sea section about 2.7 km; found April 2019; about 770 m unearthed; 80 m + 40 m kept in place and 30 m moved; national historic site 17 Sept 2021; public display planned for FY2027.",
+    "visualModels": "Real map: the Tokyo Bay shoreline of 1872 against today, Tamachi to Shinagawa, with the embankment as a line in the water and Takanawa Gateway station on top. The 1872 steam locomotive No. 1 (British-built; nippon.com says Japan's first steam locomotive, built 1871, is an Important Cultural Property). A stone-walled causeway with an arched bridge opening (No. 7 bridge)."
+   }
+  ],
+  "factCheck": [
+   {
+    "id": "HIST-1",
+    "factVerdict": "confirmed",
+    "incidentVerdict": "corrected",
+    "evidence": "Agency for Cultural Affairs: the line opened Meiji 5/9/12 (= 14 Oct 1872). About 2.7 km of the roughly 29 km line ran on a sea embankment. The route avoided the former Satsuma estate and Ministry of War (Hyobusho) land, and Inoue Masaru recalled Okuma's decision. Stone walls were found in April 2019 and fully excavated by Minato Ward in 2020. In April 2021 it was decided to keep 80 m (including the No. 7 bridge) and 40 m in place and move 30 m (with a signal foundation). The Council for Cultural Affairs recommended designation on 23 Aug 2021. The Agency page does not mention Saigo. Waseda Weekly does say the Ministry of War refused even surveys at Saigo's wish, so that detail rests on Waseda alone. Impress Watch (31 May 2023) gives designation as 17 Sept 2021 and a planned public opening in FY2027. JR East's plan PDFs (search only) say the site was designated by being added to the existing 'Former Shimbashi Station Site' and renamed 'Former Shimbashi Station Site and Takanawa Embankment Site'. ICOMOS's own page dates the Heritage Alert 15 Feb 2022 and asks JR East to stop the excavate-record-destroy cycle. Correction to the incident: I found no source for 'about 150 m' to be shown. Say 'JR East plans to open the remains to the public in fiscal 2027 (Impress Watch, May 2023)'. Better still, 'became part of a national historic site', since it was an addition to an existing site. A JR East press release of 2 Oct 2026 (search summary only; fetch was refused) says JR East is still working to widen the area kept in place underground and will fix the final extent later. Re-check that before narrating preserved lengths.",
+    "sources": [
+     "https://www.bunka.go.jp/prmagazine/rensai/news/news_003.html",
+     "https://www.waseda.jp/inst/weekly/?p=106178",
+     "https://www.watch.impress.co.jp/docs/news/1504929.html",
+     "https://www.icomos.org/news/heritage-alert-takanawa-chikutei/",
+     "https://www.jreast.co.jp/takanawachikutei/pdf/hozonkatsuyou_keikakusho02.pdf",
+     "https://www.jreast.co.jp/press/2026/20261002_ho02.pdf",
+     "https://nippon.com/en/japan-topics/b06911"
+    ],
+    "numbersCheck": "2.7 km confirmed (Agency, Waseda). Use 29 km for the line (Agency, Waseda). Nippon.com's 23.8 km conflicts and should not be used. Width: the Agency says about 17.5 m in 1872 and 21 m+ after 1899; nippon.com says 6.4 m. Use the Agency figure or omit. 80/40/30 m, April 2019, 23 Aug 2021 and 17 Sept 2021 are all confirmed. 770 m unearthed rests on Wikipedia only. '150 m' is unverified. FY2027 is confirmed. ICOMOS alert: 15 Feb 2022.",
+    "correctedIncident": "In April 2019 JR East's redevelopment work near Shinagawa uncovered the stone walls, and Minato Ward fully excavated the site in 2020. In April 2021 it was decided to keep an 80 m section (including the No. 7 bridge abutment) and a 40 m section in place, and to move a 30 m section with a signal foundation. On 17 September 2021 these were added to the national historic site, renamed 'Former Shimbashi Station Site and Takanawa Embankment Site' (recommended 23 August 2021). ICOMOS issued a Heritage Alert on 15 February 2022. JR East plans to open the remains to the public in fiscal 2027."
+   }
+  ]
+ },
+ "B": {
+  "key": "B",
+  "rankedId": "SAFE-5",
+  "ranked": {
+   "id": "SAFE-5",
+   "title": "A birdwatcher silenced the bullet train's tunnel boom by copying a kingfisher",
+   "safeFact": "JR West's 500 Series entered service on 22 March 1997 as the first train in Japan to run at 300 km/h in regular service. It has a 15 m, nearly round-section nose. Engineer Eiji Nakatsu, a member of the Wild Bird Society of Japan, said the lowest-pressure nose his team found was almost identical to a kingfisher's beak. He reported 30% less air pressure, 15% less electricity and 10% more speed than the former series. His team also used owl-feather serrations to quiet the pantograph.",
+   "safeIncident": "During JR West's high-speed test running on the Sanyo Shinkansen, residents 400 m from tunnel exits complained of booms, and test runs above 350 km/h were given up (Nakatsu interview; no year given). His team fired bullet-shaped models into a pipe and ran supercomputer simulations, and the best nose matched the kingfisher's beak. The 500 Series debuted on 22 March 1997. JR West's release of 26 October 2026 says regular 500 Series service ends on 13 January 2027, that all-reserved specials (Nozomi 626/627, Hakata–Himeji) run on weekends from 16 January 2027, and that the series retires in July 2027.",
+   "keyNumbers": "15 m nose; 30% less air pressure, 15% less electricity, 10% more speed than the former series (JFS); residents 400 m from tunnel exits; 300 km/h service from 22 Mar 1997; regular service ends 13 Jan 2027; full retirement July 2027.",
+   "sources": [
+    "https://www.japanfs.org/en/news/archives/news_id027795.html",
+    "https://www.westjr.co.jp/press/article/2026/10/26/items/261026_00_press_lastrun.pdf",
+    "https://www.jr-odekake.net/navi/the_last_run/project-500k/",
+    "https://www.nippon.com/es/japan-data/h02826/"
+   ],
+   "whySurprising": "The fastest train's real problem was noise, not speed, and the fix came from a bird that dives into water without a splash.",
+   "returningDetail": "A still pond beside the tunnel portal. At the start it shivers with every boom; at the end it stays glass-flat as the beak-nosed train slips out, like the kingfisher entering water without a ripple.",
+   "hook": "Japan's fastest train was too loud for the people living next to its tunnels.",
+   "complication": "Going faster makes the tunnel boom worse, and test runs over 350 km/h are abandoned. Do you push for speed, or keep the neighbours?",
+   "payoff": "A birdwatcher remembers the kingfisher. The 15 m beak nose is quieter, faster and uses less power. In January 2027, weeks from now, the beak-nosed train makes its last regular runs.",
+   "caveats": "The baseline for the percentages is only 'the former series'; don't name it. Leave out dB figures: neither 70 nor 75 dB appears in the primary interview. Trellis's 13% (vs the 300 Series) is unchecked. The WIN350 350.4 km/h date is Wikipedia-only; omit it. The 500 Series was first in Japan at 300 km/h, not the world (the TGV was earlier). The year of the abandoned tests is not given. Gigazine describes shapes chosen by dropping samples into water, which conflicts with the JFS account; follow JFS (pipe tests plus supercomputer). Be precise about retirement: regular service ends 13 Jan 2027, full retirement July 2027. This timing makes it a topical farewell story.",
+   "visualModels": "Accurate 500 Series (grey and blue, very long round nose, circular body cross-section). The remaining 8-car V sets now use single-arm pantographs, while the original 16-car W sets had the T-shaped wing pantograph; verify which era to show. Slow-motion kingfisher dive. Pressure wave bursting from a tunnel portal. Owl wing serrations. Real map of the Sanyo Shinkansen from Shin-Osaka to Hakata.",
+   "mergedFrom": [
+    "SAFE-5"
+   ]
+  },
+  "research": [
+   {
+    "id": "SAFE-5",
+    "title": "A birdwatcher fixed the bullet train's 'tunnel boom' by copying the kingfisher",
+    "fact": "JR West's 500 Series (in service 1997) has a 15 m, nearly round nose. Engineer Eiji Nakatsu, a member of the Wild Bird Society of Japan, said its best shape turned out almost identical to a kingfisher's beak. Compared with the previous series, he reported 30% less air-pressure rise, 15% less electricity, and 10% more speed. His team also copied the serrated wing feathers of owls to quiet the pantograph.",
+    "mechanism": "A train entering a tunnel at high speed pushes a pressure wave ahead of it. At the far portal the wave bursts out as a low boom that rattles nearby houses. A kingfisher dives from air into much denser water with almost no splash because its beak widens gradually. Nakatsu's team fired bullet-shaped models into a pipe and ran tunnel simulations on a space-research supercomputer. The lowest-pressure nose matched the kingfisher's beak. For the pantograph, saw-toothed 'serration' edges, tested on a stuffed owl from Tennoji Zoo, break big noisy vortices into small ones.",
+    "incident": "In JR West's early-1990s high-speed tests on the Sanyo Shinkansen, residents 400 m from tunnel exits complained about booms, so test runs above 350 km/h were abandoned (JFS). JR West's WIN350 test train reached 350.4 km/h on 8 Aug 1992; Wikipedia is a lead only. The 500 Series entered service on 22 March 1997 at 300 km/h, the first train in Japan to run 300 km/h in regular service. JR West's press release of 26 Oct 2026 says the 500 Series retires in July 2027, with special all-reserved Nozomi 626/627 runs (Himeji to Hakata) from 16 January.",
+    "sources": [
+     {
+      "title": "JFS Biomimicry Interview Series No.6 - The story of Eiji Nakatsu (31 Mar 2005)",
+      "url": "https://www.japanfs.org/en/news/archives/news_id027795.html",
+      "says": "Nakatsu ran 500-Series test runs and is a Wild Bird Society member. About half the Sanyo line is tunnels; residents 400 m away complained, so test runs above 350 km/h were abandoned. Bullets fired into a pipe plus a supercomputer simulation; ideal shape 'almost identical to a kingfisher's beak'. 15 m nose; 30% less air pressure, 15% less electricity, 10% faster. Owl serrations on the pantograph, tested with a stuffed owl from Tennoji Zoo."
+     },
+     {
+      "title": "JR West news release, 26 Oct 2026 (Japanese)",
+      "url": "https://www.westjr.co.jp/press/article/2026/10/26/items/261026_00_press_lastrun.pdf",
+      "says": "500 Series and Doctor Yellow T5 to retire in 2027. Special 500-Series Nozomi 626/627 from Sat 16 Jan, Himeji to Hakata, the first 500-Series Nozomi since regular Nozomi ended in 2010. '2027年７月引退予定の500系'."
+     },
+     {
+      "title": "nippon.com Japan Data (Spanish), 10 July 2026",
+      "url": "https://www.nippon.com/es/japan-data/h02826/",
+      "says": "500 Series introduced 1997 by JR West; reached 300 km/h in commercial service on the Sanyo Shinkansen; regular operation ends January 2027 because of ageing."
+     },
+     {
+      "title": "Gigazine (2017) - leading car changed shape to counter tunnel boom",
+      "url": "https://gigazine.net/gsc_news/en/20171110-shinkansen-500-series-biomimetics",
+      "says": "Search snippet: 500 Series 10% faster, 15% less power, kept within the 75 dB limit. Shape chosen by dropping samples into water."
+     },
+     {
+      "title": "Trellis - How one engineer's birdwatching made Japan's bullet train better",
+      "url": "https://trellis.net/article/how-one-engineers-birdwatching-made-japans-bullet-train-better?page=full",
+      "says": "Search snippet: 30% less air resistance than its predecessor; measured run (max 270 km/h) showed 13% less power than the 300 Series."
+     }
+    ],
+    "confidence": "high",
+    "storyAngle": "Hook: 'Japan's fastest train was too loud for the people living next to its tunnels.' Complication: going faster makes the boom worse, and test runs over 350 km/h were cancelled. Push the speed, or keep the neighbours? Payoff: a birdwatcher remembers the kingfisher that enters water without a splash. The 15 m beak-nose is quieter, faster and uses 15% less power. Bonus: the train retires in 2027, so this is a farewell story.",
+    "conflicts": "Baselines differ: JFS gives 30% less pressure / 15% less energy / 10% faster versus 'the previous series'; Trellis gives 13% less power versus the 300 Series at 270 km/h. Noise limit is quoted as 70 dB (Environment Agency 1975 residential standard) and as '75 dB' (Gigazine). Retirement: nippon.com says regular service ends January 2027 (another report: last regular run 13 Jan 2027); JR West says full retirement July 2027 after special runs. The '350 km/h tests abandoned' claim rests on JFS; the WIN350 date rests on Wikipedia (a lead).",
+    "numbers": "15 m nose; -30% pressure, -15% electricity, +10% speed (JFS); 300 km/h service from 22 Mar 1997; residents 400 m away; WIN350 350.4 km/h on 8 Aug 1992.",
+    "visualModels": "Accurate 500 Series (grey and blue, long round nose, circular body cross-section). Kingfisher dive in slow motion. Pressure wave in a tunnel bursting from the portal. Owl wing serrations and the 500 Series' T-shaped wing pantograph. Real map of the Sanyo Shinkansen (Shin-Osaka to Hakata)."
+   }
+  ],
+  "factCheck": [
+   {
+    "id": "SAFE-5",
+    "factVerdict": "confirmed",
+    "incidentVerdict": "corrected",
+    "correctedIncident": "During JR West's high-speed test running on the Sanyo Shinkansen, residents 400 m from tunnel exits complained about booms, and test runs above 350 km/h were given up (JFS interview with Eiji Nakatsu, 2005; JFS gives no year). The WIN350 test train is said to have reached 350.4 km/h on 8 Aug 1992 between Ogori and Shin-Shimonoseki; only Wikipedia mirrors say so, so treat it as unconfirmed. The 500 Series entered service as Nozomi on the Sanyo Shinkansen on 22 March 1997, the first train in Japan to run at 300 km/h in commercial service. JR West's release of 26 Oct 2026 says: regular 500 Series running ends 13 Jan 2027 (last Shin-Osaka to Hakata Kodama); all-reserved special trains run on weekends from Sat 16 Jan 2027 (Nozomi 626 Hakata to Himeji, Nozomi 627 Himeji to Hakata); the 500 Series retires in July 2027.",
+    "evidence": "JFS interview with Nakatsu, 31 Mar 2005 (read directly). It confirms: Wild Bird Society member; residents 400 m away complained; the team 'gave up doing test runs at over 350 km/h'; bullets shot into a pipe; a space-research supercomputer; the shape 'almost identical to a kingfisher's beak'; 15 m nose, almost round in cross-section; 'reduce air pressure by 30% and electricity use by 15%... even though speeds have increased by 10% over the former series'; owl serration feathers, tested with a stuffed owl from Osaka Municipal Tennoji Zoo. JFS gives no dB figure and no year for the abandoned tests. JR West release of 26 Oct 2026 (read directly): 500系 and ドクターイエローT5 retire in 2027; '2027年７月引退予定の500系'; special Nozomi 626/627 from 1月16日(土), Himeji to Hakata, the first 500-series Nozomi in about 16 years since regular Nozomi ended in 2010; regular 500-series operation ends 13 Jan. A JR West search result says 22 Mar 1997 was the debut and calls it the first in Japan at 300 km/h, registered with Guinness; France's TGV ran at 300 km/h earlier, so it was not a world first. WIN350 appears only in Wikipedia mirrors.",
+    "numbersCheck": "15 m nose, -30% air pressure, -15% electricity and +10% speed versus 'the former series' are confirmed (JFS; the baseline is not named). The 13% power figure versus the 300 Series is from Trellis and was not checked. Neither 70 dB nor 75 dB appears in JFS; leave numbers out of the script. 400 m confirmed. 22 Mar 1997 confirmed. 350.4 km/h on 8 Aug 1992 is Wikipedia only. Retirement: regular service ends 13 Jan 2027 and full retirement is July 2027. Both are true, so say which one you mean.",
+    "sources": [
+     "https://www.japanfs.org/en/news/archives/news_id027795.html",
+     "https://www.westjr.co.jp/press/article/2026/10/26/items/261026_00_press_lastrun.pdf",
+     "https://www.jr-odekake.net/navi/the_last_run/project-500k/",
+     "https://www.nippon.com/es/japan-data/h02826/",
+     "https://en.wikipedia.org/wiki/WIN350"
+    ]
+   }
+  ]
+ },
+ "C": {
+  "key": "C",
+  "rankedId": "SAFE-2",
+  "ranked": {
+   "id": "SAFE-2",
+   "title": "The seismometer that felt the earthquake first: 14:46, 11 March 2011",
+   "safeFact": "Japan's Shinkansen lines have seismometers along the coast and the tracks. When one detects the first, faster P-wave, or shaking above a set level, it cuts power from the substations. Losing power makes the trains brake automatically before the stronger shaking arrives, with no person making the decision.",
+   "safeIncident": "At 14:46 on 11 March 2011, a coastal seismometer in JR East's early detection system reached its preset value. A JR East insider (President Online) says it was on the Oshika Peninsula. Two Tohoku Shinkansen trains running at about 270 km/h between Sendai and Furukawa lost power 12 to 15 seconds before the shaking at their location passed the stop threshold, and braked automatically. None of the 13 passenger-carrying trains in the Sendai and Morioka branch areas derailed; MLIT says none of the 26 trains in commercial service derailed. The same insider says one train near Sendai was down to about 100 km/h when the strongest shaking arrived. The only derailment was an empty E2 test train entering Sendai station. Early braking had already slowed it to about 14 km/h when one bogie came off, and the 13 people aboard were unhurt.",
+   "keyNumbers": "M9.0 at 14:46; power cut 12-15 s before the stop threshold (MLIT); about 270 km/h falling to about 100 km/h (insider account); 13 of 14 trains in the Sendai/Morioka branches carried passengers and none derailed; 26 commercial trains with no derailment (MLIT, April 2011); 97 seismometers in 2011 (135 today); test train 7932B at 72 km/h cut to 14 km/h; detection-to-power-cut average reduced from 3.9 s to 1.3 s (announced Dec 2023, in use 2024).",
+   "sources": [
+    "https://wwwtb.mlit.go.jp/tohoku/content/000175087.pdf",
+    "https://www.mlit.go.jp/common/000141656.pdf",
+    "https://jtsb.mlit.go.jp/eng-rail_report/English/RA2013-1-1e.pdf",
+    "https://president.jp/articles/-/5797",
+    "https://www.watch.impress.co.jp/docs/news/1552116.html",
+    "https://www.jreast.co.jp/development/tech/pdf_74/tech-74-03.pdf",
+    "https://iitk.ac.in/nicee/wcee/article/14_S05-03-007.PDF",
+    "https://jtsb.mlit.go.jp/eng-rail_report/English/RA2007-8-1e.pdf"
+   ],
+   "whySurprising": "The trains began braking before the earthquake reached them. A sensor on the coast 'heard' the quake, and the life-saving decision was a deliberate power cut, made by a machine rather than a person.",
+   "returningDetail": "The pantograph spark going dark. It first reads as a breakdown, the power dying mid-run. At the end the same dark wire reads as the rescue.",
+   "hook": "At 14:46 a seismometer on the coast felt the earthquake before Sendai did.",
+   "complication": "Two trains are doing about 270 km/h toward the worst-shaken stretch, and the shaking will reach them in seconds, too fast for any dispatcher to phone a driver. The choice was made years earlier: let a sensor cut the power, without asking anyone.",
+   "payoff": "The power dies, the brakes bite, and no passenger train derails. The only Shinkansen that came off the rails that day was an empty test train already slowed to 14 km/h.",
+   "caveats": "Handle respectfully: the tsunami that day killed thousands, so say only that no Shinkansen passenger train derailed, never that 'nobody died'. Train counts depend on scope: say 'none of the 13 passenger trains in the Sendai area' or 'none of the 26 in commercial service (MLIT)'. The 270-to-100 km/h figure comes from an insider interview, not MLIT. Use 'seconds before the shaking reached them', not 'before the strongest shaking'. Drop the 細川明良 control-room anecdote (unverified) and any '9 seconds' figure. The 3.9-to-1.3 s upgrade was announced December 2023 and used from 2024; don't call it 'the 2023 upgrade'. The exact sets of the two 270 km/h trains are unverified. For a safe framing line drawn from SAFE-1: 'No passenger has died in a Shinkansen collision or derailment since 1964' (Tokaido line: about 7.2 billion riders per JR Central's 2025 report).",
+   "visualModels": "Real map of the Tohoku coast with the Oshika Peninsula, Sendai and Furukawa, and expanding P-wave and S-wave rings. 2011-era Tohoku Shinkansen sets (E2/E5; verify which sets were the two 270 km/h trains). E2 test set 7932B at Sendai station. Substation breaker and a pantograph losing power. The cab signal stepping down.",
+   "mergedFrom": [
+    "SAFE-2"
+   ]
+  },
+  "research": [
+   {
+    "id": "SAFE-2",
+    "title": "The quake was detected first: power cut 12 to 15 seconds before the strongest shaking on 11 March 2011",
+    "fact": "Japan's Shinkansen lines have seismometers along the coast and the tracks. When one detects the first, faster P-wave, or shaking above a set level, the system cuts power from the substations. Losing power makes the trains brake automatically before the destructive S-waves arrive. UrEDAS, developed by Yutaka Nakamura at RTRI, is described as the first practical P-wave alarm, built for the Tokaido Shinkansen.",
+    "mechanism": "(1) A seismometer reads the P-wave and estimates magnitude and location, or detects shaking above a threshold. (2) It cuts power to the overhead line in the affected sections. (3) Loss of power makes onboard ATC apply the emergency brake, with no human involved. For Compact UrEDAS on the Joetsu line in 2004, the JTSB gives the thresholds: P-wave alarm when main shock is estimated over 120 gal, S-wave alarm over 40 gal, power cut 0.1 s after the alarm, within about 40 km. JR East later cut the time from first tremor to power-off from an average of 3.9 s to 1.3 s (2023 upgrade).",
+    "incident": "14:46, 11 March 2011 (M9.0). On the Tohoku Shinkansen, a coastal seismometer passed its threshold first. President Online says it was on the Oshika Peninsula. Two trains running at about 270 km/h between Sendai and Furukawa, the worst-shaken stretch, lost power 12 to 15 seconds before ground motion passed the 18.0-kine stop threshold. In the Sendai and Morioka branch areas, 14 trains were running and 13 carried passengers; none derailed. A JR East insider account says a train near Sendai slowed from about 270 to about 100 km/h before the strongest shaking. The only derailment was an empty E2-series test run (train 7932B) entering Sendai station at 72 km/h. The JTSB says early braking had cut it to about 14 km/h when one bogie came off; none of the 13 staff aboard were hurt. Human angle: 細川明良, then head of JR East's Shinkansen operations, ran to the control room and held a falling terminal while reading the seismometer display.",
+    "sources": [
+     {
+      "title": "MLIT Tohoku District Transport Bureau, record of rail damage and recovery, Part 2 Ch.1 JR East (Tohoku Shinkansen), 2012 (Japanese)",
+      "url": "https://wwwtb.mlit.go.jp/tohoku/content/000175087.pdf",
+      "says": "At 14:46 the coastal seismometer of the early detection system hit its preset value. Two trains at about 270 km/h between Sendai and Furukawa lost power '12～15秒前' before exceeding the 18.0-kine stop value. 14 trains were running in the Sendai/Morioka branches (13 with passengers); no passenger train derailed. Test train 7932B at about 70 km/h in Sendai station derailed."
+     },
+     {
+      "title": "MLIT Railway Bureau, damage and recovery of the Tohoku Shinkansen, 14 April 2011 (Japanese)",
+      "url": "https://www.mlit.go.jp/common/000141656.pdf",
+      "says": "'営業運行中の２６列車に脱線なし' (no derailment among 26 trains in commercial service); one bogie (4 wheels) of a test-run train derailed. It describes the system cutting substation power on P-wave detection so trains brake."
+     },
+     {
+      "title": "JTSB Railway Accident Report RA2013-1-1 (English)",
+      "url": "https://jtsb.mlit.go.jp/eng-rail_report/English/RA2013-1-1e.pdf",
+      "says": "About 14:47, 11 March 2011. Series E2 test run entering Sendai station at about 72 km/h; both axles of the front bogie of car 4 derailed. 12 inspectors and a driver aboard, no one injured. The early stopping system had slowed it to about 14 km/h at the moment of derailment."
+     },
+     {
+      "title": "PRESIDENT Online, April 2012 (Japanese)",
+      "url": "https://president.jp/articles/-/5797",
+      "says": "Interview with 細川明良, then Shinkansen operations HQ head. JR East's system uses 97 seismometers; an Oshika Peninsula seismometer triggered first; 53 Shinkansen trains were running across the network; a train at about 270 km/h near Sendai slowed to about 100 km/h before the strongest shaking. One empty (回送) train derailed. Partly paywalled."
+     },
+     {
+      "title": "Nakamura, UrEDAS paper, 14th WCEE",
+      "url": "https://iitk.ac.in/nicee/wcee/article/14_S05-03-007.PDF",
+      "says": "Search snippet: 'The first P wave detection system for practical use, UrEDAS... was realized as the front alarm system for Tokaido Shinkansen line in 1992'."
+     },
+     {
+      "title": "JR East - Our Measures Against Earthquakes",
+      "url": "https://www.jreast.co.jp/en/company/csr/safe-cx/safety-efforts/disaster/earthquake/",
+      "says": "Search snippet: coastal seismographs detected the 2011 quake before its effects were felt on land, helping stop Shinkansen safely. The 2023 improvement cut the average time from first tremor to power stop from 3.9 s to 1.3 s across 13 quakes. Ocean-bottom seismometer data used since 2017/2019. (Page returned 403 to direct fetch.)"
+     }
+    ],
+    "confidence": "high",
+    "storyAngle": "Hook: 'At 14:46 a seismometer on the coast felt the earthquake before Sendai did.' Complication: two trains are doing 270 km/h straight toward the worst shaking, and the system has seconds to decide, with no human in the loop. Payoff: power dies, brakes bite, the trains are near 100 km/h when the ground heaves, and none of the 13 trains carrying passengers derails. Only an empty test train tips off one bogie at walking speed.",
+    "conflicts": "Train counts vary with scope: 14 (13 with passengers) in the Sendai/Morioka branches (MLIT Tohoku); 26 commercial trains with no derailment (MLIT, April 2011); 27 commercial trains on the whole Tohoku Shinkansen (JR East report, search snippet); 19 commercial trains stopped by the system (JSCE prize document, search snippet); 53 across the JR East network (President). The derailed train is a 'test run' (MLIT/JTSB) or 'empty 回送' (President); both mean no passengers. UrEDAS start date: 1992 (several sources) versus 'in use since 1988' (Nakamura 1996, probably the trial phase). The reading of 細川明良 was not confirmed. A popular '9 seconds' figure was not found; use the MLIT 12 to 15 s.",
+    "numbers": "M9.0 at 14:46; 12-15 s warning; 270 to about 100 km/h; 18.0 kine threshold; 97 seismometers (JR East, 2011); test train 72 to 14 km/h; 3.9 s to 1.3 s (2023 upgrade).",
+    "visualModels": "Real map of the Tohoku coast, Oshika Peninsula, Sendai and Furukawa, with P-wave and S-wave rings expanding. E2 and E5/E2-era Tohoku Shinkansen sets (check the exact sets for the two 270 km/h trains). Substation breaker. Pantograph losing power."
+   }
+  ],
+  "factCheck": [
+   {
+    "id": "SAFE-2",
+    "factVerdict": "confirmed",
+    "incidentVerdict": "corrected",
+    "correctedIncident": "At 14:46 on 11 March 2011, a coastal seismometer of JR East's Shinkansen early earthquake detection system reached its preset value. President Online says the first trigger was on the Oshika Peninsula. Two Tohoku Shinkansen trains were running at about 270 km/h between Sendai and Furukawa. They lost power 12 to 15 seconds before the ground motion passed the 18.0-kine stop threshold, and braked automatically. In the Sendai and Morioka branches 14 trains were running and 13 carried passengers; none of those derailed. MLIT (April 2011) says none of the 26 trains in commercial service derailed. A JR East insider (President, April 2012) says a train near Sendai at about 270 km/h was down to about 100 km/h when the strongest shaking arrived. The only derailment was an empty E2-series test train, 7932B, entering Sendai station at about 72 km/h (MLIT: about 70). Its driver also braked on seeing the cab stop signal. The early-stop system had already slowed it to about 14 km/h when both axles of car 4's front bogie came off; the 12 inspectors and the driver were unhurt. Leave out the 細川明良 control-room anecdote unless the full article is read.",
+    "evidence": "Read the MLIT Tohoku Transport Bureau PDF (000175087) directly. It confirms verbatim: 14 trains running (13 with passengers); the coastal seismometer at 14:46; two trains at about 270 km/h between Sendai and Furukawa; power cut 12～15秒前 before passing the 18.0-kine stop value; no derailment among the 13 trains carrying passengers; test train 7932B at about 70 km/h derailed at low speed just before stopping. Read the MLIT April 2011 PDF directly: 営業運行中の２６列車に脱線なし, with the test train's 4 wheels of one bogie derailed. It also describes the P-wave detection, then substation power cut, then emergency brake sequence. JTSB RA2013-1-1 (English, read directly): about 14:47; 10-car test train; about 72 km/h entering Sendai station; the driver felt the shake, saw the cab stop signal and applied the emergency brake; both axles of the front bogie of car 4 derailed; 12 inspectors and the driver unhurt; about 14 km/h at derailment; the deviation-preventing guide limited damage. The car numbers (E223-1019 etc.) show an E2 set. President Online free portion (April 2012): 細川明良 was head of Shinkansen operations HQ; 97 seismometers; the Oshika Peninsula seismometer detected first; 53 trains running network-wide; a train near Sendai at about 270 km/h was about 100 km/h when the strongest shaking arrived; one 回送 train derailed. The free portion does NOT include the 'ran to the control room and held a falling terminal' detail; that is unverified. Impress Watch (5 Dec 2023): the average time from P-wave detection to power cut-off fell from 3.9 s to 1.3 s across 13 quakes in the previous 3 years, with use planned from March 2024. The JR East Technical Review (search summary) says the new parameters went live on 8 Feb 2024. Nakamura's 14th WCEE paper (search) says UrEDAS was realised for the Tokaido Shinkansen in 1992; other Nakamura papers give 1988 and 1990 (partial). Compact UrEDAS thresholds (120 gal P-wave, 40 gal S-wave, 0.1 s, about 40 km) are confirmed in JTSB RA2007-8-1.",
+    "numbersCheck": "The title says power was cut '12 to 15 seconds before the strongest shaking'. MLIT's wording is 12-15 s before each train's ground motion exceeded the 18.0-kine stop threshold. Use that, or 'seconds before the shaking reached them'. 270 to 100 km/h comes from President (an insider account), not MLIT. Test train: 72 km/h (JTSB) versus about 70 (MLIT), then 14 km/h at derailment. The 3.9 s to 1.3 s cut was announced December 2023 and in use from Feb/Mar 2024, so do not call it the 2023 upgrade without saying that. JR East now has 135 Shinkansen seismometers (2023 release); 97 was the 2011 figure. Train counts depend on scope: 14/13 (Sendai/Morioka branches), 26 (commercial trains, MLIT), 53 (network, President).",
+    "sources": [
+     "https://wwwtb.mlit.go.jp/tohoku/content/000175087.pdf",
+     "https://www.mlit.go.jp/common/000141656.pdf",
+     "https://jtsb.mlit.go.jp/eng-rail_report/English/RA2013-1-1e.pdf",
+     "https://president.jp/articles/-/5797",
+     "https://www.watch.impress.co.jp/docs/news/1552116.html",
+     "https://www.jreast.co.jp/development/tech/pdf_74/tech-74-03.pdf",
+     "https://iitk.ac.in/nicee/wcee/article/14_S05-03-007.PDF",
+     "https://jtsb.mlit.go.jp/eng-rail_report/English/RA2007-8-1e.pdf"
+    ]
+   }
+  ]
+ },
+ "D": {
+  "key": "D",
+  "rankedId": "SAFE-3+HIST-10",
+  "ranked": {
+   "id": "SAFE-3+HIST-10",
+   "title": "Toki 325: derailed at 200 km/h, saved by a gearbox, then the gearbox was copied on purpose",
+   "safeFact": "On 23 October 2004 the Joetsu Shinkansen Toki 325 (200 Series, 10 cars) became the first Shinkansen to derail in commercial service. Eight of its 10 cars came off the rails at about 200 km/h, but the train did not overturn and all cars stayed coupled. None of the 154 people aboard were hurt. Under the lead car, one rail was trapped between a wheel and the gear case and the other between a wheel and the obstacle deflector, which kept the train running almost straight. JR East then built the lesson in deliberately: an inverted L-shaped guide on the bogies, fitted to all its Shinkansen cars by 2018.",
+   "safeIncident": "About 17:56 on Saturday 23 October 2004, between Urasa and Nagaoka, just after the Takiya tunnel. The M6.8 epicentre was about 11 km away. The detection system cut power at 17:56:03.2, at 204 km/h, and ATC commanded the brake at 17:56:04.7. The S-wave arrived at about 17:56:05, and the lead axle derailed about a second later. The train slid on the viaduct and stopped about 1.7 km after the brake command, about 2.1 km past the tunnel exit, with 22 of 40 axles off the rails. The official report says the emergency braking came 'with large jolts', and passengers described violent shaking, scraping and sparks. Displaced rails fell into the drainage channel for snow-melting sprinkler water. There were no casualties.",
+   "keyNumbers": "204 km/h; 154 aboard (151 passengers, 2 crew, 1 attendant); 8 of 10 cars, 12 of 20 bogies, 22 of 40 axles derailed; epicentre about 11 km away; M6.8, intensity 7; power cut 17:56:03.2 and brake 17:56:04.7; stopped about 1.7 km after the brake command; L-guides on all JR East Shinkansen cars by September 2018.",
+   "sources": [
+    "https://jtsb.mlit.go.jp/eng-rail_report/English/RA2007-8-1e.pdf",
+    "https://www.mlit.go.jp/kisha/kisha06/08/081020/02.pdf",
+    "https://www.jreast.co.jp/press/2018/20180914.pdf",
+    "https://www.jreast.co.jp/e/press/20080202/",
+    "https://www.cas.go.jp/jp/seisaku/kokudo_kyoujinka/h29_minkan/pdf/2021.pdf",
+    "https://newswitch.jp/p/8788",
+    "https://sp.m.jiji.com/english/show/1070",
+    "https://company.jr-central.co.jp/others/report/_pdf/report2025-01.pdf"
+   ],
+   "whySurprising": "A bullet train came off the rails at 200 km/h on a viaduct and nobody got a scratch. It was saved by chance, by a lump of gearbox, and engineers then turned that luck into a design.",
+   "returningDetail": "The gear case under the lead car. At first it is an anonymous lump of metal; at the end the same hook shape appears, on purpose, as the L-guide bolted onto every new JR East bogie.",
+   "hook": "A bullet train came off the rails at 200 km/h, and nobody got a scratch.",
+   "complication": "The quake is only 11 km away. The warning system cuts power, but the shaking arrives about two seconds later, too soon to slow down, and eight cars are off the track on a viaduct.",
+   "payoff": "A gearbox and a guard clamp the rails and steer the train straight to a stop. Then comes the choice: hope for that luck again, or build the hook on purpose. JR East put an L-shaped guide on every one of its Shinkansen cars.",
+   "caveats": "Say 'first derailment in commercial service', never 'the only derailment' (Guinness's wording is out of date). Later derailments: Sendai test train (2011), Kumamoto out-of-service train (2016), and Yamabiko 223 (2022, 6 injured, MLIT). L-guides are JR East's solution; JR Central uses track-side guards plus on-car stoppers, so do not say 'every Shinkansen in Japan'. The 2018 completion date comes from a search summary of the JR East release. Do not say the train 'stopped smoothly': the report says large jolts. The '2.1 km after braking' figure is wrong; it is about 1.7 km after the brake command. Use magnitude 6.8 (JTSB). The 28 December 2004 reopening is unverified. 'Life guard' in the English report means the obstacle deflector. This story links to SAFE-6 through the sprinkler drainage channel.",
+   "visualModels": "Accurate 200 Series, 10 cars (verify the livery of the 2004 set: original cream with green, or the renewed scheme). Takiya tunnel mouth onto a slab-track viaduct with a drainage channel. Cutaway of wheel, rail, gear case and obstacle deflector. Inverted L-guide on a bogie. Real map of Niigata showing Urasa, Nagaoka and the epicentre.",
+   "mergedFrom": [
+    "SAFE-3",
+    "HIST-10"
+   ]
+  },
+  "research": [
+   {
+    "id": "SAFE-3",
+    "title": "Toki 325: a bullet train derailed at 200 km/h in an earthquake, and a gearbox saved it",
+    "fact": "On 23 October 2004 the Joetsu Shinkansen Toki 325 (200 Series, 10 cars) became the first Shinkansen to derail in commercial service. Eight of its 10 cars came off the rails at about 200 km/h, but the train stayed upright and coupled. None of the 154 people aboard were hurt.",
+    "mechanism": "Compact UrEDAS cut power and ATC applied the emergency brake at 17:56:03, with the train doing 204 km/h. The epicentre was only about 11 km away, so the shaking arrived almost at once. When the lead car's wheels came off, the left rail got trapped between the left wheel and the gear case, and the right rail between the right wheel and the life guard (obstacle deflector). The trapped rails kept steering the train like a guide. The lesson was built into every train afterwards: JR East developed an inverted 'L-shaped vehicle guide' on the bogies that hooks over the rail if a wheel derails, stopping the car from sliding sideways. It also added stronger glued rail joints and anti-rail-overturning devices.",
+    "incident": "About 17:56 on Saturday 23 Oct 2004, between Urasa and Nagaoka, just after Takiya tunnel. Toki 325 (Tokyo to Niigata) was carrying 151 passengers, 2 crew and 1 cabin attendant. It stopped about 2.1 km after the brakes applied, with 22 of 40 axles derailed. Pieces of rail fell into the channel that drains water from the snow-melting sprinklers (a link to SAFE-6). There were no casualties.",
+    "sources": [
+     {
+      "title": "JTSB Railway Accident Report RA2007-8-1 (English)",
+      "url": "https://jtsb.mlit.go.jp/eng-rail_report/English/RA2007-8-1e.pdf",
+      "says": "About 17:56, 23 Oct 2004, Toki 325, Series 200. About 200 km/h; power failed at 17:56:03.2 at 204 km/h. 8 of 10 vehicles (22 of 40 axles) derailed. 'the left rail had been sandwiched by the left wheel and the gear case, and the right rail... by the right wheel and the life guard'. 154 aboard, no casualty. Epicentre about 11 km south. Rails fell into the 'channel for the evacuation of melting snow'. Compact UrEDAS thresholds described."
+     },
+     {
+      "title": "MLIT press attachment: JR East Shinkansen derailment countermeasures (2006, Japanese)",
+      "url": "https://www.mlit.go.jp/kisha/kisha06/08/081020/02.pdf",
+      "says": "（１）Ｌ型車両ガイド: an inverted-L guide mechanism on the bogie stops the wheels moving sideways beyond a set amount if a car derails; the guide catches on the rail to prevent deviation. Also measures against glued insulated rail joint breakage and to shorten stopping distance."
+     },
+     {
+      "title": "JR East press release, 14 Sept 2018 (Japanese)",
+      "url": "https://www.jreast.co.jp/press/2018/20180914.pdf",
+      "says": "Search snippet only (403 on fetch): L-shaped vehicle guides fitted to all Shinkansen cars, with rail-overturn prevention devices being installed."
+     },
+     {
+      "title": "JR East press release archive (2008)",
+      "url": "https://www.jreast.co.jp/e/press/20080202/",
+      "says": "Search snippet: the first Shinkansen derailment in commercial operation since 1964. Damage and subsidence of structures were negligible and not a cause."
+     },
+     {
+      "title": "Japan Times, 25 Oct 2004",
+      "url": "https://japantimes.co.jp/news/2004/10/25/national/first-ever-bullet-train-derailment-reveals-safety-systems-limitations",
+      "says": "Headline: first-ever bullet train derailment reveals safety systems' limitations (search result title; paywalled)."
+     }
+    ],
+    "confidence": "high",
+    "storyAngle": "Hook: 'A bullet train came off the rails at 200 km/h, and nobody got a scratch.' Complication: the quake struck 11 km away, too close for the warning to help, and eight cars are already off the track. Payoff: a gearbox hooks the rail and steers the train to a stop. Then the choice: rely on luck again, or build that hook on purpose? JR East put an L-shaped guide on every Shinkansen.",
+    "conflicts": "Magnitude 6.8 (JR East/JMA) versus 6.6 (Wikipedia). One JR East supplement dates the derailment 27 Oct, against 23 Oct everywhere else. Guinness (2011) calls it the 'only derailment', but there were later derailments (2011 Sendai test train, 2016 Kumamoto out-of-service train, 2022 Yamabiko 223). 'Life guard' in the JTSB English text is the obstacle deflector (排障器). The 2018 completion date for L-guides comes from a search snippet; I could not open the PDF.",
+    "numbers": "204 km/h; 154 aboard (151 passengers); 8 of 10 cars, 22 of 40 axles; epicentre about 11 km; stopped about 2.1 km after braking (205,701 m to 207,828 m); line reopened 28 Dec 2004.",
+    "visualModels": "Accurate 200 Series (green and white, 10 cars). Slab track on a viaduct with snow-melting drainage channels. Cutaway of wheel, gear case and rail. Inverted-L guide on the bogie. Real map of Niigata (Urasa, Nagaoka, Takiya tunnel)."
+   },
+   {
+    "id": "HIST-10",
+    "title": "The first bullet train to derail, and why no one was hurt",
+    "fact": "Toki 325, a 10-car 200 Series Joetsu Shinkansen, was running at about 200 km/h when the Chuetsu earthquake struck at about 17:56 on 23 October 2004. JR East says it was the first derailment of a Shinkansen in commercial service since 1964. Eight of the ten cars (22 of 40 axles) left the rails, but all 154 people aboard (151 passengers, 2 crew, 1 attendant) were unhurt.",
+    "mechanism": "According to the official accident investigation report (by Japan's Aircraft and Railway Accidents Investigation Commission), the lead axle never strayed far from the track. The left rail was clamped between the left wheel and the gear case, and the right rail between the right wheel and the 'life guard'. All cars stayed coupled, so the train ran straight on the elevated track for about 2.1 km to a stop. The quake's epicentre was about 11 km away, too close for the early-warning system to stop the train first.",
+    "incident": "23 Oct 2004, about 17:56, between Urasa and Nagaoka in Niigata Prefecture, just after the head of the train left the Takiya tunnel. The M6.8 quake, intensity 7, was the maximum on Japan's scale. The emergency brake applied at about 205.7 km from Omiya, and the train stopped at about 207.8 km. Passenger statements in the report describe sparks and scraping, but the train came to a stop without large jolts.",
+    "sources": [
+     {
+      "url": "https://jtsb.mlit.go.jp/eng-rail_report/English/RA2007-8-1e.pdf",
+      "title": "Japan Transport Safety Board accident investigation report RA2007-8 (English)",
+      "says": "On Saturday 23 Oct 2004 'Toki 325', 10 vehicles, about 200 km/h on straight track after the Takiya tunnel; emergency brake at 205,701 m from Omiya, stopped at about 207,828 m; 8 of 10 vehicles (12 of 20 bogies, 22 of 40 axles) derailed. The lead axle was held because the left rail was sandwiched by the wheel and gear case and the right rail by the wheel and life guard. 154 aboard, no casualties. Epicentre about 11 km away, maximum intensity 7. 200 series vehicles. (I read the PDF's text via pdftotext.)"
+     },
+     {
+      "url": "https://www.jreast.co.jp/e/press/20080202/",
+      "title": "JR East press release (archive)",
+      "says": "First time a Shinkansen train derailed during commercial operation since the Tokaido Shinkansen opened in 1964; none of the 154 aboard was injured (per search summary; direct fetch returned 403)."
+     },
+     {
+      "url": "https://sp.m.jiji.com/english/show/1070",
+      "title": "Jiji: 'luck on top of corporate effort'",
+      "says": "Running about 200 km/h on an elevated track; the viaduct did not collapse, and parts of the wheels and body pinched the rail, so the train did not fall or overturn (per search summary)."
+     },
+     {
+      "url": "https://japantimes.co.jp/news/2004/10/25/national/first-ever-bullet-train-derailment-reveals-safety-systems-limitations",
+      "title": "Japan Times (25 Oct 2004)",
+      "says": "Headline: 'First-ever bullet train derailment reveals safety systems' limitations' (seen in search only; paywalled)."
+     }
+    ],
+    "confidence": "high",
+    "storyAngle": "Hook: after 40 years without a derailment, a bullet train jumped the rails at 200 km/h, and nobody got a scratch. Complication: the earthquake hits only 11 km away, too close for the warning system to brake first, and the train is on a viaduct. What happens next: the train's own underside, a gear case and a guard, hooks the rail and steers eight derailed cars in a straight line for about 2 km. Payoff: 154 people walk away. This story is more record and safety than history; it may overlap with a separate safety angle.",
+    "conflicts": "One JR East document gives the date as 27 Oct 2004, which is probably a typo; the official report and all other sources say 23 Oct. Magnitude: 6.8 (JR East, JMA) or 6.6 (some Wikipedia versions). 'First derailment' means in commercial service only. Later countermeasures (such as L-shaped guides on JR East vehicles) are a lead I did not verify in this pass.",
+    "numbers": "23 Oct 2004, about 17:56; about 200 km/h; 10 cars, 8 derailed; 22 of 40 axles; stopped about 2.1 km after braking; 154 aboard (151 + 2 + 1); 0 injured; epicentre about 11 km; M6.8, intensity 7.",
+    "visualModels": "200 Series Shinkansen (green and cream, 'Toki' livery of that era). An elevated viaduct leaving a tunnel mouth (Takiya tunnel). A close-up diagram of the wheel, rail and gear case clamping. A real map of Niigata: Urasa, Nagaoka and the epicentre."
+   }
+  ],
+  "factCheck": [
+   {
+    "id": "SAFE-3",
+    "factVerdict": "corrected",
+    "incidentVerdict": "corrected",
+    "correctedFact": "On 23 October 2004 the Joetsu Shinkansen Toki 325 (200 Series, 10 cars) became the first Shinkansen to derail in commercial service. Eight of its 10 cars came off the rails at about 200 km/h, but the train did not overturn and all cars stayed coupled. None of the 154 people aboard were hurt. Mechanism, corrected: the wayside system cut power at 17:56:03.2, with the train at 204 km/h, and ATC issued the brake command at 17:56:04.7. The S-wave reached the site at about 17:56:05.0. Afterwards JR East developed the inverted L-shaped vehicle guide and had fitted it to all its own Shinkansen cars by September 2018. JR Central instead combined track-side derailment-prevention guards with on-car deviation-prevention stoppers.",
+    "correctedIncident": "About 17:56 on Saturday 23 Oct 2004, between Urasa and Nagaoka, just after the Takiya tunnel exit. Toki 325 (Tokyo to Niigata) carried 151 passengers, 2 crew and 1 cabin attendant. It stopped at about 207,828 m, about 1.7 km after the ATC brake command and about 2.1 km beyond the Takiya tunnel exit, with 22 of 40 axles derailed. Displaced rails fell into the channel that drains snow-melting sprinkler water. There were no casualties.",
+    "evidence": "Read JTSB RA2007-8-1 (English) directly. It confirms: Toki 325, 10 vehicles, Series 200; passed Urasa at 17:49; about 200 km/h after the Takiya tunnel exit (205,701 m); stopped at about 207,828 m; 8 of 10 vehicles, 12 of 20 bogies, 22 of 40 axles derailed. Quote: 'the left rail had been sandwiched by the left wheel and the gear case, and the right rail had been sandwiched by the right wheel and the life guard'. Also: all vehicles coupled; 154 aboard (151 passengers, 2 crew, 1 cabin attendant), no casualty; epicentre about 11 km south of the stop point; magnitude 6.8. The ATC recorder shows 'Power failed... at 204 km/h' at 17:56:03.2 (206,067 m) and 'Output ATC brake signal... at 204 km/h' at 17:56:04.7 (206,151 m). The P-wave reached the site at 17:56:02.87 and the S-wave at 17:56:05.03. Compact UrEDAS thresholds: 120 gal P-wave, 40 gal S-wave, power cut 0.1 s after the alarm, within about 40 km. Rails fell into the 'channel for the evacuation of melting snow', defined as the viaduct watercourse collecting sprinkler water. One passenger reported the 10th car tilting; the JTSB says the train 'did not overturn'. MLIT 2006 attachment (read directly) describes (1) the L型車両ガイド, which catches the rail and prevents deviation, (2) breakage prevention for glued insulated rail joints, and (3) a power-loss detector that cuts about 1 s from emergency-brake activation. JR East's 2018 press release (search summary) says L-guides were fitted to all its Shinkansen cars, with rail-overturn prevention devices being installed. A Cabinet Secretariat case study and Nikkan Kogyo (search summary) say JR Central uses 脱線防止ガード plus 逸脱防止ストッパ on all 135 sets by FY2012, so 'built into every train' is JR East-only. JR East's 2008 release: the first derailment in commercial operation since 1964. The line's reopening on 28 Dec 2004 was not verified.",
+    "numbersCheck": "'Stopped about 2.1 km after the brakes applied' is wrong. 207,828 - 206,151 m = about 1.68 km after the ATC brake command; 2.1 km (207,828 - 205,701) is measured from the Takiya tunnel exit. The power cut and brake command were 1.5 s apart (17:56:03.2 and 17:56:04.7), not both at 17:56:03. Magnitude 6.8 per JTSB (use this; ignore 6.6). The epicentre was about 11 km from the stop point and about 9.6 km from the site reference point. Reopening on 28 Dec 2004 is unverified. The date 27 Oct in one JR East document is a typo; it was 23 Oct.",
+    "sources": [
+     "https://jtsb.mlit.go.jp/eng-rail_report/English/RA2007-8-1e.pdf",
+     "https://www.mlit.go.jp/kisha/kisha06/08/081020/02.pdf",
+     "https://www.jreast.co.jp/press/2018/20180914.pdf",
+     "https://www.jreast.co.jp/e/press/20080202/",
+     "https://www.cas.go.jp/jp/seisaku/kokudo_kyoujinka/h29_minkan/pdf/2021.pdf",
+     "https://newswitch.jp/p/8788"
+    ]
+   },
+   {
+    "id": "HIST-10",
+    "factVerdict": "confirmed",
+    "incidentVerdict": "corrected",
+    "evidence": "I read the official ARAIC accident report RA2007-8 (English) as text. On Saturday 23 Oct 2004, 'Toki 325' (10 vehicles) was running at about 200 km/h after leaving the Takiya tunnel (exit at 205,701 m from Omiya) and stopped at about 207,828 m. Eight of 10 vehicles (12 of 20 bogies, 22 of 40 axles) derailed. The lead axle stayed near the rail because the left rail was sandwiched by the wheel and gear case and the right rail by the wheel and life guard. All vehicles stayed coupled. 154 people were aboard (151 passengers, 2 crew, 1 cabin attendant) with no casualties. The epicentre was about 11 km south, with maximum intensity 7 and M6.8. JR East (search summary of its 2008 release) calls it the first derailment of a Shinkansen in commercial service since 1964. Corrections from the report: (1) The brake was not applied at 205.7 km; that is the tunnel exit. The Compact UrEDAS cut power at 17:56:03.2 (about 206.05–206.07 km) and the ATC brake command came at 17:56:04.7 (about 206.13–206.15 km). The lead axle first derailed at about 206.227 km, so the system did act, about a second before derailment, but could not slow the train first. (2) The report summary says the emergency brake acted 'with large jolts', and several passengers describe violent shaking. 'Stopped without large jolts' is one passenger's (Passenger A's) account only. (3) Distance: 2.1 km is from the tunnel exit to the stop. From brake command it is about 1.7 km, and from derailment about 1.6 km. A JR East document surfaced in search with an '11 of 40 axles' figure; I could not open it, and the official report says 22 of 40.",
+    "sources": [
+     "https://jtsb.mlit.go.jp/eng-rail_report/English/RA2007-8-1e.pdf",
+     "https://www.jreast.co.jp/press/2007_2/20080206.pdf",
+     "https://sp.m.jiji.com/english/show/1070"
+    ],
+    "numbersCheck": "23 Oct 2004 about 17:56, about 200 km/h (204 km/h on ATC), 8/10 cars, 12/20 bogies, 22/40 axles, 154 = 151 + 2 + 1, 0 injured, epicentre about 11 km, M6.8 and intensity 7: all confirmed by the official report. 'Brake at about 205.7 km' is wrong: that is the tunnel exit; the brake command was at about 206.15 km. Stop distance: about 1.7 km after braking, not 2.1 km.",
+    "correctedIncident": "23 Oct 2004, about 17:56, between Urasa and Nagaoka, just after the train left the Takiya tunnel. JR East's earthquake detection system cut traction power and the automatic brake was commanded within about 1.5 seconds. Even so, the lead axle jumped the rail about a second later at nearly 200 km/h, and the train slid on for about 1.6 km along the viaduct before stopping, about 2.1 km past the tunnel mouth. The official report says the emergency brake came on 'with large jolts'. Passengers described violent shaking, scraping and sparks. One passenger recalled the final stop itself as smooth."
+   }
+  ]
+ },
+ "E": {
+  "key": "E",
+  "rankedId": "PUNC-2+CULT-7",
+  "ranked": {
+   "id": "PUNC-2+CULT-7",
+   "title": "Sorry, we left 25 seconds early",
+   "safeFact": "Article 22 of the Railway Transport Regulations (鉄道運輸規程, a 1942 ordinance still in force, whose predecessor dates to 1900) says a railway may not dispatch a timetabled train before its published time. Japanese operators publicly apologise for departures only 20 to 25 seconds early.",
+   "safeIncident": "Tuesday 14 November 2017, Minami-Nagareyama: a northbound Tsukuba Express local (Akihabara–Moriya) due out at 9:44:40 left at 9:44:20 because the crew didn't check the time. There were no complaints and the next train came about 4 minutes later, yet the operator apologised. Friday 11 May 2018, Notogawa (Shiga): a 12-car JR West Special Rapid (Maibara to Nishi-Akashi) due at 7:12:00 left at 7:11:35. The conductor thought it was due at 7:11 and closed the doors; he realised the mistake, saw no one on the platform, and chose not to reopen them. People were left behind, one told station staff, and the next train left at 7:19. JR West called the error 'truly inexcusable'.",
+   "keyNumbers": "TX: due 9:44:40, left 9:44:20 (20 s early), next train about 4 min later. JR West: due 7:12:00, left 7:11:35 (25 s early), next train 7:19. TX also left Kita-Senju 30 s early on 27 Jun 2016. Article 22 is from 1942, with roots in 1900.",
+   "sources": [
+    "https://laws.e-gov.go.jp/api/1/lawdata/317M10000800003",
+    "https://trafficnews.jp/post/80623",
+    "https://trafficnews.jp/post/80623/2",
+    "https://www.kpbs.org/news/2017/11/16/after-tokyo-commuter-train-leaves-20-seconds",
+    "https://karapaia.com/archives/52249841.html",
+    "https://soranews24.com/2018/05/14/japanese-train-company-issues-official-apology-for-inexcusable-25-second-early-departure/"
+   ],
+   "whySurprising": "The apology is for being early, not late. In Japan a train that leaves on time is a legal promise, and leaving early strands the person who trusted the clock.",
+   "returningDetail": "The platform clock's second hand. At the start '25 seconds' sounds like nothing; at the end the same 25 seconds is a broken promise to the person still running down the stairs.",
+   "hook": "A Japanese railway apologised for a train that left 25 seconds early.",
+   "complication": "As the doors close at Notogawa, the conductor realises his mistake and has a split second to decide: reopen them and risk making the train late, or go. He goes.",
+   "payoff": "A passenger left behind speaks up, and JR West publicly calls a 25-second error 'truly inexcusable', because a rule dating back to 1900 says a train may never leave before its time.",
+   "caveats": "'Early is worse than late' is commentators' framing, not law. The Notogawa train was a conventional Special Rapid, not a bullet train. 'Next train 6 minutes away' is wrong: it left at 7:19, and the 6 minutes is the arrival gap at Nishi-Akashi. The number left behind is reported as 'a few', with one complaint. The 15-second warning-chime detail rests on blocked sources, so don't state it precisely. The English wording of the TX apology varies by outlet. 14 Nov 2017 was a Tuesday.",
+   "visualModels": "Tsukuba Express TX-1000 or TX-2000 (the set wasn't reported) at Minami-Nagareyama. JR West 223/225 series 12-car Special Rapid at Notogawa. Real maps of the TX line from Akihabara to Tsukuba and the JR Biwako Line along Lake Biwa (Higashiomi). A large platform clock showing seconds.",
+   "mergedFrom": [
+    "PUNC-2",
+    "CULT-7"
+   ]
+  },
+  "research": [
+   {
+    "id": "PUNC-2",
+    "title": "Sorry, we left 20 seconds early",
+    "fact": "In Japan, leaving early is treated as worse than running late. The Railway Operation Regulations (鉄道運輸規程), Article 22, say a railway may not dispatch a timetabled train before its published time. The rule descends from rules of 1900. Operators issue formal apologies for departures 20 or 25 seconds early.",
+    "mechanism": "A published timetable is a public promise. A late train still arrives, but an early one strands people who trusted the clock. Departure is sequenced: on the Tsukuba Express, an automatic warning chime plays 15 seconds before departure, then the door warning, then the doors close. Skipping a step is a procedural failure, even when no one complains.",
+    "incident": "Tuesday 14 November 2017, Minami-Nagareyama Station (Chiba), Tsukuba Express: a northbound local was due to leave at 9:44:40 and left at 9:44:20, because the crew did not check the time after passengers boarded. Metropolitan Intercity Railway apologised for the 'severe inconvenience' and received no complaints. Second case, Friday 11 May 2018, Notogawa Station (Shiga), JR West Biwako Line: a 12-car train to Nishi-Akashi was due at 7:12:00 and left at 7:11:35. The conductor thought departure was 7:11 and closed the doors. He realised the mistake, saw no one on the platform and chose not to reopen the doors, which might have made the train late. A few people missed it, one told station staff, and JR West called the error 'truly inexcusable'.",
+    "sources": [
+     {
+      "url": "https://www.kpbs.org/news/2017/11/16/after-tokyo-commuter-train-leaves-20-seconds",
+      "title": "NPR via KPBS, 16 Nov 2017",
+      "says": "Minami-Nagareyama, northbound Tsukuba Express. Arrived 9:43:40, due out 9:44:40, left 9:44:20. The crew did not check the time. Company statement: 'We deeply apologize for the severe inconvenience imposed upon our customers.' No complaints were received, and the next train came about 4 minutes later."
+     },
+     {
+      "url": "https://trafficnews.jp/post/80623",
+      "title": "乗りものニュース (枝久保達也, 2018-06-06): 数十秒早く発車で鉄道会社が「大げさ」に謝罪するワケ",
+      "says": "Covers the TX case of 14 Nov 2017 (9:44:40 to 9:44:20), an earlier TX early departure of 30 s at Kita-Senju on 27 Jun 2016, and JR West Notogawa on 11 May 2018 (新快速 to Nishi-Akashi, 7:11:35 instead of 7:12:00). Says early departure carries bigger problems than a late one."
+     },
+     {
+      "url": "https://trafficnews.jp/post/80623/2",
+      "title": "乗りものニュース, page 2",
+      "says": "Quotes 鉄道運輸規程 Article 22: 「鉄道ハ時刻表ニ指示シタル列車ヲ其ノ時刻前ニ出発セシムルコトヲ得ズ」, saying the rule dates to 1900. Cites a 1925 commentary that a train 'cannot leave a station even one minute early' because the timetable is a public promise."
+     },
+     {
+      "url": "https://soranews24.com/2018/05/14/japanese-train-company-issues-official-apology-for-inexcusable-25-second-early-departure/",
+      "title": "SoraNews24, 14 May 2018",
+      "says": "Notogawa, 11 May 2018. The conductor thought departure was 7:11, closed the doors, realised the error, saw no one and left rather than risk a late departure. A passenger told station staff. JR West: 'The great inconvenience we placed upon our customers was truly inexcusable.' Cites a JR West press release and Asahi."
+     }
+    ],
+    "confidence": "high",
+    "storyAngle": "Hook: a train company apologises for being early. Complication (Notogawa): the conductor shuts the doors 25 seconds too soon and has a split second to choose: reopen them and risk running late, or go. He goes. Payoff: one stranded passenger speaks up, and the company publicly calls a 25-second error 'inexcusable', because a 1900-era rule says a train may never leave before its time.",
+    "numbers": "TX: due 9:44:40, left 9:44:20 (20 s early); warning chime 15 s before departure; next train about 4 min. JR West: due 7:12:00, left 7:11:35 (25 s early); next train 6 min later; 12-car train. TX also left 30 s early at Kita-Senju on 27 Jun 2016. Article 22 traces to 1900.",
+    "conflicts": "One outlet (Inquirer) gives 9:43:40 for the TX departure, but the others say 9:44:20; treat the Inquirer as an error. Missed passengers at Notogawa: 'one person' in some reports, 'a few people' in SoraNews. Train type: trafficnews says 新快速 (Special Rapid); SoraNews says 'express'; some English headlines (for example The Drive) wrongly call it a bullet train. The Notogawa train's direction (toward Nishi-Akashi, Hyogo) is sometimes confused with the station's location (Shiga).",
+    "visualModels": "Tsukuba Express rolling stock (TX-1000 or TX-2000 series; the exact set was not reported) at Minami-Nagareyama. A JR West 223/225-series Special Rapid, 12 cars, at Notogawa. Real maps: Tsukuba Express from Akihabara to Tsukuba with Minami-Nagareyama marked; JR Biwako Line along Lake Biwa with Notogawa (Higashiomi, Shiga) marked. A platform clock showing seconds."
+   },
+   {
+    "id": "CULT-7",
+    "title": "Sorry, we left 20 seconds early",
+    "fact": "Japanese railways treat leaving early (早発, sōhatsu) as a real failure. Tsukuba Express published a formal apology after a train left Minami-Nagareyama 20 seconds early on 14 November 2017. JR West apologized for a train that left Notogawa 25 seconds early on 11 May 2018, calling it 'truly inexcusable'.",
+    "mechanism": "Departures are timed to the second. Leaving early means a passenger who arrives on time misses the train, which is worse for them than a delay. Crews must check the time before departing, and a TX spokesperson said procedure calls for a warning sound 15 seconds before departure and an announcement before the doors close. Skipping a basic check is treated as a procedural breach, so it is publicly reported, followed by retraining. TX had a previous early departure, 30 seconds at Kita-Senju on 27 June 2016.",
+    "incident": "Tuesday 14 Nov 2017, Minami-Nagareyama: a northbound local from Akihabara to Moriya arrived on time but left at 9:44:20 instead of 9:44:40. The crew had not checked the time. There were no complaints, and the next train came about 4 minutes later, but Metropolitan Intercity Railway posted an apology. Six months later, on 11 May 2018 at Notogawa (Shiga), a JR West New Rapid to Nishi-Akashi left at 7:11:35 instead of 7:12:00. A passenger complained, and the next train was 6 minutes away.",
+    "sources": [
+     {
+      "url": "https://www.npr.org/sections/thetwo-way/2017/11/16/564558279/after-tokyo-commuter-train-leaves-20-seconds-early-company-apologizes",
+      "title": "NPR, 16 Nov 2017",
+      "says": "From the search snippet (the page returned 503 when fetched): due 9:44:40, left 9:44:20. The crew didn't check the time after boarding; the train had arrived on time at 9:43:40; next northbound train about 4 minutes later; no complaints."
+     },
+     {
+      "url": "https://trafficnews.jp/post/80623",
+      "title": "Norimono News: 数十秒早く発車で鉄道会社が「大げさ」に謝罪するワケ",
+      "says": "Details both incidents: the TX local Akihabara→Moriya (9:44:40 scheduled, 9:44:20 actual) and the earlier Kita-Senju 30-second early departure on 27 June 2016; JR West at Notogawa, New Rapid to Nishi-Akashi, 7:12:00 scheduled, 7:11:35 actual. A section heading says early departure is prohibited."
+     },
+     {
+      "url": "https://soranews24.com/2018/05/14/japanese-train-company-issues-official-apology-for-inexcusable-25-second-early-departure/",
+      "title": "SoraNews24, 14 May 2018",
+      "says": "Per the search summary: JR West's official apology for the 25-second early departure at Notogawa, calling it 'truly inexcusable'."
+     },
+     {
+      "url": "https://www.business-standard.com/article/international/japan-railways-issues-apology-for-running-a-train-20-seconds-early-117111700220_1.html",
+      "title": "Business Standard (AFP), 17 Nov 2017",
+      "says": "Per the search summary: a TX spokesman said the apology was issued because procedures were not followed, including a warning sound 15 seconds before departure and an announcement before doors close."
+     }
+    ],
+    "confidence": "high",
+    "storyAngle": "Hook: a company apologises for being 20 seconds early. Complication: nobody complained and the next train was 4 minutes behind, so why say sorry? The crew skipped a check that exists to protect the one passenger running for the door. Choice: shrug it off, or own it publicly. Payoff: they apologise. Six months later JR West faces the same choice over 25 seconds, after one rider complains, and does the same. It is punctuality as a promise.",
+    "conflicts": "JR West cause: the conductor 'misunderstood' the time vs 'misinterpreted a signal' (secondary outlets differ). The Drive calls 14 Nov 2017 a Wednesday, but it was a Tuesday. The exact English wording of the TX apology ('severe inconvenience') varies across outlets; check the operator's Japanese notice. JR West's apology followed a complaint, while TX's did not.",
+    "numbers": "TX: 14 Nov 2017, 9:44:40 scheduled vs 9:44:20 actual, 20 s, next train ~4 min, 0 complaints; earlier: 27 Jun 2016 Kita-Senju 30 s. JR West: 11 May 2018, 7:12:00 vs 7:11:35, 25 s, next train 6 min; 15-second warning-sound rule (TX).",
+    "visualModels": "Real maps of the Tsukuba Express (Akihabara–Tsukuba, Minami-Nagareyama in Chiba) and the JR Biwako Line (Notogawa, Shiga). TX-1000 or TX-2000 series (verify which ran the Akihabara–Moriya local). JR West 223/225 series New Rapid. A big platform clock showing seconds."
+   }
+  ],
+  "factCheck": [
+   {
+    "id": "PUNC-2",
+    "factVerdict": "corrected",
+    "incidentVerdict": "confirmed",
+    "evidence": "FACT: I pulled the e-Gov law database text myself. 鉄道運輸規程 (昭和十七年鉄道省令第三号, promulgated 23 Feb 1942), Article 22, reads 「鉄道ハ時刻表ニ指示シタル列車ヲ其ノ時刻前ニ出発セシムルコトヲ得ズ」. The regulation now in force is therefore a 1942 ordinance. trafficnews (枝久保達也) says the rule was first made in 1900 alongside the 鉄道営業法, as an earlier Article 25. It also quotes a 1925 commentary saying a train cannot leave even one minute early because the time is a public promise, and argues that early departure is a bigger problem than delay. 'Worse than late' is therefore commentary, not law. INCIDENT 1: the TX statement (quoted via karapaia and search snippets) reads 「11月14日(火)9時44分頃、南流山駅において普通列車(下り)が定刻より約20秒早発」. trafficnews gives 9:44:40 due and 9:44:20 actual, a down local from Akihabara to Moriya, and no complaints. NPR/KPBS gives arrival 9:43:40, next train 4 min, the apology quote, and that the crew did not check the time. A TX official (quoted in search snippets) described the procedure as a sound 15 s before departure, then a door-closing announcement, then doors closing. Kita-Senju left 30 s early on 27 Jun 2016 (trafficnews). INCIDENT 2: trafficnews gives the Notogawa train as 新快速, Maibara to Nishi-Akashi, due 7:12:00 and away at 7:11:35. SoraNews (citing a JR West release and Asahi) gives Friday 11 May 2018, 12 cars, the conductor's belief that departure was 7:11, his choice not to reopen the doors after seeing no one, 'a few people' left behind, one telling staff, and 'truly inexcusable'.",
+    "sources": [
+     "https://laws.e-gov.go.jp/api/1/lawdata/317M10000800003",
+     "https://trafficnews.jp/post/80623",
+     "https://trafficnews.jp/post/80623/2",
+     "https://www.kpbs.org/news/2017/11/16/after-tokyo-commuter-train-leaves-20-seconds",
+     "https://karapaia.com/archives/52249841.html",
+     "https://soranews24.com/2018/05/14/japanese-train-company-issues-official-apology-for-inexcusable-25-second-early-departure/"
+    ],
+    "correctedFact": "Article 22 of the Railway Transport Regulations (鉄道運輸規程, a 1942 Railway Ministry ordinance still in force, whose predecessor dates to 1900) says a railway may not dispatch a timetabled train before its published time. Commentators argue that an early departure is worse than a delay, and operators publicly apologise for departures 20 to 25 seconds early.",
+    "correctedIncident": "",
+    "numbersCheck": "TX: due 9:44:40 and left 9:44:20 (20 s early), arrived 9:43:40, next train about 4 min later; the 15-s chime is from a TX official's description of procedure. Kita-Senju: 30 s early, 27 Jun 2016. Notogawa: due 7:12:00, left 7:11:35 (25 s), 12 cars. The 'next train 6 min later' is inexact: the next train left Notogawa at 7:19 (7 min later) and reached Nishi-Akashi 6 min after the missed train would have. 14 Nov 2017 was a Tuesday and 11 May 2018 a Friday (correct). The regulation now in force is from 1942, with roots in 1900."
+   },
+   {
+    "id": "CULT-7",
+    "factVerdict": "confirmed",
+    "incidentVerdict": "corrected",
+    "correctedIncident": "Tuesday 14 November 2017, Minami-Nagareyama: a northbound Tsukuba Express local (Akihabara–Moriya) was due out at 9:44:40 but left at 9:44:20, about 20 seconds early. The crew had not checked the time. No passenger complained, and the next northbound train came about 4 minutes later, yet the operator apologised. TX had also left Kita-Senju 30 seconds early on 27 June 2016. Six months later, on 11 May 2018 at Notogawa (Shiga), a JR West Special Rapid (新快速) from Maibara to Nishi-Akashi was due out at 7:12:00 but left at 7:11:35. The conductor thought it was due at 7:11. Passengers were left on the platform, one reported it to station staff, and JR West apologised. The next train left Notogawa at 7:19, seven minutes after the scheduled time.",
+    "evidence": "Norimono News 80623 (fetched): '2017年11月14日…南流山駅を定刻より約20秒早く発車'; '本来9時44分40秒に発車するところを、9時44分20秒に発車'; '乗客から苦情はなかった'; '2016年6月27日にも北千住駅で上り快速列車が定刻より30秒早く発車'; JR West '2018年5月11日…能登川駅で下り米原発の西明石行き新快速…7時12分0秒…7時11分35秒'. Page 2 (fetched) gives the legal basis the candidate lacks: early departure is banned by 鉄道運輸規程 第22条 ('鉄道ハ時刻表ニ指示シタル列車ヲ其ノ時刻前ニ出発セシムルコトヲ得ズ'). The 1900 rule (art. 25) and a 1925 operating manual say the same, framing the timetable as a public promise. SoraNews24 (fetched): the conductor mistakenly believed it was due at 7:11 and closed the doors; people were left behind; a passenger told a station attendant; the next train left at 7:19, arriving at Nishi-Akashi 6 min after the early train's 9:14 arrival; apology 'truly inexcusable' (translation). 14 Nov 2017 is a Tuesday (checked). The NPR page returned 503 and Business Standard returned 403, so the crew-did-not-check-time detail and the 15-second warning-sound rule rest on the candidate's search snippets only. I could not locate TX's own Japanese notice because the web-search budget ran out mid-check.",
+    "sources": [
+     "https://trafficnews.jp/post/80623",
+     "https://trafficnews.jp/post/80623/2",
+     "https://soranews24.com/2018/05/14/japanese-train-company-issues-official-apology-for-inexcusable-25-second-early-departure/"
+    ],
+    "numbersCheck": "TX: 9:44:40 vs 9:44:20 = 20 s: confirmed. Next train ~4 min and 0 complaints: complaints confirmed; the 4 min is from the NPR snippet. Kita-Senju 27 Jun 2016, 30 s: confirmed. JR West: 7:12:00 vs 7:11:35 = 25 s: confirmed. 'Next train 6 minutes away' is wrong: the next train left at 7:19 (7 min after schedule, ~7.5 min after the early departure); 6 min is the gap in arrival at Nishi-Akashi. Train type: Special Rapid (新快速) from Maibara. The 15-second warning-sound rule is unverified (source blocked)."
+   }
+  ]
+ },
+ "F": {
+  "key": "F",
+  "rankedId": "HIST-5",
+  "ranked": {
+   "id": "HIST-5",
+   "title": "Tokyo's oldest subway ends on the third floor",
+   "safeFact": "Tokyo's Ginza Line was Japan's first full-scale subway. Its first section, Ueno–Asakusa (about 2.2 km, flat fare 10 sen), opened on 30 December 1927 and was built by Noritsugu Hayakawa's Tokyo Underground Railway. At Shibuya it arrives about 12 m above the street, because Shibuya sits in a valley (about 14.7 m above sea level against about 32.3 m at Omotesando) and the roughly level tunnel runs out of the hillside. The Shibuya end, opened in December 1938 by the rival Tokyo Rapid Railway, terminated on the third floor of what became a Tokyu department store building.",
+   "safeIncident": "On opening day, 30 December 1927, more than 40,000 people rode in the morning alone (Tokyo Metropolitan Government); a secondary archive says some queued over two hours for the roughly 5-minute ride. 81 years after the Shibuya terminus opened, the old platform closed after service on the night of 27 December 2019. After a six-day shutdown of the Shibuya end, a new station over Meiji-dori opened on 3 January 2020, about 130 m east, with the platform widened from about 6 m to about 12 m.",
+   "keyNumbers": "Opened 30 Dec 1927; 2.2 km; 10 sen; 40,000+ riders that morning; Shibuya terminus 20 Dec 1938; elevations 32.3 m and 14.7 m; tunnel about 8 m deep near Omotesando; platform about 12 m up; new station 3 Jan 2020; platform 6 m widened to 12 m; moved about 130 m.",
+   "sources": [
+    "https://gendai.media/articles/-/77409",
+    "https://www.toshiseibi.metro.tokyo.lg.jp/keikaku_chousa_singikai/pdf/tokyotoshizukuri/2_05.pdf",
+    "https://trafficnews.jp/post/92325/",
+    "https://www.tokyometro.jp/news/2019/203391.html",
+    "https://www.railwaygazette.com/metro/shibuya-station-shift-sorted/55471.article",
+    "https://www.tokyu.co.jp/history/chapter01_3_2/",
+    "https://the-shashi.com/tse/9023/decisions/ginza-line-opening-1927/",
+    "https://www.oldtokyo.com/opening-day-of-the-chikatetsu-tokyo-underground-railway-co-december-1927/"
+   ],
+   "whySurprising": "You can catch Tokyo's oldest subway from a third-floor platform, because the ground drops away beneath a level tunnel.",
+   "returningDetail": "Daylight at the tunnel mouth. In 1927 people queued for hours to ride in the dark underground; at the end the same yellow train bursts out into sunlight high above Shibuya's street.",
+   "hook": "In Tokyo, the subway arrives on the third floor.",
+   "complication": "Shibuya lies in a valley about 17 m lower than the next station, so a level tunnel simply runs out into daylight. Do you dig deeper, or carry the train over the road and into a building?",
+   "payoff": "They carry it over the road. From 1938 the subway ended inside a department store, and 81 years later a six-day shutdown moved the whole station 130 m and doubled its platform width.",
+   "caveats": "Reported distances for the move vary (about 50, 130 or 350 m); use about 130 m (Railway Gazette). Opening-day ridership: 40,000+ in the morning (TMG) vs nearly 100,000 for the day. The two-hour queue rests on a secondary archive. The Shibuya extension was built by Tokyo Rapid Railway, not Hayakawa. The elevation figures come from Norimono News only. Say 'Japan's first full-scale subway'; the 1927 poster called it the only underground railway in the Orient, but 'first in Asia' depends on definitions. Use the shutdown start from Tokyo Metro (night of 27 Dec 2019). The emotional payoff is modest.",
+   "visualModels": "Topographic cross-section from Omotesando to Shibuya with the tunnel emerging from the slope. 1927 Tokyo Underground Railway 1000-type car (yellow). Present Ginza Line 1000 series (retro yellow). The old Toyoko department store West Building with a train entering its 3rd floor. The new M-shaped arched roof over Meiji-dori. Real map of the Ginza Line.",
+   "mergedFrom": [
+    "HIST-5"
+   ]
+  },
+  "research": [
+   {
+    "id": "HIST-5",
+    "title": "Asia's first subway ends on the third floor",
+    "fact": "The Tokyo Metro Ginza Line, promoted on opening as 'the first underground railway in the Orient', opened between Ueno and Asakusa (about 2.2 km, flat 10 sen fare) on 30 December 1927. It was built by Noritsugu Hayakawa's Tokyo Underground Railway. At its Shibuya end, this subway arrives 12 m above the street, at third-floor level.",
+    "mechanism": "Shibuya sits at the bottom of a valley. Ground level at Omotesando is 32.3 m above sea level, while Shibuya is only 14.7 m. The tunnel near Omotesando is about 8 m deep, so a roughly level track comes out of the hillside and has to cross Meiji-dori and the JR tracks on a viaduct. From December 1938 the platform sat on the 3rd floor of the Tokyu Toyoko department store's west building.",
+    "incident": "(1) Opening day, 30 Dec 1927: more than 40,000 riders in the morning alone, and people queued up to two hours for a five-minute ride. (2) The old Shibuya platform, unchanged for 81 years, closed after service on 27 December 2019. After a six-day shutdown of the Shibuya end, a new station built over Meiji-dori opened on 3 January 2020, about 130 m east, with the platform widened from about 6 m to about 12 m.",
+    "sources": [
+     {
+      "url": "https://trafficnews.jp/post/92325/",
+      "title": "Norimono News: why the Ginza Line's Shibuya station is on the 3rd floor",
+      "says": "Omotesando is 32.3 m above sea level and Shibuya 14.7 m; the tunnel near Omotesando is 8 m deep, so the track comes out above ground and the platform is 12 m up, crossing Meiji-dori and JR into the Toyoko dept store west building 3F. Opened Dec 1938; the old platform's last day was 27 Dec 2019 and the new one opened 3 Jan 2020."
+     },
+     {
+      "url": "https://www.railwaygazette.com/metro/shibuya-station-shift-sorted/55471.article",
+      "title": "Railway Gazette: Shibuya station shift sorted",
+      "says": "Ginza services partly suspended after 28 Dec 2019 for a six-day blockade; new station opened 3 Jan 2020 about 130 m east of the old terminus (Dec 1938, inside Tokyu's Toyoko dept store); 12 m island platform replaces 6 m side platforms."
+     },
+     {
+      "url": "https://www.toshiseibi.metro.tokyo.lg.jp/keikaku_chousa_singikai/pdf/tokyotoshizukuri/en_2_05.pdf",
+      "title": "Tokyo Metropolitan Government: Orient's first subway (PDF)",
+      "says": "Ueno–Asakusa opened 1927 as the Orient's first subway; passengers exceeded 40,000 in the morning hours of opening day (per search summary; construction start given as 1924)."
+     },
+     {
+      "url": "https://www.tokyometro.jp/en/corporate/profile/history/index.html",
+      "title": "Tokyo Metro corporate history",
+      "says": "Asakusa–Ueno construction started 27 Sep 1925; the first subway section opened 30 Dec 1927 (per search snippet; direct fetch returned 403)."
+     },
+     {
+      "url": "https://www.oldtokyo.com/opening-day-of-the-chikatetsu-tokyo-underground-railway-co-december-1927/",
+      "title": "Old Tokyo: Opening day of the Tokyo Underground Railway",
+      "says": "Queues reached from Ueno's ticket gates up to the street; people waited over two hours for a five-minute ride (per search summary; a secondary archive)."
+     },
+     {
+      "url": "https://news.allabout.co.jp/articles/o/54798/",
+      "title": "All About: Which was Japan's first subway?",
+      "says": "Earlier underground lines existed (a 1915 mail tunnel, a 1925 passenger line in Sendai), so the Japan Subway Association calls the Ginza Line Japan's first full-fledged subway (per search summary)."
+     }
+    ],
+    "confidence": "high",
+    "storyAngle": "Hook: in Tokyo you can catch the subway from the third floor of a department store. Complication: Shibuya is a valley 17 m lower than the next station, and a level tunnel simply comes out into daylight. Choice: don't dig deeper; carry the train over the road and into a building. Payoff: it stayed that way for 81 years, until a six-day shutdown in 2020 moved the whole station 130 m and widened the platform from 6 m to 12 m. Bookend: on opening day in 1927 people queued two hours for a five-minute ride.",
+    "conflicts": "How far the platform moved: about 50 m (Wikipedia), about 130 m (Railway Gazette), or 350 m closer to the Yamanote Line (another site); these likely measure different things, so use about 130 m from Railway Gazette. Opening-day riders: over 40,000 in the morning (TMG) or nearly 100,000 for the whole day (other JP sources). Construction start: 1925 (Tokyo Metro) or 1924 (TMG). The ceremony was on 29 Dec and public service on 30 Dec. 'First in Asia/Japan' depends on how a subway is defined. The blockade started after the 27 Dec (Norimono) or 28 Dec (Railway Gazette) last train.",
+    "numbers": "Opened 30 Dec 1927; 2.2 km; 10 sen; over 40,000 riders that morning; Shibuya terminal Dec 1938; elevations 32.3 m and 14.7 m; tunnel 8 m deep; platform 12 m up; 81 years; new station 3 Jan 2020; platform 6 m to 12 m; moved about 130 m.",
+    "visualModels": "A topographic cross-section from Omotesando to Shibuya showing the tunnel coming out of the slope. The 1927 Tokyo Underground Railway 1000-type car (yellow). The current Ginza 1000 series (retro yellow). The old Toyoko department store with a train entering its 3rd floor. The new station's arched M-shaped roof over Meiji-dori."
+   }
+  ],
+  "factCheck": [
+   {
+    "id": "HIST-5",
+    "factVerdict": "corrected",
+    "incidentVerdict": "confirmed",
+    "evidence": "Gendai, the Tokyo Metropolitan Government (TMG) and the-shashi agree: Ueno–Asakusa (about 2.2 km) opened 30 Dec 1927, fare 10 sen, ride 4 min 50 s, built by Hayakawa Noritsugu's Tokyo Underground Railway. Correction: the Shibuya end was not built by Hayakawa's company. Shibuya–Aoyama opened 20 Dec 1938 under the rival Tokyo Rapid Railway (Tokyu's Gotoh Keita was a director), into the 3rd floor of the Tamaden Building. That building later became the Toyoko department store's West Building, which explains why the terminus sat in a Tokyu building. Norimono News gives elevations of 32.3 m (Omotesando) and 14.7 m (Shibuya), a tunnel about 8 m deep and a platform 12 m above ground, and says the old platform closed after 27 Dec 2019 after 81 years. Tokyo Metro's own release says works ran from the night of 27 Dec 2019 and the new station opened from first train on 3 Jan 2020, with the platform widened from about 6 m to about 12 m. Railway Gazette puts the new station about 130 m east. Opening-day riders: TMG says over 40,000 in the morning; other sources say nearly 100,000 for the day. The queue of two hours for a five-minute ride rests on a secondary archive.",
+    "sources": [
+     "https://gendai.media/articles/-/77409",
+     "https://www.toshiseibi.metro.tokyo.lg.jp/keikaku_chousa_singikai/pdf/tokyotoshizukuri/2_05.pdf",
+     "https://the-shashi.com/tse/9023/decisions/ginza-line-opening-1927/",
+     "https://trafficnews.jp/post/92325/",
+     "https://www.tokyometro.jp/news/2019/203391.html",
+     "https://www.railwaygazette.com/metro/shibuya-station-shift-sorted/55471.article",
+     "https://smtrc.jp/town-archives/city/shibuya/p07.html",
+     "https://www.tokyu.co.jp/history/chapter01_3_2/"
+    ],
+    "numbersCheck": "30 Dec 1927, 2.2 km, 10 sen: confirmed. 32.3 m / 14.7 m / 8 m / 12 m: Norimono only. Dec 1938: confirmed (20 Dec 1938). Suspension: Tokyo Metro says from the night of 27 Dec 2019; Railway Gazette says 'after 28 Dec'. Use Tokyo Metro. 6 m to 12 m: confirmed by Tokyo Metro. 130 m: Railway Gazette only. The 1927 poster said 'the only underground railway in the Orient' (東洋唯一).",
+    "correctedFact": "The Ginza Line's first section, Ueno–Asakusa (about 2.2 km, flat 10 sen fare), opened on 30 December 1927 as Japan's first full-scale subway. It was built by Noritsugu Hayakawa's Tokyo Underground Railway. The line's Shibuya end was added in December 1938 by the rival Tokyo Rapid Railway, and there the subway arrives about 12 m above the street, on the third floor of what is now a Tokyu department-store building."
+   }
+  ]
+ },
+ "G": {
+  "key": "G",
+  "rankedId": "HIST-9",
+  "ranked": {
+   "id": "HIST-9",
+   "title": "Doai, the 'mole station': 462 steps from train to exit",
+   "safeFact": "At Doai Station on JR East's Joetsu Line (Minakami, Gunma), the Niigata-bound platform is inside the Shin-Shimizu Tunnel, about 70 m below the station building, while the other direction's platform is on the surface. Passengers climb 462 steps (486 in all to the ticket gate), with no escalator or lift, which takes about 10 minutes. It is nicknamed Japan's 'No. 1 mole station'. The reason: to double-track the mountain line, the national railway bored a new, deeper tunnel just for the down trains.",
+   "safeIncident": "On 28 September 1967 the Shin-Shimizu Tunnel opened, completing the Joetsu Line's double-tracking and bringing the underground platform into use. Today JR East's seasonal limited express 'Tanigawadake Mogura' (Mt Tanigawa Mole, Shinjuku to Echigo-Yuzawa) stops at Doai for 30 minutes so riders can try the climb; on 26 September 2026 it arrived at 10:03 and left at 10:33.",
+   "keyNumbers": "462 steps (+24 = 486 to the gate); about 70 m (70.7 m) deep; about 10 min climb; underground platform opened 28 Sept 1967; 30-min stop by the Tanigawadake Mogura (down run only).",
+   "sources": [
+    "https://trafficnews.jp/post/43559",
+    "https://trafficnews.jp/post/66013",
+    "https://trafficnews.jp/post/122104",
+    "https://tetsudo-ch.com/13029351.html",
+    "https://timetables.jreast.co.jp/2610/train/175/177841.html",
+    "https://tabi-mag.jp/tanigawadakemogura/"
+   ],
+   "whySurprising": "At most stations getting off is the end of the trip. Here it is the start of a 10-minute climb, because one station is split 70 m apart vertically.",
+   "returningDetail": "A step counter on screen. At the start, 462 is a punishment; at the end tourists step off a special train and count the same steps for fun.",
+   "hook": "At this station, the exit is 462 steps up.",
+   "complication": "To double a single-track mountain railway, engineers dig a second tunnel far below the first, and the station's two directions end up 70 m apart. Do you build a new station, or put a platform in the tunnel and dig a staircase?",
+   "payoff": "They dig the staircase. Since 1967 passengers have climbed for 10 minutes to leave, and JR East now runs a train that waits 30 minutes so tourists can do it on purpose.",
+   "caveats": "English sources disagree on direction ('northbound'/'southbound'); use 'Niigata-bound'. State which step count you use (462 for the staircase, 486 to the gate). The 13.5 km tunnel length, the 1931 opening as a signal stop, and the claim that the shaft was first used for spoil removal were not independently checked. The 30-min stop applies only to the down train. The emotional payoff is light; it works best as a playful beat.",
+   "visualModels": "Vertical cutaway of the mountain showing the surface station, the long straight inclined staircase and the platform deep in the tunnel. Real map of Minakami and Mt Tanigawa on the Gunma–Niigata border. JR E129 local; verify the stock used for the Tanigawadake Mogura (E257 or other). A stick figure climbing with a step counter.",
+   "mergedFrom": [
+    "HIST-9"
+   ]
+  },
+  "research": [
+   {
+    "id": "HIST-9",
+    "title": "Japan's 'mole station': 462 steps to the platform",
+    "fact": "At Doai Station on the JR Joetsu Line (Minakami, Gunma), the down (Niigata-bound) platform is inside the 13.5 km Shin-Shimizu Tunnel, about 70.7 m below the station building. Passengers climb 462 steps, plus another 24 steps and a passage to the gate (486 in total), with no escalator or lift. It takes about 10 minutes. It is nicknamed 'Japan's No. 1 mole station'.",
+    "mechanism": "The Joetsu Line was single-track through the mountains on the Gunma–Niigata border. To double it, JNR bored a new, deeper tunnel (Shin-Shimizu) for down trains only, and left up trains on the original surface alignment. Doai's down platform had to go inside the new tunnel, linked to the surface building by an inclined shaft originally used to remove spoil and bring in materials. The two directions of the same station therefore sit 70 m apart vertically.",
+    "incident": "On 28 September 1967 the Shin-Shimizu Tunnel opened, the Joetsu Line became fully double-tracked, and Doai's underground down platform came into use. Doai itself had opened on 1 September 1931 as a signal stop. Today JR East runs a seasonal limited express, 'Tanigawadake Mogura' (Mt. Tanigawa Mole), that stops at Doai for 30 minutes so riders can try the climb.",
+    "sources": [
+     {
+      "url": "https://trafficnews.jp/post/43559",
+      "title": "Norimono News: Today in history, Japan's No. 1 mole station is born",
+      "says": "The down platform opened on 28 Sept 1967 when the Shin-Shimizu Tunnel opened and the whole line was double-tracked; 462 steps to the surface; about 10 minutes from platform to exit."
+     },
+     {
+      "url": "https://trafficnews.jp/post/66013",
+      "title": "Norimono News: a station 10 minutes from platform to exit",
+      "says": "The line was single-track at first; in the 1960s the Shin-Shimizu Tunnel (13,500 m) was built for down trains, creating an in-tunnel down platform while the up platform stayed on the surface; 462 steps; no escalators or lifts."
+     },
+     {
+      "url": "https://tetsudo-ch.com/13029351.html",
+      "title": "Tetsudo Channel: Tanigawadake trains 2026",
+      "says": "The down platform is inside the Shin-Shimizu Tunnel about 70.7 m below the station building; the gate is reached by 462 steps plus 24 steps and a passage (per search summary)."
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Doai_Station",
+      "title": "Wikipedia: Doai Station (lead only)",
+      "says": "Describes the underground platform and 462 steps; labels the underground platform 'northbound', which conflicts with some English travel sites."
+     },
+     {
+      "url": "https://trafficnews.jp/post/134344",
+      "title": "Norimono News: limited express stops long at mole station",
+      "says": "The limited express Tanigawadake Mogura stops at Doai for 30 minutes (per search summary)."
+     }
+    ],
+    "confidence": "high",
+    "storyAngle": "Hook: at this station, getting off the train is the easy part; the exit is 462 steps up. Complication: to double a mountain railway, engineers must dig a second tunnel far below the first, and the station is now split 70 m apart vertically. Choice: don't build a new station; put the platform in the tunnel and dig a staircase to the old one. Payoff: since 28 Sept 1967 travellers have climbed for 10 minutes to leave, and JR East now runs a special train so tourists can do it for fun.",
+    "conflicts": "Step count: 462 (tunnel staircase) or 486 (full route to the gate); say '462 steps' or 'nearly 500'. Depth: 70 m (tourism sites) or 70.7 m (Tetsudo Channel). Direction: Japanese sources say the underground platform is the down platform (Niigata-bound); English Wikipedia says 'northbound', while Ekitan and Tripadvisor English pages say 'southbound'. Use 'Niigata-bound'. No JR East primary source for the figures was found in this pass.",
+    "numbers": "462 steps (+24 = 486); about 70.7 m; about 10 min; Shin-Shimizu Tunnel 13,500 m; down platform opened 28 Sept 1967; station opened 1 Sept 1931 as a signal stop; 30-minute stop by the Tanigawadake Mogura.",
+    "visualModels": "A vertical cutaway of the mountain showing the surface station, the long straight inclined staircase and the platform deep in the tunnel. A real map of Minakami and Mt. Tanigawa on the Gunma–Niigata border. JR E129 local or E257 limited express. A stick figure climbing with a step counter."
+   }
+  ],
+  "factCheck": [
+   {
+    "id": "HIST-9",
+    "factVerdict": "confirmed",
+    "incidentVerdict": "confirmed",
+    "evidence": "Norimono News (post/66013 and post/122104): the line was single-track at first, and the Shin-Shimizu Tunnel was built for down trains. Its opening on 28 Sept 1967 completed the double-tracking, put the down platform inside the tunnel and left the up platform on the surface. The articles give 462 steps (486 in total to the gate), about 70 m deep, about 10 minutes to exit, and no escalators or lifts. Tetsudo Channel (via search) gives 70.7 m. A JR East timetable page for 'Tanigawadake Mogura' (Shinjuku–Echigo-Yuzawa, 26 Sept 2026) shows Doai arr. 10:03, dep. 10:33, a 30-minute stop. Tabi-mag notes the 30-minute stop applies to the down (Echigo-Yuzawa-bound) run only; the up 'Tanigawadake Loop' stopped for 19 minutes in 2024. I did not independently check the 1931 signal-stop opening date or the claim that the shaft was originally used to remove spoil.",
+    "sources": [
+     "https://trafficnews.jp/post/66013",
+     "https://trafficnews.jp/post/122104",
+     "https://tetsudo-ch.com/13029351.html",
+     "https://timetables.jreast.co.jp/2610/train/175/177841.html",
+     "https://tabi-mag.jp/tanigawadakemogura/"
+    ],
+    "numbersCheck": "462 (+24 = 486) steps: consistent; state which count is used. About 70 m (70.7 m): consistent. 28 Sept 1967: confirmed. The 13.5 km tunnel and 1 Sept 1931 opening were not independently checked. The 30-minute stop applies to the down train only."
+   }
+  ]
+ },
+ "H": {
+  "key": "H",
+  "rankedId": "HIST-6",
+  "ranked": {
+   "id": "HIST-6",
+   "title": "A ferry disaster dug the world's lowest railway",
+   "safeFact": "The Seikan Tunnel between Honshu and Hokkaido is 53.85 km long, 23.3 km of it under the Tsugaru Strait. Its track lies about 240 m below sea level and at least 100 m below the seabed, and Guinness lists it as the lowest railway line. It was the world's longest railway tunnel from 1988 until Switzerland's 57 km Gotthard Base Tunnel opened on 1 June 2016.",
+   "safeIncident": "On 26 September 1954 Typhoon No. 15 capsized the Seikan train ferry Toya Maru off Hakodate, killing 1,155 people (MLIT). The disaster pushed the tunnel plan forward. The main tunnel broke through on 10 March 1985, and the tunnel opened on 13 March 1988, ending 80 years of Seikan ferries. Dozens of workers died during construction; 34 is the commonly cited figure, from secondary sources.",
+   "keyNumbers": "53.85 km total, 23.3 km undersea; about 240 m below sea level, at least 100 m below the seabed; Toya Maru 26 Sept 1954, 1,155 dead (MLIT); breakthrough 10 Mar 1985; opened 13 Mar 1988; world record for 28 years; Gotthard 57 km, opened 1 Jun 2016.",
+   "sources": [
+    "https://www.jrhokkaido.co.jp/network/seikan/02.html",
+    "https://www.jrhokkaido.co.jp/network/seikan/03_01.html",
+    "https://www.guinnessworldrecords.com/world-records/62985-lowest-railway-line",
+    "http://www.guinnessworldrecords.com/world-records/longest-rail-tunnel",
+    "https://www.mlit.go.jp/jmat/monoshiri/judai/20s/20s_toya.htm",
+    "https://www.nippon.com/ja/japan-topics/today0313/",
+    "https://transportationhistory.org/2020/03/10/1985-the-worlds-second-longest-rail-tunnel-opens-between-honshu-and-hokkaido"
+   ],
+   "whySurprising": "The world's lowest railway exists because of one stormy night, and today's bullet trains pass 240 m under the strait where the ferry sank.",
+   "returningDetail": "The surface of the strait. At the start it is storm-churned water over a sinking ferry; at the end the same water is calm while a train passes silently 240 m beneath it.",
+   "hook": "The world's lowest railway exists because of one night in 1954.",
+   "complication": "A typhoon sinks the Toya Maru and more than a thousand people die, but the strait is deep and its rock is hard. Do you build better ships, or go 240 m down and dig under the sea?",
+   "payoff": "They dig. On 13 March 1988 trains run under the strait, the ferries stop after 80 years, and the tunnel holds the world record for 28 years.",
+   "caveats": "Sombre opening, so treat it respectfully. Use MLIT's 1,155 for the Toya Maru; don't mix it with typhoon-wide counts (1,361 or about 1,430). 34 worker deaths comes from secondary sources only. Omit Guinness's '2-minute photo stop': the undersea stations are closed. On the 'undersea' title, Seikan is longer overall, but the Channel Tunnel has the longer undersea section. The construction start dates were not checked, so avoid giving an exact span of years.",
+   "visualModels": "Real map of the Tsugaru Strait from Aomori to Hakodate with a vertical cutaway showing sea, seabed, and the tunnel dipping to -240 m. The Toya Maru train ferry. Hokkaido Shinkansen H5/E5 (green and white). A typhoon over Hakodate Bay.",
+   "mergedFrom": [
+    "HIST-6"
+   ]
+  },
+  "research": [
+   {
+    "id": "HIST-6",
+    "title": "A ferry disaster led to the world's lowest railway",
+    "fact": "The Seikan Tunnel runs between Honshu and Hokkaido. It is 53.85 km long, with 23.3 km under the Tsugaru Strait, and its track lies about 240 m below sea level and about 100 m below the seabed. Guinness lists it under 'lowest railway line'. It was the world's longest railway tunnel from 1988 until Switzerland's Gotthard Base Tunnel (57 km) opened on 1 June 2016, and it is now second.",
+    "mechanism": "Going deep under the strait put the bore in rock far enough below the seabed to tunnel through. The deep, fixed link replaced weather-exposed train ferries across a strait known for violent storms.",
+    "incident": "On 26 September 1954, Typhoon No. 15 capsized the Seikan train ferry Toya Maru off Hakodate, with about 1,155 dead or missing. It was Japan's worst maritime disaster, and it pushed the tunnel plan forward. The main tunnel broke through on 10 March 1985. The tunnel opened on 13 March 1988, ending 80 years of Seikan ferries. 34 workers died during construction.",
+    "sources": [
+     {
+      "url": "https://www.nippon.com/ja/japan-topics/today0313/",
+      "title": "Nippon.com (JA): Today in history, 13 March",
+      "says": "The Seikan Tunnel opened on 13 March 1988; 53.85 km total and 23.30 km undersea; the world's longest undersea tunnel until the Channel Tunnel; the Seikan ferries ended after 80 years."
+     },
+     {
+      "url": "https://www.guinnessworldrecords.com/world-records/62985-lowest-railway-line",
+      "title": "Guinness: Lowest railway line",
+      "says": "The Seikan Tunnel under the Tsugaru Strait reaches 240 m below sea level; 53.85 km long; compared with the Channel Tunnel at an average of 45 m below the sea floor."
+     },
+     {
+      "url": "http://www.guinnessworldrecords.com/world-records/longest-rail-tunnel",
+      "title": "Guinness: Longest rail tunnel",
+      "says": "Gotthard Base Tunnel, 57 km, holds the record; excavation completed 15 Oct 2010; opened 1 June 2016."
+     },
+     {
+      "url": "https://trafficnews.jp/post/43496",
+      "title": "Norimono News: Toya Maru, the disaster that triggered the Seikan Tunnel",
+      "says": "The Toya Maru sinking was Japan's worst maritime disaster and the trigger for the Seikan Tunnel (per search summary)."
+     },
+     {
+      "url": "https://www.nippon.com/ja/japan-topics/today0926/",
+      "title": "Nippon.com (JA): Today in history, 26 September",
+      "says": "Gives 1,155 dead or missing for the Toya Maru (per search summary)."
+     },
+     {
+      "url": "https://ds.data.jma.go.jp/stats/data/bosai/report/1954/19540924/19540924.html",
+      "title": "JMA: Toya Maru typhoon record",
+      "says": "Gives 1,139 deaths among the Toya Maru's passengers and crew (per search summary)."
+     },
+     {
+      "url": "https://en.wikipedia.com/wiki/Seikan_tunnel",
+      "title": "Wikipedia: Seikan Tunnel (lead only)",
+      "says": "Main tunnel breakthrough on 10 March 1985; 34 workers killed; track about 100 m below the seabed and 240 m below sea level."
+     }
+    ],
+    "confidence": "high",
+    "storyAngle": "Hook: the world's lowest railway exists because of one night in 1954. Complication: a typhoon sinks the train ferry Toya Maru and more than a thousand people die, but the strait is deep and its geology hard. Choice: don't build a better ship; go 240 m down and dig under the sea for more than 20 years. Payoff: on 13 March 1988 trains cross under the strait, the ferries stop after 80 years, and the tunnel held the world record for 28 years.",
+    "conflicts": "Toya Maru toll: 1,155 dead or missing (nippon.com JA, Bunshun), 1,139 passengers and crew (JMA), or about 1,430 including four other ships the same night (Hokkaido Shimbun). Say 'more than 1,100' or specify. Which is the 'longest undersea tunnel': Seikan by total length (53.85 km against the Channel Tunnel's about 50.5 km), but the Channel Tunnel has the longer undersea section (about 38 km against 23.3 km). Nippon.com JA says Seikan held the undersea title only until the Channel Tunnel opened. Guinness's 'lowest railway' page says trains stop mid-tunnel for 2 minutes for photos; this looks outdated (the undersea stations later closed, which I did not verify here). Worker deaths: 33 (Time, mid-construction) or 34.",
+    "numbers": "53.85 km; 23.3 km undersea; 240 m below sea level; about 100 m below seabed; Toya Maru 26 Sept 1954; breakthrough 10 Mar 1985; opened 13 Mar 1988; 34 worker deaths; Gotthard 57 km opened 1 June 2016.",
+    "visualModels": "A real map of the Tsugaru Strait (Aomori to Hakodate) with a vertical-profile cutaway: sea, seabed, tunnel dip to −240 m. The Toya Maru train ferry. Today's Hokkaido Shinkansen H5/E5 (green and white). A typhoon over Hakodate Bay."
+   }
+  ],
+  "factCheck": [
+   {
+    "id": "HIST-6",
+    "factVerdict": "confirmed",
+    "incidentVerdict": "corrected",
+    "evidence": "JR Hokkaido (official) gives a total length of 53.85 km, 23.3 km under the sea, maximum water depth 140 m and minimum cover below the seabed 100 m. Guinness 'lowest railway line' gives 240 m below sea level and 53.85 km, with the tunnel opening on 13 Mar 1988. That Guinness page also says trains stop mid-tunnel for two minutes for photos. This is outdated: the undersea stations are closed, so don't use it. Guinness 'longest rail tunnel' gives Gotthard at 57 km, opened 1 June 2016. MLIT's maritime-accident page gives Toya Maru deaths as 1,041 passengers + 73 crew + 41 others = 1,155. The JMA disaster record covers the whole typhoon, and Hokkaido Shimbun gives about 1,430 including four cargo ships. JR Hokkaido's timeline lists Toya Maru (Sept 1954), main tunnel fully holed through (March 1985) and completion (Nov 1987). Transportationhistory.org and Structurae give the breakthrough as 10 Mar 1985. Nippon.com JA says the ferries ended after 80 years. Correction: the 34 construction deaths appear only in Wikipedia, mirrors and a Japan Times reader letter. I found no JR Hokkaido or JRTT figure, so hedge it.",
+    "sources": [
+     "https://www.jrhokkaido.co.jp/network/seikan/02.html",
+     "https://www.jrhokkaido.co.jp/network/seikan/03_01.html",
+     "https://www.guinnessworldrecords.com/world-records/62985-lowest-railway-line",
+     "http://www.guinnessworldrecords.com/world-records/longest-rail-tunnel",
+     "https://www.mlit.go.jp/jmat/monoshiri/judai/20s/20s_toya.htm",
+     "https://www.nippon.com/ja/japan-topics/today0313/",
+     "https://transportationhistory.org/2020/03/10/1985-the-worlds-second-longest-rail-tunnel-opens-between-honshu-and-hokkaido",
+     "https://www.japantimes.co.jp/opinion/2016/04/01/reader-mail/trains-tragic-roots-future-promise"
+    ],
+    "numbersCheck": "53.85 km, 23.3 km, 240 m and 100 m: confirmed. Toya Maru 1,155 is confirmed by MLIT and counts deaths, so 'dead or missing' is acceptable. Do not mix it with 1,361 or 1,430, which are typhoon-wide counts. 10 Mar 1985 and 13 Mar 1988: confirmed. 34 worker deaths: secondary sources only. Gotthard 57 km, 1 June 2016: confirmed. 'Longest 1988–2016' = 28 years: correct.",
+    "correctedIncident": "On 26 September 1954 Typhoon No. 15 capsized the Seikan train ferry Toya Maru off Hakodate, killing 1,155 people (MLIT). This pushed the tunnel plan forward. The main tunnel broke through on 10 March 1985, and the tunnel opened on 13 March 1988, ending 80 years of Seikan ferries. Dozens of workers died during construction; 34 is the commonly cited figure, from secondary sources."
+   }
+  ]
+ },
+ "I": {
+  "key": "I",
+  "rankedId": "CULT-2+HIST-11",
+  "ranked": {
+   "id": "CULT-2+HIST-11",
+   "title": "Tama, the calico cat who became stationmaster of a dying line",
+   "safeFact": "A calico cat named Tama was appointed stationmaster of the unstaffed Kishi Station on Wakayama Electric Railway's Kishigawa Line on 5 January 2007. She was the first cat stationmaster at a Japanese private railway, and she was paid in cat food. The line had been heading for closure after Nankai filed to abandon it in 2004. After Tama became famous, annual ridership rose from under 2 million to over 2.2 million (MLIT). A Kansai University economist estimated her first-year economic effect at about ¥1.1 billion.",
+   "safeIncident": "On 1 April 2006, at the new operator's opening ceremony, the wife of the shopkeeper next to Kishi Station stopped President Mitsunobu Kojima: the station cats' shelter had to be cleared away. Kojima made Tama stationmaster (appointed 5 January 2007), partly as a way to keep her at the station. She was promoted to 'super stationmaster' in 2008 and acting president in 2013. She died on 22 June 2015, aged 16. About 3,000 people attended her Shinto-style funeral at Kishi on 28 June 2015, where Kojima called her a savior and a goddess.",
+   "keyNumbers": "New operator took over 1 Apr 2006; appointed 5 Jan 2007; ridership from under 2.0 million to over 2.2 million a year; about ¥1.1 billion (first-year estimate); died 22 Jun 2015 aged 16; about 3,000 at the funeral on 28 Jun 2015.",
+   "sources": [
+    "https://www.mlit.go.jp/kohoshi/book/133/book133/pageindices/index20.html",
+    "https://www.mlit.go.jp/hakusyo/mlit/h20/hakusho/h21/html/k113d000.html",
+    "https://www.afpbb.com/articles/-/2525187",
+    "https://toyokeizai.net/articles/print-tbt/76257",
+    "https://www.fun-japan.jp/jp/articles/12948",
+    "https://news.mynavi.jp/article/20140604-a187/",
+    "https://ktar.com/world-news/cat-stationmaster-tama-mourned-in-japan-elevated-as-goddess",
+    "https://toyokeizai.net/articles/-/128146?display=b",
+    "https://mb.com.ph/2026/01/17/yontama-becomes-new-stationmaster-cat-at-kishi-station"
+   ],
+   "whySurprising": "A railway on the edge of closure gave a cat a job title, and the cat may have helped save the line.",
+   "returningDetail": "The tiny stationmaster's cap. At the start it is a joke prop on a stray; at the end it rests at her funeral altar, and a new cat wears one at Kishi today.",
+   "hook": "A dying railway line hired a cat as stationmaster.",
+   "complication": "The line has just been rescued, its stations are being left unstaffed to save money, and on opening day the station cats are being evicted. What does a railway president do with a cat on a public platform?",
+   "payoff": "He gives her a cap and a title. Tourists flood in, ridership climbs back above 2.2 million a year, and in 2015 thousands mourn her as a goddess.",
+   "caveats": "The ¥1.1 billion is 11億円, not 11 billion. It is a first-year (2007) estimate per AFP and the MLIT white paper; AP's 'during her tenure' is looser. Drop '+17% in January 2007' (Wikipedia only). Sources disagree on why the shelter had to go (public road vs land becoming public land); say 'had to be cleared'. Her 2013 title also varies. Successors: Nitama died on 20 November 2025, and Yontama became Kishi stationmaster in January 2026, so don't call Nitama current. The August 2010 cat-face station rebuild is unverified. The story is already well known abroad, so the surprise is moderate; its strength is the clean emotional payoff.",
+   "visualModels": "Real map of the Kishigawa Line from Wakayama Station to Kishi. Tama Densha themed train (believed 2270 series; verify). Kishi Station's cat-face building (verify date). Calico cat in a stationmaster's cap. Small two-car local train.",
+   "mergedFrom": [
+    "CULT-2",
+    "HIST-11"
+   ]
+  },
+  "research": [
+   {
+    "id": "CULT-2",
+    "title": "Tama, the calico cat who became a stationmaster",
+    "fact": "A calico cat named Tama was appointed stationmaster of Kishi Station on Wakayama Electric Railway's Kishigawa Line on 5 January 2007. She was the first cat stationmaster at a private railway. The line had been about to close, and her fame helped turn it into a tourist line.",
+    "mechanism": "Nankai Electric Railway moved to abandon the loss-making line; the MLIT white paper column dates the abandonment filing to Heisei 16 (2004). Residents campaigned, and local governments backed a new operator. Okayama Electric Tramway (Ryobi Group) set up Wakayama Electric Railway, which took over on 1 April 2006 and left stations unstaffed to save money. The cats kept by the shop next to Kishi Station lost their shelter site. President Mitsunobu Kojima made Tama stationmaster, a 'beckoning cat' idea and a way to keep her at the station. The story drew national media and tourists. Ridership rose from under 2 million a year to more than 2.2 million. Kansai University's Prof. Miyamoto Katsuhiro estimated her first year's economic ripple effect at about ¥1.1 billion.",
+    "incident": "1 April 2006, at the new company's opening ceremony: the shopkeeper's wife stopped the president as he was leaving: 'Shachō-san, it's terrible! Tama, Tama!' The cat shelter had to be vacated. Tama was appointed on 5 January 2007. She later became 'Super Stationmaster' (2008) and acting president (2013). She died on 22 June 2015, aged 16. At her Shinto-style funeral at Kishi Station on 28 June 2015, Kojima said: 'Tama-chan really emerged like a savior, a goddess.'",
+    "sources": [
+     {
+      "url": "https://toyokeizai.net/articles/print-tbt/76257",
+      "title": "Toyo Keizai: How Did Tama Become Such a Huge Star?",
+      "says": "Tama was the pet of Kishi Station's kiosk owner. President Mitsunobu Kojima came up with the stationmaster idea (beckoning cat) after the company decided to unstaff stations. She officially took the post on 5 January 2007, the first private-railway cat stationmaster. Promotions: Super Stationmaster 2008, acting president 2013, ultra-stationmaster 2014. She died 22 June aged 16, and the funeral was 28 June with eulogies from the governor and mayors."
+     },
+     {
+      "url": "https://www.fun-japan.jp/jp/articles/12948",
+      "title": "FUN! JAPAN: たま駅長物語",
+      "says": "The cat shelter beside Kishi Station had to be vacated when the line changed hands. At Wakayama Dentetsu's opening ceremony on 1 April 2006 the shopkeeper's wife stopped the president ('社長さん、社長さん、大変です。たまが、たまが！'). Appointed 5 January 2007."
+     },
+     {
+      "url": "https://www.mlit.go.jp/kohoshi/book/133/book133/pageindices/index20.html",
+      "title": "MLIT 国土交通 No.133",
+      "says": "From a search snippet: annual passengers, which had fallen below 2 million, rose to more than 2.2 million, helped by Tama's draw (年間200万人を切っていた乗客数は220万人以上に増加)."
+     },
+     {
+      "url": "https://www.mlit.go.jp/hakusyo/mlit/h20/hakusho/h21/html/k113d000.html",
+      "title": "MLIT White Paper column: 和歌山電鐵貴志川線のたま駅長",
+      "says": "The text came back garbled. As reconstructed: years of falling ridership forced an abandonment filing in Heisei 16-9 (September 2004); local cooperation saved the line under the new Wakayama Electric Railway; a study estimated the one-year economic ripple effect at ¥1.1 billion (11億円)."
+     },
+     {
+      "url": "https://ktar.com/world-news/cat-stationmaster-tama-mourned-in-japan-elevated-as-goddess",
+      "title": "AP (Mari Yamaguchi) via KTAR, 28 June 2015",
+      "says": "Shinto-style funeral at Kishi station. 'Thousands' of fans came. The line was near-bankrupt and the station unmanned before Tama. Kojima: making her stationmaster was at first a way to keep her at the station; 'Tama-chan really emerged like a savior, a goddess.' He estimated she contributed ¥1.1 billion during her tenure."
+     }
+    ],
+    "confidence": "high",
+    "storyAngle": "Hook: a railway hired a cat as stationmaster, and it may have helped save the line. Complication: a dying line has been handed to a new owner, the stations are being left unstaffed, and on opening day a shopkeeper's wife runs up because the station cats are being evicted. The president must decide what to do with a cat on a public platform. Payoff: he gives her a hat and a title, tourists flood in, ridership climbs back above 2.2 million, and in 2015 she is mourned as a goddess.",
+    "conflicts": "Economic effect: MLIT credits Miyamoto's estimate of ¥1.1bn for her FIRST YEAR; AP quotes Kojima saying ¥1.1bn over her whole tenure. One fetched summary of FUN! JAPAN gave '11 billion yen', a misreading of 11億円 (¥1.1bn). Ridership: MLIT says 'under 2.0m to over 2.2m'; an unsourced search summary gave 1.92m (FY2005) to 2.27m (FY2014), with no original found. Eviction details: FUN! JAPAN says the site was becoming public land of the former Kishigawa town; another summary says the shelter sat on a public road and the city ordered it removed. A Japan Travel page dates 'Super Station Master' to January 2008; that is a promotion, not the appointment. Funeral crowd: AP says 'thousands'; '3,000+' appears in other outlets I did not open. The Nankai filing date comes from garbled MLIT text read as Heisei 16 (2004).",
+    "numbers": "Takeover 1 Apr 2006; appointed 5 Jan 2007; ~¥1.1bn estimated effect; passengers <2.0m to >2.2m a year; died 22 Jun 2015 aged 16; funeral 28 Jun 2015; Nitama successor (appointed 2012 to Itakiso, per Toyo Keizai).",
+    "visualModels": "Map of the Kishigawa Line from Wakayama Station to Kishi in Wakayama Prefecture. The 'Tama Densha' themed train (MLIT text suggests it began March 2009; verify the car type, believed 2270 series). Kishi Station's cat-face station building (rebuilt c.2010, verify). The stationmaster cap."
+   },
+   {
+    "id": "HIST-11",
+    "title": "The cat that became a railway stationmaster",
+    "fact": "Tama, a calico cat, was appointed stationmaster of the unstaffed Kishi Station on Wakayama Electric Railway's Kishigawa Line on 5 January 2007. She was paid in cat food. Ridership rose about 17% in January 2007 against a year earlier, and a Kansai University economist estimated her local economic effect at about ¥1.1 billion.",
+    "mechanism": "The Kishigawa Line was on the verge of closure after Nankai Electric Railway decided to abandon it. Okayama Electric Tramway (Ryobi Group) set up a subsidiary, Wakayama Electric Railway, which took over from 1 April 2006. Kishi had lost its staff. Making the station cat an official stationmaster cost almost nothing and drew national publicity and tourists who came to ride the line.",
+    "incident": "5 January 2007: Tama received her appointment. She was promoted to 'super stationmaster' in 2008 and 'acting president' in 2013. In August 2010 Kishi Station was rebuilt in the shape of a cat's face. She died on 22 June 2015, aged 16. About 3,000 people attended the company funeral on 28 June 2015, and she was named 'honorary eternal stationmaster'. Her successor Nitama had been revealed on 5 January 2012.",
+    "sources": [
+     {
+      "url": "https://en.wikipedia.org/wiki/Tama_(cat)",
+      "title": "Wikipedia: Tama (cat) (lead only)",
+      "says": "Appointed 5 Jan 2007 (cites Japan Probe, 14 Jan 2007); paid in cat food; ridership +17% in Jan 2007; ¥1.1bn estimate (AFP, Oct 2008); station rebuilt as a cat face in Aug 2010; died 22 June 2015 aged 16 (Sankei West); about 3,000 at funeral (Guardian); successor Nitama."
+     },
+     {
+      "url": "https://www.japantimes.co.jp/news/2008/10/04/national/feline-stationmaster-boosts-local-economy/",
+      "title": "Japan Times/Kyodo: Feline stationmaster boosts local economy (4 Oct 2008)",
+      "says": "Professor Katsuhiro Miyamoto of Kansai University estimated the mascot's economic impact on the area over one year at ¥1.1 billion (per search summary; direct fetch paywalled)."
+     },
+     {
+      "url": "https://dic.nicovideo.jp/a/%E5%92%8C%E6%AD%8C%E5%B1%B1%E9%9B%BB%E9%90%B5",
+      "title": "Nico Nico Encyclopedia: Wakayama Electric Railway (lead)",
+      "says": "Nankai announced it would abandon the line, Okayama Electric Tramway stepped in, and its subsidiary has run it since 1 April 2006 (per search summary)."
+     },
+     {
+      "url": "https://www.npr.org/sections/thetwo-way/2015/06/25/417440765/tama-the-cat-that-saved-a-japanese-train-station-dies",
+      "title": "NPR: Tama, the cat that saved a Japanese train station, dies (25 June 2015)",
+      "says": "Headline confirms the June 2015 death and the 'saved the station' framing (direct fetch failed with 503)."
+     }
+    ],
+    "confidence": "medium",
+    "storyAngle": "Hook: a dying railway line was rescued by a cat with a stationmaster's hat. Complication: the line is about to be abandoned and the station has no staff and no money. Choice: the new president makes the station cat the stationmaster, half as a joke and half as an excuse to keep her. Payoff: riders come back, the station is rebuilt as a cat's face, and about 3,000 people attend her funeral. It is a light, warm 'places' fact.",
+    "conflicts": "The ¥1.1bn estimate comes from one economist's 2008 study. Some accounts treat it as the effect in 2007 alone, others as her career total. The 17% ridership figure is uncited in Wikipedia. Japanese sources confirm 'January 2007' but not the exact day (5 Jan comes from Wikipedia citing Japan Probe). The president (Mitsunobu Kojima) said the appointment was partly an excuse to keep the cat at the station. Several English sources found are secondary blogs; Kyodo/Japan Times is the strongest.",
+    "numbers": "Appointed 5 Jan 2007; +17% riders Jan 2007; about ¥1.1bn (2008 estimate); station rebuilt Aug 2010; died 22 June 2015 aged 16; about 3,000 at funeral on 28 June 2015; operator took over 1 Apr 2006.",
+    "visualModels": "Kishi Station's cat-face roof building (with ear-shaped dormers). A calico cat in a stationmaster's cap. A real map of Wakayama and the Kishigawa Line from Wakayama Station to Kishi. A small two-car local train."
+   }
+  ],
+  "factCheck": [
+   {
+    "id": "CULT-2",
+    "factVerdict": "confirmed",
+    "incidentVerdict": "confirmed",
+    "evidence": "MLIT magazine No.133 (fetched): 'Japan's first cat stationmaster at a private railway' (日本の民営鉄道では初となる猫の駅長); ridership '年間200万人を切っていた乗客数は220万人以上に増加'; Tama died 22 June 2015 (平成27年6月22日), named honorary permanent stationmaster on 28 June. MLIT white paper column (fetched, garbled): abandonment filing 平成16年9月 (Sept 2004); one-year (1年間) economic ripple effect ¥1.1bn (11億円). A search summary of MLIT and prefecture documents adds that Nankai announced its withdrawal in August 2004 and filed in September 2004. AFPBB, 5 Oct 2008 (fetched): ¥1.1bn effect for 2007, Tama's first year; Kansai Univ. Prof. Miyamoto Katsuhiro quoted; ridership 55,000 above the expected figure; publicity worth ¥280m. Note that AFP does not explicitly name Miyamoto as the author of the ¥1.1bn figure. Toyo Keizai (fetched): appointed 5 Jan 2007; Super Stationmaster 2008; 'acting president' 2013; ultra-stationmaster 2014; died 22 June aged 16; funeral 28 June. FUN! JAPAN (fetched): incident at the 1 April 2006 opening ceremony; the shopkeeper's wife called '社長さん、社長さん、大変です。たまが、たまが！'; the shelter site was becoming public land of former Kishigawa town. Independent corroboration: Mynavi, 4 June 2014 (fetched), quoting Wakayama Electric Railway's Takezoe: the shop had put the cat shelter on a public road, the city ordered it removed, and opening day was 'just the eviction day'. AP via KTAR/Inquirer (search summary): funeral on Sunday 28 June 2015; Kojima: 'Tama-chan really emerged like a savior, a goddess'; ¥1.1bn credited.",
+    "sources": [
+     "https://www.mlit.go.jp/kohoshi/book/133/book133/pageindices/index20.html",
+     "https://www.mlit.go.jp/hakusyo/mlit/h20/hakusho/h21/html/k113d000.html",
+     "https://www.afpbb.com/articles/-/2525187",
+     "https://toyokeizai.net/articles/print-tbt/76257",
+     "https://www.fun-japan.jp/jp/articles/12948",
+     "https://news.mynavi.jp/article/20140604-a187/",
+     "https://ktar.com/world-news/cat-stationmaster-tama-mourned-in-japan-elevated-as-goddess",
+     "https://en.wikipedia.org/wiki/Tama_(cat)"
+    ],
+    "numbersCheck": "¥1.1bn (11億円), NOT 11 billion. It is the 2007 (first-year) estimate per AFP and the MLIT 白書 '1年間'; AP's 'during her tenure' is a looser restatement. Nankai: withdrawal announced Aug 2004, filing Sept 2004. Takeover 1 Apr 2006: confirmed (FUN! JAPAN, Mynavi). Ridership <2.0m to >2.2m: confirmed (MLIT). The 1.92m/2.27m figures remain unsourced. Age 16 at death fits a 29 Apr 1999 birth (Wikipedia). Funeral attendance: 'thousands' (AP), ~3,000 (Guardian title via Wikipedia). Eviction reason conflict: public road ordered removed by the city (Mynavi, company source) vs land becoming public land of Kishigawa town (FUN! JAPAN). 2013 title conflict: 'acting president' (Toyo Keizai) vs 'Honorary President for life' (en.wikipedia)."
+   },
+   {
+    "id": "HIST-11",
+    "factVerdict": "corrected",
+    "incidentVerdict": "confirmed",
+    "evidence": "Several Japanese sources confirm appointment on 5 Jan 2007 (Heisei 19) at Kishi Station, Wakayama Electric Railway. An MLIT case-study PDF (search summary) says annual Kishigawa Line ridership rose from under 2 million to over 2.2 million. I could not verify the +17% January-2007 figure beyond Wikipedia. The ¥1.1bn estimate is attributed to Kansai University's Prof. Katsuhiro Miyamoto via a Kyodo/Japan Times headline (paywalled). I found no Kansai University release, so attribute it. Toyo Keizai and other Japanese reports: super stationmaster in 2008, then executive officer and acting president in 2013, and 'Ultra stationmaster' over all 14 stations in 2014. She died on 22 June 2015 aged 16 (acute heart failure), and the company funeral at Kishi on 28 June drew about 3,000 people. President Kojima named her honorary eternal stationmaster. She was enshrined on 11 Aug 2015, and Nitama took over Kishi as 'Tama II'. New context: Nitama died on 20 Nov 2025, and a successor, Yontama, became Kishi stationmaster in January 2026, so don't call Nitama the current stationmaster. Wakayama Electric took over from Nankai on 1 Apr 2006; I checked this only via secondary sources.",
+    "sources": [
+     "https://toyokeizai.net/articles/-/128146?display=b",
+     "https://news.livedoor.com/article/detail/10273587/",
+     "https://www.mlit.go.jp/common/000056279.pdf",
+     "https://www.japantimes.co.jp/news/2008/10/04/national/feline-stationmaster-boosts-local-economy/",
+     "https://mb.com.ph/2026/01/17/yontama-becomes-new-stationmaster-cat-at-kishi-station",
+     "https://en.wikipedia.org/wiki/Tama_(cat)"
+    ],
+    "numbersCheck": "5 Jan 2007, 22 June 2015 at 16, 28 June 2015 funeral, about 3,000 mourners: confirmed. +17% (Jan 2007): Wikipedia only. ¥1.1bn: headline-level only, from a single 2008 estimate. MLIT gives annual riders rising from under 2.0M to over 2.2M. I did not independently check the Aug 2010 station rebuild or the 5 Jan 2012 Nitama reveal.",
+    "correctedFact": "Tama, a calico cat, was made stationmaster of the unstaffed Kishi Station on Wakayama Electric Railway's Kishigawa Line on 5 January 2007, paid in cat food. Riders and tourists followed: the line's annual ridership climbed from under 2 million to over 2.2 million (MLIT case study). A Kansai University economist put her local economic effect at about ¥1.1 billion (2008 estimate, attributed)."
+   }
+  ]
+ },
+ "K": {
+  "key": "K",
+  "rankedId": "PUNC-5",
+  "ranked": {
+   "id": "PUNC-5",
+   "title": "The driver who left the cab for 3 minutes so his train wouldn't be late",
+   "safeFact": "Japanese rules require a licensed driver at a Shinkansen's controls. A driver who falls ill must call the control centre, and if no licensed substitute is aboard, the train must stop. Running without a driver breaches an MLIT ordinance.",
+   "safeIncident": "Sunday 16 May 2021, about 8:14 a.m., Hikari 633 (N700S, Tokyo 7:33 to Shin-Osaka 10:27), between Atami and Mishima. The driver, 36, had stomach pain, called the conductor to the cab and, after passing Atami, left for about 3 minutes to use a toilet. That left the unlicensed conductor in the cab at about 150 km/h, with about 160 passengers aboard. It came to light because he had to report to dispatch that the train passed Mishima about 1 minute late. JR Central disclosed the incident on 20 May 2021 and reported it to MLIT. A JR Central spokesperson told media he hadn't wanted to stop and delay the train.",
+   "keyNumbers": "About 3 min out of the cab; about 150 km/h; about 160 passengers; about 1 min late passing Mishima; driver aged 36; 16 May 2021 at 08:14; disclosed 20 May 2021.",
+   "sources": [
+    "https://jr-central.co.jp/news/release/_pdf/000041076.pdf",
+    "https://www.tokyo-np.co.jp/article/105508",
+    "https://www.cbsnews.com/amp/news/japan-bullet-train-high-speed-bathroom-break-lands-driver-in-hot-water",
+    "https://www.cnn.co.jp/travel/35171140.html",
+    "https://soranews24.com/2021/05/22/shinkansen-driver-disciplined-for-taking-poop-break-while-train-was-going-150-kilometers-an-hour/"
+   ],
+   "whySurprising": "A driver broke the law to avoid a delay, and the delay he tried to avoid, a single minute, is what exposed him.",
+   "returningDetail": "The '+1 min' next to Mishima on the dispatcher's board. At first it is a trivial blip; at the end it is the clue that gave him away.",
+   "hook": "A bullet train at 150 km/h, and nobody qualified at the controls.",
+   "complication": "The driver is in agony, and the rule says stop the train, which means delaying 160 passengers. He chooses the clock over the rule.",
+   "payoff": "The minute he tried to save is what gave him away: he had to report passing Mishima 60 seconds late.",
+   "caveats": "Attribute the motive to a JR Central spokesperson as quoted by CBS and CNN Japan; it is not in the release, and AFP is not the source. The train passed through Mishima without stopping. Keep the humour gentle, since it was a medical emergency, and do not name or depict a likeness of the driver. ATC speed control stayed active, so don't overstate the danger beyond the rule breach. Some reports say the conductor touched nothing.",
+   "visualModels": "N700S 16-car Hikari and an N700S cab interior. Real map of Odawara, Atami (Tanna tunnel area) and Mishima in Shizuoka. Dispatcher passing-time board. A clock at 08:14.",
+   "mergedFrom": [
+    "PUNC-5"
+   ]
+  },
+  "research": [
+   {
+    "id": "PUNC-5",
+    "title": "The driver who left the cab for 3 minutes, so his train wouldn't be late",
+    "fact": "Japanese rules require a Shinkansen to have a licensed driver at the controls. A driver who falls ill must call the control center, and if no licensed substitute is aboard, the train must stop.",
+    "mechanism": "Running without a driver breaks a Ministry of Land, Infrastructure, Transport and Tourism (MLIT) ordinance. The system notices tiny delays: the driver had to report to dispatch that his train passed Mishima about 1 minute late, and questioning about that minute exposed the breach. ATC speed control keeps the train within limits, but rules still require a human driver.",
+    "incident": "Sunday 16 May 2021, about 8:14 a.m., Hikari 633 (an N700S, Tokyo 7:33 to Shin-Osaka 10:27), between Atami and Mishima. With stomach pain, the driver summoned the conductor before Odawara. After passing Atami he left the cab for about 3 minutes at about 150 km/h with about 160 passengers aboard, leaving the unlicensed conductor in the cab. AFP reported he 'didn't want to cause a delay by stopping the train'. JR Central disclosed it on 20 May 2021 and reported it to MLIT.",
+    "sources": [
+     {
+      "url": "https://jr-central.co.jp/news/release/_pdf/000041076.pdf",
+      "title": "JR Central press release, 令和3年5月20日: 東海道新幹線における運転士の運転室一時離れについて",
+      "says": "16 May 2021 about 8:14, between Atami and Mishima, Hikari 633 (N700S, Tokyo 7:33 to Shin-Osaka 10:27). The driver felt stomach pain before Odawara, called the conductor, and after passing Atami left the cab for about 3 minutes. It came to light when the driver reported passing Mishima about 1 minute late. About 160 passengers, speed about 150 km/h."
+     },
+     {
+      "url": "https://www.tokyo-np.co.jp/article/105508",
+      "title": "Tokyo Shimbun, 20 May 2021",
+      "says": "The driver could not hold on, and the conductor turned out to have no driving licence. Running without a driver violated an MLIT ordinance and was reported to the ministry."
+     },
+     {
+      "url": "https://soranews24.com/2021/05/22/shinkansen-driver-disciplined-for-taking-poop-break-while-train-was-going-150-kilometers-an-hour/",
+      "title": "SoraNews24, 22 May 2021 (citing NHK News Web)",
+      "says": "Procedure: an ill driver must inform central control, and if no licensed replacement is aboard, the train must stop."
+     },
+     {
+      "url": "https://newsinfo.inquirer.net/?p=1434780",
+      "title": "Inquirer (AFP), May 2021",
+      "says": "Per search results, quotes the driver as saying he 'didn't want to cause a delay by stopping the train'. Page not opened directly."
+     }
+    ],
+    "confidence": "high",
+    "storyAngle": "Hook: a bullet train at 150 km/h with nobody qualified at the controls. Complication: the driver is in agony, and stopping means delaying 160 passengers; he chooses the minute over the rule. Payoff: the very minute he tried to save is what gave him away, because he had to report passing Mishima 60 seconds late.",
+    "numbers": "About 3 min away from the cab. About 150 km/h. About 160 passengers. About 1 min late at Mishima. Driver aged 36 (per news reports). Hikari 633, N700S. Event 16 May 2021 08:14, disclosed 20 May 2021.",
+    "conflicts": "Coverage dates vary: the incident was 16 May, but many outlets report 20-21 May, the disclosure date. The delay-avoidance motive appears in AFP/Independent coverage but not in JR Central's release or the Tokyo Shimbun excerpt. One Chinese-media report claimed he drove on to Nagoya; this conflicts with JR Central and is not used. Some reports describe the conductor as 'not touching anything'.",
+    "visualModels": "N700S Hikari, 16 cars. N700S driver's cab interior. Real map: Tokaido Shinkansen Odawara, Atami (Tanna Tunnel area) and Mishima in Shizuoka. A clock showing 08:14."
+   }
+  ],
+  "factCheck": [
+   {
+    "id": "PUNC-5",
+    "factVerdict": "confirmed",
+    "incidentVerdict": "confirmed",
+    "evidence": "INCIDENT: I extracted the text of JR Central's own release (令和3年5月20日) myself. It gives: 令和3年5月16日(日) 8時14分頃, 熱海駅～三島駅間, ひかり633号 N700S (東京7:33発、新大阪10:27着). The driver felt stomach pain before Odawara and called the conductor to the cab. The conductor arrived after the train passed Atami, and the driver left the cab for about 3 minutes to use a passenger-cabin toilet. It came to light when the driver reported to the dispatch center that the train passed Mishima about 1 minute late (「三島駅の通過が約１分遅れたと指令所に報告」). About 160 passengers were aboard, and the speed was about 150 km/h. Tokyo Shimbun: the driver was 36, the conductor had no driving licence, and running without a driver violates an MLIT ordinance, so the case was reported to the ministry. MOTIVE: CBS quotes JR Central spokesperson Ryumon Hashimoto saying the driver 'didn't want to stop and slow down the train', and CNN Japan quotes 「遅れを起こしたくなかった」. The motive is attested by JR Central via media, not in the release. FACT: SoraNews, citing NHK News Web, says an ill driver must inform central control, and that without a licensed replacement the train must stop. Tokyo Shimbun confirms the ordinance breach.",
+    "sources": [
+     "https://jr-central.co.jp/news/release/_pdf/000041076.pdf",
+     "https://www.tokyo-np.co.jp/article/105508",
+     "https://www.cbsnews.com/amp/news/japan-bullet-train-high-speed-bathroom-break-lands-driver-in-hot-water",
+     "https://www.cnn.co.jp/travel/35171140.html",
+     "https://soranews24.com/2021/05/22/shinkansen-driver-disciplined-for-taking-poop-break-while-train-was-going-150-kilometers-an-hour/"
+    ],
+    "correctedFact": "",
+    "correctedIncident": "",
+    "numbersCheck": "All match the JR Central release: about 3 min, about 150 km/h, about 160 passengers, about 1 min late passing Mishima (the train passed through without stopping), 08:14 on 16 May 2021, disclosed 20 May 2021. Age 36 (Tokyo Shimbun, CNN, CBS). Attribute the delay-avoidance motive to a JR Central spokesperson quoted by CBS/CNN rather than to AFP."
+   }
+  ]
+ },
+ "L": {
+  "key": "L",
+  "rankedId": "SAFE-10",
+  "ranked": {
+   "id": "SAFE-10",
+   "title": "Nozomi 34: three hours on a bogie frame 2.4 cm from snapping",
+   "safeFact": "On 11 December 2017 JR West's Nozomi 34 (N700, 16 cars) ran in service for about 3 hours 20 minutes, from Hakata to Nagoya, with a fatigue crack 146 mm long in a 170 mm-tall steel side beam of a bogie frame. The JTSB classed it as the Shinkansen's first 'serious incident'. About 1,000 passengers were aboard and no one was hurt. The manufacturer, Kawasaki Heavy Industries, had ground the frame plate as thin as 4.7 mm where at least 7 mm was required.",
+   "safeIncident": "The train left Hakata at about 13:33, and crew noticed a smell and an underfloor noise almost at once. Between Fukuyama and Okayama, passengers reported haze in car No. 13, the 4th from the front. Three JR West maintenance staff boarded at Okayama. One told the dispatcher the noise was severe and that he would like an underfloor inspection. He later asked to inspect at Shin-Osaka, but the dispatcher missed it because he had taken the receiver away from his ear. The train was handed to JR Central at Shin-Osaka. At Nagoya (16:53), JR Central staff heard the noise, inspected it at 17:03, found oil leaking near the gearbox, and cancelled the run. The crack was found at about 23:40.",
+   "keyNumbers": "Crack 146 mm of a 170 mm beam (about 24 mm left); plate 4.7 mm vs a 7 mm minimum (8 mm nominal); about 1,000 passengers; left Hakata 13:33, reached Nagoya 16:53, inspected 17:03, crack found about 23:40.",
+   "sources": [
+    "https://jtsb.mlit.go.jp/eng-rail_report/English/RI2019-1-1e.pdf",
+    "https://www1.mlit.go.jp/jtsb/eng-rail_report/English/Railway_opinion20180628_Tokaido Shinkansen.pdf",
+    "https://japantimes.co.jp/news/2018/09/28/business/corporate-business/kawasaki-heavy-admits-flawed-quality-control-led-shinkansen-undercarriage-cracks",
+    "https://global.kawasaki.com/news_C3180316-1.pdf",
+    "https://toyokeizai.net/articles/-/211007"
+   ],
+   "whySurprising": "On the 'world's safest railway', a bogie frame ran for three hours a couple of centimetres from breaking, while people aboard could smell it and hear it.",
+   "returningDetail": "The noise from under the floor. At the start everyone hears it and it gets passed along; at the end someone at Nagoya hears the same noise and simply says stop.",
+   "hook": "For three hours, a bullet train full of people ran on a frame about 2.4 cm from snapping.",
+   "complication": "There is a smell, haze and a loud noise. A maintenance worker asks to inspect; his request is lost while the receiver is away from the dispatcher's ear, and the train runs on through Okayama, Shin-Osaka and Kyoto.",
+   "payoff": "At Nagoya a JR Central crew listens and stops the train, and seven hours later they find the crack. Japan's safest railway learns that the last safety system is a person willing to stop the train.",
+   "caveats": "The car is No. 13, the 4th from the front, not 'car 4'. The motor for that car was cut out and then restored after Shin-Kobe. Do not name staff, show likenesses, or make the dispatcher a villain. '2.4 cm' is derived (170 - 146 mm). The post-incident rule changes (stop and inspect on abnormal noise or smell, onboard bogie monitoring) come from the candidate's summary and were not separately confirmed by the fact-check; verify before narrating. Kawasaki's fault is attributed by the JTSB ('inferred') and admitted by Kawasaki.",
+   "visualModels": "JR West-owned N700-series 16-car set (the JTSB says 5000-numbered cars; verify the sub-type and livery). Cutaway of the bogie side beam showing the crack growing. Real map of Hakata, Okayama, Shin-Osaka and Nagoya, with the JR West/JR Central handover at Shin-Osaka. A dispatcher's phone.",
+   "mergedFrom": [
+    "SAFE-10"
+   ]
+  },
+  "research": [
+   {
+    "id": "SAFE-10",
+    "title": "Nozomi 34: a bullet train ran three hours with its bogie frame almost cracked through",
+    "fact": "On 11 December 2017 a JR West N700-series Nozomi 34 ran from Hakata to Nagoya with a fatigue crack 146 mm long in a 170 mm-tall steel side beam of its bogie frame. The crew had noticed a burning smell and noise from just after departure. It was the first Shinkansen event the Japan Transport Safety Board classed as a 'serious incident'. About 1,000 passengers were aboard; no one was hurt.",
+    "mechanism": "The bogie frame carries the axles and springs. The manufacturer (Kawasaki Heavy Industries) had ground the bottom plate of the side beam too thin to fit the axle-spring seat, down to 4.7 mm where 7 mm was specified. A fatigue crack grew from a weld there over years of running. Warning signs on the day: smell, haze, and a loud 'ping' or howling noise. But no rule forced a stop, and responsibility passed between JR West's and JR Central's control centres. Afterwards both companies set up procedures to stop and inspect on abnormal noise or smell, plus onboard bogie monitoring.",
+    "incident": "11 Dec 2017. 13:33 depart Hakata. Smell and noise noticed almost at once. Three JR West maintenance staff boarded at Okayama. One told the dispatcher 'the noise was severe, I would like to implement the underfloor inspection' and asked to inspect at Shin-Osaka, but the dispatcher missed it because he had the phone away from his ear. The train continued, with the motor for that car cut out, and was handed over to JR Central at Shin-Osaka. 16:53 arrive Nagoya: JR Central staff heard the noise, inspected at 17:03, found leaking oil near the gearbox and took the train out of service. 23:40: the crack in car 4's front bogie was found at the depot.",
+    "sources": [
+     {
+      "title": "JTSB Railway Serious Incident Report RI2019-1-1 (English)",
+      "url": "https://jtsb.mlit.go.jp/eng-rail_report/English/RI2019-1-1e.pdf",
+      "says": "11 Dec 2017, Nozomi 34, 16 cars, N700 series (owned by JR West), departed Hakata about 13:33. Smell and noise noticed from just after departure; operated to Shin-Osaka, then handed over. Nagoya 16:53, inspection 17:03, oil leak, operation cancelled. Crack found about 23:40. About 1,000 passengers, no injuries. Crack 146 mm in a side beam 170 mm tall. Thinnest plate 4.7 mm. Exchange: 'the noise was severe, I would like to implement the underfloor inspection'. Dispatcher 'took off the receiver of the telephone from his ear at that moment'."
+     },
+     {
+      "title": "JTSB interim report / opinion, 28 June 2018",
+      "url": "https://www1.mlit.go.jp/jtsb/eng-rail_report/English/Railway_opinion20180628_Tokaido Shinkansen.pdf",
+      "says": "Search snippet: the crack was on the verge of rupture. Excessive grinding of the steel frame by the manufacturer is inferred as the cause."
+     },
+     {
+      "title": "Toyo Keizai (Japanese)",
+      "url": "https://toyokeizai.net/articles/-/211007",
+      "says": "Search snippet: crack about 14 cm, about 3 cm short of breaking the frame."
+     },
+     {
+      "title": "Nagoya Institute of Technology paper (Japanese)",
+      "url": "https://nitech.repo.nii.ac.jp/record/6724/files/grknit2020_23.pdf",
+      "says": "Search snippet: grinding exceeded tolerance; thinnest point 4.7 mm against a nominal 7 mm."
+     }
+    ],
+    "confidence": "high",
+    "storyAngle": "Hook: 'For three hours, a bullet train full of people ran on a bogie that was 2.4 cm from snapping.' Complication: the smell, the haze, the noise. An engineer asks to stop, a phone is held away from an ear, and the train runs on through Okayama, Shin-Osaka and Kyoto. Payoff: at Nagoya, a JR Central crew listens and says stop. Seven hours later they find the crack. Japan's 'safest railway' learns that the last safety system is a person willing to stop the train.",
+    "conflicts": "Crack size: JTSB gives 146 mm of 170 mm (about 24 mm left); Toyo Keizai rounds this to 'about 14 cm, 3 cm short'. The JTSB designated it a serious incident on 12 Dec 2017 and adopted the final report on 11 Mar 2019 (search summary). Exact N700 sub-type (the JTSB says 'N700 series numbered in 5000s') should be checked before modelling.",
+    "numbers": "146 of 170 mm cracked; plate 4.7 mm vs 7 mm; about 1,000 passengers; 13:33 depart, 16:53 Nagoya, 17:03 inspection, 23:40 crack found; about 3 h 20 min in service.",
+    "visualModels": "N700-series 16-car set (JR West ownership, blue N700 livery). Cutaway bogie frame side beam with crack growth animation. Real map Hakata, Okayama, Shin-Osaka, Nagoya with the JR West/JR Central handover at Shin-Osaka. Dispatcher's phone."
+   }
+  ],
+  "factCheck": [
+   {
+    "id": "SAFE-10",
+    "factVerdict": "confirmed",
+    "incidentVerdict": "corrected",
+    "correctedIncident": "11 Dec 2017. Nozomi 34 (JR West N700, 16 cars) departed Hakata at about 13:33. Crew noticed a smell in the cabin and noise from under the floor almost at once; between Fukuyama and Okayama passengers pointed out haze in car No. 13, the 4th car from the front. Three JR West maintenance staff boarded at Okayama. One told the dispatcher 'I felt little smell but the noise was severe, I would like to implement the underfloor inspection as my opinion, but isn't there any time for that?' Asked whether it hindered operation, he said he could not tell without looking under the floor. He later asked, 'Shall we implement the underfloor inspection at Shin-Osaka station to secure safety?', but the dispatcher missed it because he had taken the receiver away from his ear. That car's motor circuit was cut out, then restored after Shin-Kobe when the noise did not change, and the train was handed to JR Central at Shin-Osaka. At Nagoya (16:53) JR Central staff heard the noise, inspected at 17:03, found oil leaking near the gearbox of car 13's front bogie (4th from front), and cancelled the run. About 23:40 the crack in that bogie's left side beam was found while moving the car to the depot.",
+    "evidence": "Read JTSB RI2019-1-1 (English, 132 pp.) directly. It confirms: departed Hakata at about 13:33; smell and noise from just after departure; operated to Shin-Osaka and handed over; Nagoya about 16:53, inspection about 17:03, oil leak, run cancelled; crack found at about 23:40 in the left side beam of the front bogie of the 4th vehicle ('the No.13 vehicle, i.e., the 4th vehicle from the front'); about 1,000 passengers, 4 crew and 3 pursers, no injuries. Crack 146 mm high in a side beam 170 mm tall; opening 16 mm; rust up to about 40 mm (an old crack). Design: 8 mm nominal plate, at least 7 mm after bending; thinnest measured 4.7 mm. The dispatcher exchange is as in the corrected wording: the 'noise was severe' remark was heard, and the later Shin-Osaka inspection request was the one missed. The motor circuit was cut and then restored after Shin-Kobe. Kawasaki Heavy Industries: the Japan Times (Feb and Sept 2018) and Kawasaki's own releases say it ground the frames too thin; 146 frames were found under 7 mm (100 JR West, 46 JR Central). Search results describe the JTSB designating it the Shinkansen's first-ever 'serious incident' on 12 Dec 2017.",
+    "numbersCheck": "146 of 170 mm leaves 24 mm uncracked; Toyo Keizai rounds this to 'about 14 cm, 3 cm short'. 4.7 mm against a 7 mm minimum (8 mm nominal) is confirmed. About 1,000 passengers confirmed. 13:33 to 16:53 is 3 h 20 min, confirmed. 'Car 4' is wrong as a car number: it is car No. 13, the 4th from the front. 'Continued with the motor cut out' is only partly true; it was restored after Shin-Kobe.",
+    "sources": [
+     "https://jtsb.mlit.go.jp/eng-rail_report/English/RI2019-1-1e.pdf",
+     "https://www1.mlit.go.jp/jtsb/eng-rail_report/English/Railway_opinion20180628_Tokaido Shinkansen.pdf",
+     "https://japantimes.co.jp/news/2018/09/28/business/corporate-business/kawasaki-heavy-admits-flawed-quality-control-led-shinkansen-undercarriage-cracks",
+     "https://global.kawasaki.com/news_C3180316-1.pdf",
+     "https://toyokeizai.net/articles/-/211007"
+    ]
+   }
+  ]
+ },
+ "J": {
+  "key": "J",
+  "rankedId": null,
+  "note": "NEW lead, not yet researched. From the completeness critic: World's first commercial dual-mode vehicle (a minibus that drives on both road and rail): Asa Seaside Railway, Tokushima/Kochi, from 25 Dec 2021. Highly surprising and visual."
+ }
+}
