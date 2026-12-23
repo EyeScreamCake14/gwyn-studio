@@ -868,6 +868,14 @@ export function boat(parent) {
         b = a + 4
       idx.push(a, b, a + 1, a + 1, b, b + 1)
     }
+  // The stem: the first ring closed by a narrow raked face (the stem post), on its own vertices so it shades flat.
+  // Without it the two bow panels stop 0.12 m apart and the sea or the floorboards show through the slot.
+  const stem = pos.length / 3
+  for (let j = 0; j < 4; j++) {
+    pos.push(pos[j * 3], pos[j * 3 + 1], pos[j * 3 + 2])
+    uv.push(uv[j * 2], uv[j * 2 + 1])
+  }
+  idx.push(stem, stem + 1, stem + 2, stem, stem + 2, stem + 3)
   const hg = new T.BufferGeometry()
   hg.setAttribute('position', new T.Float32BufferAttribute(pos, 3))
   hg.setAttribute('uv', new T.Float32BufferAttribute(uv, 2))
@@ -1167,8 +1175,8 @@ export function remains(parent, { gap = true, z0 = NOW.pit.z0 + 1, z1 = NOW.pit.
         [EMB.gap, z1],
       ]
     : [[z0, z1]]
-  // The core in plan: dark clay with rubble backing (土丹 core, 裏込め stones), so the cut facing courses stay the
-  // brightest masonry and the wall reads as excavated stonework, not a sheet roof.
+  // The core in plan: grey-brown clay with rubble backing (土丹 core, 裏込め stones), so the cut facing courses stay the
+  // brightest masonry and the wall reads as excavated stonework, not a sheet roof or water.
   const core = surface('embankment_core', { repeat: [1 / 4, 1 / 4] })
   // One section for the ribbons and for every end face, so nothing overhangs and no slit opens into the shell.
   const crest = [cut[0] - 0.6, top + 0.15],

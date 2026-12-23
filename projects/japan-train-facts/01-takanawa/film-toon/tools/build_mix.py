@@ -57,7 +57,7 @@ CUES = [
     (52, 'synth', 'swish', ('pk', -27), {}, '1: the dive passes the piles (soft)'),
     (75, 'sound', 'lap', ('pk', -21), {}, "1: the boat's bow wave laps the stone"),
     (146, 'synth', 'swish', ('pk', -25), {}, '1: crane rises past the piles (soft)'),
-    (248, 'sound', 'lap', ('pk', -22), {}, '1: a wave laps the revetment under the road'),
+    (219, 'synth', 'swish', ('pk', -28), {}, '1: the glide down to the onlooker peaks (soft)'),
     (293, 'synth', 'rub', ('pk', -27), {}, '2: shrug (low)'),
     (304, 'sound', 'woodknock', ('pk', -23), {}, "2: the boat's bow knocks the abutment behind (low)"),
     (318, 'synth', 'pop', ('pk', -18), {}, '3: ruler bubble pops in'),
@@ -87,22 +87,15 @@ CUES = [
     (1240, 'synth', 'clack', ('pk', -22), {}, '15: a track line appears'),
     (1282, 'synth', 'impact', ('pk', -13), {'lowpass': 500}, '15: the embankment sinks, heavy and low (replaces rub)'),
     (1309, 'synth', 'click', ('pk', -18), {}, '16: date card (kept)'),
-    (1331, 'synth', 'rub', ('pk', -19), {}, '16: an excavator bucket scrapes behind the hoarding'),
-    (1371, 'synth', 'clack', ('pk', -20), {}, '16: a stake tap in the trench'),
+    (1389, 'synth', 'pop', ('pk', -25), {}, '16: eyes pop at the uncovered stone'),
     (1434, 'sound', 'clink', ('pk', -15), {}, '16: a pebble hits the stone'),
     (1538, 'synth', 'swish', ('pk', -25), {}, '17: push down onto No. 7 (soft)'),
     (1590, 'synth', 'click', ('pk', -22), {}, '18: card (low)'),
-    (1655, 'synth', 'step', ('pk', -21), {}, '18: steps back from the barrier'),
-    (1690, 'sound', 'rumble-short', ('lu', -37), {}, '19: the JR train passes behind, 1690-1720 (low); its recession is the floor of the silent beat'),
+    (1660, 'synth', 'step', ('pk', -21), {}, '18: steps back from the barrier: the first foot plants'),
+    (1664, 'synth', 'step', ('pk', -27), {}, '18: the trailing foot plants beside it (softer)'),
     (1719, 'synth', 'click', ('pk', -24), {}, '19: scuffed pebble'),
     (1733, 'synth', 'click', ('pk', -32), {}, '19: the pebble settles in the near-silence (tiny)'),
-    (1765, 'synth', 'rub', ('pk', -23), {}, '20: jacket rustle on the turn (low)'),
-    (1800, 'synth', 'clack', ('pk', -26), {}, '20: a far tower-crane hook clanks (optional; keeps the gap <= 104 f)'),
-    (1874, 'sound', 'rumble', ('lu', -37), {}, '21: a JR train passes behind the dry gap, 1874-1990'),
-    (1880, 'sound', 'horn', ('lu', -38), {}, '21: short far train horn, low (replaces bell)'),
-    (1930, 'synth', 'clack', ('pk', -27), {}, '21: wheel accent (low)'),
-    (1960, 'synth', 'clack', ('pk', -27), {}, '21: wheel accent (low)'),
-    (1985, 'synth', 'clack', ('pk', -27), {}, '21: wheel accent (low)'),
+    (1762, 'synth', 'rub', ('pk', -23), {}, '20: jacket rustle on the snap turn (low)'),
 ]
 
 # Bogie clacks from the geometry as built: wheel offsets along the train (loco 2-4-0T axles, then two axles per
@@ -117,6 +110,9 @@ CUES += [(f, 'synth', 'clack', ('pk', -19), {}, '11: a wheel crosses a No. 7 dec
 CUES += [(1673, 'synth', 'step', ('pk', -24), {}, '19: he steps off into the dry gap')]
 CUES += [(round(k * np.pi / 0.34), 'synth', 'step', ('pk', -21), {}, '19: footfall (computed)')
          for k in range(182, 200) if 1673 < k * np.pi / 0.34 <= 1712]
+# Late visible events (the present-day train, horn and crane cues were dropped: nothing on screen caused them).
+CUES += [(1851, 'synth', 'pop', ('pk', -25), {}, '20: eyes pop on "and then"'),
+         (1944, 'synth', 'swish', ('pk', -28), {}, '21: the pull-back to the frame-0 camera peaks (soft)')]
 # Cartoon accent on the eye-pop ('national', defence close).
 CUES += [(734, 'synth', 'pop', ('pk', -24), {}, '9: eyes pop on "national"')]
 # Ambience beds (tools/ambience.py), full length with their envelopes baked in: they set the floor in pauses.

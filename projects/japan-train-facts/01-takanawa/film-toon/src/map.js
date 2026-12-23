@@ -317,6 +317,32 @@ export function dot(p, r = 6, color = COL.ink, alpha = 1, over = false) {
     c.restore()
   })
 }
+// A thin ink leader from the rim of a point's dot (radius r) out to its label end at (dx, dy) virtual px,
+// over a pale casing so it reads on land, sea and track alike. Pushed before its label and dot, so both cover its ends.
+export function leader(p, dx, dy, r = 6, alpha = 1) {
+  if (alpha <= 0) return
+  const q = at(p),
+    L = Math.hypot(dx, dy),
+    ux = dx / L,
+    uy = dy / L
+  fx.push((c) => {
+    c.save()
+    c.globalAlpha *= alpha
+    c.lineCap = 'round'
+    for (const [col, lw] of [
+      ['#fff8e8', 3],
+      [COL.ink, 1.15],
+    ]) {
+      c.strokeStyle = col
+      c.lineWidth = lw
+      c.beginPath()
+      c.moveTo(q.x + ux * r, q.y + uy * r)
+      c.lineTo(q.x + dx, q.y + dy)
+      c.stroke()
+    }
+    c.restore()
+  })
+}
 // Centre of a parcel ring.
 export const centre = (ring) => [ring.reduce((a, p) => a + p[0], 0) / ring.length, ring.reduce((a, p) => a + p[1], 0) / ring.length]
 // An inked gate that swings shut (k 0 open, 1 shut) over a map point, drawn in the 2D layer.

@@ -1,13 +1,13 @@
 // The Railway on the Sea · shot factories. Sets come from takanawa.js; one sun and exposure for every cut.
 // Every timed event is tied to a word onset from the approved take (src/words.js, built by tools/build_timing.py).
 import { sightline } from './continuity.js'
-import { T, F, PI, scene, cam, camera, screen, player, clamp, s, sin, cos, fx, I } from './world.js'
+import { T, F, PI, scene, cam, camera, screen, player, clamp, s, sin, cos, fx, I, particles } from './world.js'
 // Scalar blend (world.js lerp blends arrays).
 const lerp = (a, b, k) => a + (b - a) * k,
   abs = Math.abs
 import { realWorld, water, inked } from './photoreal.js'
 import * as K from './takanawa.js'
-import { mapWorld, tag, dot, furniture, gate, centre, LINE, FRAME, COL } from './map.js'
+import { mapWorld, tag, dot, leader, furniture, gate, centre, LINE, FRAME, COL } from './map.js'
 import MD from './map-data.js'
 import WORDS from './words.js'
 
@@ -731,6 +731,42 @@ function onFace(P, { frac = 0.25, fov = 36, yaw = 0, lift = 0, faceY = 0.42, dx 
   return { pos: [P[0] + d * cos(yaw), at[1] + lift, P[2] + d * sin(yaw)], at, fov }
 }
 const K_ = (f, v, ease) => [f, v.pos, v.at, v.fov, ease]
+// Feet in world space for the inked rig. The card faces the camera, so its standing soles sit 19 actor units either
+// side of the anchor along the camera's (horizontal) right: stance() gives those points for this frame's camera,
+// [a = -1, a = +1]. plant() turns world sole points back into the rig's per-foot offsets (opt.feet), so a foot
+// that is held at a world point never slides while the body or the camera moves. Call both after camera().
+function stance(fig, P, dir) {
+  const r = new T.Vector3(1, 0, 0).applyQuaternion(cam.quaternion).setY(0).normalize().multiplyScalar(19 * dir * fig.k)
+  return [-1, 1].map((a) => [P[0] + a * r.x, P[1], P[2] + a * r.z])
+}
+function plant(fig, P, dir, feet) {
+  const [px, py] = screen(...P),
+    r = new T.Vector3(1, 0, 0).applyQuaternion(cam.quaternion).multiplyScalar(fig.k),
+    unit = screen(P[0] + r.x, P[1] + r.y, P[2] + r.z)[0] - px
+  return feet.map((w, i) => {
+    const [x, y] = screen(...w)
+    return [((x - px) / unit) * dir - (i ? 19 : -19), (y - py) / unit]
+  })
+}
+// One smooth camera coordinate through four keys (frames f0-f3): a monotone cubic through the first three that
+// enters a little faster and only decelerates (no bump), then from f2 to f3 a smootherstep blend from the line
+// leaving f2 to the closing creep line (velocity vD) through f3, so speed and acceleration are continuous at
+// f2 and f3 and the move peaks mid-segment, then a linear creep after f3.
+function settle(vals, frames, vD, f = F) {
+  const hm = (a, b) => (a * b <= 0 ? 0 : (2 * a * b) / (a + b)),
+    d = vals.slice(1).map((v, i) => (v - vals[i]) / (frames[i + 1] - frames[i])),
+    vB = hm(d[1], d[2])
+  if (f <= frames[2])
+    return pchip(
+      frames.slice(0, 3).map((n, i) => [n, vals[i]]),
+      f,
+      1.5 * d[0] - 0.5 * hm(d[0], d[1]),
+      vB,
+    )
+  if (f >= frames[3]) return vals[3] + vD * (f - frames[3])
+  const k = ss5((f - frames[2]) / (frames[3] - frames[2]))
+  return (1 - k) * (vals[2] + vB * (f - frames[2])) + k * (vals[3] + vD * (f - frames[3]))
+}
 // A face changes in one frame on its word; the sweat drop is a recurring prop.
 function faceAt(list, fallback = 'calm') {
   let em = fallback
@@ -819,6 +855,41 @@ const upperCard = (text, sub, alpha) => card(text, sub, alpha, 158)
 // Word frames used across shots (from src/words.js, the approved take).
 const at_ = (word, n = 0) => wf(word, undefined, n)
 
+// The train's place along the wall in the bay shots (the crane runs its own, faster clock).
+const trainZ = (view, f) => (view === 'crane' ? 16 - 0.2 * (f - 899) : 5 - 0.16 * f)
+// Visible causes for the early sound cues (assets/timing.json mix): spray where a wave meets the stone (splash 0
+// and 940), a puff from the chimney (steam 8 and 968) and a short narrow jet from the brass column in front of the
+// cab (whistle 34). Soft white particles, seeded so every render gives the same pixels, each fading in from nothing.
+// A puff leaves the chimney where it was at that frame, so it stays in the air behind the moving train.
+function cueFx(view) {
+  const list = [],
+    add = (o) => list.push(particles(scene, { kind: 'steam', ...o })),
+    chimney = (f) => [0, K.TP.rail + 3.62, trainZ(view, f) - 2.96],
+    column = (f) => [0.12, K.TP.rail + 2.5, trainZ(view, f) + 1.95],
+    puff = (at, seed) =>
+      add({ count: 12, seed, range: [at - 4, at + 1], life: 24, from: chimney, style: { size: 0.9, vy: 2.4, g: -2.2, spread: 0.5, edge: 0.22, rim: 0.45 } }),
+    splash = (range, origin, seed, k = 1, foam = 28, spray = 18) => {
+      // Droplets thrown up and falling back into the sea, over a patch of foam at the waterline (k scales it).
+      add({ count: Math.round(24 * k), seed, range, life: spray, origin, style: { size: 0.6 * k, vy: 3.2 * Math.sqrt(k), g: -9.8, spread: 1.1 * k, edge: 0.2, rim: 0.4 } })
+      add({ count: 8, seed: seed + 1, range: [range[0] + 2, range[1] + 3], life: foam, origin, style: { size: 1.1 * k, vy: 0.12, g: 0, spread: 0.6 * k, peak: 0.75, edge: 0.25, rim: 0.5 } })
+    }
+  if (view === 'hook') {
+    // On the south abutment's foot, left in frame 0 and clear of the boat on the right: the slap has just
+    // happened, so the spray is up on frame 0 itself.
+    splash([-12, -2], [8.1, 0.05, 4.4], 11)
+    puff(8, 12)
+    // The whistle sounds for about 1.4 s from 34; the jet is up on 34 and stops as the dive closes on the deck.
+    add({ count: 90, seed: 13, range: [31, 66], life: 12, from: column, style: { size: 0.5, vy: 3.5, g: -4, spread: 0.1, edge: 0.18, rim: 0.35 } })
+  } else {
+    // A wave on the outer row of piles between the caption and the right edge; the spray is up as the slap is
+    // heard. The camera tracks the train, so the spray drifts back toward the caption after 942: it is short-lived
+    // and gone by about 950, while still well to the right of the words.
+    splash([935, 940], [13.6, 0.05, 13.1], 21, 1.1, 8, 10)
+    puff(968, 22)
+  }
+  return (f) => list.forEach((p) => p.update(f))
+}
+
 // 1872 bay for the remake.
 function bayRemake(view) {
   const w = bay1872()
@@ -834,13 +905,15 @@ function bayRemake(view) {
       : null
   // The guesses are filmed down one axis from inland: the onlooker in front, the wall and train beyond.
   const GUESS_YAW = 2.6
+  const cues = view === 'hook' || view === 'crane' ? cueFx(view) : null
   return (u, d, sc) => {
     let v,
       pose = { j: GUIDE.j, em: 'calm', dir: 1 }
     const guards = [],
       later = []
     // The train crawls north on the wall; in the hook it crosses the No. 7 deck while the camera is close.
-    w.train.position.z = 5 - 0.16 * F
+    w.train.position.z = trainZ(view, F)
+    cues?.(F)
     if (view === 'hook') {
       const close = { pos: [27, 1.5, 2.6], at: [0, 2.3, 0], fov: 44 },
         close2 = { pos: [27, 1.5, 1.4], at: [0, 2.3, -1.0], fov: 42 },
@@ -959,7 +1032,6 @@ function bayRemake(view) {
       upperCard('Refused to hand over the land, citing national defence', 'Minato City Local History Museum', 1)
     } else if (view === 'crane') {
       // From top-down and north-up (the map's angle) down to water level beside the train on the wall.
-      w.train.position.z = 16 - 0.2 * (F - 899)
       const tz = w.train.position.z + 4,
         low = { pos: [30, 3.1, tz + 15], at: [0, 3.6, tz - 2], fov: creep(44, Math.max(0, F - 936), 0.0015) },
         L = low.pos.map((x, i) => x - low.at[i]),
@@ -974,9 +1046,15 @@ function bayRemake(view) {
         g = (D0 - D) / (D0 - D1),
         th = lerp(Math.atan2(1.2, 0.4), Math.atan2(L[2], L[0]), k),
         ph = lerp(Math.asin(150 / D0), Math.asin(L[1] / D1), 1 - (1 - g) ** 1.5),
-        at = low.at.map((x) => x * g)
+        // Aimed 22 m east of the line at the top, so the wall and train run down the left of the frame (where the
+        // map's offshore line ran) and clear of the centred caption. The offset eases out in two stages: most of it
+        // while the camera is high and slow (899-915), the rest after the crane's peak speed (915-931), so the
+        // peak image speed barely rises and the path is the line-centred one from 931.
+        east = 22 * (0.72 * (1 - ss5((F - 899) / 16)) + 0.28 * (1 - ss5((F - 915) / 16))),
+        at = low.at.map((x, i) => x * g + (i === 0 ? east : 0))
       v = { pos: [at[0] + D * cos(ph) * cos(th), at[1] + D * sin(ph), at[2] + D * cos(ph) * sin(th)], at, fov: lerp(50, low.fov, g), roll: lerp(-0.4, 0, ss5(k / 0.65)) }
-      sail(w, 40, 60, 0)
+      // Parked well south-east, out of the top-down view (the aim starts east of the line) and behind the low camera.
+      sail(w, 40, 150, 0)
       corner('Reconstruction')
       card('Inoue Masaru, railway pioneer', '(later recollection)', snap(948), 158)
       if (F >= 930) later.push(() => sightline(cam, 'train', [0, 4.6, w.train.position.z + 2], 40, w.blockers))
@@ -1092,7 +1170,8 @@ function bayRemake(view) {
       }
       const aft = sail(w, 13 - 0.45 * (F - 1109), 0.15, 0, F, v)
       corner('Reconstruction')
-      const lab = snap(1126) * (F < 1153 ? 1 : 0)
+      // The label fades out (1143-1147) before the residents' card snaps in, so the two never stack.
+      const lab = snap(1126) * (1 - ease(1143, 4))
       fx.push(() => {
         const [x, y] = screen(0, K.TP.rail + 1.6, -1.5)
         I.fade(lab)
@@ -1157,7 +1236,7 @@ function mapRemake(kind) {
     } else m.fill(0)
     // Back on the map after the defence close-up, the parcels, their labels and 'approximate' tags and the gate are
     // as the last map left them (parcels dimmed); they retire together on 'to' (810) while the line is drawn, before
-    // 'Shinagawa station, 1872' takes the label row and the approach line reaches the gate. Later maps leave them out.
+    // 'Shinagawa station, 1872' pins in (817) and the approach line reaches the gate. Later maps leave them out.
     const retire = kind === 'offshore' ? 1 - ease(wf('to', 'map-offshore') - 2, 6) : order >= 3 ? 0 : 1
     let satA = order >= 3 ? 0.55 * retire : 1,
       milA = satA
@@ -1210,7 +1289,10 @@ function mapRemake(kind) {
     dot(MD.stations['品川'], 4)
     const st = kind === 'offshore' ? snap(817) : order > 3 ? 1 : 0
     if (st > 0) {
-      tag('Shinagawa station, 1872', MD.shinagawa_station_1872, { dx: 112, dy: -126, size: 16, fill: '#ffd8cc', alpha: st })
+      // The 1872 station sits south of today's station, so its label stands just up and right of its own red dot
+      // (below 'Shinagawa Sta. (today)', above the Shorts UI) with a short ink leader to the dot.
+      leader(MD.shinagawa_station_1872, 24, -19, 6, st)
+      tag('Shinagawa station, 1872', MD.shinagawa_station_1872, { dx: 122, dy: -22, size: 16, fill: '#ffd8cc', alpha: st })
       dot(MD.shinagawa_station_1872, 6, COL.line, st)
     }
     if (kind === 'offshore' || kind === 'okuma') {
@@ -1251,7 +1333,9 @@ function presentRemake(view) {
     K.barrier(scene, SHIN.x1 + K.NOW.slope + 0.25, 602.0, SHIN.z1 - 1)
   }
   const RIM = [TODAY.x0 - K.NOW.slope - 0.9, K.NOW.ground, 6]
-  if (view === 'barrier') K.barrier(scene, TODAY.x0 - K.NOW.slope - 0.25, -6, 14)
+  // Posts every 2 m at z = 4.5 and 6.5 either side of his spot (z 6), so through the lateral track no post passes
+  // behind his legs (a post at z 6 sat between them and read as a third leg).
+  if (view === 'barrier') K.barrier(scene, TODAY.x0 - K.NOW.slope - 0.25, -5.5, 14.5)
   const fig = ['dig', 'barrier', 'today', 'ground', 'loop'].includes(view) ? guide(view === 'ground' || view === 'loop' ? 0.62 : 0.38) : null
   const G = K.NOW.ground,
     FL = K.NOW.floor
@@ -1342,13 +1426,20 @@ function presentRemake(view) {
       else if (F >= 1414) later.push(() => guard('trench', v.at[0], v.at[1], v.at[2], 30))
       else if (F < 1350) later.push(() => guard('towers', v.at[0], v.at[1], v.at[2], 40))
     } else if (view === 'overhead') {
-      v = keyed([
-        [1461, [60, 70, 62], [-2, 0, 42], 44, 'lin'],
-        [1500, [60, 70, 30], [-2, 0, 10], 44, 'lin'],
-        [1526, [57, 66, 26], [-2, 0, 7], creep(44, 26, 0.001)],
-        [1551, [34, 30, 34], [-2, 0, -2], 44, 'lin'],
-        [1584, [33.4, 29.5, 33.4], [-2, 0, -2], creep(44, 33, 0.0015)],
-      ])
+      // One smooth path through the same framings: the drift along the wall eases from the dissolve into the slow
+      // creep at 1500 (no velocity step), creeps on with a little lens push, blends into the push down onto the
+      // gap (fastest at 1538, the swish) and lands at 1551 on 'bridge' straight into the closing creep
+      // (a slow descent and a lens creep of 0.0026 a frame, about 0.0019 W/f), with no dead stop at 1526 or 1551.
+      const FR = [1461, 1500, 1526, 1551],
+        KV = [
+          [[60, 70, 62], [-2, 0, 42], 44],
+          [[60, 70, 30], [-2, 0, 10], 44],
+          [[57, 66, 26], [-2, 0, 7], creep(44, 26, 0.001)],
+          [[34, 30, 34], [-2, 0, -2], 44],
+        ],
+        rest = [[-1.8 / 33, -1.45 / 33, -1.8 / 33], [0, 0, 0]],
+        axis = (j, i) => settle(KV.map((k) => k[j][i]), FR, rest[j][i])
+      v = { pos: [0, 1, 2].map((i) => axis(0, i)), at: [0, 1, 2].map((i) => axis(1, i)), fov: settle(KV.map((k) => k[2]), FR, -0.0026 * 44) }
       corner('Reconstruction')
       card('2020 · full excavation', 'Minato City', F >= 1461 && F < 1508 ? 1 : 0)
       const lab = snap(1551)
@@ -1371,7 +1462,23 @@ function presentRemake(view) {
         k = (t < 0.7 ? t : 0.7 + ((0.6 / PI) * sin(((t - 0.7) / 0.3) * (PI / 2)))) / (0.7 + 0.6 / PI)
       v = { pos: mixv(a.pos, b.pos, k), at: mixv(a.at, b.at, k), fov: creep(50, Math.min(F, 1664) - 1585, 0.0012) }
       pose = { ...pose, dir: 1, em: faceAt([[1585, 'calm'], [1590, 'smile'], [1609, 'joy'], [1628, 'deadpan']]) }
-      if (F >= 1655) P = [RIM[0] - 0.35 * ease(1655, 8), RIM[1], RIM[2]]
+      // The step back is one walked step toward the camera: the screen-left foot lifts at 1655 and plants 0.35 m
+      // back at 1660, the body going back with it (weight onto the stepping foot), then the other foot lifts and
+      // plants beside it by 1664. A foot that is down is held at its world point, so neither slides. (The card is
+      // anchored at the body, and a foot nearer the camera than the anchor would sink below the ground, so the
+      // body arrives as the first foot lands and the stepping foot runs ahead of it only by less than its lift.)
+      if (F >= 1655) {
+        const back = (t) => [RIM[0] - 0.35 * t, RIM[1], RIM[2]],
+          swing = (a, n) => clamp((F - a) / n),
+          lift = (a, n, h) => h * sin(PI * swing(a, n))
+        P = back(s(1655, 1660))
+        if (F < 1664)
+          pose.feet = () =>
+            stance(fig, back(0), 1).map((w, i) => {
+              const [a, n, h] = i ? [1660, 4, 0.06] : [1655, 5, 0.07]
+              return [w[0] - 0.35 * ss5(swing(a, n)), w[1] + lift(a, n, h), w[2]]
+            })
+      }
       card('Spring 2028 · planned', 'news report, Oct 2026', snap(1590))
       corner('Reconstruction')
     } else if (view === 'today') {
@@ -1391,10 +1498,36 @@ function presentRemake(view) {
         bend: F >= 1712 && F < 1730 ? 0.12 : 0,
         ...(F >= 1735 ? ARMS.shrug : {}),
       }
-      // The scuffed pebble rolls a little way from his foot at 1719.
-      const r = clamp((F - 1719) / 14)
-      pebble.visible = true
-      pebble.position.set(8.2 - 0.25 - 0.9 * outC(r), FL + 0.12, 0.6 + 0.2 * outC(r))
+      // The scuff, performed: his screen-left foot slides out along the ground toward the pebble over 1716-1719
+      // (0.15 m across the frame and 0.9 m away from the camera, about 13 px left and 9 px up), its toe meets the
+      // pebble on 1719 (the click) and it slides back by 1724 while the other foot stays planted. The pebble rolls on
+      // from the touch, away from him and a little left, and rests by 1733 (the second click). It is 1.3x the old
+      // size and lies behind his feet, so it sits above the caption, not on its top edge.
+      {
+        const pf = s(0, 1, (1719 - 1667) / 72),
+          fwd = new T.Vector3(
+            lerp(FRAME0.at[0], 0, pf) - lerp(FRAME0.pos[0], 26, pf),
+            0,
+            lerp(FRAME0.at[2], -1, pf) - lerp(FRAME0.pos[2], 4, pf),
+          ).normalize(),
+          side = new T.Vector3(-fwd.z, 0, fwd.x),
+          R = 0.078,
+          toe = 14.5 * fig.k,
+          reach = 0.15,
+          deep = 0.9,
+          spot = (lat, dep, y) => [P[0] + side.x * lat + fwd.x * dep, y, P[2] + side.z * lat + fwd.z * dep],
+          rest = spot(-(reach + R + toe + 19 * fig.k), deep, FL + 0.92 * R),
+          touch = spot(-(reach + 19 * fig.k), deep, P[1]),
+          roll = new T.Vector3(-0.28 * side.x + 0.85 * fwd.x, 0, -0.28 * side.z + 0.85 * fwd.z),
+          go = outC((F - 1719) / 14) * roll.length()
+        roll.normalize()
+        pebble.visible = true
+        pebble.scale.setScalar(R / 0.06)
+        pebble.position.set(rest[0] + roll.x * go, rest[1], rest[2] + roll.z * go)
+        pebble.quaternion.setFromAxisAngle(new T.Vector3(0, 1, 0).cross(roll).normalize(), go / R)
+        const g = F < 1719 ? s(1716, 1719) : 1 - s(1719, 1724)
+        if (g > 0) pose.feet = () => stance(fig, P, -1).map((w, i) => (i ? mixv(w, touch, g) : w))
+      }
       corner('Illustration')
       card('National historic site since 2021', 'Agency for Cultural Affairs', snap(1683))
       later.push(() => sightline(cam, 'gap', [9.6, 0.3, 0], 24, [site.rem, site.hoard]))
@@ -1402,12 +1535,13 @@ function presentRemake(view) {
       P = [1.2, G, 318.5]
       // Through the hold a slow creep: push in, an arc round him (17 degrees) and a drift that moves him from just right
       // of centre to just left (lead room once he turns to face right at 1762), all at constant speed and easing out
-      // over 1850-1872; on 'and then' a small slow tilt toward his feet (0.27 m at the aim, 1850-1872) that keeps his
-      // whole head and hat in frame, so the shot has settled for the dissolve.
+      // over 1850-1872; on 'and then' a small slow tilt toward his feet (0.22 m at the aim, 1850-1872: up to speed by 1855, so his waist clears
+      // the caption by 1858, and easing out over the last ten frames to rest at 1872) that keeps his
+      // whole head and hat in frame and his hat crown clear below the 'Illustration' tag, so the shot has settled for the dissolve.
       const hold = clamp((F - 1740) / 132),
         arc = (hold < 110 / 132 ? hold : 110 / 132 + ((44 / PI) * sin(((hold * 132 - 110) / 22) * (PI / 2))) / 132) / ((110 + 44 / PI) / 132),
         a = onFace(P, { frac: 0.22, fov: 40, yaw: 1.3 + 0.3 * arc, lift: -0.55, dx: 0.07 - 0.19 * arc }),
-        tilt = 0.27 * cruise((F - 1850) / 22, 0.35)
+        tilt = 0.22 * trapz((F - 1850) / 22, 5 / 22, 10 / 22)
       v = { pos: a.pos, at: [a.at[0], a.at[1] - tilt, a.at[2]], fov: creep(40, 111 * arc, 0.0015) }
       pose = {
         ...pose,
@@ -1433,6 +1567,8 @@ function presentRemake(view) {
     }
     camera(v.pos, v.at, v.fov)
     if (fig && P) {
+      // World-space feet (a scuff, a step) become the rig's foot offsets for this frame's camera.
+      if (typeof pose.feet === 'function') pose = { ...pose, feet: plant(fig, P, pose.dir, pose.feet()) }
       fig(P[0], P[1], P[2], pose)
       if (view === 'ground' && F >= 1858) later.push(() => sightline(cam, 'figure', [P[0], P[1] + 0.9, P[2]], 26, [site.hoard]))
       else if (view !== 'dig' || (F >= 1350 && F < 1414))

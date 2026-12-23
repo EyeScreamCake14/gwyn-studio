@@ -173,6 +173,22 @@ test('A10 one mesh per emitter, exact lifetime and reversible positions', () => 
     seek(at)
   }
 })
+test('A10b particle style overrides and a moving source stay seeded', () => {
+  const opt = { count: 4, range: [0, 6], life: 10, seed: 3 },
+    still = particles(new T.Group(), opt),
+    moving = particles(new T.Group(), { ...opt, style: { size: 1, edge: 0.2, rim: 0.5 }, from: (f) => [0, 0, -f] })
+  still.update(8)
+  moving.update(8)
+  const a = still.mesh.instanceMatrix.array,
+    b = moving.mesh.instanceMatrix.array
+  for (let i = 0; i < 4; i++) {
+    assert.ok(Math.abs(b[i * 16] - 5 * a[i * 16]) < 1e-5)
+    assert.ok(Math.abs(b[i * 16 + 14] - (a[i * 16 + 14] - moving.births[i])) < 1e-4)
+  }
+  seek((f) => (moving.update(f), [...moving.mesh.instanceMatrix.array]))
+  assert.throws(() => particles(new T.Group(), { style: { colour: 1 } }))
+  assert.throws(() => particles(new T.Group(), { from: [0, 0, 0] }))
+})
 test('A11 circular profile, gauge, roll, vehicles and arc length', () => {
   const kit = rail({ gauge: 1.5, wheelRadius: 0.5 }),
     a = kit.wheelset()

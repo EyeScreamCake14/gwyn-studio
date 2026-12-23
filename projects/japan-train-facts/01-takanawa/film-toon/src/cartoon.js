@@ -236,9 +236,11 @@ function blots(q, n, r, count, base) {
     })
   }
 }
-// Earth-and-rubble fill seen in plan: dark slate-grey hard clay (土丹, the embankment's core) packed with irregular
-// grey rubble stones, each with a dark lower edge and a lighter top. No bands or ribs. (The cut facing stones stay the brightest masonry on the excavated wall.)
-function rubble({ base = '#59606c', stones = ['#7c7d80', '#88878a', '#6e7074', '#807d7f', '#918f8f'], count = 95, size = [10, 26], seed = 23 } = {}) {
+// Earth-and-rubble fill seen in plan: a neutral grey-brown hard clay (土丹, the embankment's core) packed with irregular
+// paler rubble stones, each with a dark lower edge and a lighter top. No bands or ribs. The clay is warm and low in chroma
+// (lit about L* 66, C* 8): a blue-slate clay took the blue sky fill and read as dark water with foam in shade, and the
+// warm fill now turns its shade the plum grey of the shaded paving. (The cut facing stones stay the brightest masonry.)
+function rubble({ base = '#77716d', stones = ['#918d88', '#9a9690', '#898581', '#948f89', '#a29e98'], count = 95, size = [10, 26], seed = 23 } = {}) {
   return paint(512, 512, (q, n) => {
     const r = rng(seed)
     q.fillStyle = base

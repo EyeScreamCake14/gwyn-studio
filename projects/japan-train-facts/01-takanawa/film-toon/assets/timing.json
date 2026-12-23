@@ -1993,13 +1993,6 @@
     "source": "tools/sfx.py clink(): a pebble on dressed stone",
     "sync": 0
    },
-   "horn": {
-    "file": "assets/sound/horn.wav",
-    "sha256": "4ff28228a07aedd8e9b091355dfe0c3f7ee7d89903aa0555250d1227f6333539",
-    "licence": "original (this project)",
-    "source": "tools/sfx.py horn(): a short, low, far train horn (steady reed dyad)",
-    "sync": 0
-   },
    "lap": {
     "file": "assets/sound/lap.wav",
     "sha256": "a72397a9496d8ee0111c45fc2e5cfccd14f6294ae9764389f045fd36a98e6752",
@@ -2026,20 +2019,6 @@
     "sha256": "c6fe350a505056e7891da4f48ebb6566c46399f375e3db76a6bd8018e20d3fb0",
     "licence": "original (this project)",
     "source": "tools/sfx.py plunge(): an oar blade entering water",
-    "sync": 0
-   },
-   "rumble": {
-    "file": "assets/sound/rumble.wav",
-    "sha256": "2d49e929c8b0e62ee60c88ffa3bec9bacdd8c7848dfa309086a418c08dea22ca",
-    "licence": "original (this project)",
-    "source": "tools/sfx.py rumble(): a far electric train passing (4.5 s, no wheel accents)",
-    "sync": 0
-   },
-   "rumble-short": {
-    "file": "assets/sound/rumble-short.wav",
-    "sha256": "69fe491a33a35fa76d8b2bff2a068b2913e26a2b3044295d58251c614d2170af",
-    "licence": "original (this project)",
-    "source": "tools/sfx.py rumble_short(): a short far train pass (2.6 s with its recession, soft wheel accents)",
     "sync": 0
    },
    "splash": {
@@ -2134,9 +2113,9 @@
     "gain": -4.0
    },
    {
-    "frame": 248,
-    "sound": "lap",
-    "gain": -19.0
+    "frame": 219,
+    "synth": "swish",
+    "gain": -7.0
    },
    {
     "frame": 293,
@@ -2314,14 +2293,9 @@
     "gain": -2.0
    },
    {
-    "frame": 1331,
-    "synth": "rub",
-    "gain": -2.0
-   },
-   {
-    "frame": 1371,
-    "synth": "clack",
-    "gain": -5.5
+    "frame": 1389,
+    "synth": "pop",
+    "gain": -6.0
    },
    {
     "frame": 1434,
@@ -2339,9 +2313,14 @@
     "gain": -6.0
    },
    {
-    "frame": 1655,
+    "frame": 1660,
     "synth": "step",
     "gain": -6.0
+   },
+   {
+    "frame": 1664,
+    "synth": "step",
+    "gain": -12.0
    },
    {
     "frame": 1673,
@@ -2352,11 +2331,6 @@
     "frame": 1682,
     "synth": "step",
     "gain": -6.0
-   },
-   {
-    "frame": 1690,
-    "sound": "rumble-short",
-    "gain": -17.5
    },
    {
     "frame": 1691,
@@ -2384,39 +2358,19 @@
     "gain": -16.0
    },
    {
-    "frame": 1765,
+    "frame": 1762,
     "synth": "rub",
     "gain": -6.0
    },
    {
-    "frame": 1800,
-    "synth": "clack",
-    "gain": -11.5
+    "frame": 1851,
+    "synth": "pop",
+    "gain": -6.0
    },
    {
-    "frame": 1874,
-    "sound": "rumble",
-    "gain": -16.5
-   },
-   {
-    "frame": 1880,
-    "sound": "horn",
-    "gain": -25.0
-   },
-   {
-    "frame": 1930,
-    "synth": "clack",
-    "gain": -12.5
-   },
-   {
-    "frame": 1960,
-    "synth": "clack",
-    "gain": -12.5
-   },
-   {
-    "frame": 1985,
-    "synth": "clack",
-    "gain": -12.5
+    "frame": 1944,
+    "synth": "swish",
+    "gain": -7.0
    }
   ],
   "target": -16,

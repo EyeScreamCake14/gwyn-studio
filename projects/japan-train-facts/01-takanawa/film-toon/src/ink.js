@@ -594,10 +594,13 @@ function figure(id, x, y, s, opt) {
   const Ls = (light < 0 ? -1 : 1) * (dir < 0 ? -1 : 1)
   let cy = -(sit ? HIP * 0.55 : HIP) + sin(t * 3.8 + j) * 2 * bob + abs(sin(walk)) * 3 - hop
   // Legs: thin curved ink lines from the hips, small shoes; the soles sit on the contact point.
+  // opt.feet moves one foot on its own: [[dx, dy], [dx, dy]] in actor units for the a = -1 and a = +1 legs (before
+  // the dir mirror), e.g. a scuff or a single step while the other foot stays planted. Omitted, nothing changes.
   for (let a of [-1, 1]) {
+    const off = opt.feet?.[a < 0 ? 0 : 1] ?? [0, 0]
     let w = walk ? stride(walk * 21.65, a, false) : { x: 0, y: 0 },
-      fx = walk ? w.x * 0.79 * STRIDE : a * 19,
-      fy = w.y * 0.7 * STRIDE - hop,
+      fx = (walk ? w.x * 0.79 * STRIDE : a * 19) + off[0],
+      fy = w.y * 0.7 * STRIDE - hop + off[1],
       kx = fx * 0.6 + a * 5 + 3,
       ky = (cy + fy) * 0.5
     if (sit) {
