@@ -202,6 +202,14 @@ Inspect this interval. Check visibility of line, shore. Keep this action continu
 
 Hand guide · point wall · active from 00:00:10,600 to 00:00:11,400. Check approach, hold, release and matching appearance. Inspect this interval.
 
+### Review · 00:00:11,400 – 00:00:12,400 (exclusive)
+
+Hand guide · pose . Check approach, hold, release and matching appearance. Inspect this interval.
+
+### Review · 00:00:12,400 – 00:00:13,433 (exclusive)
+
+Hand guide · pose . Check approach, hold, release and matching appearance. Inspect this interval.
+
 ### Review · 00:00:55,567 – 00:00:58,000 (exclusive)
 
 Inspect this interval. Check visibility of gap. Keep this action continuous.

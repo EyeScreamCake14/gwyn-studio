@@ -1,7 +1,7 @@
 // The pose and drawing checks run in Node without a graphics package.
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { defaults, drawHand, handPose, solvePoint } from './src/hand2d.js'
+import { defaults, drawHand, handPose, solvePoint, countFingers } from './src/hand2d.js'
 
 const distance = (a, b) => Math.hypot(...a.map((v, i) => v - b[i]))
 const near = (n, m = 0) => assert.ok(Math.abs(n - m) < 1e-7, n + ' should be near ' + m)
@@ -84,7 +84,7 @@ test('crossing maximum reach preserves alignment without an elbow jump', () => {
   }
 })
 
-test('actual index strokes follow the reported pivots, with separate relaxed silhouette and cuff', (t) => {
+test('actual index strokes follow the reported pivots, with separate relaxed silhouette and a glove cuff', (t) => {
   const previous = globalThis.Path2D
   t.after(() => {
     if (previous === undefined) delete globalThis.Path2D
@@ -126,27 +126,56 @@ test('actual index strokes follow the reported pivots, with separate relaxed sil
       fills.push({ svg: p.svg, color: this.fillStyle })
     },
   }
-  const silhouettes = []
-  for (const relaxed of [false, true]) {
-    for (const open of [0, 0.5, 1]) {
-      strokes = []
-      fills = []
-      const p = handPose({ wrist: [0, 0], open, relaxed })
-      assert.equal(drawHand(ctx, p), p)
-      assert.deepEqual(strokes.find((s) => s.points.length === 4).points, p.index)
-      assert.equal(depth, 0)
+  // Both styles: the ink ball (default) and the glove.
+  for (const style of ['ink', 'glove']) {
+    const silhouettes = []
+    for (const relaxed of [false, true]) {
+      for (const open of [0, 0.5, 1]) {
+        strokes = []
+        fills = []
+        const p = handPose({ wrist: [0, 0], open, relaxed })
+        assert.equal(drawHand(ctx, p, { style }), p)
+        assert.deepEqual(strokes.find((s) => s.points.length === 4).points, p.index)
+        assert.equal(depth, 0)
+      }
+      silhouettes.push(fills[0].svg)
     }
-    silhouettes.push(fills[0].svg)
+    assert.notEqual(...silhouettes)
   }
-  assert.notEqual(...silhouettes)
   const posed = solvePoint({ shoulder: [30, 45], target: [180, 120] })
+  // The restyle drops the glove's cuff from the default: trim colours only the glove style's cuff.
+  fills = []
   drawHand(ctx, posed, { trim: '#204260' })
+  assert.equal(fills.filter((f) => f.color === '#204260').length, 0)
+  assert.ok(fills.every((f) => [defaults.ink, defaults.hand].includes(f.color)))
+  drawHand(ctx, posed, { style: 'glove', trim: '#204260' })
   assert.equal(fills.filter((f) => f.color === '#204260').length, 2)
   assert.ok(
     strokes.some((s) => (s.points[0] === undefined ? false : distance(s.points[0], posed.shoulder) === 0)),
   )
   assert.equal(depth, 0)
   assert.notEqual(defaults.trim, '#204260')
+})
+
+test('counting fans one, two or three fingers of the index length from the ball, the index first', () => {
+  const p = solvePoint({ shoulder: [33, -57.5], target: [80, -131], scale: 0.55 })
+  const local = handPose({ wrist: [0, 0], open: 1 }).index
+  for (const n of [1, 2, 3]) {
+    const fingers = countFingers(local, n)
+    assert.equal(fingers.length, n)
+    assert.deepEqual(fingers[0], local)
+    for (const f of fingers.slice(1)) {
+      assert.equal(f.length, 4)
+      const len = (q) => q.slice(1).reduce((s, v, i) => s + distance(v, q[i]), 0)
+      assert.ok(Math.abs(len(f) / len(local) - 1) < 0.08)
+      // Separated from the index at the tip by more than a finger width.
+      assert.ok(distance(f[3], local[3]) > 12)
+    }
+  }
+  assert.equal(countFingers(local, 5).length, 3)
+  // The raised count arm keeps the bind lengths.
+  near(distance(p.elbow, p.shoulder), 73 * 0.55)
+  near(distance(p.wrist, p.elbow), 71 * 0.55)
 })
 
 test('invalid dimensions, nonfinite coordinates and negative clearance fail before drawing', () => {

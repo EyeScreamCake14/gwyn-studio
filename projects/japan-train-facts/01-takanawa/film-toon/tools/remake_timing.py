@@ -143,6 +143,10 @@ REVIEW = [
      "note": "Decisive change: the 1880s sea fills to today's coast and the line is buried."},
     {"start": 318, "end": 342, "gesture": {"id": "guide", "kind": "point", "target": "wall", "active": [318, 342]},
      "note": "'Shorter?': the onlooker points at the wall line across the water with an ink index finger."},
+    {"start": 342, "end": 372, "gesture": {"id": "guide", "kind": "pose"},
+     "note": "'Cheaper?': two ink fingers raised beside the head."},
+    {"start": 372, "end": 403, "gesture": {"id": "guide", "kind": "pose"},
+     "note": "'Showing off?': three ink fingers raised beside the head."},
     {"start": 1667, "end": 1740, "continuous": True, "sightlines": ["gap"],
      "note": "Payoff: the dry gap at the frame-0 camera; the onlooker walks in."},
 ]

@@ -1,6 +1,9 @@
 import * as T from '../node_modules/three/build/three.module.js'
 import { handGuard } from './gestures.js'
 export const posedHands = []
+// Cards drawn this frame whose drawing depends on the camera (automatic light side, point and count guards).
+// A camera() call after them redraws them, so a shot may place the camera before or after its actors.
+const camCards = []
 import * as I from './ink.js'
 export { T, I }
 export const { sin, cos, abs, pow, PI, max, min, sqrt, exp, floor } = Math,
@@ -40,6 +43,7 @@ export function frame(f, spec, pose, optics) {
   fx = []
   top = []
   posedHands.length = 0
+  camCards.length = 0
 }
 const shared = new Set()
 export function canvas(w, h = w) {
@@ -488,6 +492,7 @@ export function camera(pos, at, fov = 55, roll = 0) {
   cam.updateMatrixWorld()
   let sky = scene.getObjectByName('sky')
   sky?.position.copy(cam.position)
+  for (const card of camCards.splice(0)) card.recheck()
 }
 export function screen(x, y, z) {
   let q = V(x, y, z).project(cam)
@@ -566,6 +571,7 @@ export function player(id, scale = 1, ground = true, res = 640) {
   let k = scale * 0.0076
   spr.scale.set(k * 512, k * 512, 1)
   function show(x, y, z, opt = {}, extra) {
+    const given = opt
     spr.position.set(x, y, z)
     if (sh) {
       sh.position.set(x, y + 0.013, z)
@@ -576,37 +582,49 @@ export function player(id, scale = 1, ground = true, res = 640) {
     q.save()
     q.scale(res / 512, res / 512)
     I.ink(q, F)
-    if (opt.pose === 'point') {
-      const target = opt.pointAt
-      if (!target || !Number.isFinite(target.x) || !Number.isFinite(target.y))
+    // Shade the skin and jacket away from the sun: its side in camera space, unless the shot sets light.
+    const sun = scene.userData.photoreal?.dir,
+      sunSide = () => (sun.clone().transformDirection(cam.matrixWorldInverse).x < 0 ? -1 : 1)
+    const auto = opt.light === undefined && !!sun
+    if (auto) opt = { ...opt, light: sunSide() }
+    let guard = null
+    const posed = opt.pose ?? (opt.count ? 'count' : undefined)
+    if (posed === 'point' || posed === 'count') {
+      const target = posed === 'point' ? opt.pointAt : null
+      if (posed === 'point' && (!target || !Number.isFinite(target.x) || !Number.isFinite(target.y)))
         throw Error('Pointing requires pointAt from a live projected target')
       const [px, py, depth] = screen(x, y, z)
       const step = V(k, 0, 0).applyQuaternion(cam.quaternion).add(spr.position)
       const unit = screen(...step.toArray())[0] - px
       if (!(unit > 0)) throw Error('Pointing actor behind camera')
-      const local = [(target.x - px) / unit, (target.y - py) / unit]
+      const aim = target
+        ? {
+            pointLocal: [(target.x - px) / unit, (target.y - py) / unit],
+            clearance: opt.clearance ?? (target.r + 12) / unit,
+          }
+        : {}
       const { p, anchor, toFoot, scale, palette } = I.actor(id, 256, 448, 1, {
         shadow: false,
         ...opt,
-        pointLocal: local,
-        clearance: opt.clearance ?? (target.r + 12) / unit,
+        ...aim,
       })
       const project = (v) => {
         const [a, b] = toFoot(v)
         return [px + unit * a, py + unit * b]
       }
-      const guard = handGuard(opt.handId ?? id, p, {
+      // A count is a held pose: the same hand checks (socket, lengths, wrist, face, clipping) without a target.
+      guard = handGuard(opt.handId ?? id, p, {
         project,
         anchor,
         palette,
         arm: [73 * scale, 71 * scale],
         digits: [13.3 * scale, 9.4 * scale, 7.5 * scale],
-        face: [0, -152, 73],
-        sleeve: 15 * scale,
+        face: I.RIG.face,
+        sleeve: I.RIG.sleeve,
         radius: 5 * scale * unit,
         z: depth,
       })
-      guard.hand.aimedAt = target.name
+      if (target) guard.hand.aimedAt = target.name
       posedHands.push(guard)
     } else I.actor(id, 256, 448, 1, { shadow: false, ...opt })
     if (extra) {
@@ -615,6 +633,15 @@ export function player(id, scale = 1, ground = true, res = 640) {
     }
     q.restore()
     map.needsUpdate = true
+    if (auto || guard)
+      camCards.push({
+        recheck() {
+          if (!guard && sunSide() === opt.light) return
+          const i = posedHands.indexOf(guard)
+          if (i >= 0) posedHands.splice(i, 1)
+          show(x, y, z, given, extra)
+        },
+      })
   }
   show.o = spr
   show.k = k

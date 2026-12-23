@@ -128,14 +128,88 @@ export function solvePoint({
   return { ...hand, shoulder, elbow, upper, lower, gap }
 }
 
+// style 'ink' (default): ink-stick arm and a dark ink-ball hand with ink fingers, no glove or cuff.
+// style 'glove': the earlier white glove with sleeve, fold and cuff trim (light, shade, sleeve, fold, trim).
 export const defaults = Object.freeze({
-  ink: '#181d32',
+  style: 'ink',
+  ink: '#312426',
+  hand: '#3d2e33',
   light: '#fffefa',
   shade: '#bed6e9',
   sleeve: '#314c74',
   fold: '#1f3252',
   trim: '#e9b14e',
 })
+// Ink-style sizes in rig units (multiplied by scale). At the actor's handScale 0.55 the arm is 5.55 actor
+// units (0.055 D), the ball 12.5 across (0.125 D) and a finger 4.2 wide.
+// rest and active are the ball centres in the hand's local frame (from the wrist along the forearm).
+export const INK = Object.freeze({
+  arm: 10.1,
+  ball: 11.4,
+  finger: 6.6,
+  edge: 0.8,
+  rest: [15, 3.5],
+  active: [12, -2],
+})
+const ballAt = (x, y, r) =>
+  'M ' +
+  (x - r) +
+  ' ' +
+  y +
+  ' A ' +
+  r +
+  ' ' +
+  r +
+  ' 0 1 0 ' +
+  (x + r) +
+  ' ' +
+  y +
+  ' A ' +
+  r +
+  ' ' +
+  r +
+  ' 0 1 0 ' +
+  (x - r) +
+  ' ' +
+  y +
+  ' Z'
+// Extra counting fingers fan out from the index across the top of the ball: [base shift, fan angle, length].
+const SPREAD = [
+  [[-1.5, 9.5], 0.21, 1.05],
+  [[-3.2, 18.6], 0.42, 0.93],
+]
+export function countFingers(index, n) {
+  const out = [index]
+  const [bx, by] = index[0]
+  for (let k = 1; k < Math.min(3, n); k++) {
+    const [[sx, sy], a, len] = SPREAD[k - 1]
+    out.push(
+      index.map(([x, y]) => {
+        const u = (x - bx) * len,
+          v = (y - by) * len
+        return [bx + sx + u * cos(a) - v * sin(a), by + sy + u * sin(a) + v * cos(a)]
+      }),
+    )
+  }
+  return out
+}
+function inkHand(ctx, p, brush, tint) {
+  const { path, chain } = brush,
+    { ink, hand } = tint
+  const relaxed = !!p.relaxed
+  const { points } = finger(relaxed ? 0 : p.open, relaxed)
+  const index = points.map(([x, y]) => [x, y])
+  const fingers = relaxed ? [index] : countFingers(index, p.count ?? 1)
+  // A relaxed hand is a closed ball (the curled index stays inside it); an active one sits a little back
+  // and up so the index leaves from its rim.
+  const [bx, by] = relaxed ? INK.rest : INK.active,
+    w = relaxed ? INK.finger * 0.8 : INK.finger
+  // Outline first (ball and fingers), then the fills, so the silhouette joins without seams.
+  path(ballAt(bx, by, INK.ball + INK.edge), ink)
+  for (const f of fingers) chain(f, w + 2 * INK.edge, ink)
+  path(ballAt(bx, by, INK.ball), hand)
+  for (const f of fingers) chain(f, w, hand)
+}
 function tools(ctx, ink) {
   function render(p, fill, w = 0, pen = ink) {
     if (fill) {
@@ -259,7 +333,8 @@ function cuff(ctx, brush, tint) {
 }
 
 // Draw with the same projected joints that handPose and solvePoint expose.
-// A bare handPose contains no arm. A solved pose includes the sleeve and cuff.
+// A bare handPose contains no arm. A solved pose includes the arm (and, for the glove, the sleeve and cuff).
+// A pose with count 2 or 3 raises that many fingers (the index first).
 export function drawHand(ctx, p, palette = {}) {
   const tint = { ...defaults, ...palette }
   const brush = tools(ctx, tint.ink)
@@ -268,6 +343,15 @@ export function drawHand(ctx, p, palette = {}) {
   try {
     ctx.lineCap = 'round'
     ctx.lineJoin = 'round'
+    if (tint.style !== 'glove') {
+      // One ink stick from the shoulder socket through the elbow into the ball.
+      if (elbow && shoulder) brush.chain([shoulder, elbow, wrist], INK.arm * scale, tint.ink)
+      ctx.translate(...wrist)
+      ctx.rotate(angle)
+      ctx.scale(scale, mirror ? -scale : scale)
+      inkHand(ctx, p, brush, tint)
+      return p
+    }
     if (elbow && shoulder) {
       const end = step(
         wrist,

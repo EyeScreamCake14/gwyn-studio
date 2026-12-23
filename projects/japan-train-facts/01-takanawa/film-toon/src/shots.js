@@ -49,7 +49,7 @@ const GUIDE = { j: 1 },
 // One hand style for every appearance: the same palette the pointing hand uses, so the hands never change between poses.
 const HANDS = {}
 function guide(contact = 0.38) {
-  const f = inked(player('guide', ADULT, true, 512), { contact })
+  const f = inked(player('guide', ADULT, true, 2048), { contact })
   return Object.assign((x, y, z, o = {}, e) => f(x, y, z, { handPalette: HANDS, ...o }, e), f)
 }
 // Look and arm poses in actor units: [wristX, wristY, elbowX, elbowY].
@@ -104,15 +104,18 @@ function sail(w, x, z, heading = 0, f = F) {
     right: [52 + 10 * stroke, -40, 30, -60],
   }, (q) => {
     // The sculling oar (ro): from both hands down and aft into the water.
+    const o = { j: 3, dir: 1, bend: 0.12 + 0.06 * stroke },
+      L = I.RIG.hand(-1, [44 + 10 * stroke, -46, 10, -50], o),
+      R = I.RIG.hand(1, [52 + 10 * stroke, -40, 30, -60], o),
+      hx = (L[0] + R[0]) / 2,
+      hy = (L[1] + R[1]) / 2
     q.save()
     q.lineCap = 'round'
-    const hx = 48 + 10 * stroke,
-      hy = -82 - 44
-    q.strokeStyle = '#20192a'
+    q.strokeStyle = '#312426'
     q.lineWidth = 9
     q.beginPath()
-    q.moveTo(hx - 6, hy + 2)
-    q.lineTo(hx + 150, hy + 170)
+    q.moveTo(hx - 14, hy - 15)
+    q.lineTo(hx + 150, hy + 162)
     q.stroke()
     q.strokeStyle = '#7b5a3c'
     q.lineWidth = 4.5
@@ -491,7 +494,7 @@ const creep = (fov, frames, rate = 0.002) => fov / (1 + rate * frames)
 // Snap a card or label on two frames before its word; it stays while its claim is on screen.
 const snap = (frame) => (F >= frame - 2 ? 1 : 0)
 // The restyled onlooker, measured on the rig: head-skin width and face-centre height above the feet (metres).
-const HEAD = { d: 0.5, face: 1.48 }
+const HEAD = { d: 0.57, face: 1.455 }
 // Frame the onlooker's face: frac is head height over frame height, faceY the face centre from the top.
 // yaw is the direction from the figure to the camera (radians, 0 = +x, π/2 = +z); lift raises the camera.
 function onFace(P, { frac = 0.25, fov = 36, yaw = 0, lift = 0, faceY = 0.42, dx = 0 } = {}) {
@@ -637,7 +640,8 @@ function bayRemake(view) {
       const a = { pos: [-80.4, 3.4, 9.0], at: [0, 2.2, -9.6], fov: 36 },
         b = { pos: [-80.6, 3.4, 8.15], at: [0, 2.4, -6.2], fov: 36 }
       v = keyed([K_(255, a, 'out'), K_(277, b, 'lin'), [290, b.pos, b.at, b.fov, 'lin'], [317, b.pos, b.at, creep(b.fov, 27, 0.003)]])
-      sail(w, lerp(12, 6, u), 0.2, 0)
+      // The boat noses up to the No. 7 abutment and touches it at 304 (the wood knock).
+      sail(w, 6 + 6 * (1 - ss5((F - 255) / 49)), 0.2, 0)
       const shrug = F >= 290
       pose = {
         ...pose,
@@ -659,6 +663,7 @@ function bayRemake(view) {
         const low = { ...base, at: [base.at[0], base.at[1] - 0.18, base.at[2]] }
         v = keyed([[n, base.pos, base.at, base.fov, 'lin'], [388, base.pos, base.at, creep(fov, 16, rate)], [400, low.pos, low.at, creep(fov, 28, rate), 'lin'], [end, low.pos, low.at, creep(fov, 31, rate)]])
       } else v = keyed([[n, base.pos, base.at, base.fov, 'lin'], [end, base.pos, base.at, creep(fov, end - n, rate)]])
+      camera(v.pos, v.at, v.fov, v.roll ?? 0)
       const count = view === 'g1' ? 1 : view === 'g2' ? 2 : 3
       pose = {
         ...pose,
@@ -670,6 +675,7 @@ function bayRemake(view) {
               ? faceAt([[342, 'smug'], [352, 'blink'], [354, 'smug']])
               : faceAt([[372, 'smug'], [380, 'deadpan'], [386, 'blink'], [388, 'deadpan']]),
         count,
+        countHand: 'left',
       }
       if (view === 'g1') {
         // 'Shorter?': eyes and an ink index finger on the wall line across the water (checked by the hand rig).
@@ -712,7 +718,7 @@ function bayRemake(view) {
       corner('Reconstruction')
       card('Inoue Masaru, railway pioneer', '(later recollection)', snap(948), 158)
       if (F >= 930) later.push(() => sightline(cam, 'train', [0, 4.6, w.train.position.z + 2], 40, w.blockers))
-      else later.push(() => guard('wall', 0, 3, v.at[2], 40))
+      else later.push(() => guard('wall', 0, 3, lerp(w.train.position.z - 30, v.at[2], k), 40))
     } else if (view === 'locals') {
       // High angle from inland: he is left of centre, a moored boat and its mender below and beyond him on the right.
       const a = onFace(EDGE, { frac: 0.13, fov: 44, yaw: 3.44, lift: 3.0, dx: -0.5, faceY: 0.34 }),
@@ -735,16 +741,28 @@ function bayRemake(view) {
           left: [40 + 6 * mend, -30, 20, -50],
           right: [60 - 6 * mend, -34, 34, -52],
         }, (q) => {
-          // A net across both hands.
+          // A net strung between the two ink-ball hands and sagging below them.
+          const o = { j: 4 + i, dir: i ? -1 : 1, bend: 0.35 },
+            [ax, ay] = I.RIG.hand(-1, [40 + 6 * mend, -30, 20, -50], o),
+            [bx, by] = I.RIG.hand(1, [60 - 6 * mend, -34, 34, -52], o),
+            sag = 34
           q.save()
           q.strokeStyle = '#7a6a52'
           q.lineWidth = 2
-          for (let k = 0; k < 6; k++) {
+          for (let k = 0; k <= 5; k++) {
+            const y0 = (k / 5) * sag
             q.beginPath()
-            q.moveTo(36, -112 + k * 9)
-            q.lineTo(70, -112 + k * 9 + 24)
-            q.moveTo(36 + k * 6, -116)
-            q.lineTo(40 + k * 6, -60)
+            q.moveTo(ax, ay + y0)
+            q.quadraticCurveTo((ax + bx) / 2, (ay + by) / 2 + y0 + 10, bx, by + y0)
+            q.stroke()
+          }
+          for (let k = 0; k <= 6; k++) {
+            const u = k / 6,
+              x = ax + (bx - ax) * u,
+              y = ay + (by - ay) * u + 10 * 4 * u * (1 - u)
+            q.beginPath()
+            q.moveTo(x, y)
+            q.lineTo(x, y + sag)
             q.stroke()
           }
           q.restore()
@@ -981,9 +999,9 @@ function presentRemake(view) {
     } else if (view === 'barrier') {
       P = RIM
       // From just inside the west fence: he stands at the barrier with the dry pit and the No. 7 beyond him.
-      const a = onFace(P, { frac: 0.24, fov: 44, yaw: 2.83, lift: 1.2, dx: 0.3, faceY: 0.32 }),
-        b = onFace(P, { frac: 0.24, fov: 44, yaw: 2.95, lift: 1.2, dx: 0.3, faceY: 0.32 })
-      v = keyed([[1585, a.pos, a.at, a.fov, 'lin'], [1664, b.pos, b.at, creep(32, 79, 0.0012)]])
+      const a = onFace(P, { frac: 0.24, fov: 50, yaw: 2.83, lift: 1.2, dx: 0.3, faceY: 0.32 }),
+        b = onFace(P, { frac: 0.24, fov: 50, yaw: 2.95, lift: 1.2, dx: 0.3, faceY: 0.32 })
+      v = keyed([[1585, a.pos, a.at, a.fov, 'lin'], [1664, b.pos, b.at, creep(50, 79, 0.0012)]])
       pose = { ...pose, dir: 1, em: faceAt([[1585, 'calm'], [1590, 'smile'], [1609, 'joy'], [1628, 'deadpan']]) }
       if (F >= 1655) P = [RIM[0] - 0.35 * ease(1655, 8), RIM[1], RIM[2]]
       card('Spring 2028 · planned', 'news report, Oct 2026', snap(1590))
@@ -1043,8 +1061,9 @@ function presentRemake(view) {
     camera(v.pos, v.at, v.fov)
     if (fig && P) {
       fig(P[0], P[1], P[2], pose)
-      if (view !== 'dig' || (F >= 1350 && F < 1414))
-        later.push(() => sightline(cam, 'figure', [P[0], P[1] + 1.2, P[2]], 26, [site.hoard]))
+      if (view === 'ground' && F >= 1858) later.push(() => sightline(cam, 'figure', [P[0], P[1] + 0.9, P[2]], 26, [site.hoard]))
+      else if (view !== 'dig' || (F >= 1350 && F < 1414))
+        later.push(() => sightline(cam, 'figure', [P[0], P[1] + HEAD.face, P[2]], 26, [site.hoard]))
     }
     return [...guards, ...later.map((g) => g())]
   }
