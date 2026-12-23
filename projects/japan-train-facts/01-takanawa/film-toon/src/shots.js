@@ -363,8 +363,8 @@ function mapShot(kind) {
 }
 
 // The site today. 2019: a small trench near Shinagawa Station; 2020: the full excavation; 2026: the closed site.
-function siteNow(year, pit = K.NOW.pit) {
-  const set = realWorld({ shadow: { area: 140, center: [0, 0, 0] } })
+function siteNow(year, pit = K.NOW.pit, opt = {}) {
+  const set = realWorld({ shadow: { area: 140, center: [0, 0, 0] }, ...opt })
   K.groundNow(scene, pit)
   const rem = K.remains(scene, year === 2019 ? { gap: false, z0: pit.z0 + 0.5, z1: pit.z1 - 0.5 } : {})
   const hoard = K.hoarding(scene, { pit, open: year === 2020 ? 'none' : 'east' })
@@ -466,22 +466,599 @@ function present(view) {
 }
 
 const bay = (view) => () => causeway(view)
+
+// ───────────────────────── Cartoon remake (film-toon) ─────────────────────────
+// 21 shots after the verified reference analysis: dissolves of 5–10 f, one hard-cut burst, a camera that is
+// nearly always moving (eased moves of 26–40 f, push creep on every hold) and close reaction shots of the
+// onlooker. The take, the facts, the map geometry and every card's text are unchanged.
+const mixv = (a, b, k) => a.map((v, i) => v + (b[i] - v) * k)
+const ss5 = (k) => ((k = clamp(k)), k * k * k * (k * (k * 6 - 15) + 10))
+const outC = (k) => 1 - (1 - clamp(k)) ** 3
+// Camera keys [frame, pos, at, fov, easing, roll]. The easing names the segment that starts at that key:
+// 'lin' for creep and tracking, 'out' for reveals that stop dead, anything else smootherstep.
+function keyed(keys, f = F) {
+  let i = 0
+  while (i < keys.length - 1 && keys[i + 1][0] <= f) i++
+  const a = keys[i],
+    b = keys[i + 1]
+  if (!b || f <= a[0]) return { pos: a[1], at: a[2], fov: a[3], roll: a[5] ?? 0 }
+  const t = (f - a[0]) / (b[0] - a[0]),
+    k = a[4] === 'lin' ? t : a[4] === 'out' ? outC(t) : ss5(t)
+  return { pos: mixv(a[1], b[1], k), at: mixv(a[2], b[2], k), fov: lerp(a[3], b[3], k), roll: lerp(a[5] ?? 0, b[5] ?? 0, k) }
+}
+// A push creep of rate per frame, by narrowing the lens: the same framing a little tighter.
+const creep = (fov, frames, rate = 0.002) => fov / (1 + rate * frames)
+// Snap a card or label on two frames before its word; it stays while its claim is on screen.
+const snap = (frame) => (F >= frame - 2 ? 1 : 0)
+// The restyled onlooker, measured on the rig: head-skin width and face-centre height above the feet (metres).
+const HEAD = { d: 0.5, face: 1.48 }
+// Frame the onlooker's face: frac is head height over frame height, faceY the face centre from the top.
+// yaw is the direction from the figure to the camera (radians, 0 = +x, π/2 = +z); lift raises the camera.
+function onFace(P, { frac = 0.25, fov = 36, yaw = 0, lift = 0, faceY = 0.42, dx = 0 } = {}) {
+  const H = HEAD.d / frac,
+    d = H / (2 * Math.tan((fov * PI) / 360)),
+    fy = P[1] + HEAD.face,
+    at = [P[0] - dx * Math.sin(yaw), fy - (0.5 - faceY) * H, P[2] + dx * Math.cos(yaw)]
+  return { pos: [P[0] + d * cos(yaw), at[1] + lift, P[2] + d * sin(yaw)], at, fov }
+}
+const K_ = (f, v, ease) => [f, v.pos, v.at, v.fov, ease]
+// A face changes in one frame on its word; the sweat drop is a recurring prop.
+function faceAt(list, fallback = 'calm') {
+  let em = fallback
+  for (const [f, e] of list) if (F >= f) em = e
+  return em
+}
+// Thought bubble beside the head with a plain pictogram (ruler, coin, little locomotive). Neutral: never crossed out.
+function bubble(kind, x, y, scale = 1, alpha = 1) {
+  if (alpha <= 0) return
+  fx.push((c) => {
+    c.save()
+    c.globalAlpha *= alpha
+    c.translate(x, y)
+    c.scale(scale, scale)
+    c.lineJoin = c.lineCap = 'round'
+    c.fillStyle = '#ffffff'
+    c.strokeStyle = '#312426'
+    c.lineWidth = 4
+    for (const [bx, by, r] of [[-46, 56, 7], [-30, 38, 11]]) {
+      c.beginPath()
+      c.arc(bx, by, r, 0, 2 * PI)
+      c.fill()
+      c.stroke()
+    }
+    c.beginPath()
+    c.ellipse(16, -6, 62, 46, 0, 0, 2 * PI)
+    c.fill()
+    c.stroke()
+    c.lineWidth = 3.5
+    if (kind === 'ruler') {
+      c.fillStyle = '#f2c94c'
+      c.beginPath()
+      c.rect(-26, -18, 84, 24)
+      c.fill()
+      c.stroke()
+      for (let i = 0; i < 8; i++) {
+        c.beginPath()
+        c.moveTo(-18 + i * 10, -18)
+        c.lineTo(-18 + i * 10, i % 2 ? -10 : -5)
+        c.stroke()
+      }
+    } else if (kind === 'coin') {
+      c.fillStyle = '#f2c94c'
+      c.beginPath()
+      c.arc(16, -6, 26, 0, 2 * PI)
+      c.fill()
+      c.stroke()
+      c.beginPath()
+      c.arc(16, -6, 16, 0, 2 * PI)
+      c.stroke()
+    } else {
+      // A little locomotive with a sparkle.
+      c.fillStyle = '#2f9e6e'
+      c.beginPath()
+      c.rect(-14, -22, 46, 26)
+      c.rect(26, -36, 18, 40)
+      c.fill()
+      c.stroke()
+      c.beginPath()
+      c.rect(-6, -36, 8, 14)
+      c.fill()
+      c.stroke()
+      c.fillStyle = '#312426'
+      for (const wx of [-4, 14, 34]) {
+        c.beginPath()
+        c.arc(wx, 8, 7, 0, 2 * PI)
+        c.fill()
+      }
+      c.fillStyle = '#ffe066'
+      c.beginPath()
+      for (let i = 0; i < 8; i++) {
+        const r = i % 2 ? 4 : 12,
+          a = (i * PI) / 4
+        c.lineTo(58 + r * Math.sin(a), -34 - r * Math.cos(a))
+      }
+      c.closePath()
+      c.fill()
+      c.stroke()
+    }
+    c.restore()
+  })
+}
+// Upper-band source card for cutaways (y 150–300 of 960).
+const upperCard = (text, sub, alpha) => card(text, sub, alpha, 158)
+
+// Word frames used across shots (from src/words.js, the approved take).
+const at_ = (word, n = 0) => wf(word, undefined, n)
+
+// 1872 bay for the remake.
+function bayRemake(view) {
+  const w = bay1872()
+  const fig = ['hook', 'why', 'g1', 'g2', 'g3', 'hard', 'defence', 'locals'].includes(view) ? guide() : null
+  const SPOT = [K.EMB.shore - 2.2, K.TP.road, 6],
+    // At the revetment edge above the moored boats, for 'And the locals?'.
+    EDGE = [K.EMB.shore - 0.8, K.TP.road, 11.0],
+    HERE = view === 'locals' ? EDGE : SPOT
+  // Two generic boatmen mending a net in the beached boats (illustrative, not petitioning).
+  const menders =
+    view === 'locals'
+      ? [inked(player('boatman', ADULT * 0.92, false, 512), { contact: 0 })]
+      : null
+  // The guesses are filmed down one axis from inland: the onlooker in front, the wall and train beyond.
+  const GUESS_YAW = 2.6
+  return (u, d, sc) => {
+    let v,
+      pose = { j: GUIDE.j, em: 'calm', dir: 1 }
+    const guards = [],
+      later = []
+    // The train crawls north on the wall; in the hook it crosses the No. 7 deck while the camera is close.
+    w.train.position.z = 5 - 0.16 * F
+    if (view === 'hook') {
+      const close = { pos: [27, 1.5, 2.6], at: [0, 2.3, 0], fov: 44 },
+        close2 = { pos: [27, 1.5, 1.4], at: [0, 2.3, -1.0], fov: 42 },
+        wide = { pos: [58, 46, 84], at: [-36, 2, -10], fov: 46 },
+        med = onFace(SPOT, { frac: 0.12, fov: 30, yaw: 0.5 })
+      v = keyed([
+        [0, FRAME0.pos, FRAME0.at, FRAME0.fov, 'lin'],
+        [34, [FRAME0.pos[0], FRAME0.pos[1], FRAME0.pos[2] - 1.0], [FRAME0.at[0], FRAME0.at[1], FRAME0.at[2] - 1.0], creep(FRAME0.fov, 34, 0.001)],
+        K_(66, close, 'lin'),
+        K_(127, close2, 'out'),
+        [165, wide.pos, wide.at, wide.fov, 'lin'],
+        [200, wide.pos, wide.at, creep(wide.fov, 35, 0.0012)],
+        K_(231, med, 'lin'),
+        [254, med.pos, med.at, creep(med.fov, 23, 0.002)],
+      ])
+      sail(w, lerp(19.5, 13, u), lerp(-0.6, 0.2, u), 0)
+      pose = { ...pose, dir: F < 20 ? -1 : 1, em: faceAt([[0, 'calm'], [242, 'puzzled']]) }
+      corner('Reconstruction')
+      if (F <= 200) later.push(() => sightline(cam, 'train', [0, 4.6, clamp(w.train.position.z + 2, -40, 40)], 40, w.blockers))
+      else if (F < 231) later.push(() => guard('shore road', v.at[0], v.at[1], v.at[2], 30))
+    } else if (view === 'why') {
+      // Solved so the onlooker sits left of centre and the No. 7 right of it: 13° apart settling to 8.6°.
+      const a = { pos: [-80.4, 3.4, 9.0], at: [0, 2.2, -9.6], fov: 36 },
+        b = { pos: [-80.6, 3.4, 8.15], at: [0, 2.4, -6.2], fov: 36 }
+      v = keyed([K_(255, a, 'out'), K_(277, b, 'lin'), [290, b.pos, b.at, b.fov, 'lin'], [317, b.pos, b.at, creep(b.fov, 27, 0.003)]])
+      sail(w, lerp(12, 6, u), 0.2, 0)
+      const shrug = F >= 290
+      pose = {
+        ...pose,
+        dir: -1,
+        em: faceAt([[255, 'puzzled'], [290, 'worry']]),
+        tilt: F >= 277 && F < 290 ? -0.1 : shrug ? -0.12 : 0,
+        sweat: F >= 298 ? 1 : 0,
+        ...(shrug ? ARMS.shrug : {}),
+      }
+      corner('Reconstruction')
+    } else if (view === 'g1' || view === 'g2' || view === 'g3') {
+      const frac = view === 'g1' ? 0.12 : view === 'g2' ? 0.2 : 0.29,
+        fov = view === 'g1' ? 34 : view === 'g2' ? 32 : 30,
+        base = onFace(SPOT, { frac, fov, yaw: GUESS_YAW, dx: view === 'g1' ? -0.5 : -0.25 }),
+        n = sc.cut,
+        end = sc.cut + (view === 'g1' ? 24 : view === 'g2' ? 30 : 31),
+        rate = view === 'g1' ? 0.002 : view === 'g2' ? 0.0025 : 0.003
+      if (view === 'g3') {
+        const low = { ...base, at: [base.at[0], base.at[1] - 0.18, base.at[2]] }
+        v = keyed([[n, base.pos, base.at, base.fov, 'lin'], [388, base.pos, base.at, creep(fov, 16, rate)], [400, low.pos, low.at, creep(fov, 28, rate), 'lin'], [end, low.pos, low.at, creep(fov, 31, rate)]])
+      } else v = keyed([[n, base.pos, base.at, base.fov, 'lin'], [end, base.pos, base.at, creep(fov, end - n, rate)]])
+      const count = view === 'g1' ? 1 : view === 'g2' ? 2 : 3
+      pose = {
+        ...pose,
+        dir: -1,
+        em:
+          view === 'g1'
+            ? 'puzzled'
+            : view === 'g2'
+              ? faceAt([[342, 'smug'], [352, 'blink'], [354, 'smug']])
+              : faceAt([[372, 'smug'], [380, 'deadpan'], [386, 'blink'], [388, 'deadpan']]),
+        count,
+      }
+      if (view === 'g1') {
+        // 'Shorter?': eyes and an ink index finger on the wall line across the water (checked by the hand rig).
+        const wall = sightline(cam, 'wall', [0, 3.9, -26], 18, [w.shore])
+        wall.visible = !wall.occludedBy
+        guards.push(wall)
+        pose = { ...pose, dir: 1, pose: 'point', point: true, pointAt: wall }
+      }
+      sail(w, 30, 40, 0)
+      corner('Reconstruction')
+      later.push(() => {
+        const [hx, hy] = screen(SPOT[0], SPOT[1] + HEAD.face + 0.1, SPOT[2])
+        bubble(view === 'g1' ? 'ruler' : view === 'g2' ? 'coin' : 'loco', hx + (view === 'g1' ? 96 : view === 'g2' ? 128 : 150), hy - (view === 'g1' ? 92 : 128), view === 'g1' ? 0.9 : view === 'g2' ? 1.05 : 1.2)
+      })
+    } else if (view === 'hard') {
+      const a = onFace(SPOT, { frac: 0.2, fov: 34, yaw: 0.25, dx: 0.1, faceY: 0.47 }),
+        b = onFace(SPOT, { frac: 0.2, fov: 34, yaw: 0.31, dx: 0.1, faceY: 0.47 })
+      v = keyed([[556, a.pos, a.at, a.fov, 'lin'], [592, b.pos, b.at, creep(34, 36, 0.002)]])
+      pose = { ...pose, dir: F < 559 ? -1 : 1, em: faceAt([[556, 'calm'], [562, 'worry']]), sweat: F >= 570 ? 1 : 0 }
+      sail(w, 40, 60, 0)
+      corner('Reconstruction')
+      upperCard('hard to acquire', 'Agency for Cultural Affairs', snap(562))
+    } else if (view === 'defence') {
+      const a = onFace(SPOT, { frac: 0.24, fov: 38, yaw: 0.45, lift: -0.9, faceY: 0.5 }),
+        b = onFace(SPOT, { frac: 0.27, fov: 38, yaw: 0.45, lift: -0.95, faceY: 0.5 })
+      v = keyed([K_(727, a), [750, b.pos, b.at, b.fov, 'lin'], [774, b.pos, b.at, creep(38, 24, 0.0015)]])
+      pose = { ...pose, em: faceAt([[727, 'deadpan'], [734, 'eyepop'], [749, 'shock'], [761, 'blink'], [763, 'deadpan']]) }
+      sail(w, 40, 60, 0)
+      corner('Reconstruction')
+      upperCard('Refused to hand over the land, citing national defence', 'Minato City Local History Museum', 1)
+    } else if (view === 'crane') {
+      // From top-down and north-up (the map's angle) down to water level beside the train on the wall.
+      w.train.position.z = 16 - 0.2 * (F - 899)
+      const tz = w.train.position.z + 4,
+        top = { pos: [0.4, 150, 1.2], at: [0, 0, 0], fov: 50 },
+        low = { pos: [30, 3.1, tz + 15], at: [0, 3.6, tz - 2], fov: creep(44, Math.max(0, F - 936), 0.0015) },
+        k = outC((F - 899) / (936 - 899))
+      v = { pos: mixv(top.pos, low.pos, k), at: mixv(top.at, low.at, k), fov: lerp(top.fov, low.fov, k), roll: lerp(-0.4, 0, k) }
+      sail(w, 40, 60, 0)
+      corner('Reconstruction')
+      card('Inoue Masaru, railway pioneer', '(later recollection)', snap(948), 158)
+      if (F >= 930) later.push(() => sightline(cam, 'train', [0, 4.6, w.train.position.z + 2], 40, w.blockers))
+      else later.push(() => guard('wall', 0, 3, v.at[2], 40))
+    } else if (view === 'locals') {
+      // High angle from inland: he is left of centre, a moored boat and its mender below and beyond him on the right.
+      const a = onFace(EDGE, { frac: 0.13, fov: 44, yaw: 3.44, lift: 3.0, dx: -0.5, faceY: 0.34 }),
+        b = onFace(EDGE, { frac: 0.13, fov: 44, yaw: 3.37, lift: 3.0, dx: -0.5, faceY: 0.34 })
+      v = keyed([[1080, a.pos, a.at, a.fov, 'lin'], [1108, b.pos, b.at, creep(34, 28, 0.002)]])
+      pose = { ...pose, dir: F < 1095 ? 1 : -1, em: faceAt([[1080, 'calm'], [1085, 'puzzled']]), bend: F < 1095 ? 0.1 : 0 }
+      // A local fishing boat out on the inner water, its fisherman mending a net; a wave rocks it at 1092.
+      const rock = F >= 1090 ? Math.exp(-(F - 1090) / 10) * sin((F - 1090) * 0.5) : 0
+      const fb = w.beached[2]
+      fb.position.set(-62 + 0.01 * (F - 1080), -0.12, 16)
+      fb.rotation.set(0, 0.5, 0.02 * sin(F * 0.21) + 0.06 * rock)
+      menders.forEach((m, i) => {
+        const b = fb
+        const mend = sin(F * 0.25 + i * 2)
+        m(b.position.x + 0.2, b.position.y + 0.42, b.position.z, {
+          j: 4 + i,
+          em: 'calm',
+          dir: i ? -1 : 1,
+          bend: 0.35,
+          left: [40 + 6 * mend, -30, 20, -50],
+          right: [60 - 6 * mend, -34, 34, -52],
+        }, (q) => {
+          // A net across both hands.
+          q.save()
+          q.strokeStyle = '#7a6a52'
+          q.lineWidth = 2
+          for (let k = 0; k < 6; k++) {
+            q.beginPath()
+            q.moveTo(36, -112 + k * 9)
+            q.lineTo(70, -112 + k * 9 + 24)
+            q.moveTo(36 + k * 6, -116)
+            q.lineTo(40 + k * 6, -60)
+            q.stroke()
+          }
+          q.restore()
+        })
+      })
+      sail(w, 40, 60, 0)
+      corner('Reconstruction')
+    } else if (view === 'gap') {
+      // The frame-0 boat is sculled in through the No. 7; the camera follows it through the gap.
+      const sea1 = { pos: [26, 1.5, 0.8], at: [0, 2.0, 0], fov: 46 },
+        sea2 = { pos: [21, 1.5, 0.6], at: [0, 2.0, 0], fov: 46 },
+        land = { pos: [-6, 1.6, 0.3], at: [-30, 0.2, 0], fov: 50 },
+        land2 = { pos: [-7.5, 1.65, 0.3], at: [-31, 0.2, 0], fov: 50 }
+      v = keyed([K_(1109, sea1, 'lin'), K_(1153, sea2), K_(1170, land, 'lin'), [1181, land2.pos, land2.at, creep(50, 11, 0.002)]])
+      const aft = sail(w, 13 - 0.45 * (F - 1109), 0.15, 0)
+      corner('Reconstruction')
+      const lab = snap(1126) * (F < 1153 ? 1 : 0)
+      fx.push(() => {
+        const [x, y] = screen(0, K.TP.rail + 1.6, -1.5)
+        I.fade(lab)
+        I.label('No. 7 bridge (reconstruction)', x, y - 30, 250, 15, '#ffffff', 5, COL.ink)
+        I.end()
+      })
+      upperCard("Gaps left at local residents' request", 'Agency for Cultural Affairs', snap(1149))
+      later.push(() => sightline(cam, 'boat', aft.toArray(), 30, w.blockers))
+    }
+    camera(v.pos, v.at, v.fov, v.roll ?? 0)
+    if (fig) {
+      fig(HERE[0], HERE[1], HERE[2], pose)
+      if (view !== 'hook' || F >= 231)
+        later.push(() => sightline(cam, 'figure', [HERE[0], HERE[1] + HEAD.face, HERE[2]], 26, view === 'hook' ? w.blockers : [w.emb]))
+    }
+    return [...guards, ...later.map((g) => g()).filter(Boolean)]
+  }
+}
+
+// The map, locked north-up for every visit; events snap in on their words.
+function mapRemake(kind) {
+  const m = mapWorld()
+  const mPerPx = (2 * MAP_H * Math.tan((25 * PI) / 180)) / 960
+  const north = LINE[0],
+    south = LINE[LINE.length - 1]
+  const MC = centre(MD.parcel_ministry)
+  const order = { A: 1, gate: 2, offshore: 3, okuma: 4, reclamation: 5 }[kind]
+  return (u, d, sc) => {
+    camera([MAP_C[0], MAP_H, MAP_C[1] + 1], [MAP_C[0], 0, MAP_C[1]], 50)
+    // The line is drawn from 'Tamachi' to the end of 'Shinagawa,', so it is whole before the number.
+    let drawn = order > 3 ? 1 : 0
+    if (kind === 'offshore') drawn = s(0, 1, clamp((F - 797) / (830 - 797)))
+    const HEAD_ = 0.9,
+      lineK = order < 3 ? 0 : kind === 'offshore' ? clamp(drawn / HEAD_) : 1,
+      apK = order < 3 ? 0 : kind === 'offshore' ? clamp((drawn - HEAD_) / (1 - HEAD_)) : 1
+    m.line.userData.grow(lineK)
+    m.casing.userData.grow(lineK)
+    m.line.material.opacity = order < 3 ? 0 : 1
+    m.casing.material.opacity = order < 3 ? 0 : 1
+    m.ghost.material.opacity = 0.28
+    m.ghost.userData.casing.material.opacity = 0.25
+    m.approach.visible = apK > 0
+    m.approach.userData.grow(apK)
+    m.line.material.color.set(COL.line)
+    const pulse = (f0, len = 18) => sin(PI * clamp((F - f0) / len))
+    if (kind === 'offshore') m.line.material.color.lerp(new T.Color('#ff8a5c'), 0.7 * pulse(892))
+    if (kind === 'okuma') m.line.material.color.lerp(new T.Color('#ff8a5c'), 0.8 * Math.max(pulse(994), pulse(1011, 24), pulse(1040, 24)))
+    // Today's tracks appear one by one on 'more tracks were laid'.
+    m.trackLayer.material.opacity = kind === 'reclamation' ? (F >= 1240 ? 1 : F >= 1236 ? 0.8 : F >= 1232 ? 0.6 : 0.35) : 0.35
+    let k = 0
+    if (kind === 'reclamation') {
+      const t = clamp((F - at_('reclaimed') + 2) / (at_('laid') + 4 - at_('reclaimed') + 2))
+      k = 1 - (1 - t) ** 2
+      m.fill(0.1753 + (0.9667 - 0.1753) * k)
+      const sink = ease(at_('buried'), 16)
+      m.line.material.opacity = 1 - sink
+      m.casing.material.opacity = 1 - sink
+      m.ghost.material.opacity = 0.28 * (1 - sink)
+      m.ghost.userData.casing.material.opacity = 0.25 * (1 - sink)
+      m.buried.visible = sink > 0
+      m.buried.material.opacity = sink
+    } else m.fill(0)
+    let satA = order >= 3 ? 0.55 : 1,
+      milA = satA
+    if (kind === 'A') {
+      satA = snap(469)
+      milA = snap(512)
+    }
+    if (kind === 'reclamation') satA = milA = 0.55 * (1 - ease(at_('reclaimed'), 14))
+    m.shoreGlow.material.opacity = kind === 'A' ? 0.9 * snap(433) : 0
+    m.satsuma.material.opacity = satA
+    m.ministry.material.opacity = milA
+    // Parcels stamp in: a 3-frame settle from 106 %.
+    const stamp = (f0) => (F >= f0 - 2 && F < f0 + 1 ? 1.06 - 0.02 * (F - f0 + 2) : 1)
+    m.satsuma.scale.setScalar(kind === 'A' ? stamp(469) : 1)
+    m.ministry.scale.setScalar(kind === 'A' ? stamp(512) : 1)
+    if (order >= 1 && order <= 4) {
+      tag('Former Satsuma estate', [-341, -1301], { dy: 0, size: 16, fill: '#ffe3bd', alpha: satA })
+      tag('Ministry of War land', [-161, 946], { dx: -10, dy: -120, size: 16, fill: '#dcefcf', alpha: milA })
+    }
+    if (order >= 1 && order <= 3) {
+      tag('approximate', [-341, -1238], { dy: 0, size: 12, alpha: satA * 0.9 })
+      tag('approximate', [-161, 946], { dx: -10, dy: -96, size: 12, alpha: milA * 0.9 })
+    }
+    if (kind === 'gate' || kind === 'offshore') {
+      const src = kind === 'gate' ? 1 : F < sc.cut + 6 ? 1 : 0
+      gate(MC, kind === 'gate' ? s(0, 1, clamp((F - at_('refused')) / 14)) : 1, kind === 'gate' ? 1 : 1)
+      tag('Refused to hand over the land, citing national defence', [120, -330], { size: 14, alpha: src, width: 380 })
+      tag('Minato City Local History Museum', [120, -270], { size: 12, alpha: src, width: 250 })
+    }
+    if (kind === 'okuma') {
+      tag('Inoue Masaru, railway pioneer', [300, -400], { size: 18, alpha: 1, width: 290 })
+      tag('(later recollection)', [300, -340], { size: 13, alpha: 1, width: 160 })
+      tag('Okuma Shigenobu', [300, -270], { size: 21, fill: '#ffe2a8', alpha: snap(1040), width: 210 })
+    }
+    furniture(1, mPerPx)
+    const legends = kind === 'A' ? snap(409) : 1
+    const sh = MD.shore_1880s_gsi
+    tag(kind === 'reclamation' ? 'Shore in the 1880s' : 'Shore on an 1880s survey map', sh[Math.floor(sh.length * 0.3)], { dx: 172, dy: 6, size: 18, alpha: (kind === 'reclamation' ? 1 - k : 1) * legends })
+    tag('Shore today', MD.coastToday[0][Math.floor(MD.coastToday[0].length * 0.5)], { dx: -16, dy: 30, size: 18, fill: '#d8f0ff', alpha: legends })
+    tag('Takanawa Gateway Sta. (today)', MD.stations['高輪ゲートウェイ'], { dx: 124, dy: 4, size: 15 })
+    dot(MD.stations['高輪ゲートウェイ'], 4)
+    const tam = kind === 'offshore' ? snap(797) : 1
+    tag('Tamachi', MD.stations['田町'], { dx: -58, dy: 0, size: 16, alpha: kind === 'offshore' || order > 3 ? tam : 1 })
+    dot(MD.stations['田町'], kind === 'offshore' && F >= 795 && F < 799 ? 7 : 4)
+    tag('Shinagawa Sta. (today)', MD.stations['品川'], { dx: 124, dy: -70, size: 15 })
+    dot(MD.stations['品川'], 4)
+    const st = kind === 'offshore' ? snap(817) : order > 3 ? 1 : 0
+    if (st > 0) {
+      tag('Shinagawa station, 1872', MD.shinagawa_station_1872, { dx: 118, dy: -112, size: 16, fill: '#ffd8cc', alpha: st })
+      dot(MD.shinagawa_station_1872, 6, COL.line, st)
+    }
+    if (kind === 'offshore' || kind === 'okuma') {
+      const a = kind === 'offshore' ? snap(843) : F < sc.cut + 6 ? 1 : 0
+      tag('about 2.7 km', [560, -700], { size: 20, fill: '#ffe2a8', alpha: a, width: 150 })
+      tag('of a roughly 29 km line', [560, -640], { size: 15, fill: '#ffe2a8', alpha: a, width: 210 })
+    }
+    if (kind === 'offshore' && drawn > 0 && drawn < 1) {
+      const AP = MD.approach_to_shinagawa_station_1872,
+        along = (pts, k) => {
+          const i = Math.min(pts.length - 2, Math.floor(k * (pts.length - 1))),
+            f = k * (pts.length - 1) - i
+          return [pts[i][0] + (pts[i + 1][0] - pts[i][0]) * f, pts[i][1] + (pts[i + 1][1] - pts[i][1]) * f]
+        }
+      dot(apK > 0 ? along(AP, apK) : along(LINE, lineK), 6, COL.line, 1 - clamp((drawn - 0.97) / 0.03), true)
+    }
+    if (kind === 'reclamation') tag('time-lapse', [-560, -1250], { size: 18, fill: '#ffffff' })
+    const out = [guard('line', north[0], 14, north[1], 6), guard('line south', south[0], 14, south[1], 6)]
+    if (kind === 'reclamation') {
+      out.push(sightline(cam, 'line', [north[0], 14, north[1]], 6, [m.seaLayer]))
+      const c = MD.coastToday[0][Math.floor(MD.coastToday[0].length * 0.5)]
+      out.push(sightline(cam, 'shore', [c[0], 14, c[1]], 6, [m.seaLayer]))
+    }
+    return out
+  }
+}
+
+// The site today, remade: 2019 trench, 2020 excavation, the closed 2026 site, the filled land and the loop.
+function presentRemake(view) {
+  const SHIN = { x0: -2, x1: 14, z0: 588, z1: 608 }
+  const LONG = { x0: -16, x1: 17.6, z0: -150, z1: 150 },
+    TODAY = { x0: -16, x1: 44, z0: -44, z1: 44 }
+  const year = view === 'dig' ? 2019 : view === 'overhead' ? 2020 : 2026
+  const site = siteNow(year, view === 'dig' ? SHIN : view === 'overhead' ? LONG : TODAY, view === 'dig' ? { environment: 1.9, shadow: { area: 80, center: [8, 0, 598] } } : {})
+  if (view === 'dig') {
+    K.barrier(scene, SHIN.x1 + K.NOW.slope + 0.25, SHIN.z0 + 1, 598.8)
+    K.barrier(scene, SHIN.x1 + K.NOW.slope + 0.25, 602.0, SHIN.z1 - 1)
+  }
+  const RIM = [TODAY.x0 - K.NOW.slope - 0.9, K.NOW.ground, 6]
+  if (view === 'barrier') K.barrier(scene, TODAY.x0 - K.NOW.slope - 0.25, -6, 14)
+  const fig = ['dig', 'barrier', 'today', 'ground', 'loop'].includes(view) ? guide(view === 'ground' || view === 'loop' ? 0.62 : 0.38) : null
+  const G = K.NOW.ground,
+    FL = K.NOW.floor
+  // A pebble that trickles onto the uncovered stone (dig) or that the onlooker scuffs (today).
+  if (view === 'dig') {
+    // A site work lamp over the trench (fill only, no shadow), so the uncovered stone reads in its shade.
+    const lamp = new T.PointLight('#ffe6c4', 60, 16, 2)
+    lamp.position.set(10.6, 2.8, 598.4)
+    scene.add(lamp)
+  }
+  const pebble = new T.Mesh(new T.IcosahedronGeometry(0.06, 1), new T.MeshStandardMaterial({ color: '#b9a98d', roughness: 0.9 }))
+  pebble.castShadow = true
+  pebble.visible = false
+  scene.add(pebble)
+  return (u, d, sc) => {
+    const guards = [],
+      later = []
+    let v,
+      P,
+      pose = { j: GUIDE.j, em: 'calm', dir: 1 }
+    if (view === 'dig') {
+      P = [17.2, G, 600.5]
+      const towers = { pos: [24, 6, 626], at: [-6, 52, 560], fov: 56 },
+        full = { pos: [22.2, G + 1.7, 606.2], at: [16.4, G + 1.05, 599.6], fov: 48 },
+        stone = { pos: [11.8, 1.7, 598.9], at: [8.5, 0.0, 596.9], fov: 46 }
+      v = keyed([
+        [1304, towers.pos, towers.at, towers.fov, 'lin'],
+        [1309, towers.pos, towers.at, creep(56, 5, 0.001), 'out'],
+        K_(1350, full, 'lin'),
+        [1408, full.pos, full.at, creep(48, 58, 0.0015)],
+        K_(1434, stone, 'lin'),
+        [1460, stone.pos, stone.at, creep(46, 26, 0.002)],
+      ])
+      const peer = ease(at_('uncovered') - 6, 10)
+      pose = { ...pose, dir: -1, em: faceAt([[1304, 'calm'], [1389, 'eyepop'], [1411, 'joy']]), bend: 0.3 * peer, ...(peer > 0.5 ? ARMS.peer : {}) }
+      card('April 2019', 'near Shinagawa Station', snap(1309))
+      corner('Illustration')
+      // The pebble falls from the trench lip onto the stone at 1434.
+      const t = clamp((F - 1424) / 10)
+      pebble.visible = F >= 1424
+      pebble.position.set(lerp(10.8, 8.7, t), lerp(2.2, 0.28, t * t), lerp(597.6, 597.1, t))
+      if (F >= 1434) later.push(() => sightline(cam, 'stone', [8.6, 0.2, 597], 30, [site.hoard]))
+      else if (F < 1350) later.push(() => guard('towers', v.at[0], v.at[1], v.at[2], 40))
+    } else if (view === 'overhead') {
+      v = keyed([
+        [1461, [60, 70, 62], [-2, 0, 42], 44, 'lin'],
+        [1500, [60, 70, 30], [-2, 0, 10], 44, 'lin'],
+        [1526, [57, 66, 26], [-2, 0, 7], creep(44, 26, 0.001)],
+        [1551, [34, 30, 34], [-2, 0, -2], 44, 'lin'],
+        [1584, [33.4, 29.5, 33.4], [-2, 0, -2], creep(44, 33, 0.0015)],
+      ])
+      corner('Reconstruction')
+      card('2020 · full excavation', 'Minato City', F >= 1461 && F < 1508 ? 1 : 0)
+      const lab = snap(1551)
+      fx.push(() => {
+        const [x, y] = screen(-4, 3, 0)
+        I.fade(lab)
+        I.label('No. 7 bridge', x, y - 70, 150, 17, '#ffffff', 5, COL.ink)
+        I.end()
+      })
+      later.push(() => (F >= 1551 ? guard('gap', -1, 0, 0, 30) : guard('wall', 0, 1, v.at[2], 40)))
+    } else if (view === 'barrier') {
+      P = RIM
+      // From just inside the west fence: he stands at the barrier with the dry pit and the No. 7 beyond him.
+      const a = onFace(P, { frac: 0.24, fov: 44, yaw: 2.83, lift: 1.2, dx: 0.3, faceY: 0.32 }),
+        b = onFace(P, { frac: 0.24, fov: 44, yaw: 2.95, lift: 1.2, dx: 0.3, faceY: 0.32 })
+      v = keyed([[1585, a.pos, a.at, a.fov, 'lin'], [1664, b.pos, b.at, creep(32, 79, 0.0012)]])
+      pose = { ...pose, dir: 1, em: faceAt([[1585, 'calm'], [1590, 'smile'], [1609, 'joy'], [1628, 'deadpan']]) }
+      if (F >= 1655) P = [RIM[0] - 0.35 * ease(1655, 8), RIM[1], RIM[2]]
+      card('Spring 2028 · planned', 'news report, Oct 2026', snap(1590))
+      corner('Reconstruction')
+    } else if (view === 'today') {
+      const push = s(0, 1, u)
+      v = {
+        pos: [lerp(FRAME0.pos[0], 26, push), lerp(FRAME0.pos[1], 1.4, push), lerp(FRAME0.pos[2], 4, push)],
+        at: [lerp(FRAME0.at[0], 0, push), lerp(FRAME0.at[1], 1.0, push), lerp(FRAME0.at[2], -1, push)],
+        fov: 40,
+      }
+      const walk = clamp((F - 1673) / (1712 - 1673))
+      P = [lerp(15, 8.2, walk), FL + 0.06, lerp(-1.6, 0.3, walk)]
+      pose = {
+        ...pose,
+        dir: -1,
+        walk: walk < 1 ? F * 0.34 : 0,
+        em: faceAt([[1667, 'calm'], [1712, 'deadpan'], [1730, 'blink'], [1732, 'deadpan']]),
+        bend: F >= 1712 && F < 1730 ? 0.12 : 0,
+        ...(F >= 1735 ? ARMS.shrug : {}),
+      }
+      // The scuffed pebble rolls a little way from his foot at 1719.
+      const r = clamp((F - 1719) / 14)
+      pebble.visible = true
+      pebble.position.set(8.2 - 0.25 - 0.9 * outC(r), FL + 0.12, 0.6 + 0.2 * outC(r))
+      corner('Illustration')
+      card('National historic site since 2021', 'Agency for Cultural Affairs', snap(1683))
+      later.push(() => sightline(cam, 'gap', [9.6, 0.3, 0], 24, [site.rem, site.hoard]))
+    } else if (view === 'ground') {
+      P = [1.2, G, 318.5]
+      const a = onFace(P, { frac: 0.22, fov: 40, yaw: 1.3, lift: -0.55 }),
+        b = { ...a, fov: creep(40, 111, 0.0015) },
+        c = { pos: b.pos, at: [b.at[0], b.at[1] - 0.9, b.at[2]], fov: b.fov }
+      v = keyed([[1740, a.pos, a.at, a.fov, 'lin'], K_(1851, b), K_(1870, c), K_(1872, c)])
+      pose = {
+        ...pose,
+        dir: F >= 1762 ? 1 : -1,
+        em: faceAt([[1740, 'determined'], [1762, 'puzzled'], [1810, 'worry'], [1829, 'smug'], [1851, 'eyepop']]),
+        tilt: F >= 1851 ? 0.1 : 0,
+      }
+      corner('Illustration')
+    } else if (view === 'loop') {
+      // The dry No. 7 from just behind the frame-0 key, creeping forward to land on it exactly at 2019.
+      const back = mixv(FRAME0.pos, mixv(FRAME0.pos, FRAME0.at, -1), 0.07)
+      v = keyed([[1873, back, FRAME0.at, FRAME0.fov, 'lin'], [2019, FRAME0.pos, FRAME0.at, FRAME0.fov]])
+      P = [8.2, FL + 0.06, 0.3]
+      pose = { ...pose, dir: 1, em: faceAt([[1873, 'calm'], [1900, 'smile']]) }
+      corner('Illustration')
+      later.push(() => sightline(cam, 'gap', [9.6, 0.3, 0], 24, [site.rem, site.hoard]))
+    }
+    camera(v.pos, v.at, v.fov)
+    if (fig && P) {
+      fig(P[0], P[1], P[2], pose)
+      if (view !== 'dig' || (F >= 1350 && F < 1414))
+        later.push(() => sightline(cam, 'figure', [P[0], P[1] + 1.2, P[2]], 26, [site.hoard]))
+    }
+    return [...guards, ...later.map((g) => g())]
+  }
+}
+
 export const shots = {
-  'causeway-frame0': bay('frame0'),
-  'shore-road-look': bay('shore'),
-  'causeway-shrug': bay('shrug'),
-  'first-guesses': bay('first'),
-  'map-shorelines': () => mapShot('shorelines'),
-  'map-landholders': () => mapShot('landholders'),
-  'map-gate-closes': () => mapShot('gate'),
-  'map-line-offshore': () => mapShot('offshore'),
-  'okuma-card': () => mapShot('okuma'),
-  'embankment-close': bay('close'),
-  'boat-through-gap': bay('gap'),
-  'map-reclamation': () => mapShot('reclamation'),
-  'dig-2019': () => present('dig'),
-  'excavation-overhead': () => present('overhead'),
-  'excavation-plan-card': () => present('plan'),
-  'gap-today': () => present('today'),
-  'where-the-sea-was': () => present('sea'),
+  'hook-oner': () => bayRemake('hook'),
+  'why-reverse': () => bayRemake('why'),
+  'guess-shorter': () => bayRemake('g1'),
+  'guess-cheaper': () => bayRemake('g2'),
+  'guess-showoff': () => bayRemake('g3'),
+  'map-shore-holders': () => mapRemake('A'),
+  'shore-hard': () => bayRemake('hard'),
+  'map-refused': () => mapRemake('gate'),
+  'defence-close': () => bayRemake('defence'),
+  'map-offshore': () => mapRemake('offshore'),
+  'train-crane': () => bayRemake('crane'),
+  'map-okuma': () => mapRemake('okuma'),
+  'locals-close': () => bayRemake('locals'),
+  'gap-trip': () => bayRemake('gap'),
+  'map-reclaim': () => mapRemake('reclamation'),
+  'dig-2019': () => presentRemake('dig'),
+  'excavation-overhead': () => presentRemake('overhead'),
+  'barrier-planned': () => presentRemake('barrier'),
+  'gap-today': () => presentRemake('today'),
+  'filled-ground': () => presentRemake('ground'),
+  'loop-end': () => presentRemake('loop'),
 }

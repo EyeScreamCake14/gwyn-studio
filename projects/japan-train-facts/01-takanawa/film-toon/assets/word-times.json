@@ -3,703 +3,703 @@
 "word": "Japan's",
 "start": 2.3,
 "end": 2.86,
-"shot": "causeway-frame0"
+"shot": "hook-oner"
 },
 {
 "word": "first",
 "start": 2.86,
 "end": 3.12,
-"shot": "causeway-frame0"
+"shot": "hook-oner"
 },
 {
 "word": "railway,",
 "start": 3.12,
 "end": 3.68,
-"shot": "causeway-frame0"
+"shot": "hook-oner"
 },
 {
 "word": "Shimbashi",
 "start": 4.22,
 "end": 4.44,
-"shot": "causeway-frame0"
+"shot": "hook-oner"
 },
 {
 "word": "to",
 "start": 4.44,
 "end": 4.66,
-"shot": "causeway-frame0"
+"shot": "hook-oner"
 },
 {
 "word": "Yokohama,",
 "start": 4.66,
 "end": 5.24,
-"shot": "causeway-frame0"
+"shot": "hook-oner"
 },
 {
 "word": "1872.",
 "start": 5.5,
 "end": 6.6,
-"shot": "causeway-frame0"
+"shot": "hook-oner"
 },
 {
 "word": "The",
 "start": 7.18,
 "end": 7.22,
-"shot": "shore-road-look"
+"shot": "hook-oner"
 },
 {
 "word": "shore's",
 "start": 7.22,
 "end": 7.54,
-"shot": "shore-road-look"
+"shot": "hook-oner"
 },
 {
 "word": "right",
 "start": 7.54,
 "end": 7.7,
-"shot": "shore-road-look"
+"shot": "hook-oner"
 },
 {
 "word": "there.",
 "start": 7.7,
 "end": 8.06,
-"shot": "shore-road-look"
+"shot": "hook-oner"
 },
 {
 "word": "Why",
 "start": 8.5,
 "end": 8.66,
-"shot": "causeway-shrug"
+"shot": "why-reverse"
 },
 {
 "word": "put",
 "start": 8.66,
 "end": 8.86,
-"shot": "causeway-shrug"
+"shot": "why-reverse"
 },
 {
 "word": "it",
 "start": 8.86,
 "end": 8.98,
-"shot": "causeway-shrug"
+"shot": "why-reverse"
 },
 {
 "word": "on",
 "start": 8.98,
 "end": 9.1,
-"shot": "causeway-shrug"
+"shot": "why-reverse"
 },
 {
 "word": "a",
 "start": 9.1,
 "end": 9.24,
-"shot": "causeway-shrug"
+"shot": "why-reverse"
 },
 {
 "word": "wall",
 "start": 9.24,
 "end": 9.4,
-"shot": "causeway-shrug"
+"shot": "why-reverse"
 },
 {
 "word": "in",
 "start": 9.4,
 "end": 9.56,
-"shot": "causeway-shrug"
+"shot": "why-reverse"
 },
 {
 "word": "the",
 "start": 9.56,
 "end": 9.68,
-"shot": "causeway-shrug"
+"shot": "why-reverse"
 },
 {
 "word": "sea?",
 "start": 9.68,
 "end": 9.92,
-"shot": "causeway-shrug"
+"shot": "why-reverse"
 },
 {
 "word": "Shorter?",
 "start": 10.54,
 "end": 10.76,
-"shot": "first-guesses"
+"shot": "why-reverse"
 },
 {
 "word": "Cheaper?",
 "start": 11.28,
 "end": 11.5,
-"shot": "first-guesses"
+"shot": "guess-shorter"
 },
 {
 "word": "Or",
 "start": 11.9,
 "end": 12.08,
-"shot": "first-guesses"
+"shot": "guess-cheaper"
 },
 {
 "word": "just",
 "start": 12.08,
 "end": 12.32,
-"shot": "first-guesses"
+"shot": "guess-cheaper"
 },
 {
 "word": "showing",
 "start": 12.32,
 "end": 12.66,
-"shot": "first-guesses"
+"shot": "guess-cheaper"
 },
 {
 "word": "off?",
 "start": 12.66,
 "end": 12.88,
-"shot": "first-guesses"
+"shot": "guess-showoff"
 },
 {
 "word": "But",
 "start": 13.48,
 "end": 13.64,
-"shot": "map-shorelines"
+"shot": "map-shore-holders"
 },
 {
 "word": "look",
 "start": 13.64,
 "end": 13.8,
-"shot": "map-shorelines"
+"shot": "map-shore-holders"
 },
 {
 "word": "what",
 "start": 13.8,
 "end": 14.0,
-"shot": "map-shorelines"
+"shot": "map-shore-holders"
 },
 {
 "word": "lined",
 "start": 14.0,
 "end": 14.2,
-"shot": "map-shorelines"
+"shot": "map-shore-holders"
 },
 {
 "word": "the",
 "start": 14.2,
 "end": 14.42,
-"shot": "map-shorelines"
+"shot": "map-shore-holders"
 },
 {
 "word": "shore.",
 "start": 14.42,
 "end": 14.68,
-"shot": "map-shorelines"
+"shot": "map-shore-holders"
 },
 {
 "word": "The",
 "start": 15.16,
 "end": 15.32,
-"shot": "map-landholders"
+"shot": "map-shore-holders"
 },
 {
 "word": "former",
 "start": 15.32,
 "end": 15.62,
-"shot": "map-landholders"
+"shot": "map-shore-holders"
 },
 {
 "word": "Satsuma",
 "start": 15.62,
 "end": 16.14,
-"shot": "map-landholders"
+"shot": "map-shore-holders"
 },
 {
 "word": "estate,",
 "start": 16.14,
 "end": 16.42,
-"shot": "map-landholders"
+"shot": "map-shore-holders"
 },
 {
 "word": "and",
 "start": 16.42,
 "end": 17.08,
-"shot": "map-landholders"
+"shot": "map-shore-holders"
 },
 {
 "word": "Ministry",
 "start": 17.08,
 "end": 17.42,
-"shot": "map-landholders"
+"shot": "map-shore-holders"
 },
 {
 "word": "of",
 "start": 17.42,
 "end": 17.64,
-"shot": "map-landholders"
+"shot": "map-shore-holders"
 },
 {
 "word": "War",
 "start": 17.64,
 "end": 17.9,
-"shot": "map-landholders"
+"shot": "map-shore-holders"
 },
 {
 "word": "land.",
 "start": 17.9,
 "end": 18.16,
-"shot": "map-landholders"
+"shot": "map-shore-holders"
 },
 {
 "word": "Both",
 "start": 18.54,
 "end": 18.72,
-"shot": "map-landholders"
+"shot": "shore-hard"
 },
 {
 "word": "hard",
 "start": 18.72,
 "end": 18.94,
-"shot": "map-landholders"
+"shot": "shore-hard"
 },
 {
 "word": "to",
 "start": 18.94,
 "end": 19.1,
-"shot": "map-landholders"
+"shot": "shore-hard"
 },
 {
 "word": "get.",
 "start": 19.1,
 "end": 19.34,
-"shot": "map-landholders"
+"shot": "shore-hard"
 },
 {
 "word": "According",
 "start": 19.78,
 "end": 19.98,
-"shot": "map-gate-closes"
+"shot": "map-refused"
 },
 {
 "word": "to",
 "start": 19.98,
 "end": 20.24,
-"shot": "map-gate-closes"
+"shot": "map-refused"
 },
 {
 "word": "Minato",
 "start": 20.24,
 "end": 20.52,
-"shot": "map-gate-closes"
+"shot": "map-refused"
 },
 {
 "word": "City's",
 "start": 20.52,
 "end": 20.88,
-"shot": "map-gate-closes"
+"shot": "map-refused"
 },
 {
 "word": "museum,",
 "start": 20.88,
 "end": 21.26,
-"shot": "map-gate-closes"
+"shot": "map-refused"
 },
 {
 "word": "the",
 "start": 21.66,
 "end": 21.7,
-"shot": "map-gate-closes"
+"shot": "map-refused"
 },
 {
 "word": "Ministry",
 "start": 21.7,
 "end": 22.02,
-"shot": "map-gate-closes"
+"shot": "map-refused"
 },
 {
 "word": "refused",
 "start": 22.02,
 "end": 22.52,
-"shot": "map-gate-closes"
+"shot": "map-refused"
 },
 {
 "word": "to",
 "start": 22.52,
 "end": 22.78,
-"shot": "map-gate-closes"
+"shot": "map-refused"
 },
 {
 "word": "hand",
 "start": 22.78,
 "end": 22.94,
-"shot": "map-gate-closes"
+"shot": "map-refused"
 },
 {
 "word": "over",
 "start": 22.94,
 "end": 23.16,
-"shot": "map-gate-closes"
+"shot": "map-refused"
 },
 {
 "word": "the",
 "start": 23.16,
 "end": 23.34,
-"shot": "map-gate-closes"
+"shot": "map-refused"
 },
 {
 "word": "Takanawa",
 "start": 23.34,
 "end": 23.72,
-"shot": "map-gate-closes"
+"shot": "map-refused"
 },
 {
 "word": "land,",
 "start": 23.72,
 "end": 24.08,
-"shot": "map-gate-closes"
+"shot": "map-refused"
 },
 {
 "word": "citing",
 "start": 24.22,
 "end": 24.46,
-"shot": "map-gate-closes"
+"shot": "defence-close"
 },
 {
 "word": "national",
 "start": 24.46,
 "end": 24.96,
-"shot": "map-gate-closes"
+"shot": "defence-close"
 },
 {
 "word": "defence.",
 "start": 24.96,
 "end": 25.36,
-"shot": "map-gate-closes"
+"shot": "defence-close"
 },
 {
 "word": "So",
 "start": 25.82,
 "end": 26.04,
-"shot": "map-line-offshore"
+"shot": "map-offshore"
 },
 {
 "word": "from",
 "start": 26.22,
 "end": 26.38,
-"shot": "map-line-offshore"
+"shot": "map-offshore"
 },
 {
 "word": "near",
 "start": 26.38,
 "end": 26.56,
-"shot": "map-line-offshore"
+"shot": "map-offshore"
 },
 {
 "word": "Tamachi",
 "start": 26.56,
 "end": 27.0,
-"shot": "map-line-offshore"
+"shot": "map-offshore"
 },
 {
 "word": "to",
 "start": 27.0,
 "end": 27.22,
-"shot": "map-line-offshore"
+"shot": "map-offshore"
 },
 {
 "word": "Shinagawa,",
 "start": 27.22,
 "end": 27.68,
-"shot": "map-line-offshore"
+"shot": "map-offshore"
 },
 {
 "word": "about",
 "start": 28.06,
 "end": 28.18,
-"shot": "map-line-offshore"
+"shot": "map-offshore"
 },
 {
 "word": "2.7",
 "start": 28.18,
 "end": 28.73,
-"shot": "map-line-offshore"
+"shot": "map-offshore"
 },
 {
 "word": "kilometres",
 "start": 28.73,
 "end": 29.28,
-"shot": "map-line-offshore"
+"shot": "map-offshore"
 },
 {
 "word": "of",
 "start": 29.28,
 "end": 29.68,
-"shot": "map-line-offshore"
+"shot": "map-offshore"
 },
 {
 "word": "the",
 "start": 29.68,
 "end": 29.8,
-"shot": "map-line-offshore"
+"shot": "map-offshore"
 },
 {
 "word": "line",
 "start": 29.8,
 "end": 30.0,
-"shot": "map-line-offshore"
+"shot": "map-offshore"
 },
 {
 "word": "went",
 "start": 30.0,
 "end": 30.24,
-"shot": "map-line-offshore"
+"shot": "train-crane"
 },
 {
 "word": "to",
 "start": 30.24,
 "end": 30.44,
-"shot": "map-line-offshore"
+"shot": "train-crane"
 },
 {
 "word": "sea.",
 "start": 30.44,
 "end": 30.66,
-"shot": "map-line-offshore"
+"shot": "train-crane"
 },
 {
 "word": "One",
 "start": 30.66,
 "end": 31.26,
-"shot": "okuma-card"
+"shot": "train-crane"
 },
 {
 "word": "railway",
 "start": 31.26,
 "end": 31.6,
-"shot": "okuma-card"
+"shot": "train-crane"
 },
 {
 "word": "pioneer",
 "start": 31.6,
 "end": 32.06,
-"shot": "okuma-card"
+"shot": "train-crane"
 },
 {
 "word": "later",
 "start": 32.06,
 "end": 32.36,
-"shot": "okuma-card"
+"shot": "train-crane"
 },
 {
 "word": "credited",
 "start": 32.36,
 "end": 32.76,
-"shot": "okuma-card"
+"shot": "train-crane"
 },
 {
 "word": "the",
 "start": 32.76,
 "end": 33.02,
-"shot": "okuma-card"
+"shot": "train-crane"
 },
 {
 "word": "sea",
 "start": 33.02,
 "end": 33.2,
-"shot": "okuma-card"
+"shot": "map-okuma"
 },
 {
 "word": "route",
 "start": 33.2,
 "end": 33.44,
-"shot": "okuma-card"
+"shot": "map-okuma"
 },
 {
 "word": "to",
 "start": 33.44,
 "end": 33.62,
-"shot": "okuma-card"
+"shot": "map-okuma"
 },
 {
 "word": "a",
 "start": 33.62,
 "end": 33.76,
-"shot": "okuma-card"
+"shot": "map-okuma"
 },
 {
 "word": "bold",
 "start": 33.76,
 "end": 34.02,
-"shot": "okuma-card"
+"shot": "map-okuma"
 },
 {
 "word": "decision",
 "start": 34.02,
 "end": 34.46,
-"shot": "okuma-card"
+"shot": "map-okuma"
 },
 {
 "word": "by",
 "start": 34.46,
 "end": 34.66,
-"shot": "okuma-card"
+"shot": "map-okuma"
 },
 {
 "word": "Okuma",
 "start": 34.66,
 "end": 35.04,
-"shot": "okuma-card"
+"shot": "map-okuma"
 },
 {
 "word": "Shigenobu.",
 "start": 35.04,
 "end": 35.66,
-"shot": "okuma-card"
+"shot": "map-okuma"
 },
 {
 "word": "And",
 "start": 36.04,
 "end": 36.06,
-"shot": "embankment-close"
+"shot": "locals-close"
 },
 {
 "word": "the",
 "start": 36.06,
 "end": 36.18,
-"shot": "embankment-close"
+"shot": "locals-close"
 },
 {
 "word": "locals?",
 "start": 36.18,
 "end": 36.36,
-"shot": "embankment-close"
+"shot": "locals-close"
 },
 {
 "word": "They",
 "start": 36.98,
 "end": 37.18,
-"shot": "boat-through-gap"
+"shot": "gap-trip"
 },
 {
 "word": "asked",
 "start": 37.18,
 "end": 37.34,
-"shot": "boat-through-gap"
+"shot": "gap-trip"
 },
 {
 "word": "for",
 "start": 37.34,
 "end": 37.52,
-"shot": "boat-through-gap"
+"shot": "gap-trip"
 },
 {
 "word": "gaps,",
 "start": 37.52,
 "end": 37.76,
-"shot": "boat-through-gap"
+"shot": "gap-trip"
 },
 {
 "word": "so",
 "start": 37.76,
 "end": 38.18,
-"shot": "boat-through-gap"
+"shot": "gap-trip"
 },
 {
 "word": "their",
 "start": 38.18,
 "end": 38.3,
-"shot": "boat-through-gap"
+"shot": "gap-trip"
 },
 {
 "word": "boats",
 "start": 38.3,
 "end": 38.46,
-"shot": "boat-through-gap"
+"shot": "gap-trip"
 },
 {
 "word": "could",
 "start": 38.46,
 "end": 38.66,
-"shot": "boat-through-gap"
+"shot": "gap-trip"
 },
 {
 "word": "pass.",
 "start": 38.66,
 "end": 39.0,
-"shot": "boat-through-gap"
+"shot": "gap-trip"
 },
 {
 "word": "Then",
 "start": 39.46,
 "end": 39.58,
-"shot": "map-reclamation"
+"shot": "map-reclaim"
 },
 {
 "word": "land",
 "start": 39.58,
 "end": 39.8,
-"shot": "map-reclamation"
+"shot": "map-reclaim"
 },
 {
 "word": "was",
 "start": 39.8,
 "end": 39.98,
-"shot": "map-reclamation"
+"shot": "map-reclaim"
 },
 {
 "word": "reclaimed,",
 "start": 39.98,
 "end": 40.46,
-"shot": "map-reclamation"
+"shot": "map-reclaim"
 },
 {
 "word": "more",
 "start": 40.84,
 "end": 41.06,
-"shot": "map-reclamation"
+"shot": "map-reclaim"
 },
 {
 "word": "tracks",
 "start": 41.06,
 "end": 41.32,
-"shot": "map-reclamation"
+"shot": "map-reclaim"
 },
 {
 "word": "were",
 "start": 41.32,
 "end": 41.5,
-"shot": "map-reclamation"
+"shot": "map-reclaim"
 },
 {
 "word": "laid,",
 "start": 41.5,
 "end": 41.76,
-"shot": "map-reclamation"
+"shot": "map-reclaim"
 },
 {
 "word": "and",
 "start": 42.06,
 "end": 42.26,
-"shot": "map-reclamation"
+"shot": "map-reclaim"
 },
 {
 "word": "the",
 "start": 42.26,
 "end": 42.36,
-"shot": "map-reclamation"
+"shot": "map-reclaim"
 },
 {
 "word": "wall",
 "start": 42.36,
 "end": 42.52,
-"shot": "map-reclamation"
+"shot": "map-reclaim"
 },
 {
 "word": "was",
 "start": 42.52,
 "end": 42.72,
-"shot": "map-reclamation"
+"shot": "map-reclaim"
 },
 {
 "word": "buried.",
 "start": 42.72,
 "end": 43.04,
-"shot": "map-reclamation"
+"shot": "map-reclaim"
 },
 {
 "word": "In",
@@ -861,61 +861,61 @@
 "word": "It's",
 "start": 52.84,
 "end": 53.0,
-"shot": "excavation-plan-card"
+"shot": "barrier-planned"
 },
 {
 "word": "planned",
 "start": 53.0,
 "end": 53.18,
-"shot": "excavation-plan-card"
+"shot": "barrier-planned"
 },
 {
 "word": "to",
 "start": 53.18,
 "end": 53.32,
-"shot": "excavation-plan-card"
+"shot": "barrier-planned"
 },
 {
 "word": "go",
 "start": 53.32,
 "end": 53.46,
-"shot": "excavation-plan-card"
+"shot": "barrier-planned"
 },
 {
 "word": "on",
 "start": 53.46,
 "end": 53.64,
-"shot": "excavation-plan-card"
+"shot": "barrier-planned"
 },
 {
 "word": "show",
 "start": 53.64,
 "end": 53.82,
-"shot": "excavation-plan-card"
+"shot": "barrier-planned"
 },
 {
 "word": "in",
 "start": 53.82,
 "end": 54.02,
-"shot": "excavation-plan-card"
+"shot": "barrier-planned"
 },
 {
 "word": "spring",
 "start": 54.02,
 "end": 54.26,
-"shot": "excavation-plan-card"
+"shot": "barrier-planned"
 },
 {
 "word": "2028.",
 "start": 54.26,
 "end": 55.02,
-"shot": "excavation-plan-card"
+"shot": "barrier-planned"
 },
 {
 "word": "The",
 "start": 55.42,
 "end": 55.56,
-"shot": "gap-today"
+"shot": "barrier-planned"
 },
 {
 "word": "gap",
@@ -969,126 +969,126 @@
 "word": "Japan's",
 "start": 58.0,
 "end": 58.44,
-"shot": "where-the-sea-was"
+"shot": "filled-ground"
 },
 {
 "word": "first",
 "start": 58.44,
 "end": 58.72,
-"shot": "where-the-sea-was"
+"shot": "filled-ground"
 },
 {
 "word": "railway",
 "start": 58.72,
 "end": 59.16,
-"shot": "where-the-sea-was"
+"shot": "filled-ground"
 },
 {
 "word": "went",
 "start": 59.16,
 "end": 59.4,
-"shot": "where-the-sea-was"
+"shot": "filled-ground"
 },
 {
 "word": "to",
 "start": 59.4,
 "end": 59.58,
-"shot": "where-the-sea-was"
+"shot": "filled-ground"
 },
 {
 "word": "sea",
 "start": 59.58,
 "end": 59.84,
-"shot": "where-the-sea-was"
+"shot": "filled-ground"
 },
 {
 "word": "because",
 "start": 59.84,
 "end": 60.18,
-"shot": "where-the-sea-was"
+"shot": "filled-ground"
 },
 {
 "word": "it",
 "start": 60.18,
 "end": 60.34,
-"shot": "where-the-sea-was"
+"shot": "filled-ground"
 },
 {
 "word": "couldn't",
 "start": 60.34,
 "end": 60.66,
-"shot": "where-the-sea-was"
+"shot": "filled-ground"
 },
 {
 "word": "get",
 "start": 60.66,
 "end": 60.8,
-"shot": "where-the-sea-was"
+"shot": "filled-ground"
 },
 {
 "word": "the",
 "start": 60.8,
 "end": 60.96,
-"shot": "where-the-sea-was"
+"shot": "filled-ground"
 },
 {
 "word": "land,",
 "start": 60.96,
 "end": 61.24,
-"shot": "where-the-sea-was"
+"shot": "filled-ground"
 },
 {
 "word": "and",
 "start": 61.7,
 "end": 61.78,
-"shot": "where-the-sea-was"
+"shot": "filled-ground"
 },
 {
 "word": "then",
 "start": 61.78,
 "end": 62.02,
-"shot": "where-the-sea-was"
+"shot": "filled-ground"
 },
 {
 "word": "the",
 "start": 62.26,
 "end": 62.48,
-"shot": "where-the-sea-was"
+"shot": "filled-ground"
 },
 {
 "word": "land",
 "start": 62.48,
 "end": 62.7,
-"shot": "where-the-sea-was"
+"shot": "loop-end"
 },
 {
 "word": "came",
 "start": 62.7,
 "end": 62.88,
-"shot": "where-the-sea-was"
+"shot": "loop-end"
 },
 {
 "word": "out",
 "start": 62.88,
 "end": 63.06,
-"shot": "where-the-sea-was"
+"shot": "loop-end"
 },
 {
 "word": "to",
 "start": 63.06,
 "end": 63.2,
-"shot": "where-the-sea-was"
+"shot": "loop-end"
 },
 {
 "word": "meet",
 "start": 63.2,
 "end": 63.34,
-"shot": "where-the-sea-was"
+"shot": "loop-end"
 },
 {
 "word": "it.",
 "start": 63.34,
 "end": 63.54,
-"shot": "where-the-sea-was"
+"shot": "loop-end"
 }
 ]

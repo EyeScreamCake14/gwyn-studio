@@ -1128,7 +1128,7 @@ export function water(parent, world, opt = {}) {
   normal.repeat.set(s / (opt.tile ?? 6), s / (opt.tile ?? 6))
   normal.needsUpdate = true
   const m = new T.MeshPhysicalMaterial({
-    color: opt.color ?? '#14313d',
+    color: cartoonOn() ? (opt.cartoonColor ?? '#2e86b8') : (opt.color ?? '#14313d'),
     roughness: opt.roughness ?? 0.08,
     metalness: 0,
     normalMap: normal,

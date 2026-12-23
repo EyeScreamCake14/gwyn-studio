@@ -42,6 +42,19 @@ export function styledCaption(c, film, q, f) {
   c.lineWidth = s.strokeWidth ?? 8
   c.shadowColor = c.strokeStyle
   c.shadowBlur = s.halo ?? 0
+  // A hard drop shadow (no blur) under the outlined text, when shadowX or shadowY is set.
+  if (s.shadowX || s.shadowY) {
+    c.save()
+    c.shadowBlur = 0
+    c.fillStyle = c.strokeStyle
+    lines.forEach((line, i) => {
+      const y = (i - (lines.length - 1) / 2) * step + (s.shadowY ?? 0),
+        x = s.shadowX ?? 0
+      if (s.strokeWidth !== 0) c.strokeText(line, x, y, max)
+      c.fillText(line, x, y, max)
+    })
+    c.restore()
+  }
   lines.forEach((line, i) => {
     const y = (i - (lines.length - 1) / 2) * step
     if (s.strokeWidth !== 0) c.strokeText(line, 0, y, max)

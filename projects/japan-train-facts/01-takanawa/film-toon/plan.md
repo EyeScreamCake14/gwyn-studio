@@ -8,9 +8,7 @@ Opening image — Frame 0, held 2 s, low side view at water level: a small Briti
 
 ## World
 
-Look · toon · Takanawa Embankment (高輪築堤), the sea embankment of the Shimbashi–Yokohama railway between north of present-day Tamachi Station and the old Shinagawa station, Minato City, Tokyo; present-day scenes at the Takanawa Gateway redevelopment on the same site · 1872 (opening of the line) for the sea scenes; 2019–2026 for the excavation and present-day scenes
-
-Toon · 3 light bands · ink #20192a · line 2 px at 720 wide · shade fill ×1
+Look · photoreal · Takanawa Embankment (高輪築堤), the sea embankment of the Shimbashi–Yokohama railway between north of present-day Tamachi Station and the old Shinagawa station, Minato City, Tokyo; present-day scenes at the Takanawa Gateway redevelopment on the same site · 1872 (opening of the line) for the sea scenes; 2019–2026 for the excavation and present-day scenes
 
 Sun · elevation 37.1° · azimuth 139.6° · 1872-10-14 09:40
 
@@ -104,100 +102,110 @@ before · 00:00:14,433 → test · 00:00:39,967 → after · 00:00:42,567 → re
 
 - [Impress Watch, 2 Oct 2026 18:52](<https://www.watch.impress.co.jp/docs/news/2145262.html>) · event · The No. 7 bridge section kept in place is planned to go on show in spring 2028.
 
-## 00:00:00,000 · causeway-frame0
+## 00:00:00,000 · hook-oner
 
-hook Frame 0. Silent hold from 0.0 to about 2.3 s, then the voice comes in. Low side view at water level, with the corner label 'Reconstruction'. A British-built tank locomotive pulls four-wheel coaches along a stone-faced embankment with open water on both sides and wave-break piles on the sea side. The engine is unnumbered and unlabelled, is not presented as the first-train engine, and should be checked against the Railway Museum record. Build the embankment to the Agency's 1872 proportions: low and broad (about 17.5 m wide and 3.8 m high), with sloping stone faces in level courses, not a thin vertical wall. From water level it still reads as a narrow strip between open water. The tiled-roof shore and a green hillside are close at left. A small fishing boat slides toward the No. 7 bridge gap under the track: dressed-stone abutments with a flat deck on piers and X-braced railings, copied from the period print (Agency fig. 2) and JR East's model. No arch, and no caption naming the deck material. The inked stick figure stands on the empty shore road and looks from the road to the train in the water. The empty road is a staging choice covered by the 'Reconstruction' label; the period print shows the road busy. Narration: Japan's first railway, Shimbashi to Yokohama, 1872. Silent hold to frame 69, then the voice.
+Boat slides toward the gap; train crosses the No. 7 deck while the camera is close; the open bay and the shore at its reconstructed distance; onlooker puzzled at 242. In-camera oner. 0-34 the frame-0 key with creep and drift; 34-66 eased dive along the water to the No. 7 gap; 66-127 creep and slight truck with the train; 127-165 crane up and back to a high three-quarter wide (ease-out); 165-198 creep; 200-231 glide down across the water to the onlooker on the shore road; 231-254 creep. Splash on frame 0, steam, whistle, swish on the dive, laps, clacks on the deck joint, gull wings. Frame 0 moving with a sound hit; train continuous 0-200; the shore stays readable in the wide.
 
-## 00:00:07,333 · shore-road-look
+## 00:00:08,500 · why-reverse
 
-hook Push in from the frame-0 water-side angle toward the figure on the empty shore road (the Tokaido). That way 'right there' points across a short stretch of water to the land, not at the ground under the camera. The figure looks along the empty road, then turns to the train out on the water. Narration: The shore's right there. Picture matches story.json for this shot; cut lands 5 frames after "The" begins.
+Puzzled on "Why"; head tilts to the wall; shrug and worry on "sea?"; sweat drop at 298; the boat reaches the gap. Reverse from inland on the road: onlooker full figure in the lower third, the wall, train and gap beyond. Arc settles on "wall" (277), push creep 290-312. Rub on the shrug; wood knock as the boat touches the abutment. Dissolve settles; no eyes or mouth in the caption band.
 
-## 00:00:08,667 · causeway-shrug
+## 00:00:10,600 · guess-shorter
 
-hook About 5 frames after 'Why' begins, cut to the reverse view from the shore, behind the figure. The embankment runs offshore, parallel to the land. The figure shrugs as the boat reaches the No. 7 gap. The hook ends at about 9.6 s. Narration: Why put it on a wall in the sea? Picture matches story.json for this shot; cut lands 5 frames after "Why" begins.
+Points at the wall with an ink index finger (count 1); ruler pictogram bubble pops in. Medium on the onlooker, same axis brought closer, train on the wall behind; creep. Pop as the bubble appears. Hand evidence 318-342: finger on the live wall target.
 
-## 00:00:10,700 · first-guesses
+## 00:00:11,400 · guess-cheaper
 
-complication Medium shot of the figure on the shore road with the train behind. It ticks off one, two, three fingers, one per guess, timed to the words. The same hand stays raised and the count holds 1-2-3. Word captions only. No card or line says the guesses are wrong. Narration: Shorter? Cheaper? Or just showing off? Picture matches story.json for this shot; cut lands 5 frames after "Shorter?" begins.
+Two fingers; coin bubble; smug squint, blink at 352. MCU on the same axis; creep. Pop as the bubble appears. Two fingers read at phone size; bubble clear of the face.
 
-## 00:00:13,633 · map-shorelines
+## 00:00:12,400 · guess-showoff
 
-complication Cut on the [pause] (about 12.7 s) to a top-down real map from Tamachi to Shinagawa, locked to today's track alignment, with the Takanawa Gateway station footprint as the fixed edge. Two shorelines are labelled: 'Shore on an 1880s survey map' (GSI 明治期の低湿地 1880s survey shoreline; the Agency's 1878 map, fig. 1, used as a check) and 'Shore today'. The old track runs just offshore, parallel to the old shore. Both shorelines read through the pause and under the line, which starts at about 13.7 s. On 'shore', the strip along the old shore road begins to glow. Narration: But look what lined the shore. Picture matches story.json for this shot; cut lands 5 frames after "But" begins.
+Three fingers; little locomotive bubble with a sparkle; smug, then deadpan on "off?", blink, looks down. Close-up on the same axis, face centre near 0.42 H; tilt down past the chin 388-400. Pop as the bubble appears; soft swish on the tilt. No verdict on the guesses: no bubble is crossed out.
 
-## 00:00:15,333 · map-landholders
+## 00:00:13,433 · map-shore-holders
 
-complication Same locked map. Two soft-edged parcels marked 'approximate' take their labels on their words: 'Former Satsuma estate', then 'Ministry of War land'. Small source tag: 'hard to acquire · Agency for Cultural Affairs'. The offshore line stays in view as the comparison edge. Narration: The former Satsuma estate, and Ministry of War land. Both hard to get. Picture matches story.json for this shot; cut lands 5 frames after "The" begins.
+Shoreline legends snap in at 407; the old shore glows on "shore." (proof before, 433); parcels stamp in on "Satsuma" and "Ministry" with their "approximate" tags. Map A: the locked north-up frame. Click as legends snap; low soft impacts as the parcels stamp in. Proof frame 433 shows the glow; map labels clear of the caption band.
 
-## 00:00:19,933 · map-gate-closes
+## 00:00:18,533 · shore-hard
 
-complication Same locked map. An inked gate swings shut across the Ministry of War land around Takanawa (approximate outline). Source card on 'According to': 'Refused to hand over the land, citing national defence · Minato City Local History Museum'. No Saigo and no likenesses. Narration: According to Minato City's museum, the Ministry refused to hand over the Takanawa land, citing national defence. Picture matches story.json for this shot; cut lands 5 frames after "According" begins.
+Looks left and right; worry on "hard"; sweat drop at 570; source tag in the upper band. 1872 shore road, onlooker MCU with the plateau and houses behind; lateral drift and creep. Tiny plink with the sweat drop. Source tag readable for the whole shot.
 
-## 00:00:26,000 · map-line-offshore
+## 00:00:19,767 · map-refused
 
-complication Same locked map. The railway line peels away from the blocked parcels and runs out along the embankment in the water, from north of today's Tamachi Station to the old Shinagawa station (labelled 'Shinagawa station, 1872'). Caption: 'about 2.7 km of a roughly 29 km line'. Narration: So from near Tamachi to Shinagawa, about 2.7 kilometres of the line went to sea. Picture matches story.json for this shot; cut lands 5 frames after "So" begins.
+Source card from the cut; the parcel pulses on "Ministry"; the inked gate swings shut on "refused" and slams at 675. Map B1: the identical locked frame. Click on the card; clack as the gate slams; click as the bar drops. Gate stays on the map; source stays readable.
 
-## 00:00:30,833 · okuma-card
+## 00:00:24,233 · defence-close
 
-complication Same locked map. Text name cards only, no portraits: 'Inoue Masaru, railway pioneer (later recollection)' on 'One railway pioneer', then 'Okuma Shigenobu' on his name. The offshore line pulses once behind them. Narration: One railway pioneer later credited the sea route to a bold decision by Okuma Shigenobu. Picture matches story.json for this shot; cut lands 5 frames after "One" begins.
+Deadpan, eyepop on "national", shock on "defence.", blink, deadpan; the source card stays in the upper band. Low-angle close-up on the onlooker from the water side, plateau trees behind; eased push then creep. None (the voice carries it). Source card readable throughout; face clear of the caption band.
 
-## 00:00:36,200 · embankment-close
+## 00:00:25,833 · map-offshore
 
-complication Back to the 1872 reconstruction. A close shot along the sloping stone face of the embankment, with wave-break piles on the sea side and small boats pulled up on the shore beyond. The figure looks from the boats to the wall. The shot holds through the [short pause], from about 38.9 to 39.5 s. Narration: And the locals? Picture matches story.json for this shot; cut lands 5 frames after "And" begins.
+Tamachi pin drops; the offshore line is drawn from "Tamachi" to the end of "Shinagawa,"; the 1872 station; the 2.7 km card after the line is whole; the line pulses on "line". Map B2: the identical locked frame. Pencil while the line draws; click on the Shinagawa pin. The line is fully drawn before the number appears.
 
-## 00:00:37,133 · boat-through-gap
+## 00:00:29,967 · train-crane
 
-complication Cut about 5 frames after 'They' begins. Close-up of the No. 7 gap: the fishing boat from frame 0 glides under the flat railed deck on piers, between dressed-stone abutments. No arch and no material caption. Label: 'No. 7 bridge (reconstruction)'. Card: 'Gaps left at local residents' request'. The complication ends at about 41.5 s. Narration: They asked for gaps, so their boats could pass. Picture matches story.json for this shot; cut lands 5 frames after "They" begins.
+Train on the wall; the Inoue card snaps in on "pioneer"; no figure in frame. From top-down and north-up (the map angle) crane down to water level beside the train on the wall in the sea; tracking alongside to 985. Swish on the crane; splash at the wall; clacks as bogies pass; steam. No portrait implied: no figure under the Inoue card.
 
-## 00:00:39,633 · map-reclamation
+## 00:00:33,033 · map-okuma
 
-payoff The same locked top-down map, labelled 'time-lapse', with no dates. Fill pushes the sea back from the 1878-map shore to today's coast, extra track lines multiply on 'more tracks were laid', and the embankment sinks under the fill to a dashed outline. Water stays east of today's coast, so the whole bay is never shown filled. The station footprint stays fixed. The fill settles during the paragraph gap. Narration: Then land was reclaimed, more tracks were laid, and the wall was buried. Picture matches story.json for this shot; cut lands 5 frames after "Then" begins.
+The Inoue card stays; the line pulses on "route" and glows on "bold"; Okuma Shigenobu snaps in. Map C: the identical locked frame. Click as the Okuma card snaps. No portraits.
 
-## 00:00:43,700 · dig-2019
+## 00:00:36,000 · locals-close
 
-payoff Card: 'April 2019'. Ground level on a construction site near Shinagawa Station, where a short run of dressed stone shows through the soil (only part of the wall). Labelled illustrative, with no named finder. The figure peers over the hoarding. Do not show the No. 7 bridge yet. Narration: In April 2019, construction near Shinagawa Station uncovered part of the old stone wall. Picture matches story.json for this shot; cut lands 5 frames after "In" begins.
+Puzzled at the boats on "locals?"; a beached boat rocks at 1092; head turns to the wall. 1872 waterline: onlooker MCU with beached boats below and two generic boatmen mending a net; drift and creep. Wood knock and lap as the boat rocks. Boatmen are generic locals working, not petitioning.
 
-## 00:00:48,900 · excavation-overhead
+## 00:00:36,967 · gap-trip
 
-payoff Overhead of the dig, tagged 'Reconstruction' unless licensed photos are used. The card '2020 · full excavation (Minato City)' sits over the long north-south wall while 'A full excavation' is spoken, then clears. The camera settles on the No. 7 bridge, matched to the Agency's photo 2 and the Minato flyer's photo 2: stone abutments on either side of a channel, wooden pile stubs and a few puddles, with the deck gone. An undated label, 'No. 7 bridge', lands on 'bridge number seven'. Narration: A full excavation then revealed one of those gaps, bridge number seven. Picture matches story.json for this shot; cut lands 5 frames after "A" begins.
+The boat is sculled in under the flat railed deck; the No. 7 label on "gaps,"; the residents card on "boats". Water-level close of the No. 7 gap from the sea; push; in-camera trip through the gap behind the boat 1153-1170; settle and creep on the land side. Oar plunge, oar knock, hollow knock under the deck, lap as the boat emerges. Boat continuous 1109-1182; label readable before the trip; clearance from the piers.
 
-## 00:00:53,000 · excavation-plan-card
+## 00:00:39,400 · map-reclaim
 
-payoff The same overhead holds. Small card: 'Spring 2028 · planned (news report, Oct 2026)'. Nothing is shown as already on display, and none of the stretches reburied in 2026 appears. Narration: It's planned to go on show in spring 2028. Picture matches story.json for this shot; cut lands 5 frames after "It's" begins.
+Fill pushes the sea back from the 1880s shore toward today's coast (test 1199); tracks appear one by one; the embankment sinks to a dashed outline on "buried" (after 1277). Map D: the identical locked frame, time-lapse tag. Low whump as the fill starts; three small clacks for the tracks; heavy low impact as it sinks. Continuous 1182-1304; water stays east of today's coast; undated.
 
-## 00:00:55,600 · gap-today
+## 00:00:43,467 · dig-2019
 
-payoff Closing image. Cut about 5 frames after 'The gap' begins. The same No. 7 gap as frame 0, at the same low eye height (the old waterline) and a matched angle: dry dressed-stone abutments in an excavation behind works hoarding, glass towers beside them, and a present-day JR train passing behind on today's tracks. Small tags: 'Illustration' and 'National historic site since 2021'. No finished display, visitors or paths. The figure walks into the gap along the path the fishing boat took. Narration: The gap the locals asked for is dry now. Picture matches story.json for this shot; cut lands 5 frames after "The" begins.
+April 2019 card; eyepop on "uncovered"; joy as the camera passes; a pebble trickles onto the stone at 1434. Crane down from the glass towers to ground level; onlooker full figure at the trench edge with creep; eased push past his shoulder down into the trench, landing on "stone"; creep. Click on the card; scrape behind the hoarding; stake tap; clink of the pebble. No No. 7 yet; no named finder.
 
-## 00:00:58,167 · where-the-sea-was
+## 00:00:48,700 · excavation-overhead
 
-payoff At ground level, the figure turns to look where the sea used to be: towers and filled land, with no water in view. Avoid any wide or aerial framing that would suggest the whole bay was filled. The camera settles during the short pause before 'and then the land came out to meet it'. The last word lands at about 65.8 s, followed by a silent final hold of about 3.8 s to about 69.6 s, with slack to 72 s. Narration: Japan's first railway went to sea because it couldn't get the land, and then the land came out to meet it. Picture matches story.json for this shot; cut lands 5 frames after "Japan's" begins.
+2020 card 1461-1508; No. 7 label on "bridge"; a drip ripple in a puddle at 1560. Overhead of the excavation: drift north along the wall, creep, eased push down onto No. 7 arriving on "bridge"; settles matched to the Agency and Minato photographs. Swish on the push; plink of the drip. Settled framing matches the reference photographs.
 
-### Review · 00:00:00,000 – 00:00:07,333 (exclusive)
+## 00:00:52,833 · barrier-planned
+
+Spring 2028 card on "planned"; hopeful smile, joy on "show", deadpan on "2028."; steps back at 1655. Onlooker MCU at the pit-edge barrier of the closed site, the dry No. 7 abutments below; lateral track and creep. Click on the card; a step. Closed works only: nothing on display.
+
+## 00:00:55,567 · gap-today
+
+The onlooker walks into the dry gap along the boat's path; stops on "dry" (reaction 1712), looks down, deadpan; scuffs a pebble; blink; small shrug. Exactly the frame-0 camera key, then a slow push round onto the gap's line. Footsteps on contact frames; pebble clicks; the music thins to near silence. Figure and gap continuous 1667-1740.
+
+## 00:00:58,000 · filled-ground
+
+Determined; turns toward where the sea was; small frown; smug half-smile on "land,"; eyepop looking down. Ground level among the towers on filled land, no water in view: onlooker MCU, low camera; creep; slow tilt to his feet 1851-1870. Jacket rustle on the turn. No water in view; towers close the background.
+
+## 00:01:02,433 · loop-end
+
+The onlooker stands in the gap where the boat floated, facing camera; smile on "it." The dry No. 7 from just behind the frame-0 key, creeping forward to land on it exactly at 2019. Music cadences on the dominant at 2019. Frame 2019 camera equals frame 0: the replay loops dry to wet.
+
+### Review · 00:00:00,000 – 00:00:06,667 (exclusive)
 
 Inspect this interval. Check visibility of train. Keep this action continuous.
 
-### Review · 00:00:37,133 – 00:00:39,633 (exclusive)
+### Review · 00:00:36,967 – 00:00:39,400 (exclusive)
 
 Inspect this interval. Check visibility of boat. Keep this action continuous.
 
-### Review · 00:00:39,633 – 00:00:43,700 (exclusive)
+### Review · 00:00:39,400 – 00:00:43,467 (exclusive)
 
 Inspect this interval. Check visibility of line, shore. Keep this action continuous.
 
-### Review · 00:00:10,700 – 00:00:11,267 (exclusive)
+### Review · 00:00:10,600 – 00:00:11,400 (exclusive)
 
-Hand guide · point wall · active from 00:00:10,700 to 00:00:11,267. Check approach, hold, release and matching appearance. Inspect this interval.
+Hand guide · point wall · active from 00:00:10,600 to 00:00:11,400. Check approach, hold, release and matching appearance. Inspect this interval.
 
-### Review · 00:00:55,600 – 00:00:58,167 (exclusive)
+### Review · 00:00:55,567 – 00:00:58,000 (exclusive)
 
-Inspect this interval. Check visibility of figure, gap. Keep this action continuous.
+Inspect this interval. Check visibility of gap. Keep this action continuous.
 
 ## Edit timing
 
-- causeway-shrug · cut centred at frame 260 is 0 f after the phrase onset at 260; aim for 4–6 f after an onset
-- map-shorelines · cut centred at frame 409 is 0 f after the phrase onset at 409; aim for 4–6 f after an onset
-- embankment-close · cut centred at frame 1086 is 0 f after the phrase onset at 1086; aim for 4–6 f after an onset
-- boat-through-gap · cut centred at frame 1114 is 0 f after the phrase onset at 1114; aim for 4–6 f after an onset
-- map-reclamation · cut centred at frame 1189 is 0 f after the phrase onset at 1189; aim for 4–6 f after an onset
-- dig-2019 · cut centred at frame 1311 is 0 f after the phrase onset at 1311; aim for 4–6 f after an onset
-- gap-today · cut centred at frame 1668 is 0 f after the phrase onset at 1668; aim for 4–6 f after an onset
+Every edit is centred 4–6 f after a phrase onset.

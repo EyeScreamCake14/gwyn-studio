@@ -288,6 +288,7 @@ function facade({ wall = '#dfe6ee', glass = '#5f9fd6', cols = 14, floors = 8, ba
 
 // Photographed texture sets mapped to their painted replacements.
 const PAINT = {
+  paving: () => slab({ base: '#d9d2c8', joints: 4, seed: 21 }),
   japanese_stone_wall: () => stone(),
   mossy_stone_wall: () => stone({ base: '#b9b4a0', moss: 1, seed: 4 }),
   grass_ground: () => grass(),
@@ -316,7 +317,7 @@ export function paintedSet(id) {
 }
 // A caller's tint darkens the painted colours at half strength, so variants (wet stone, dark wood) still read.
 export function cartoonTint(tint) {
-  return new T.Color('#ffffff').lerp(new T.Color(tint), 0.5)
+  return new T.Color('#ffffff').lerp(new T.Color(tint), 0.35)
 }
 
 // Scanned models keep their shape but take a clean flat colour per model.
@@ -345,7 +346,7 @@ export function cartoonize(scene) {
       if (m.map) continue
       const h = {}
       m.color.getHSL(h, T.SRGBColorSpace)
-      m.color.setHSL(h.h, min(1, h.s * 1.25 + 0.06), min(0.88, h.l * 1.12 + 0.07), T.SRGBColorSpace)
+      m.color.setHSL(h.h, min(1, h.s * 1.25 + 0.06), min(0.82, h.l), T.SRGBColorSpace)
       if (m.metalness > 0.5) m.metalness = 0.5
     }
   })
@@ -355,22 +356,47 @@ export function cartoonize(scene) {
 // (open sky about RGB 126,140,197 high up and 165,175,215 near the horizon). Drawn without tone mapping so the
 // colours land as painted; the same dome lights the scene, which gives cool, coloured shade.
 export function skyDome(opt = {}) {
-  const zenith = new T.Color(opt.zenith ?? '#6f86d2'),
-    horizon = new T.Color(opt.horizon ?? '#bcc8ea'),
-    ground = new T.Color(opt.ground ?? '#9fb0d8')
+  const zenith = new T.Color(opt.zenith ?? '#5872c6'),
+    horizon = new T.Color(opt.horizon ?? '#abbce7'),
+    ground = new T.Color(opt.ground ?? '#8c7f98'),
+    // Thin wisps: [azimuth°, elevation°, length°, width°, opacity]. Seeded positions, a few only, as in the reference.
+    wisps = (opt.wisps ?? [
+      [205, 24, 26, 1.6, 0.7],
+      [150, 33, 18, 1.2, 0.6],
+      [262, 16, 30, 1.4, 0.65],
+      [95, 21, 22, 1.3, 0.6],
+    ]).slice(0, 6)
+  while (wisps.length < 6) wisps.push([0, -90, 1, 1, 0])
   const m = new T.ShaderMaterial({
     side: T.BackSide,
     depthWrite: false,
     toneMapped: false,
-    uniforms: { zenith: { value: zenith }, horizon: { value: horizon }, ground: { value: ground } },
+    uniforms: {
+      zenith: { value: zenith },
+      horizon: { value: horizon },
+      ground: { value: ground },
+      power: { value: opt.power ?? 0.35 },
+      wisp: { value: wisps.map(([a, e, l, w, o]) => new T.Vector4((a * PI) / 180, (e * PI) / 180, (l * PI) / 180 / 2, o)) },
+      wispW: { value: wisps.map(([, , , w]) => (w * PI) / 180 / 2) },
+    },
     vertexShader: `varying vec3 vDir; void main(){ vDir = normalize(position); vec4 p = modelViewMatrix * vec4(position,1.0); gl_Position = projectionMatrix * p; gl_Position.z = gl_Position.w; }`,
-    fragmentShader: `uniform vec3 zenith; uniform vec3 horizon; uniform vec3 ground; varying vec3 vDir;
-      void main(){ float h = vDir.y; vec3 c = h > 0.0 ? mix(horizon, zenith, pow(clamp(h,0.0,1.0), 0.55)) : mix(horizon, ground, clamp(-h*4.0,0.0,1.0));
-      gl_FragColor = vec4(c, 1.0);
-      #include <colorspace_fragment>
+    fragmentShader: `uniform vec3 zenith; uniform vec3 horizon; uniform vec3 ground; uniform float power;
+      uniform vec4 wisp[6]; uniform float wispW[6]; varying vec3 vDir;
+      void main(){
+        vec3 d = normalize(vDir); float h = d.y;
+        vec3 c = h > 0.0 ? mix(horizon, zenith, pow(clamp(h,0.0,1.0), power)) : mix(horizon, ground, clamp(-h*4.0,0.0,1.0));
+        float az = atan(d.x, -d.z); float el = asin(clamp(h,-1.0,1.0));
+        for (int i = 0; i < 6; i++) {
+          float da = az - wisp[i].x; da = atan(sin(da), cos(da));
+          float u = da * cos(el) / wisp[i].z; float v = (el - wisp[i].y) / wispW[i];
+          float k = exp(-u*u*2.0) * exp(-v*v*3.0) * (0.75 + 0.25*sin(da*40.0 + float(i)));
+          c = mix(c, vec3(1.0), clamp(k * wisp[i].w, 0.0, 1.0));
+        }
+        gl_FragColor = vec4(c, 1.0);
+        #include <colorspace_fragment>
       }`,
   })
-  const o = new T.Mesh(new T.SphereGeometry(1, 48, 24), m)
+  const o = new T.Mesh(new T.SphereGeometry(1, 64, 32), m)
   o.name = 'sky'
   o.frustumCulled = false
   o.renderOrder = -1

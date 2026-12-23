@@ -54,7 +54,7 @@ export function checkOptions(p) {
     )
   }
   if (c !== undefined) {
-    record(c, 'font size stroke strokeWidth fill halo x y pop maxWidth')
+    record(c, 'font size stroke strokeWidth fill halo x y pop maxWidth shadowX shadowY')
     need(
       ['Nunito Sans', 'Montserrat 800'].includes(c.font ?? 'Nunito Sans') &&
         num(c.size ?? 38, 6, 140) &&
@@ -63,7 +63,9 @@ export function checkOptions(p) {
         [c.fill, c.stroke].every((x) => x === undefined || rgb(x)) &&
         num(c.x ?? 239, 0, 540) &&
         num(c.y ?? 636, 60, 868) &&
-        num(c.maxWidth ?? 370, 32, 540),
+        num(c.maxWidth ?? 370, 32, 540) &&
+        num(c.shadowX ?? 0, -8, 8) &&
+        num(c.shadowY ?? 0, -8, 8),
       'captionStyle',
     )
     if (c.pop !== undefined)

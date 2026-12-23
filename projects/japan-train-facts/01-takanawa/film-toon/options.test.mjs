@@ -210,6 +210,9 @@ test('A12 styled proof uses measured wrapped lines, pop and dock clearance', () 
   assert.equal(at(1).scale, 1)
   seek(at)
   assert.throws(() => check({ captionStyle: { font: 'other' } }))
+  // A hard drop shadow: small offsets only.
+  check({ captionStyle: { shadowX: 1.5, shadowY: 1.5 } })
+  assert.throws(() => check({ captionStyle: { shadowX: 20 } }))
 })
 test('A13 depth gather binds the eye planes and rejects toon worlds', () => {
   const dof = { focus: 5, blur: 12, max: 7 }

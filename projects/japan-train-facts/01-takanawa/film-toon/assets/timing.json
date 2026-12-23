@@ -6,501 +6,1066 @@
  "continuity": "Opening image — Frame 0, held 2 s, low side view at water level: a small British-built tank locomotive and four-wheel coaches cross a narrow stone-faced causeway with open water on both sides. To the left, a shore of tiled roofs and a green hillside only a short distance away. Under the track, a gap between two dressed-stone abutments, spanned by a timber deck on piers (the No. 7 bridge), with a small fishing boat sliding toward it. The land is right there, yet the train is out in the water. Returning detail — The No. 7 bridge gap with a fishing boat sliding toward it in frame 0 returns at the end as two dry stone abutments in an excavation beside glass towers. The opening left for boats is the part kept in place and planned to go on show.",
  "scenes": [
   {
-   "shot": "causeway-frame0",
+   "shot": "hook-oner",
    "cut": 0,
    "transitionIn": "cut",
-   "action": "hook",
-   "camera": "Frame 0. Silent hold from 0.0 to about 2.3 s, then the voice comes in. Low side view at water level, with the corner label 'Reconstruction'. A British-built tank locomotive pulls four-wheel coaches along a stone-faced embankment with open water on both sides and wave-break piles on the sea side. The engine is unnumbered and unlabelled, is not presented as the first-train engine, and should be checked against the Railway Museum record. Build the embankment to the Agency's 1872 proportions: low and broad (about 17.5 m wide and 3.8 m high), with sloping stone faces in level courses, not a thin vertical wall. From water level it still reads as a narrow strip between open water. The tiled-roof shore and a green hillside are close at left. A small fishing boat slides toward the No. 7 bridge gap under the track: dressed-stone abutments with a flat deck on piers and X-braced railings, copied from the period print (Agency fig. 2) and JR East's model. No arch, and no caption naming the deck material. The inked stick figure stands on the empty shore road and looks from the road to the train in the water. The empty road is a staging choice covered by the 'Reconstruction' label; the period print shows the road busy.",
-   "sound": "Narration: Japan's first railway, Shimbashi to Yokohama, 1872.",
-   "verify": "Silent hold to frame 69, then the voice."
+   "camera": "In-camera oner. 0-34 the frame-0 key with creep and drift; 34-66 eased dive along the water to the No. 7 gap; 66-127 creep and slight truck with the train; 127-165 crane up and back to a high three-quarter wide (ease-out); 165-198 creep; 200-231 glide down across the water to the onlooker on the shore road; 231-254 creep.",
+   "action": "Boat slides toward the gap; train crosses the No. 7 deck while the camera is close; the open bay and the shore at its reconstructed distance; onlooker puzzled at 242.",
+   "sound": "Splash on frame 0, steam, whistle, swish on the dive, laps, clacks on the deck joint, gull wings.",
+   "verify": "Frame 0 moving with a sound hit; train continuous 0-200; the shore stays readable in the wide."
   },
   {
-   "shot": "shore-road-look",
-   "cut": 220,
-   "transitionIn": "cut",
-   "action": "hook",
-   "camera": "Push in from the frame-0 water-side angle toward the figure on the empty shore road (the Tokaido). That way 'right there' points across a short stretch of water to the land, not at the ground under the camera. The figure looks along the empty road, then turns to the train out on the water.",
-   "sound": "Narration: The shore's right there.",
-   "verify": "Picture matches story.json for this shot; cut lands 5 frames after \"The\" begins."
+   "shot": "why-reverse",
+   "cut": 255,
+   "transitionIn": "dissolve",
+   "transitionFrames": 5,
+   "camera": "Reverse from inland on the road: onlooker full figure in the lower third, the wall, train and gap beyond. Arc settles on \"wall\" (277), push creep 290-312.",
+   "action": "Puzzled on \"Why\"; head tilts to the wall; shrug and worry on \"sea?\"; sweat drop at 298; the boat reaches the gap.",
+   "sound": "Rub on the shrug; wood knock as the boat touches the abutment.",
+   "verify": "Dissolve settles; no eyes or mouth in the caption band."
   },
   {
-   "shot": "causeway-shrug",
-   "cut": 260,
+   "shot": "guess-shorter",
+   "cut": 318,
    "transitionIn": "cut",
-   "action": "hook",
-   "camera": "About 5 frames after 'Why' begins, cut to the reverse view from the shore, behind the figure. The embankment runs offshore, parallel to the land. The figure shrugs as the boat reaches the No. 7 gap. The hook ends at about 9.6 s.",
-   "sound": "Narration: Why put it on a wall in the sea?",
-   "verify": "Picture matches story.json for this shot; cut lands 5 frames after \"Why\" begins."
+   "camera": "Medium on the onlooker, same axis brought closer, train on the wall behind; creep.",
+   "action": "Points at the wall with an ink index finger (count 1); ruler pictogram bubble pops in.",
+   "sound": "Pop as the bubble appears.",
+   "verify": "Hand evidence 318-342: finger on the live wall target."
   },
   {
-   "shot": "first-guesses",
-   "cut": 321,
+   "shot": "guess-cheaper",
+   "cut": 342,
    "transitionIn": "cut",
-   "action": "complication",
-   "camera": "Medium shot of the figure on the shore road with the train behind. It ticks off one, two, three fingers, one per guess, timed to the words. The same hand stays raised and the count holds 1-2-3. Word captions only. No card or line says the guesses are wrong.",
-   "sound": "Narration: Shorter? Cheaper? Or just showing off?",
-   "verify": "Picture matches story.json for this shot; cut lands 5 frames after \"Shorter?\" begins."
+   "camera": "MCU on the same axis; creep.",
+   "action": "Two fingers; coin bubble; smug squint, blink at 352.",
+   "sound": "Pop as the bubble appears.",
+   "verify": "Two fingers read at phone size; bubble clear of the face."
   },
   {
-   "shot": "map-shorelines",
-   "cut": 409,
+   "shot": "guess-showoff",
+   "cut": 372,
    "transitionIn": "cut",
-   "action": "complication",
-   "camera": "Cut on the [pause] (about 12.7 s) to a top-down real map from Tamachi to Shinagawa, locked to today's track alignment, with the Takanawa Gateway station footprint as the fixed edge. Two shorelines are labelled: 'Shore on an 1880s survey map' (GSI 明治期の低湿地 1880s survey shoreline; the Agency's 1878 map, fig. 1, used as a check) and 'Shore today'. The old track runs just offshore, parallel to the old shore. Both shorelines read through the pause and under the line, which starts at about 13.7 s. On 'shore', the strip along the old shore road begins to glow.",
-   "sound": "Narration: But look what lined the shore.",
-   "verify": "Picture matches story.json for this shot; cut lands 5 frames after \"But\" begins."
+   "camera": "Close-up on the same axis, face centre near 0.42 H; tilt down past the chin 388-400.",
+   "action": "Three fingers; little locomotive bubble with a sparkle; smug, then deadpan on \"off?\", blink, looks down.",
+   "sound": "Pop as the bubble appears; soft swish on the tilt.",
+   "verify": "No verdict on the guesses: no bubble is crossed out."
   },
   {
-   "shot": "map-landholders",
-   "cut": 460,
-   "transitionIn": "cut",
-   "action": "complication",
-   "camera": "Same locked map. Two soft-edged parcels marked 'approximate' take their labels on their words: 'Former Satsuma estate', then 'Ministry of War land'. Small source tag: 'hard to acquire · Agency for Cultural Affairs'. The offshore line stays in view as the comparison edge.",
-   "sound": "Narration: The former Satsuma estate, and Ministry of War land. Both hard to get.",
-   "verify": "Picture matches story.json for this shot; cut lands 5 frames after \"The\" begins."
+   "shot": "map-shore-holders",
+   "cut": 403,
+   "transitionIn": "dissolve",
+   "transitionFrames": 8,
+   "camera": "Map A: the locked north-up frame.",
+   "action": "Shoreline legends snap in at 407; the old shore glows on \"shore.\" (proof before, 433); parcels stamp in on \"Satsuma\" and \"Ministry\" with their \"approximate\" tags.",
+   "sound": "Click as legends snap; low soft impacts as the parcels stamp in.",
+   "verify": "Proof frame 433 shows the glow; map labels clear of the caption band."
   },
   {
-   "shot": "map-gate-closes",
-   "cut": 598,
-   "transitionIn": "cut",
-   "action": "complication",
-   "camera": "Same locked map. An inked gate swings shut across the Ministry of War land around Takanawa (approximate outline). Source card on 'According to': 'Refused to hand over the land, citing national defence · Minato City Local History Museum'. No Saigo and no likenesses.",
-   "sound": "Narration: According to Minato City's museum, the Ministry refused to hand over the Takanawa land, citing national defence.",
-   "verify": "Picture matches story.json for this shot; cut lands 5 frames after \"According\" begins."
+   "shot": "shore-hard",
+   "cut": 556,
+   "transitionIn": "dissolve",
+   "transitionFrames": 5,
+   "camera": "1872 shore road, onlooker MCU with the plateau and houses behind; lateral drift and creep.",
+   "action": "Looks left and right; worry on \"hard\"; sweat drop at 570; source tag in the upper band.",
+   "sound": "Tiny plink with the sweat drop.",
+   "verify": "Source tag readable for the whole shot."
   },
   {
-   "shot": "map-line-offshore",
-   "cut": 780,
-   "transitionIn": "cut",
-   "action": "complication",
-   "camera": "Same locked map. The railway line peels away from the blocked parcels and runs out along the embankment in the water, from north of today's Tamachi Station to the old Shinagawa station (labelled 'Shinagawa station, 1872'). Caption: 'about 2.7 km of a roughly 29 km line'.",
-   "sound": "Narration: So from near Tamachi to Shinagawa, about 2.7 kilometres of the line went to sea.",
-   "verify": "Picture matches story.json for this shot; cut lands 5 frames after \"So\" begins."
+   "shot": "map-refused",
+   "cut": 593,
+   "transitionIn": "dissolve",
+   "transitionFrames": 5,
+   "camera": "Map B1: the identical locked frame.",
+   "action": "Source card from the cut; the parcel pulses on \"Ministry\"; the inked gate swings shut on \"refused\" and slams at 675.",
+   "sound": "Click on the card; clack as the gate slams; click as the bar drops.",
+   "verify": "Gate stays on the map; source stays readable."
   },
   {
-   "shot": "okuma-card",
-   "cut": 925,
-   "transitionIn": "cut",
-   "action": "complication",
-   "camera": "Same locked map. Text name cards only, no portraits: 'Inoue Masaru, railway pioneer (later recollection)' on 'One railway pioneer', then 'Okuma Shigenobu' on his name. The offshore line pulses once behind them.",
-   "sound": "Narration: One railway pioneer later credited the sea route to a bold decision by Okuma Shigenobu.",
-   "verify": "Picture matches story.json for this shot; cut lands 5 frames after \"One\" begins."
+   "shot": "defence-close",
+   "cut": 727,
+   "transitionIn": "dissolve",
+   "transitionFrames": 5,
+   "camera": "Low-angle close-up on the onlooker from the water side, plateau trees behind; eased push then creep.",
+   "action": "Deadpan, eyepop on \"national\", shock on \"defence.\", blink, deadpan; the source card stays in the upper band.",
+   "sound": "None (the voice carries it).",
+   "verify": "Source card readable throughout; face clear of the caption band."
   },
   {
-   "shot": "embankment-close",
-   "cut": 1086,
-   "transitionIn": "cut",
-   "action": "complication",
-   "camera": "Back to the 1872 reconstruction. A close shot along the sloping stone face of the embankment, with wave-break piles on the sea side and small boats pulled up on the shore beyond. The figure looks from the boats to the wall. The shot holds through the [short pause], from about 38.9 to 39.5 s.",
-   "sound": "Narration: And the locals?",
-   "verify": "Picture matches story.json for this shot; cut lands 5 frames after \"And\" begins."
+   "shot": "map-offshore",
+   "cut": 775,
+   "transitionIn": "dissolve",
+   "transitionFrames": 5,
+   "camera": "Map B2: the identical locked frame.",
+   "action": "Tamachi pin drops; the offshore line is drawn from \"Tamachi\" to the end of \"Shinagawa,\"; the 1872 station; the 2.7 km card after the line is whole; the line pulses on \"line\".",
+   "sound": "Pencil while the line draws; click on the Shinagawa pin.",
+   "verify": "The line is fully drawn before the number appears."
   },
   {
-   "shot": "boat-through-gap",
-   "cut": 1114,
-   "transitionIn": "cut",
-   "action": "complication",
-   "camera": "Cut about 5 frames after 'They' begins. Close-up of the No. 7 gap: the fishing boat from frame 0 glides under the flat railed deck on piers, between dressed-stone abutments. No arch and no material caption. Label: 'No. 7 bridge (reconstruction)'. Card: 'Gaps left at local residents' request'. The complication ends at about 41.5 s.",
-   "sound": "Narration: They asked for gaps, so their boats could pass.",
-   "verify": "Picture matches story.json for this shot; cut lands 5 frames after \"They\" begins."
+   "shot": "train-crane",
+   "cut": 899,
+   "transitionIn": "dissolve",
+   "transitionFrames": 8,
+   "camera": "From top-down and north-up (the map angle) crane down to water level beside the train on the wall in the sea; tracking alongside to 985.",
+   "action": "Train on the wall; the Inoue card snaps in on \"pioneer\"; no figure in frame.",
+   "sound": "Swish on the crane; splash at the wall; clacks as bogies pass; steam.",
+   "verify": "No portrait implied: no figure under the Inoue card."
   },
   {
-   "shot": "map-reclamation",
-   "cut": 1189,
-   "transitionIn": "cut",
-   "action": "payoff",
-   "camera": "The same locked top-down map, labelled 'time-lapse', with no dates. Fill pushes the sea back from the 1878-map shore to today's coast, extra track lines multiply on 'more tracks were laid', and the embankment sinks under the fill to a dashed outline. Water stays east of today's coast, so the whole bay is never shown filled. The station footprint stays fixed. The fill settles during the paragraph gap.",
-   "sound": "Narration: Then land was reclaimed, more tracks were laid, and the wall was buried.",
-   "verify": "Picture matches story.json for this shot; cut lands 5 frames after \"Then\" begins."
+   "shot": "map-okuma",
+   "cut": 991,
+   "transitionIn": "dissolve",
+   "transitionFrames": 5,
+   "camera": "Map C: the identical locked frame.",
+   "action": "The Inoue card stays; the line pulses on \"route\" and glows on \"bold\"; Okuma Shigenobu snaps in.",
+   "sound": "Click as the Okuma card snaps.",
+   "verify": "No portraits."
+  },
+  {
+   "shot": "locals-close",
+   "cut": 1080,
+   "transitionIn": "dissolve",
+   "transitionFrames": 8,
+   "camera": "1872 waterline: onlooker MCU with beached boats below and two generic boatmen mending a net; drift and creep.",
+   "action": "Puzzled at the boats on \"locals?\"; a beached boat rocks at 1092; head turns to the wall.",
+   "sound": "Wood knock and lap as the boat rocks.",
+   "verify": "Boatmen are generic locals working, not petitioning."
+  },
+  {
+   "shot": "gap-trip",
+   "cut": 1109,
+   "transitionIn": "dissolve",
+   "transitionFrames": 5,
+   "camera": "Water-level close of the No. 7 gap from the sea; push; in-camera trip through the gap behind the boat 1153-1170; settle and creep on the land side.",
+   "action": "The boat is sculled in under the flat railed deck; the No. 7 label on \"gaps,\"; the residents card on \"boats\".",
+   "sound": "Oar plunge, oar knock, hollow knock under the deck, lap as the boat emerges.",
+   "verify": "Boat continuous 1109-1182; label readable before the trip; clearance from the piers."
+  },
+  {
+   "shot": "map-reclaim",
+   "cut": 1182,
+   "transitionIn": "dissolve",
+   "transitionFrames": 10,
+   "camera": "Map D: the identical locked frame, time-lapse tag.",
+   "action": "Fill pushes the sea back from the 1880s shore toward today's coast (test 1199); tracks appear one by one; the embankment sinks to a dashed outline on \"buried\" (after 1277).",
+   "sound": "Low whump as the fill starts; three small clacks for the tracks; heavy low impact as it sinks.",
+   "verify": "Continuous 1182-1304; water stays east of today's coast; undated."
   },
   {
    "shot": "dig-2019",
-   "cut": 1311,
-   "transitionIn": "cut",
-   "action": "payoff",
-   "camera": "Card: 'April 2019'. Ground level on a construction site near Shinagawa Station, where a short run of dressed stone shows through the soil (only part of the wall). Labelled illustrative, with no named finder. The figure peers over the hoarding. Do not show the No. 7 bridge yet.",
-   "sound": "Narration: In April 2019, construction near Shinagawa Station uncovered part of the old stone wall.",
-   "verify": "Picture matches story.json for this shot; cut lands 5 frames after \"In\" begins."
+   "cut": 1304,
+   "transitionIn": "dissolve",
+   "transitionFrames": 10,
+   "camera": "Crane down from the glass towers to ground level; onlooker full figure at the trench edge with creep; eased push past his shoulder down into the trench, landing on \"stone\"; creep.",
+   "action": "April 2019 card; eyepop on \"uncovered\"; joy as the camera passes; a pebble trickles onto the stone at 1434.",
+   "sound": "Click on the card; scrape behind the hoarding; stake tap; clink of the pebble.",
+   "verify": "No No. 7 yet; no named finder."
   },
   {
    "shot": "excavation-overhead",
-   "cut": 1467,
-   "transitionIn": "cut",
-   "action": "payoff",
-   "camera": "Overhead of the dig, tagged 'Reconstruction' unless licensed photos are used. The card '2020 · full excavation (Minato City)' sits over the long north-south wall while 'A full excavation' is spoken, then clears. The camera settles on the No. 7 bridge, matched to the Agency's photo 2 and the Minato flyer's photo 2: stone abutments on either side of a channel, wooden pile stubs and a few puddles, with the deck gone. An undated label, 'No. 7 bridge', lands on 'bridge number seven'.",
-   "sound": "Narration: A full excavation then revealed one of those gaps, bridge number seven.",
-   "verify": "Picture matches story.json for this shot; cut lands 5 frames after \"A\" begins."
+   "cut": 1461,
+   "transitionIn": "dissolve",
+   "transitionFrames": 8,
+   "camera": "Overhead of the excavation: drift north along the wall, creep, eased push down onto No. 7 arriving on \"bridge\"; settles matched to the Agency and Minato photographs.",
+   "action": "2020 card 1461-1508; No. 7 label on \"bridge\"; a drip ripple in a puddle at 1560.",
+   "sound": "Swish on the push; plink of the drip.",
+   "verify": "Settled framing matches the reference photographs."
   },
   {
-   "shot": "excavation-plan-card",
-   "cut": 1590,
-   "transitionIn": "cut",
-   "action": "payoff",
-   "camera": "The same overhead holds. Small card: 'Spring 2028 · planned (news report, Oct 2026)'. Nothing is shown as already on display, and none of the stretches reburied in 2026 appears.",
-   "sound": "Narration: It's planned to go on show in spring 2028.",
-   "verify": "Picture matches story.json for this shot; cut lands 5 frames after \"It's\" begins."
+   "shot": "barrier-planned",
+   "cut": 1585,
+   "transitionIn": "dissolve",
+   "transitionFrames": 5,
+   "camera": "Onlooker MCU at the pit-edge barrier of the closed site, the dry No. 7 abutments below; lateral track and creep.",
+   "action": "Spring 2028 card on \"planned\"; hopeful smile, joy on \"show\", deadpan on \"2028.\"; steps back at 1655.",
+   "sound": "Click on the card; a step.",
+   "verify": "Closed works only: nothing on display."
   },
   {
    "shot": "gap-today",
-   "cut": 1668,
-   "transitionIn": "cut",
-   "action": "payoff",
-   "camera": "Closing image. Cut about 5 frames after 'The gap' begins. The same No. 7 gap as frame 0, at the same low eye height (the old waterline) and a matched angle: dry dressed-stone abutments in an excavation behind works hoarding, glass towers beside them, and a present-day JR train passing behind on today's tracks. Small tags: 'Illustration' and 'National historic site since 2021'. No finished display, visitors or paths. The figure walks into the gap along the path the fishing boat took.",
-   "sound": "Narration: The gap the locals asked for is dry now.",
-   "verify": "Picture matches story.json for this shot; cut lands 5 frames after \"The\" begins."
+   "cut": 1667,
+   "transitionIn": "dissolve",
+   "transitionFrames": 6,
+   "camera": "Exactly the frame-0 camera key, then a slow push round onto the gap's line.",
+   "action": "The onlooker walks into the dry gap along the boat's path; stops on \"dry\" (reaction 1712), looks down, deadpan; scuffs a pebble; blink; small shrug.",
+   "sound": "Footsteps on contact frames; pebble clicks; the music thins to near silence.",
+   "verify": "Figure and gap continuous 1667-1740."
   },
   {
-   "shot": "where-the-sea-was",
-   "cut": 1745,
-   "transitionIn": "cut",
-   "action": "payoff",
-   "camera": "At ground level, the figure turns to look where the sea used to be: towers and filled land, with no water in view. Avoid any wide or aerial framing that would suggest the whole bay was filled. The camera settles during the short pause before 'and then the land came out to meet it'. The last word lands at about 65.8 s, followed by a silent final hold of about 3.8 s to about 69.6 s, with slack to 72 s.",
-   "sound": "Narration: Japan's first railway went to sea because it couldn't get the land, and then the land came out to meet it.",
-   "verify": "Picture matches story.json for this shot; cut lands 5 frames after \"Japan's\" begins."
+   "shot": "filled-ground",
+   "cut": 1740,
+   "transitionIn": "dissolve",
+   "transitionFrames": 5,
+   "camera": "Ground level among the towers on filled land, no water in view: onlooker MCU, low camera; creep; slow tilt to his feet 1851-1870.",
+   "action": "Determined; turns toward where the sea was; small frown; smug half-smile on \"land,\"; eyepop looking down.",
+   "sound": "Jacket rustle on the turn.",
+   "verify": "No water in view; towers close the background."
+  },
+  {
+   "shot": "loop-end",
+   "cut": 1873,
+   "transitionIn": "dissolve",
+   "transitionFrames": 8,
+   "camera": "The dry No. 7 from just behind the frame-0 key, creeping forward to land on it exactly at 2019.",
+   "action": "The onlooker stands in the gap where the boat floated, facing camera; smile on \"it.\"",
+   "sound": "Music cadences on the dominant at 2019.",
+   "verify": "Frame 2019 camera equals frame 0: the replay loops dry to wet."
   }
  ],
  "phrases": [
   {
-   "start": 69,
-   "end": 127,
-   "text": "Japan's first railway,"
+   "start": 67,
+   "end": 83,
+   "text": "Japan's"
   },
   {
-   "start": 127,
-   "end": 165,
-   "text": "Shimbashi to Yokohama,"
+   "start": 83,
+   "end": 91,
+   "text": "first"
   },
   {
-   "start": 165,
-   "end": 215,
+   "start": 91,
+   "end": 124,
+   "text": "railway,"
+  },
+  {
+   "start": 124,
+   "end": 131,
+   "text": "Shimbashi"
+  },
+  {
+   "start": 131,
+   "end": 137,
+   "text": "to"
+  },
+  {
+   "start": 137,
+   "end": 163,
+   "text": "Yokohama,"
+  },
+  {
+   "start": 163,
+   "end": 213,
    "text": "1872."
   },
   {
-   "start": 215,
-   "end": 254,
-   "text": "The shore's right there."
+   "start": 213,
+   "end": 224,
+   "text": "The shore's"
   },
   {
-   "start": 260,
-   "end": 282,
-   "text": "Why put it on a wall",
-   "y": 270
+   "start": 224,
+   "end": 229,
+   "text": "right"
   },
   {
-   "start": 282,
-   "end": 310,
-   "text": "in the sea?",
-   "y": 270
+   "start": 229,
+   "end": 253,
+   "text": "there."
   },
   {
-   "start": 316,
-   "end": 338,
-   "text": "Shorter?",
-   "y": 270
+   "start": 253,
+   "end": 257,
+   "text": "Why"
   },
   {
-   "start": 338,
-   "end": 357,
-   "text": "Cheaper?",
-   "y": 270
+   "start": 257,
+   "end": 263,
+   "text": "put"
   },
   {
-   "start": 357,
-   "end": 398,
-   "text": "Or just showing off?",
-   "y": 270
+   "start": 263,
+   "end": 271,
+   "text": "it on"
   },
   {
-   "start": 409,
-   "end": 426,
-   "text": "But look what lined",
-   "y": 548
+   "start": 271,
+   "end": 275,
+   "text": "a"
   },
   {
-   "start": 426,
-   "end": 455,
-   "text": "the shore.",
-   "y": 548
+   "start": 275,
+   "end": 280,
+   "text": "wall"
   },
   {
-   "start": 455,
-   "end": 469,
-   "text": "The former",
-   "y": 548
+   "start": 280,
+   "end": 284,
+   "text": "in"
   },
   {
-   "start": 469,
-   "end": 493,
-   "text": "Satsuma estate,",
-   "y": 548
+   "start": 284,
+   "end": 314,
+   "text": "the sea?"
   },
   {
-   "start": 493,
-   "end": 556,
-   "text": "and Ministry of War land.",
-   "y": 548
+   "start": 314,
+   "end": 336,
+   "text": "Shorter?"
   },
   {
-   "start": 556,
-   "end": 593,
-   "text": "Both hard to get.",
-   "y": 548
+   "start": 336,
+   "end": 355,
+   "text": "Cheaper?"
   },
   {
-   "start": 593,
-   "end": 607,
-   "text": "According to",
-   "y": 548
+   "start": 355,
+   "end": 360,
+   "text": "Or"
   },
   {
-   "start": 607,
-   "end": 650,
-   "text": "Minato City's museum,",
-   "y": 548
+   "start": 360,
+   "end": 367,
+   "text": "just"
   },
   {
-   "start": 650,
-   "end": 676,
-   "text": "the Ministry refused",
-   "y": 548
+   "start": 367,
+   "end": 377,
+   "text": "showing"
   },
   {
-   "start": 676,
-   "end": 695,
-   "text": "to hand over",
-   "y": 548
+   "start": 377,
+   "end": 402,
+   "text": "off?"
   },
   {
-   "start": 695,
-   "end": 727,
-   "text": "the Takanawa land,",
-   "y": 548
+   "start": 402,
+   "end": 407,
+   "text": "But"
   },
   {
-   "start": 727,
-   "end": 775,
-   "text": "citing national defence.",
-   "y": 548
+   "start": 407,
+   "end": 412,
+   "text": "look"
   },
   {
-   "start": 775,
-   "end": 810,
-   "text": "So from near Tamachi",
-   "y": 548
+   "start": 412,
+   "end": 418,
+   "text": "what"
   },
   {
-   "start": 810,
-   "end": 842,
-   "text": "to Shinagawa,",
-   "y": 548
+   "start": 418,
+   "end": 424,
+   "text": "lined"
   },
   {
-   "start": 842,
-   "end": 878,
-   "text": "about 2.7 kilometres",
-   "y": 548
+   "start": 424,
+   "end": 430,
+   "text": "the"
   },
   {
-   "start": 878,
-   "end": 920,
-   "text": "of the line went to sea.",
-   "y": 548
+   "start": 430,
+   "end": 452,
+   "text": "shore."
   },
   {
-   "start": 920,
-   "end": 962,
-   "text": "One railway pioneer",
-   "y": 548
+   "start": 452,
+   "end": 457,
+   "text": "The"
   },
   {
-   "start": 962,
-   "end": 983,
-   "text": "later credited",
-   "y": 548
+   "start": 457,
+   "end": 466,
+   "text": "former"
   },
   {
-   "start": 983,
-   "end": 1003,
-   "text": "the sea route",
-   "y": 548
+   "start": 466,
+   "end": 482,
+   "text": "Satsuma"
   },
   {
-   "start": 1003,
-   "end": 1034,
-   "text": "to a bold decision",
-   "y": 548
+   "start": 482,
+   "end": 490,
+   "text": "estate,"
   },
   {
-   "start": 1034,
-   "end": 1081,
-   "text": "by Okuma Shigenobu.",
-   "y": 548
+   "start": 490,
+   "end": 510,
+   "text": "and"
   },
   {
-   "start": 1086,
-   "end": 1103,
-   "text": "And the locals?",
-   "y": 250
+   "start": 510,
+   "end": 520,
+   "text": "Ministry"
   },
   {
-   "start": 1114,
-   "end": 1133,
-   "text": "They asked for gaps,"
+   "start": 520,
+   "end": 527,
+   "text": "of"
   },
   {
-   "start": 1133,
-   "end": 1154,
-   "text": "so their boats"
+   "start": 527,
+   "end": 535,
+   "text": "War"
   },
   {
-   "start": 1154,
-   "end": 1182,
-   "text": "could pass."
+   "start": 535,
+   "end": 554,
+   "text": "land."
   },
   {
-   "start": 1189,
-   "end": 1225,
-   "text": "Then land was reclaimed,",
-   "y": 548
+   "start": 554,
+   "end": 559,
+   "text": "Both"
   },
   {
-   "start": 1225,
-   "end": 1262,
-   "text": "more tracks were laid,",
-   "y": 548
+   "start": 559,
+   "end": 566,
+   "text": "hard"
   },
   {
-   "start": 1262,
-   "end": 1303,
-   "text": "and the wall was buried.",
-   "y": 548
+   "start": 566,
+   "end": 571,
+   "text": "to"
   },
   {
-   "start": 1311,
-   "end": 1352,
-   "text": "In April 2019,"
+   "start": 571,
+   "end": 591,
+   "text": "get."
   },
   {
-   "start": 1352,
-   "end": 1369,
-   "text": "construction near"
+   "start": 591,
+   "end": 597,
+   "text": "According"
   },
   {
-   "start": 1369,
-   "end": 1391,
-   "text": "Shinagawa Station"
+   "start": 597,
+   "end": 605,
+   "text": "to"
   },
   {
-   "start": 1391,
-   "end": 1421,
-   "text": "uncovered part"
+   "start": 605,
+   "end": 613,
+   "text": "Minato"
   },
   {
-   "start": 1421,
-   "end": 1462,
-   "text": "of the old stone wall."
+   "start": 613,
+   "end": 624,
+   "text": "City's"
   },
   {
-   "start": 1462,
-   "end": 1488,
-   "text": "A full excavation"
+   "start": 624,
+   "end": 647,
+   "text": "museum,"
   },
   {
-   "start": 1488,
-   "end": 1507,
-   "text": "then revealed"
+   "start": 647,
+   "end": 658,
+   "text": "the Ministry"
   },
   {
-   "start": 1507,
-   "end": 1551,
-   "text": "one of those gaps,"
+   "start": 658,
+   "end": 673,
+   "text": "refused"
   },
   {
-   "start": 1551,
-   "end": 1585,
-   "text": "bridge number seven."
+   "start": 673,
+   "end": 681,
+   "text": "to"
   },
   {
-   "start": 1585,
-   "end": 1604,
-   "text": "It's planned to go"
+   "start": 681,
+   "end": 686,
+   "text": "hand"
   },
   {
-   "start": 1604,
-   "end": 1663,
-   "text": "on show in spring 2028."
+   "start": 686,
+   "end": 692,
+   "text": "over"
   },
   {
-   "start": 1668,
-   "end": 1683,
-   "text": "The gap the locals",
-   "y": 300
+   "start": 692,
+   "end": 698,
+   "text": "the"
   },
   {
-   "start": 1683,
-   "end": 1740,
-   "text": "asked for is dry now.",
-   "y": 300
+   "start": 698,
+   "end": 709,
+   "text": "Takanawa"
   },
   {
-   "start": 1740,
-   "end": 1775,
-   "text": "Japan's first railway",
-   "y": 300
+   "start": 709,
+   "end": 724,
+   "text": "land,"
   },
   {
-   "start": 1775,
-   "end": 1795,
-   "text": "went to sea",
-   "y": 300
+   "start": 724,
+   "end": 731,
+   "text": "citing"
   },
   {
-   "start": 1795,
-   "end": 1820,
-   "text": "because it couldn't",
-   "y": 300
+   "start": 731,
+   "end": 746,
+   "text": "national"
   },
   {
-   "start": 1820,
-   "end": 1851,
-   "text": "get the land,",
-   "y": 300
+   "start": 746,
+   "end": 772,
+   "text": "defence."
   },
   {
-   "start": 1851,
-   "end": 1881,
-   "text": "and then the land",
-   "y": 300
+   "start": 772,
+   "end": 784,
+   "text": "So"
   },
   {
-   "start": 1881,
-   "end": 1918,
-   "text": "came out to meet it.",
-   "y": 300
+   "start": 784,
+   "end": 789,
+   "text": "from"
+  },
+  {
+   "start": 789,
+   "end": 794,
+   "text": "near"
+  },
+  {
+   "start": 794,
+   "end": 808,
+   "text": "Tamachi"
+  },
+  {
+   "start": 808,
+   "end": 814,
+   "text": "to"
+  },
+  {
+   "start": 814,
+   "end": 839,
+   "text": "Shinagawa,"
+  },
+  {
+   "start": 839,
+   "end": 859,
+   "text": "about 2.7"
+  },
+  {
+   "start": 859,
+   "end": 876,
+   "text": "kilometres"
+  },
+  {
+   "start": 876,
+   "end": 888,
+   "text": "of"
+  },
+  {
+   "start": 888,
+   "end": 898,
+   "text": "the line"
+  },
+  {
+   "start": 898,
+   "end": 905,
+   "text": "went"
+  },
+  {
+   "start": 905,
+   "end": 911,
+   "text": "to"
+  },
+  {
+   "start": 911,
+   "end": 917,
+   "text": "sea."
+  },
+  {
+   "start": 917,
+   "end": 935,
+   "text": "One"
+  },
+  {
+   "start": 935,
+   "end": 946,
+   "text": "railway"
+  },
+  {
+   "start": 946,
+   "end": 959,
+   "text": "pioneer"
+  },
+  {
+   "start": 959,
+   "end": 968,
+   "text": "later"
+  },
+  {
+   "start": 968,
+   "end": 980,
+   "text": "credited"
+  },
+  {
+   "start": 980,
+   "end": 988,
+   "text": "the"
+  },
+  {
+   "start": 988,
+   "end": 994,
+   "text": "sea"
+  },
+  {
+   "start": 994,
+   "end": 1001,
+   "text": "route"
+  },
+  {
+   "start": 1001,
+   "end": 1006,
+   "text": "to"
+  },
+  {
+   "start": 1006,
+   "end": 1010,
+   "text": "a"
+  },
+  {
+   "start": 1010,
+   "end": 1018,
+   "text": "bold"
+  },
+  {
+   "start": 1018,
+   "end": 1031,
+   "text": "decision"
+  },
+  {
+   "start": 1031,
+   "end": 1037,
+   "text": "by"
+  },
+  {
+   "start": 1037,
+   "end": 1049,
+   "text": "Okuma"
+  },
+  {
+   "start": 1049,
+   "end": 1079,
+   "text": "Shigenobu."
+  },
+  {
+   "start": 1079,
+   "end": 1083,
+   "text": "And the"
+  },
+  {
+   "start": 1083,
+   "end": 1107,
+   "text": "locals?"
+  },
+  {
+   "start": 1107,
+   "end": 1113,
+   "text": "They"
+  },
+  {
+   "start": 1113,
+   "end": 1118,
+   "text": "asked"
+  },
+  {
+   "start": 1118,
+   "end": 1123,
+   "text": "for"
+  },
+  {
+   "start": 1123,
+   "end": 1130,
+   "text": "gaps,"
+  },
+  {
+   "start": 1130,
+   "end": 1143,
+   "text": "so"
+  },
+  {
+   "start": 1143,
+   "end": 1151,
+   "text": "their boats"
+  },
+  {
+   "start": 1151,
+   "end": 1157,
+   "text": "could"
+  },
+  {
+   "start": 1157,
+   "end": 1181,
+   "text": "pass."
+  },
+  {
+   "start": 1181,
+   "end": 1192,
+   "text": "Then land"
+  },
+  {
+   "start": 1192,
+   "end": 1197,
+   "text": "was"
+  },
+  {
+   "start": 1197,
+   "end": 1223,
+   "text": "reclaimed,"
+  },
+  {
+   "start": 1223,
+   "end": 1229,
+   "text": "more"
+  },
+  {
+   "start": 1229,
+   "end": 1237,
+   "text": "tracks"
+  },
+  {
+   "start": 1237,
+   "end": 1243,
+   "text": "were"
+  },
+  {
+   "start": 1243,
+   "end": 1259,
+   "text": "laid,"
+  },
+  {
+   "start": 1259,
+   "end": 1265,
+   "text": "and"
+  },
+  {
+   "start": 1265,
+   "end": 1273,
+   "text": "the wall"
+  },
+  {
+   "start": 1273,
+   "end": 1279,
+   "text": "was"
+  },
+  {
+   "start": 1279,
+   "end": 1304,
+   "text": "buried."
+  },
+  {
+   "start": 1304,
+   "end": 1315,
+   "text": "In April"
+  },
+  {
+   "start": 1315,
+   "end": 1349,
+   "text": "2019,"
+  },
+  {
+   "start": 1349,
+   "end": 1358,
+   "text": "construction"
+  },
+  {
+   "start": 1358,
+   "end": 1367,
+   "text": "near"
+  },
+  {
+   "start": 1367,
+   "end": 1380,
+   "text": "Shinagawa"
+  },
+  {
+   "start": 1380,
+   "end": 1389,
+   "text": "Station"
+  },
+  {
+   "start": 1389,
+   "end": 1408,
+   "text": "uncovered"
+  },
+  {
+   "start": 1408,
+   "end": 1418,
+   "text": "part"
+  },
+  {
+   "start": 1418,
+   "end": 1423,
+   "text": "of"
+  },
+  {
+   "start": 1423,
+   "end": 1432,
+   "text": "the old"
+  },
+  {
+   "start": 1432,
+   "end": 1440,
+   "text": "stone"
+  },
+  {
+   "start": 1440,
+   "end": 1460,
+   "text": "wall."
+  },
+  {
+   "start": 1460,
+   "end": 1470,
+   "text": "A full"
+  },
+  {
+   "start": 1470,
+   "end": 1486,
+   "text": "excavation"
+  },
+  {
+   "start": 1486,
+   "end": 1495,
+   "text": "then"
+  },
+  {
+   "start": 1495,
+   "end": 1504,
+   "text": "revealed"
+  },
+  {
+   "start": 1504,
+   "end": 1515,
+   "text": "one"
+  },
+  {
+   "start": 1515,
+   "end": 1524,
+   "text": "of those"
+  },
+  {
+   "start": 1524,
+   "end": 1549,
+   "text": "gaps,"
+  },
+  {
+   "start": 1549,
+   "end": 1560,
+   "text": "bridge number"
+  },
+  {
+   "start": 1560,
+   "end": 1583,
+   "text": "seven."
+  },
+  {
+   "start": 1583,
+   "end": 1588,
+   "text": "It's"
+  },
+  {
+   "start": 1588,
+   "end": 1593,
+   "text": "planned"
+  },
+  {
+   "start": 1593,
+   "end": 1597,
+   "text": "to"
+  },
+  {
+   "start": 1597,
+   "end": 1601,
+   "text": "go"
+  },
+  {
+   "start": 1601,
+   "end": 1607,
+   "text": "on"
+  },
+  {
+   "start": 1607,
+   "end": 1612,
+   "text": "show"
+  },
+  {
+   "start": 1612,
+   "end": 1618,
+   "text": "in"
+  },
+  {
+   "start": 1618,
+   "end": 1625,
+   "text": "spring"
+  },
+  {
+   "start": 1625,
+   "end": 1660,
+   "text": "2028."
+  },
+  {
+   "start": 1660,
+   "end": 1664,
+   "text": "The"
+  },
+  {
+   "start": 1664,
+   "end": 1669,
+   "text": "gap"
+  },
+  {
+   "start": 1669,
+   "end": 1674,
+   "text": "the"
+  },
+  {
+   "start": 1674,
+   "end": 1681,
+   "text": "locals"
+  },
+  {
+   "start": 1681,
+   "end": 1689,
+   "text": "asked"
+  },
+  {
+   "start": 1689,
+   "end": 1700,
+   "text": "for"
+  },
+  {
+   "start": 1700,
+   "end": 1709,
+   "text": "is"
+  },
+  {
+   "start": 1709,
+   "end": 1717,
+   "text": "dry"
+  },
+  {
+   "start": 1717,
+   "end": 1738,
+   "text": "now."
+  },
+  {
+   "start": 1738,
+   "end": 1751,
+   "text": "Japan's"
+  },
+  {
+   "start": 1751,
+   "end": 1759,
+   "text": "first"
+  },
+  {
+   "start": 1759,
+   "end": 1772,
+   "text": "railway"
+  },
+  {
+   "start": 1772,
+   "end": 1780,
+   "text": "went"
+  },
+  {
+   "start": 1780,
+   "end": 1785,
+   "text": "to"
+  },
+  {
+   "start": 1785,
+   "end": 1793,
+   "text": "sea"
+  },
+  {
+   "start": 1793,
+   "end": 1803,
+   "text": "because"
+  },
+  {
+   "start": 1803,
+   "end": 1808,
+   "text": "it"
+  },
+  {
+   "start": 1808,
+   "end": 1817,
+   "text": "couldn't"
+  },
+  {
+   "start": 1817,
+   "end": 1822,
+   "text": "get"
+  },
+  {
+   "start": 1822,
+   "end": 1826,
+   "text": "the"
+  },
+  {
+   "start": 1826,
+   "end": 1849,
+   "text": "land,"
+  },
+  {
+   "start": 1849,
+   "end": 1865,
+   "text": "and then"
+  },
+  {
+   "start": 1865,
+   "end": 1872,
+   "text": "the"
+  },
+  {
+   "start": 1872,
+   "end": 1879,
+   "text": "land"
+  },
+  {
+   "start": 1879,
+   "end": 1884,
+   "text": "came"
+  },
+  {
+   "start": 1884,
+   "end": 1889,
+   "text": "out"
+  },
+  {
+   "start": 1889,
+   "end": 1894,
+   "text": "to"
+  },
+  {
+   "start": 1894,
+   "end": 1898,
+   "text": "meet"
+  },
+  {
+   "start": 1898,
+   "end": 1916,
+   "text": "it."
   }
  ],
  "review": [
   {
    "start": 0,
-   "end": 220,
+   "end": 200,
    "continuous": true,
    "sightlines": [
     "train"
    ],
-   "note": "Frame 0: the train on the wall and the boat sliding toward the No. 7 gap."
+   "note": "Hook: the train on the wall, crossing the No. 7 deck while the camera is close."
   },
   {
-   "start": 1114,
-   "end": 1189,
+   "start": 1109,
+   "end": 1182,
    "continuous": true,
    "sightlines": [
     "boat"
    ],
-   "note": "The frame-0 boat passes under the No. 7 deck."
+   "note": "The frame-0 boat is sculled through the No. 7; the camera follows it through the gap."
   },
   {
-   "start": 1189,
-   "end": 1311,
+   "start": 1182,
+   "end": 1304,
    "continuous": true,
    "sightlines": [
     "line",
@@ -509,25 +1074,24 @@
    "note": "Decisive change: the 1880s sea fills to today's coast and the line is buried."
   },
   {
-   "start": 321,
-   "end": 338,
+   "start": 318,
+   "end": 342,
    "gesture": {
     "id": "guide",
     "kind": "point",
     "target": "wall",
     "active": [
-     321,
-     338
+     318,
+     342
     ]
    },
-   "note": "'Shorter?': the onlooker points at the wall line across the water."
+   "note": "'Shorter?': the onlooker points at the wall line across the water with an ink index finger."
   },
   {
-   "start": 1668,
-   "end": 1745,
+   "start": 1667,
+   "end": 1740,
    "continuous": true,
    "sightlines": [
-    "figure",
     "gap"
    ],
    "note": "Payoff: the dry gap at the frame-0 camera; the onlooker walks in."
@@ -1368,9 +1932,13 @@
   },
   "north": 23,
   "cartoon": true,
-  "environment": 1.05,
-  "sunIntensity": 8,
-  "exposure": 0.9
+  "environment": 1.0,
+  "sunIntensity": 9,
+  "exposure": 0.85,
+  "fog": {
+   "color": "#bbd4e9",
+   "density": 0.0016
+  }
  },
  "editOnsets": true,
  "mix": {
@@ -1502,17 +2070,18 @@
     "checkedOn": "2026-12-22",
     "limits": "Only the year is narrated. 9/12 is the old-calendar date (14 October in the new calendar), so never say 12 September. 'First' is the Agency's own 日本初. Do not use its 'East Asia's first'. / No page gives a distance from shore. The closeness is read from the period print and the 1878 map. The print shows the Tokaido busy, so the empty road is staging inside the 'Reconstruction' label. / 'Wall' is figurative. Under 2．発見から保存に至る経緯 the Agency gives the 1872 single-track embankment as about 17.5 m wide and 3.8 m high, so model a broad, low embankment. Avoid 'Asia's first'. / No page gives parcel positions or extents, so the parcels are drawn as approximate with soft edges. In the same paragraph the Agency also cites opposition over the construction budget and scarce flat land. / The Agency gives the two holdings as its explanation for 'areas where railway land was hard to acquire' but does not literally say 'both'; this is a fair reading. The on-screen tag quotes 'hard to acquire' and names the Agency. / This is a recollection reported by the Agency, not quoted or dated, so it is paraphrased only. The card names Inoue, with no portraits. / The openings were bridges; 'gaps' is a plain-English rendering. Card: 'Gaps left at local residents' request'. / The excavation was by the Minato City Board of Education. The 2020 sentence confirms the long embankment and names no bridge, so the card sits over the long wall only and clears before the No. 7 label. / 'Dry' means only that it is no longer at sea, not that it is open to view. The site is a closed works site, so the shot is tagged 'Illustration' with no visitors or display. This 1878 map is the only dated period map read, so the shoreline is not labelled 1872. / This summarises the Agency's 'hard to acquire' and the Minato museum's 'refused', both attributed earlier in the script, and names no single actor. It is not the only factor: the Agency also cites budget opposition and scarce flat land.",
     "shots": [
-     "causeway-frame0",
-     "shore-road-look",
-     "causeway-shrug",
-     "map-shorelines",
-     "map-landholders",
-     "okuma-card",
-     "embankment-close",
-     "boat-through-gap",
+     "hook-oner",
+     "why-reverse",
+     "map-shore-holders",
+     "shore-hard",
+     "train-crane",
+     "map-okuma",
+     "locals-close",
+     "gap-trip",
      "excavation-overhead",
      "gap-today",
-     "where-the-sea-was"
+     "filled-ground",
+     "loop-end"
     ],
     "claims": [
      "c01",
@@ -1537,10 +2106,11 @@
     "checkedOn": "2026-12-22",
     "limits": "'The Takanawa land' renders 高輪周辺の土地 (land around Takanawa). The flyer text names no issuer; it is hosted on the museum's official site. Attribute the refusal to the Ministry of War, never to Saigo. / The causal 'So' follows the flyer's own 拒んだため, straight after the attributed line. The Agency gives the broader 'hard to acquire' reason; Waseda says Okuma changed the route after the Ministry refused even surveys. / The sources name abutments (橋台) and piers (橋脚). None says arch or names the deck material, so there is no arch and no 'timber' caption.",
     "shots": [
-     "causeway-frame0",
-     "map-gate-closes",
-     "map-line-offshore",
-     "boat-through-gap",
+     "hook-oner",
+     "map-refused",
+     "defence-close",
+     "map-offshore",
+     "gap-trip",
      "excavation-overhead",
      "gap-today"
     ],
@@ -1560,9 +2130,10 @@
     "checkedOn": "2026-12-22",
     "limits": "'Shinagawa' is the old 1872 station, labelled as such on the map. 'Near Tamachi' renders 'north of today's Tamachi Station' (Honshiba in the Minato flyer). Both figures are approximate, and the Agency and the Minato flyer give the same 2.7 and 29 km. No dates are taken from this page. / No date is given for the burial, and none is narrated. 複々線化 means adding tracks, hence 'more tracks were laid'. Never show or say that the whole bay was filled. / A figurative description of documented reclamation, with no date. Water still lies to the east, so keep the framing at ground level.",
     "shots": [
-     "map-line-offshore",
-     "map-reclamation",
-     "where-the-sea-was"
+     "map-offshore",
+     "map-reclaim",
+     "filled-ground",
+     "loop-end"
     ],
     "claims": [
      "c08",
@@ -1614,12 +2185,26 @@
     "checkedOn": "2026-12-22",
     "limits": "The only source is one news photo caption, and the photo dates from March 2026. The target has moved before (Impress 2023 gave FY2027). The fact checker read an NHK headline (16 Nov 2026) about missing embankment stones during works near the No. 7 bridge; nothing read changes spring 2028. Say 'planned', keep the card 'news report, Oct 2026', and recheck JR East before release.",
     "shots": [
-     "excavation-plan-card"
+     "barrier-planned"
     ],
     "claims": [
      "c16"
     ]
    }
   ]
+ },
+ "vignette": false,
+ "captionStyle": {
+  "font": "Montserrat 800",
+  "size": 38,
+  "fill": "#ffffff",
+  "stroke": "#000000",
+  "strokeWidth": 5.5,
+  "halo": 0,
+  "x": 270,
+  "y": 650,
+  "maxWidth": 320,
+  "shadowX": 1.5,
+  "shadowY": 1.5
  }
 }
