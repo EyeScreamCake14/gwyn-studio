@@ -1,0 +1,974 @@
+[
+{
+"word": "Why",
+"start": 0.0,
+"end": 0.24,
+"shot": "hook-portal"
+},
+{
+"word": "is",
+"start": 0.24,
+"end": 0.4,
+"shot": "hook-portal"
+},
+{
+"word": "this",
+"start": 0.4,
+"end": 0.56,
+"shot": "hook-portal"
+},
+{
+"word": "subway",
+"start": 0.56,
+"end": 0.88,
+"shot": "hook-portal"
+},
+{
+"word": "train",
+"start": 0.88,
+"end": 1.18,
+"shot": "hook-portal"
+},
+{
+"word": "heading",
+"start": 1.18,
+"end": 1.4,
+"shot": "hook-portal"
+},
+{
+"word": "for",
+"start": 1.4,
+"end": 1.58,
+"shot": "hook-portal"
+},
+{
+"word": "the",
+"start": 1.58,
+"end": 1.74,
+"shot": "hook-portal"
+},
+{
+"word": "third",
+"start": 1.74,
+"end": 1.96,
+"shot": "hook-portal"
+},
+{
+"word": "floor?",
+"start": 1.96,
+"end": 2.36,
+"shot": "hook-portal"
+},
+{
+"word": "Shibuya,",
+"start": 3.0,
+"end": 3.32,
+"shot": "hook-locator"
+},
+{
+"word": "1938.",
+"start": 3.5,
+"end": 4.18,
+"shot": "hook-locator"
+},
+{
+"word": "Since",
+"start": 4.84,
+"end": 4.98,
+"shot": "hook-locator"
+},
+{
+"word": "when",
+"start": 4.98,
+"end": 5.26,
+"shot": "hook-locator"
+},
+{
+"word": "do",
+"start": 5.26,
+"end": 5.4,
+"shot": "hook-locator"
+},
+{
+"word": "subways",
+"start": 5.4,
+"end": 5.84,
+"shot": "hook-locator"
+},
+{
+"word": "take",
+"start": 5.84,
+"end": 6.04,
+"shot": "stairs-hint"
+},
+{
+"word": "the",
+"start": 6.04,
+"end": 6.2,
+"shot": "stairs-hint"
+},
+{
+"word": "stairs?",
+"start": 6.2,
+"end": 6.58,
+"shot": "stairs-hint"
+},
+{
+"word": "Hint:",
+"start": 7.18,
+"end": 7.36,
+"shot": "stairs-hint"
+},
+{
+"word": "look",
+"start": 7.68,
+"end": 7.86,
+"shot": "stairs-hint"
+},
+{
+"word": "at",
+"start": 7.86,
+"end": 8.0,
+"shot": "stairs-hint"
+},
+{
+"word": "the",
+"start": 8.0,
+"end": 8.12,
+"shot": "stairs-hint"
+},
+{
+"word": "ground.",
+"start": 8.12,
+"end": 8.38,
+"shot": "stairs-hint"
+},
+{
+"word": "One",
+"start": 8.84,
+"end": 8.94,
+"shot": "map"
+},
+{
+"word": "stop",
+"start": 8.94,
+"end": 9.14,
+"shot": "map"
+},
+{
+"word": "back,",
+"start": 9.14,
+"end": 9.54,
+"shot": "map"
+},
+{
+"word": "Omotesando",
+"start": 9.9,
+"end": 10.3,
+"shot": "map"
+},
+{
+"word": "sits",
+"start": 10.3,
+"end": 10.52,
+"shot": "map"
+},
+{
+"word": "on",
+"start": 10.52,
+"end": 10.72,
+"shot": "map"
+},
+{
+"word": "high",
+"start": 10.72,
+"end": 10.96,
+"shot": "map"
+},
+{
+"word": "ground.",
+"start": 10.96,
+"end": 11.32,
+"shot": "map"
+},
+{
+"word": "And",
+"start": 11.64,
+"end": 11.78,
+"shot": "map"
+},
+{
+"word": "Shibuya?",
+"start": 11.78,
+"end": 12.2,
+"shot": "map"
+},
+{
+"word": "At",
+"start": 12.52,
+"end": 12.62,
+"shot": "map"
+},
+{
+"word": "the",
+"start": 12.62,
+"end": 12.76,
+"shot": "map"
+},
+{
+"word": "bottom",
+"start": 12.76,
+"end": 13.0,
+"shot": "map"
+},
+{
+"word": "of",
+"start": 13.0,
+"end": 13.16,
+"shot": "map"
+},
+{
+"word": "a",
+"start": 13.16,
+"end": 13.3,
+"shot": "map"
+},
+{
+"word": "valley,",
+"start": 13.3,
+"end": 13.54,
+"shot": "map"
+},
+{
+"word": "where",
+"start": 13.74,
+"end": 13.88,
+"shot": "map"
+},
+{
+"word": "two",
+"start": 13.88,
+"end": 14.18,
+"shot": "map"
+},
+{
+"word": "rivers",
+"start": 14.18,
+"end": 14.46,
+"shot": "map"
+},
+{
+"word": "meet.",
+"start": 14.46,
+"end": 14.8,
+"shot": "map"
+},
+{
+"word": "Now",
+"start": 15.22,
+"end": 15.26,
+"shot": "map"
+},
+{
+"word": "tip",
+"start": 15.26,
+"end": 15.44,
+"shot": "map"
+},
+{
+"word": "the",
+"start": 15.44,
+"end": 15.6,
+"shot": "map"
+},
+{
+"word": "map",
+"start": 15.6,
+"end": 15.72,
+"shot": "map"
+},
+{
+"word": "on",
+"start": 15.72,
+"end": 15.88,
+"shot": "map"
+},
+{
+"word": "its",
+"start": 15.88,
+"end": 16.04,
+"shot": "map"
+},
+{
+"word": "side.",
+"start": 16.04,
+"end": 16.34,
+"shot": "map"
+},
+{
+"word": "The",
+"start": 16.68,
+"end": 16.78,
+"shot": "map"
+},
+{
+"word": "ground",
+"start": 16.78,
+"end": 16.98,
+"shot": "section-wide"
+},
+{
+"word": "at",
+"start": 16.98,
+"end": 17.12,
+"shot": "section-wide"
+},
+{
+"word": "Omotesando:",
+"start": 17.12,
+"end": 17.66,
+"shot": "section-wide"
+},
+{
+"word": "32.3",
+"start": 18.14,
+"end": 18.96,
+"shot": "section-wide"
+},
+{
+"word": "metres",
+"start": 18.96,
+"end": 19.16,
+"shot": "section-wide"
+},
+{
+"word": "above",
+"start": 19.16,
+"end": 19.44,
+"shot": "section-wide"
+},
+{
+"word": "sea",
+"start": 19.44,
+"end": 19.66,
+"shot": "section-wide"
+},
+{
+"word": "level.",
+"start": 19.66,
+"end": 19.96,
+"shot": "section-wide"
+},
+{
+"word": "At",
+"start": 20.2,
+"end": 20.38,
+"shot": "section-wide"
+},
+{
+"word": "Shibuya,",
+"start": 20.38,
+"end": 20.84,
+"shot": "section-wide"
+},
+{
+"word": "just",
+"start": 21.24,
+"end": 21.3,
+"shot": "section-wide"
+},
+{
+"word": "14.7",
+"start": 21.3,
+"end": 22.4,
+"shot": "section-wide"
+},
+{
+"word": "metres.",
+"start": 22.4,
+"end": 22.68,
+"shot": "section-wide"
+},
+{
+"word": "Near",
+"start": 23.14,
+"end": 23.26,
+"shot": "section-wide"
+},
+{
+"word": "Omotesando,",
+"start": 23.26,
+"end": 23.86,
+"shot": "section-run"
+},
+{
+"word": "the",
+"start": 24.18,
+"end": 24.3,
+"shot": "section-run"
+},
+{
+"word": "tunnel's",
+"start": 24.3,
+"end": 24.58,
+"shot": "section-run"
+},
+{
+"word": "only",
+"start": 24.58,
+"end": 24.76,
+"shot": "section-run"
+},
+{
+"word": "about",
+"start": 24.76,
+"end": 25.0,
+"shot": "section-run"
+},
+{
+"word": "8",
+"start": 25.0,
+"end": 25.26,
+"shot": "section-run"
+},
+{
+"word": "metres",
+"start": 25.26,
+"end": 25.52,
+"shot": "section-run"
+},
+{
+"word": "down.",
+"start": 25.52,
+"end": 25.9,
+"shot": "section-run"
+},
+{
+"word": "Head",
+"start": 26.24,
+"end": 26.4,
+"shot": "section-run"
+},
+{
+"word": "for",
+"start": 26.4,
+"end": 26.54,
+"shot": "section-run"
+},
+{
+"word": "Shibuya,",
+"start": 26.54,
+"end": 27.0,
+"shot": "section-run"
+},
+{
+"word": "and",
+"start": 27.14,
+"end": 27.32,
+"shot": "section-run"
+},
+{
+"word": "the",
+"start": 27.32,
+"end": 27.44,
+"shot": "section-run"
+},
+{
+"word": "ground",
+"start": 27.44,
+"end": 27.64,
+"shot": "section-run"
+},
+{
+"word": "falls",
+"start": 27.64,
+"end": 28.02,
+"shot": "section-run"
+},
+{
+"word": "away",
+"start": 28.02,
+"end": 28.36,
+"shot": "section-run"
+},
+{
+"word": "beneath",
+"start": 28.36,
+"end": 28.58,
+"shot": "section-run"
+},
+{
+"word": "the",
+"start": 28.58,
+"end": 28.82,
+"shot": "section-run"
+},
+{
+"word": "track,",
+"start": 28.82,
+"end": 29.06,
+"shot": "section-run"
+},
+{
+"word": "until",
+"start": 29.34,
+"end": 29.54,
+"shot": "section-run"
+},
+{
+"word": "the",
+"start": 29.54,
+"end": 29.68,
+"shot": "section-run"
+},
+{
+"word": "train",
+"start": 29.68,
+"end": 29.84,
+"shot": "section-run"
+},
+{
+"word": "pops",
+"start": 29.84,
+"end": 30.24,
+"shot": "section-portal"
+},
+{
+"word": "out",
+"start": 30.24,
+"end": 30.5,
+"shot": "section-portal"
+},
+{
+"word": "into",
+"start": 30.5,
+"end": 30.68,
+"shot": "section-portal"
+},
+{
+"word": "the",
+"start": 30.68,
+"end": 30.82,
+"shot": "section-portal"
+},
+{
+"word": "open",
+"start": 30.82,
+"end": 31.04,
+"shot": "section-portal"
+},
+{
+"word": "air.",
+"start": 31.04,
+"end": 31.32,
+"shot": "section-portal"
+},
+{
+"word": "A",
+"start": 31.6,
+"end": 31.68,
+"shot": "section-portal"
+},
+{
+"word": "viaduct",
+"start": 31.68,
+"end": 32.16,
+"shot": "viaduct-cross"
+},
+{
+"word": "carries",
+"start": 32.16,
+"end": 32.42,
+"shot": "viaduct-cross"
+},
+{
+"word": "it",
+"start": 32.42,
+"end": 32.58,
+"shot": "viaduct-cross"
+},
+{
+"word": "over",
+"start": 32.58,
+"end": 32.76,
+"shot": "viaduct-cross"
+},
+{
+"word": "Meiji-dori",
+"start": 32.76,
+"end": 33.32,
+"shot": "viaduct-cross"
+},
+{
+"word": "and",
+"start": 33.32,
+"end": 33.56,
+"shot": "viaduct-cross"
+},
+{
+"word": "the",
+"start": 33.56,
+"end": 33.68,
+"shot": "viaduct-cross"
+},
+{
+"word": "Yamanote",
+"start": 33.68,
+"end": 34.06,
+"shot": "viaduct-cross"
+},
+{
+"word": "Line,",
+"start": 34.06,
+"end": 34.34,
+"shot": "viaduct-cross"
+},
+{
+"word": "straight",
+"start": 34.54,
+"end": 34.94,
+"shot": "viaduct-cross"
+},
+{
+"word": "into",
+"start": 34.94,
+"end": 35.16,
+"shot": "third-floor"
+},
+{
+"word": "the",
+"start": 35.16,
+"end": 35.32,
+"shot": "third-floor"
+},
+{
+"word": "third",
+"start": 35.32,
+"end": 35.5,
+"shot": "third-floor"
+},
+{
+"word": "floor.",
+"start": 35.5,
+"end": 35.8,
+"shot": "third-floor"
+},
+{
+"word": "One",
+"start": 36.16,
+"end": 36.4,
+"shot": "third-floor"
+},
+{
+"word": "building,",
+"start": 36.4,
+"end": 36.74,
+"shot": "third-floor"
+},
+{
+"word": "three",
+"start": 37.04,
+"end": 37.3,
+"shot": "building"
+},
+{
+"word": "railways:",
+"start": 37.3,
+"end": 37.68,
+"shot": "building"
+},
+{
+"word": "trams",
+"start": 38.32,
+"end": 38.42,
+"shot": "building"
+},
+{
+"word": "at",
+"start": 38.42,
+"end": 38.54,
+"shot": "building"
+},
+{
+"word": "street",
+"start": 38.54,
+"end": 38.74,
+"shot": "building"
+},
+{
+"word": "level,",
+"start": 38.74,
+"end": 38.98,
+"shot": "building"
+},
+{
+"word": "another",
+"start": 39.34,
+"end": 39.54,
+"shot": "building"
+},
+{
+"word": "line",
+"start": 39.54,
+"end": 39.78,
+"shot": "building"
+},
+{
+"word": "on",
+"start": 39.78,
+"end": 39.92,
+"shot": "building"
+},
+{
+"word": "the",
+"start": 39.92,
+"end": 40.02,
+"shot": "building"
+},
+{
+"word": "second",
+"start": 40.02,
+"end": 40.2,
+"shot": "building"
+},
+{
+"word": "floor,",
+"start": 40.2,
+"end": 40.5,
+"shot": "building"
+},
+{
+"word": "the",
+"start": 40.8,
+"end": 40.9,
+"shot": "building"
+},
+{
+"word": "subway",
+"start": 40.9,
+"end": 41.18,
+"shot": "building"
+},
+{
+"word": "on",
+"start": 41.18,
+"end": 41.4,
+"shot": "building"
+},
+{
+"word": "the",
+"start": 41.4,
+"end": 41.52,
+"shot": "building"
+},
+{
+"word": "third.",
+"start": 41.52,
+"end": 41.72,
+"shot": "building"
+},
+{
+"word": "Trains",
+"start": 42.16,
+"end": 42.42,
+"shot": "platform-years"
+},
+{
+"word": "pulled",
+"start": 42.42,
+"end": 42.62,
+"shot": "platform-years"
+},
+{
+"word": "in",
+"start": 42.62,
+"end": 42.78,
+"shot": "platform-years"
+},
+{
+"word": "up",
+"start": 42.78,
+"end": 42.9,
+"shot": "platform-years"
+},
+{
+"word": "there",
+"start": 42.9,
+"end": 43.1,
+"shot": "platform-years"
+},
+{
+"word": "for",
+"start": 43.1,
+"end": 43.28,
+"shot": "platform-years"
+},
+{
+"word": "81",
+"start": 43.28,
+"end": 43.74,
+"shot": "platform-years"
+},
+{
+"word": "years,",
+"start": 43.74,
+"end": 44.26,
+"shot": "west-building"
+},
+{
+"word": "until",
+"start": 44.62,
+"end": 44.76,
+"shot": "west-building"
+},
+{
+"word": "December",
+"start": 44.76,
+"end": 45.1,
+"shot": "platform-last"
+},
+{
+"word": "2019.",
+"start": 45.1,
+"end": 45.82,
+"shot": "platform-last"
+},
+{
+"word": "Today's",
+"start": 46.3,
+"end": 46.62,
+"shot": "platform-last"
+},
+{
+"word": "Ginza",
+"start": 46.62,
+"end": 46.82,
+"shot": "platform-last"
+},
+{
+"word": "Line",
+"start": 46.82,
+"end": 47.0,
+"shot": "platform-last"
+},
+{
+"word": "station",
+"start": 47.0,
+"end": 47.26,
+"shot": "station-map"
+},
+{
+"word": "sits",
+"start": 47.26,
+"end": 47.58,
+"shot": "station-map"
+},
+{
+"word": "about",
+"start": 47.58,
+"end": 47.82,
+"shot": "station-map"
+},
+{
+"word": "130",
+"start": 47.82,
+"end": 48.52,
+"shot": "station-map"
+},
+{
+"word": "metres",
+"start": 48.52,
+"end": 48.82,
+"shot": "station-map"
+},
+{
+"word": "east,",
+"start": 48.82,
+"end": 49.22,
+"shot": "station-map"
+},
+{
+"word": "right",
+"start": 49.5,
+"end": 49.72,
+"shot": "station-map"
+},
+{
+"word": "over",
+"start": 49.72,
+"end": 49.94,
+"shot": "station-map"
+},
+{
+"word": "Meiji-dori.",
+"start": 49.94,
+"end": 50.44,
+"shot": "station-map"
+},
+{
+"word": "Still",
+"start": 50.86,
+"end": 51.1,
+"shot": "platform-air"
+},
+{
+"word": "up",
+"start": 51.1,
+"end": 51.24,
+"shot": "platform-air"
+},
+{
+"word": "in",
+"start": 51.24,
+"end": 51.36,
+"shot": "platform-air"
+},
+{
+"word": "the",
+"start": 51.36,
+"end": 51.46,
+"shot": "platform-air"
+},
+{
+"word": "air.",
+"start": 51.46,
+"end": 51.64,
+"shot": "platform-air"
+},
+{
+"word": "The",
+"start": 51.98,
+"end": 52.12,
+"shot": "platform-air"
+},
+{
+"word": "station",
+"start": 52.12,
+"end": 52.34,
+"shot": "platform-air"
+},
+{
+"word": "moved.",
+"start": 52.34,
+"end": 52.72,
+"shot": "moved"
+},
+{
+"word": "The",
+"start": 53.18,
+"end": 53.3,
+"shot": "moved"
+},
+{
+"word": "valley",
+"start": 53.3,
+"end": 53.58,
+"shot": "valley-end"
+},
+{
+"word": "didn't.",
+"start": 53.58,
+"end": 54.06,
+"shot": "valley-end"
+}
+]
