@@ -1,0 +1,594 @@
+{
+ "sourceRecheck": {
+  "checks": [
+   {
+    "url": "https://www.tokyu.co.jp/history/chapter01_3_2/",
+    "readOk": true,
+    "passagesMatched": true,
+    "notes": "Fetched 2026-12-23 with curl (HTTP 200, utf-8). All 5 board fragments matched verbatim after whitespace normalisation: the Jan 1935 request, the Miyamasu-zaka plan and the Tamaden Building floors in 1-3-2-2; the 18 Nov 1938 opening plus Shibuya 'the next month', and the 1927 Ueno-Asakusa opening in 1-3-2-3. The page never uses 'rival' (ライバル) for the two subway companies. It calls them two coexisting companies (2社が併存) and says they clashed fiercely (激しく対立) in 1934-35 over joining their lines. It also says Tokyo Rapid Railway was founded on the assumption that it would merge with Tokyo Underground Railway. Other points on the page: the Shibuya terminus date is given only as 'the following month' (翌月), with no day. The page says 'Asia's first passenger subway' (アジア初の旅客用地下鉄), not 'oldest'. The Tamaden Building was planned at 7 storeys and held at 4, and became the 11-storey Tokyu Kaikan (West Building) after the war. A photo caption reads 東京高速鉄道100形電車 渋谷駅付近（1938年）. Note: some other chapter URLs on tokyu.co.jp/history returned 403 or 404 today. This one did not."
+   },
+   {
+    "url": "https://trafficnews.jp/post/92325/",
+    "readOk": true,
+    "passagesMatched": true,
+    "notes": "Fetched pages 1, 2 and 3 on 2026-12-23 (HTTP 200). All 5 board fragments are on p.1. The article is dated 2019.12.27 and is written before the closure, in the future tense ('will close'). It says service at the current platform ends on Fri 27 Dec, the line is closed for six days, and the new platform is planned from Fri 3 Jan 2020. Page 1 also adds 渋谷の方が、土地が15m以上も低い, which shows that 32.3/14.7 are read as land (ground) heights. Page 2 calls the Ginza Line 日本最古の地下鉄 and says the two sections were built by 別の私鉄 (separate private railways). It gives Gotō as 専務, but Tokyu says 常務. Page 3 uses ライバル only for Tamagawa Electric Railway versus Toyoko, not for Tokyo Rapid Railway. Page 3 also says the Tamaden Building was started in 1937 at 7 storeys plus 2 basements, work stopped at the 4th floor, the Tamagawa station was on the 2nd floor and the Tokyo Rapid Railway station on the 3rd. In 1954 it was enlarged to 11 storeys and renamed Tokyu Kaikan (the West Building). The author bio says Edakubo is a former Tokyo Metro PR officer and a transport historian."
+   },
+   {
+    "url": "https://www.nikkenren.com/publication/ACe/ce/ace1508/pdf/ACe1508-38-43.pdf",
+    "readOk": true,
+    "passagesMatched": true,
+    "notes": "Fetched 2026-12-23 (HTTP 200, 7.4 MB). The PDF is RC4-encrypted with copying not allowed, but pdftotext still extracts the text. Both fragments matched. PDF page 1 is an A3 spread holding printed pp.38-39: the lead (…文字通り谷底の街だ。) is on p.38 and the caption (…上空には銀座線が走る。) on p.39, so the board locator is correct. The lead says Shibuya formed at the confluence (合流地点) of the Uda and Shibuya rivers, which erode the Musashino plateau. The line 崖から中空に飛び出る does not appear in my extraction, which backs the doNotSay entry against quoting it."
+   },
+   {
+    "url": "https://www.railwaygazette.com/metro/shibuya-station-shift-sorted/55471.article",
+    "readOk": true,
+    "passagesMatched": true,
+    "notes": "Fetched 2026-12-23 (HTTP 200). The article is dated January 6 2020 and all 5 fragments matched. The page also says: new station in use from January 3; a 'six-day blockade'; 'Services on the capital's oldest metro line had been partially suspended following the end of service on December 28'; 'the old station dating from December 1938' (Tokyo Metro president at the ribbon cutting); and the M-shaped roof was craned into place in February 2019. 'December 28' is RG's phrasing for the start of the shutdown and clashes with Norimono's 27 Dec last day. Keep them apart."
+   },
+   {
+    "url": "https://www.tokyometro.jp/news/images_h/metroNews20191028_105.pdf",
+    "readOk": false,
+    "passagesMatched": false,
+    "notes": "Attempted as the primary record. tokyometro.jp returned HTTP 403 'Access Denied' (an Akamai edge block, not the proxy) to curl with browser headers and to WebFetch. The same happened for /news/2019/203391.html, /news/2019/202141.html and /news/images_h/metroNews221128_g30.pdf. The Wayback Machine was offline (503). No Tokyo Metro text was read, so nothing in this report rests on it. Search snippets suggest the 2019-10-28 release says works run from the night of 27 Dec 2019 to early 3 Jan 2020, the line is suspended 28 Dec to 2 Jan, and the station moves 'about 130 m toward Omotesando'. That is unverified."
+   }
+  ],
+  "claims": [
+   {
+    "claim": "The Ginza Line's first stretch, Ueno to Asakusa, opened in 1927. [Tokyu]",
+    "verdict": "supported",
+    "sources": [
+     "https://www.tokyu.co.jp/history/chapter01_3_2/",
+     "https://www.mlit.go.jp/common/001000724.pdf"
+    ],
+    "passage": "Tokyu 1-3-2-3: 「東京地下鉄道は資金難に苦しみながらも1927（昭和2）年に上野〜浅草間を開業した。」 and 「浅草〜新橋間は東京地下鉄道が、渋谷〜新橋間は東京高速鉄道が建設・運営し、2社が併存する形で銀座線の歴史は始まった。」 MLIT opening list p.1: 「昭和2年 東京地下鉄道㈱ 銀座線 浅草・上野 2.2 Ｓ ２．１２．３０」 (= 30 Dec 1927)",
+    "safeWording": "Tokyo's first subway, from Ueno to Asakusa, opened in 1927. That stretch is now part of the Ginza Line.",
+    "note": "Opened by the Tokyo Underground Railway. The name 'Ginza Line' came later, so 'now part of the Ginza Line' is the cleanest wording. The exact date is 30 December 1927 (MLIT)."
+   },
+   {
+    "claim": "The Shibuya end was built by a rival company, the Tokyo Rapid Railway, and reached Shibuya in December 1938. [Tokyu; Norimono]",
+    "verdict": "overreach",
+    "sources": [
+     "https://www.tokyu.co.jp/history/chapter01_3_2/",
+     "https://trafficnews.jp/post/92325/",
+     "https://www.mlit.go.jp/common/001000724.pdf"
+    ],
+    "passage": "No page I read calls Tokyo Rapid Railway a 'rival'. Norimono p.3 uses ライバル only for Tamaden vs Toyoko: 「東京横浜電鉄にとって玉川電気鉄道は同じ渋谷を拠点とするライバルであり」. Tokyu: 「2社が併存する形で銀座線の歴史は始まった」 and 「1934年から翌年にかけて両社は路線の接続を巡って激しく対立し、小林一三の仲介によってようやく1935年5月、…両社の直通運転が合意された。」 and 「東京高速鉄道は東京地下鉄道との合併を前提として創立された経緯がある」. Norimono p.2: 「…という別の私鉄によって建設され、後にひとつの路線に統合された」. Dates: Tokyu 「1938年11月18日に…青山六丁目（現、表参道）～虎ノ門間が開業し、翌月には渋谷まで乗り入れた。」; MLIT 「東京高速鉄道㈱ 銀座線 表参道・渋谷 1.1 １３．１２．２０」",
+    "safeWording": "The Shibuya end was built by a second company, the Tokyo Rapid Railway, and its trains reached Shibuya on 20 December 1938. If the feud matters to the story: 'two companies that clashed bitterly over how to join their lines' (Tokyu).",
+    "note": "The second company, the date and 'clashed' (激しく対立) are all supported. The bare word 'rival' is an interpretation, and Tokyu also says the company was set up expecting a merger. The 20 December date comes from the MLIT table. Tokyu says only 'the next month' and Norimono says 'December 1938'."
+   },
+   {
+    "claim": "Shibuya is a valley-floor town, where the Uda and Shibuya rivers cut into the Musashino plateau. [Nikkenren]",
+    "verdict": "supported",
+    "sources": [
+     "https://www.nikkenren.com/publication/ACe/ce/ace1508/pdf/ACe1508-38-43.pdf",
+     "https://www.ur-net.go.jp/toshisaisei/press/lrmhph000001i6l5-att/lrmhph000001i6m1.pdf"
+    ],
+    "passage": "ACe p.38: 「東京・渋谷は武蔵野台地を侵食して走る宇田川と渋谷川の合流地点に形成された、文字通り谷底の街だ。」 Tokyu/UR press release 2020-08-19, p.1: 「渋谷駅周辺は、すり鉢状の地形であるため、降雨時の雨水が溜まりやすいという課題がありました。」",
+    "safeWording": "Shibuya sits at the bottom of a valley. It grew where the Uda and Shibuya rivers meet, in valleys they cut into the Musashino plateau.",
+    "note": "ACe says the town formed at the rivers' confluence, so keep 'where the rivers meet'. A second record, from Tokyu and UR (a government agency), independently calls the station area bowl-shaped (すり鉢状)."
+   },
+   {
+    "claim": "Omotesando station sits 32.3 m above sea level; Shibuya station sits 14.7 m. [Norimono]",
+    "verdict": "supported with attribution",
+    "sources": [
+     "https://trafficnews.jp/post/92325/",
+     "https://cyberjapandata2.gsi.go.jp/general/dem/scripts/getelevation.php"
+    ],
+    "passage": "Norimono p.1: 「隣り合う表参道と渋谷の標高を比較すると、表参道駅が海抜32.3mなのに対し、渋谷駅は海抜14.7m。渋谷の方が、土地が15m以上も低いことが分かります。」 Plausibility check with the GSI 1 m laser DEM API, using my own approximate coordinates: Omotesando crossing (139.71237, 35.66530) gives 33.5 m and Shibuya Hachiko side (139.70057, 35.65907) gives 15.4 m.",
+    "safeWording": "The ground at Omotesando station is about 32 m above sea level. At Shibuya it is under 15 m, more than 15 m lower. On screen: 'Ground level at Omotesando station: 32.3 m above sea level' / 'Ground level at Shibuya station: 14.7 m'.",
+    "note": "These are elevations of the station sites: Norimono calls them 標高 and then explains them as land height (土地). They are not track or platform heights. Omotesando's platform is underground and Shibuya's old platform was 12 m above ground. GSI ground heights near both stations fall within about 1 m of Norimono's figures, so the numbers hold as ground elevations. Credit them to Norimono, and do not add or subtract them on screen."
+   },
+   {
+    "claim": "Near Omotesando the tunnel is only about 8 m down, so heading on toward Shibuya the track comes out into the air. [Norimono]",
+    "verdict": "supported with attribution",
+    "sources": [
+     "https://trafficnews.jp/post/92325/",
+     "https://www.tokyu.co.jp/history/chapter01_3_2/"
+    ],
+    "passage": "Norimono p.1: 「表参道付近のトンネルは地下8mですから、そのまま渋谷方面に向かえば、自然と空中に飛び出てしまうというわけです。」 Tokyu (plan): 「東京高速鉄道は宮益坂の中腹から地上に出て、…」",
+    "safeWording": "Near Omotesando the tunnel is only about 8 m below ground. Keep going toward Shibuya and the ground drops away, so the track ends up in the open air.",
+    "note": "This is Norimono's explanation. Its author is a former Tokyo Metro PR officer and a transport historian. Do not say the track is level or 'stays at the same height': no page says that, and the reported numbers do not make a level line."
+   },
+   {
+    "claim": "The plan was to come out halfway down Miyamasu-zaka and cross the Toyoko and Yamanote lines on a viaduct. [Tokyu]",
+    "verdict": "supported",
+    "sources": [
+     "https://www.tokyu.co.jp/history/chapter01_3_2/"
+    ],
+    "passage": "Tokyu 1-3-2-2: 「東京高速鉄道は宮益坂の中腹から地上に出て、高架で東横線と山手線を越えて道玄坂の車庫に至る計画で、駅は東横線と国鉄の乗り換えに便利な位置を考えていた。」",
+    "safeWording": "The plan was to come out partway down Miyamasu-zaka and cross the Toyoko and Yamanote lines on a viaduct.",
+    "note": "This was the plan in the mid-1930s. The same sentence ends at a planned depot at Dogenzaka. Do not show or say that the depot was built. Norimono p.1 confirms the built line crossed Meiji-dori and the JR tracks to the third-floor platform."
+   },
+   {
+    "claim": "The Tamaden Building put the subway on its third floor, the Tamagawa Line on the second and the city tram on the ground floor. [Tokyu]",
+    "verdict": "supported",
+    "sources": [
+     "https://www.tokyu.co.jp/history/chapter01_3_2/",
+     "https://trafficnews.jp/post/92325/"
+    ],
+    "passage": "Tokyu: 「こうして玉電ビルは3階に地下鉄、2階に玉川線の駅を設け、1階に市電を取り込んで、東横線と山手線さらには帝都電鉄（現、京王井の頭線）に連絡する「ユニオン・ステーション（総合駅）」（営業報告書より）となったのである。」 Norimono p.3: 「その2階に玉川電気鉄道の渋谷駅、3階に東京高速鉄道の渋谷駅が入り」",
+    "safeWording": "In the Tamaden Building, the subway stopped on the third floor, the Tamagawa Line on the second, and the city tram came in at street level.",
+    "note": "Call it the Tamaden Building in 1938, not a department store. Norimono p.3 says the department-store plan was shelved. It became Tokyu Kaikan, the Toyoko West Building, after it was enlarged to 11 storeys in 1954."
+   },
+   {
+    "claim": "That platform, 12 m above the street, served for 81 years, until 27 December 2019. [Norimono]",
+    "verdict": "supported with attribution",
+    "sources": [
+     "https://trafficnews.jp/post/92325/",
+     "https://trafficnews.jp/post/92628",
+     "https://www.railwaygazette.com/metro/shibuya-station-shift-sorted/55471.article"
+    ],
+    "passage": "Norimono 92325 p.1: 「渋谷駅では地上12mのホームに到着する」; 「1938（昭和13）年12月に開業し、…現行ホームが、まもなく81年の歴史に幕を下ろします。現在のホームでの営業は12月27日（金）をもって終了。」; 「この立体構造は、基本的には81年前の開業時から変わっていません。」 Norimono 92628 (3 Jan 2020): 「2019年12月28日（土）から、…列車を運休させての第3回線路切り替え、ホーム移設が行われていました。」 RG: 'the old station dating from December 1938'.",
+    "safeWording": "Trains stopped at that third-floor station, about 12 m above the ground, for 81 years, until 27 December 2019.",
+    "note": "Norimono's figure is 地上12m, meaning 12 m above ground level. 'Above the street' is a fair gloss. Norimono 92325 was written before the closure, but 92628 confirms the shutdown began on 28 Dec. RG's 'end of service on December 28' marks the start of the six-day shutdown (28 Dec to 2 Jan). Do not mix it with Norimono's 27 Dec. 'Basically unchanged' means the platform was not literally untouched for 81 years, so 'station' is safer than 'that exact platform'. Dec 1938 to Dec 2019 is 81 years."
+   },
+   {
+    "claim": "Today's Ginza Line station is still in the air, built over Meiji-dori about 130 m east of the old one. [Railway Gazette]",
+    "verdict": "supported",
+    "sources": [
+     "https://www.railwaygazette.com/metro/shibuya-station-shift-sorted/55471.article",
+     "https://www.mlit.go.jp/tec/i-construction/pdf/2019award/22_tokyu.pdf",
+     "https://trafficnews.jp/post/92628"
+    ],
+    "passage": "RG: 'The elevated metro station has been built above the bus terminal and Meiji Dori street, approximately 130 m east of the old Ginza Line terminus'. MLIT i-Construction award file p.3: 「これまでの停車場位置を東へ１３０ｍ移設すると共に、橋脚数の減少（７基から３基）および相対式ホームから１面２線の島式ホームを築造する工事」; p.6: 「① ホーム移設（130m東側・明治通り上へ）」. Norimono 92628: 「新しい銀座線の渋谷駅はJR渋谷駅の東側、明治通りの上空（3階）に移動します。」",
+    "safeWording": "Today's Ginza Line station is still up in the air, over Meiji-dori, about 130 m east of the old one.",
+    "note": "Two independent records give 130 m east: RG, and the government-hosted construction file (client: Tokyo Metro). Norimono 92628 says the new station is also at third-floor level."
+   },
+   {
+    "claim": "Exact Shibuya opening date in December 1938",
+    "verdict": "supported",
+    "sources": [
+     "https://www.mlit.go.jp/common/001000724.pdf"
+    ],
+    "passage": "MLIT ≪地下鉄・空港アクセス鉄道等開業一覧≫（Ｈ25.4.1現在） p.1: 「東京高速鉄道㈱ 銀座線 表参道・渋谷 1.1 １３．１２．２０」 (also 「虎ノ門・表参道 4.4 １３．１１．１８」, 「新橋・虎ノ門 0.8 １４． １．１５」)",
+    "safeWording": "Trains reached Shibuya on 20 December 1938. For a looser line: 'in December 1938'.",
+    "note": "S13.12.20 is Showa 13, which is 1938. The 18 Nov 1938 date for the first section matches Tokyu. None of the four board pages gives the day."
+   },
+   {
+    "claim": "New station's first day: January 2020",
+    "verdict": "supported",
+    "sources": [
+     "https://www.railwaygazette.com/metro/shibuya-station-shift-sorted/55471.article",
+     "https://trafficnews.jp/post/92628",
+     "https://www.ur-net.go.jp/toshisaisei/news/lrmhph000001q4g6-att/20210309shibuya.pdf"
+    ],
+    "passage": "RG: 'Tokyo Metro's Ginza Line services began using a new station at Shibuya on January 3'. Norimono 92628: 「東京メトロ銀座線が、2020年1月3日（金）から「新しい渋谷駅」の使用を開始しました。」 UR/Tokyu release 2021-03-09, p.3 【主なトピックス】: 「令和 2 年 1 月 東京メトロ銀座線ホーム移設」",
+    "safeWording": "The new station opened on 3 January 2020.",
+    "note": "The government-agency timeline gives the month only. The day comes from RG and Norimono's same-day report."
+   },
+   {
+    "claim": "The Ginza Line is Tokyo's (or Japan's) oldest subway line",
+    "verdict": "supported with attribution",
+    "sources": [
+     "https://www.railwaygazette.com/metro/shibuya-station-shift-sorted/55471.article",
+     "https://trafficnews.jp/post/92325/",
+     "https://www.tokyu.co.jp/history/chapter01_3_2/"
+    ],
+    "passage": "RG: 'Services on the capital's oldest metro line…'. Norimono 92325 p.2: 「日本最古の地下鉄である銀座線は、…」. Tokyu: 「現在の東京メトロ銀座線は、アジア初の旅客用地下鉄である。」",
+    "safeWording": "'Tokyo's oldest subway line' (as Railway Gazette puts it). Use 'Japan's oldest' only with credit to Norimono, and 'Asia's first passenger subway' only with credit to Tokyu.",
+    "note": "The superlative depends on how 'subway' is defined, so credit it. The Shibuya section is the line's 1938 part, not the 1927 original."
+   },
+   {
+    "claim": "Replay wording: 'a tunnel that stayed near the same height' / Tokyo Rapid Railway '(now Tokyo Metro)'",
+    "verdict": "unsupported",
+    "sources": [
+     "https://trafficnews.jp/post/92325/",
+     "https://www.tokyu.co.jp/history/chapter01_3_2/"
+    ],
+    "passage": "No page says the track stayed at the same height. Norimono says only 「そのまま渋谷方面に向かえば、自然と空中に飛び出てしまう」 and 「地上に飛び出た線路は高さをいかし」. On ownership, Tokyu says: 「1941年7月に設立された帝都高速度交通営団（…現、東京メトロ）に東京高速鉄道と東京地下鉄道の路線が譲渡されることとなって」",
+    "safeWording": "Replay: 'the spot where the ground falls away beneath the track'. Ownership: 'its line is now run by Tokyo Metro'.",
+    "note": "'Near the same height' comes from my own arithmetic on the reported figures, not from any source. The company was not renamed Tokyo Metro: its lines passed to the Teito Rapid Transit Authority in 1941, which is today's Tokyo Metro."
+   }
+  ],
+  "newSources": [
+   {
+    "publisher": "Ministry of Land, Infrastructure, Transport and Tourism (国土交通省), ≪地下鉄・空港アクセス鉄道等開業一覧≫（Ｈ25.4.1現在）",
+    "url": "https://www.mlit.go.jp/common/001000724.pdf",
+    "claim": "Tokyo Rapid Railway opened Omotesando–Shibuya (1.1 km) on 20 December 1938 (S13.12.20). Toranomon–Omotesando opened 18 Nov 1938 and Shinbashi–Toranomon 15 Jan 1939. Tokyo Underground Railway opened Asakusa–Ueno (2.2 km) on 30 December 1927 (S2.12.30).",
+    "locator": "p.1 of 5, table rows 昭和2年 and 13年",
+    "passage": "昭和2年 東京地下鉄道㈱ 銀座線 浅草・上野 2.2 Ｓ ２．１２．３０ / 東京高速鉄道㈱ 銀座線 虎ノ門・表参道 4.4 １３．１１．１８ / 東京高速鉄道㈱ 銀座線 表参道・渋谷 1.1 １３．１２．２０",
+    "language": "ja",
+    "japanRecord": true
+   },
+   {
+    "publisher": "MLIT i-Construction大賞 令和元年度 entry: 東京メトロ銀座線渋谷駅移設工事におけるBIM/CIMの実践 (client 東京地下鉄株式会社; contractors Tokyu-led JVs)",
+    "url": "https://www.mlit.go.jp/tec/i-construction/pdf/2019award/22_tokyu.pdf",
+    "claim": "The Ginza Line Shibuya station was moved 130 m east, onto Meiji-dori. Its side platforms became a 12 m-wide island platform and the viaduct piers were cut from 7 to 3. The old station opened in December 1938 (Showa 13).",
+    "locator": "PDF p.3 (工事概要/工事内容), p.4 (渋谷駅の現状), p.6 (改良後の渋谷駅)",
+    "passage": "これまでの停車場位置を東へ１３０ｍ移設すると共に、橋脚数の減少（７基から３基）および相対式ホームから１面２線の島式ホームを築造する工事 / ▲ 駅の老朽化（昭和13年12月開業） / ① ホーム移設（130m東側・明治通り上へ） ② ホーム形式変更・拡幅（島式12m幅）",
+    "language": "ja",
+    "japanRecord": true
+   },
+   {
+    "publisher": "UR都市機構 (Urban Renaissance Agency) and 東急株式会社, press release 令和３年３月９日 「警視庁から感謝状を授与」",
+    "url": "https://www.ur-net.go.jp/toshisaisei/news/lrmhph000001q4g6-att/20210309shibuya.pdf",
+    "claim": "A government-agency timeline lists the Tokyo Metro Ginza Line platform relocation in January 2020 (Reiwa 2).",
+    "locator": "p.3 of 3, 【主なトピックス】 timeline",
+    "passage": "令和 2 年 1 月 東京メトロ銀座線ホーム移設",
+    "language": "ja",
+    "japanRecord": true
+   },
+   {
+    "publisher": "東急株式会社 and UR都市機構, press release 2020年8月19日 「渋谷駅東口雨水貯留施設の整備が完了します！」",
+    "url": "https://www.ur-net.go.jp/toshisaisei/press/lrmhph000001i6l5-att/lrmhph000001i6m1.pdf",
+    "claim": "An independent primary record of the topography: the ground around Shibuya station is bowl-shaped, so rainwater collects there.",
+    "locator": "p.1, paragraph 4",
+    "passage": "渋谷駅周辺は、すり鉢状の地形であるため、降雨時の雨水が溜まりやすいという課題がありました。",
+    "language": "ja",
+    "japanRecord": true
+   },
+   {
+    "publisher": "Norimono News (乗りものニュース), 「銀座線渋谷駅が移転開業 JR東側ヒカリエ前に ホーム広く分かりやすく 乗換どうなる？」 (2020.01.03)",
+    "url": "https://trafficnews.jp/post/92628",
+    "claim": "A same-day report: the new station came into use on 3 Jan 2020, above Meiji-dori at third-floor level. The final shutdown began on 28 Dec 2019. The old station had opened in December 1938. The platform widened from about 6 m to about 12 m under an M-shaped arched roof.",
+    "locator": "p.1 (lead and 「昭和13年以来、大きな改修がなかった旧渋谷駅」); p.2 (feature list)",
+    "passage": "東京メトロ銀座線が、2020年1月3日（金）から「新しい渋谷駅」の使用を開始しました。 / 新しい銀座線の渋谷駅はJR渋谷駅の東側、明治通りの上空（3階）に移動します。 / 2019年12月28日（土）から、この年末年始をまたぐ形で、工事の最終段階として列車を運休させての第3回線路切り替え、ホーム移設が行われていました。",
+    "language": "ja",
+    "japanRecord": false
+   },
+   {
+    "publisher": "Norimono News 92325, pages 2 and 3 (same article as board source-2)",
+    "url": "https://trafficnews.jp/post/92325/2/",
+    "claim": "Calls the Ginza Line Japan's oldest subway, built by two separate private railways. On p.3 the word 'rival' is used only for Tamaden versus Toyoko. The Tamaden Building was started in 1937 at 7 storeys and work stopped at the 4th floor.",
+    "locator": "p.2 para 2; p.3 paras 2-4 (https://trafficnews.jp/post/92325/3/)",
+    "passage": "日本最古の地下鉄である銀座線は、浅草～新橋間が「東京地下鉄道」、新橋～渋谷間が「東京高速鉄道」という別の私鉄によって建設され、後にひとつの路線に統合された歴史があります。 / 東京横浜電鉄にとって玉川電気鉄道は同じ渋谷を拠点とするライバルであり / しかし、日中戦争の勃発により物資の統制が開始され、工事は4階でストップ。",
+    "language": "ja",
+    "japanRecord": false
+   },
+   {
+    "publisher": "Geospatial Information Authority of Japan (国土地理院) elevation API, 1 m laser DEM",
+    "url": "https://cyberjapandata2.gsi.go.jp/general/dem/scripts/getelevation.php?lon=139.71237&lat=35.66530&outtype=JSON",
+    "claim": "A plausibility check only: ground elevation near Omotesando crossing is 33.5 m and near Shibuya Hachiko side (lon 139.70057, lat 35.65907) is 15.4 m. This agrees with Norimono's 32.3 m and 14.7 m being ground elevations at the station sites.",
+    "locator": "API JSON responses queried 2026-12-23. The coordinates are my own approximations.",
+    "passage": "{\"elevation\":33.5,\"hsrc\":\"1m（レーザ）\"} / {\"elevation\":15.4,\"hsrc\":\"1m（レーザ）\"}",
+    "language": "ja",
+    "japanRecord": true
+   }
+  ],
+  "cautions": [
+   "Tokyo Metro could not be read today. Every tokyometro.jp URL returned an Akamai 403 'Access Denied' and the Wayback Machine was offline. The primary records here are MLIT (2 files) and UR/Tokyu (2 releases) instead. Do not cite the Tokyo Metro 2019-10-28 release from search snippets.",
+   "Do not call the Tokyo Rapid Railway a 'rival'. No page I read says so. Norimono's ライバル is about Tamaden versus Toyoko. Say 'a second company', or 'two companies that clashed bitterly over joining their lines' (Tokyu).",
+   "32.3 m and 14.7 m are ground (site) elevations at the two stations, not track or platform heights. Label them 'ground level' and credit Norimono. Never add 8 m or 12 m to them on screen, and never call the track 'level' or 'the same height'. The replay line 'a tunnel that stayed near the same height' is not on any page. Use 'where the ground falls away beneath the track'.",
+   "Use 27 December 2019 as the old station's last day of service (Norimono). RG's 'end of service on December 28' is the start of the six-day shutdown (28 Dec to 2 Jan). The new station opened on 3 January 2020.",
+   "The exact Shibuya opening is 20 December 1938 (MLIT table, S13.12.20). Tokyu says only 'the following month' after 18 Nov 1938.",
+   "In 1938 the building was the Tamaden Building, not a department store. It became the Toyoko West Building (Tokyu Kaikan) when it was enlarged to 11 storeys in 1954 (Norimono p.3; Tokyu says after the war). Do not show department-store signs on the 1938 building.",
+   "Storey count: Tokyu has the building planned at 7 storeys and held at 4, with a c.1937 photo captioned 4階まで建設された玉電ビル. Norimono says work stopped at the 4th floor. A non-primary site (smtrc.jp) says 3 storeys. Model it at 4 storeys per Tokyu, but avoid stating a storey count in narration.",
+   "The new station is also at third-floor level over Meiji-dori (Norimono 92628). Do not imply the subway came down to the ground in 2020. Title and hook should say it used to end 'inside a building' or 'on the third floor of a building', not that it no longer ends on a third floor.",
+   "Two different 12 m figures: the old platform was about 12 m above ground (Norimono), and the new island platform is 12 m wide (RG and MLIT). Keep them in separate shots and labels.",
+   "Miyamasu-zaka and the viaduct are the mid-1930s plan (Tokyu). The same sentence mentions a planned depot at Dogenzaka. Do not depict or say that the depot was built.",
+   "Credit the superlatives: 'the capital's oldest metro line' (RG), 'Japan's oldest subway' (Norimono), 'Asia's first passenger subway' (Tokyu). The 1927 Ueno–Asakusa section was opened by the Tokyo Underground Railway on 30 Dec 1927 (MLIT). Call it 'now part of the Ginza Line'.",
+   "'Tokyo Rapid Railway (now Tokyo Metro)' is a shortcut. Its line passed to the Teito Rapid Transit Authority in 1941, which is now Tokyo Metro (Tokyu). Say 'its line is now run by Tokyo Metro'.",
+   "Do not give Gotō Keita's title: Tokyu says 常務 and Norimono says 専務.",
+   "About 130 m east is backed by RG and the MLIT i-Construction file. Keep 'about'.",
+   "Norimono 92325 was published on 27 Dec 2019, before the closure, and is written in the future tense. Its closure facts are confirmed by Norimono 92628 and RG.",
+   "Car model: a Tokyu photo caption supports a Tokyo Rapid Railway 100-type car near Shibuya in 1938. No page gives its colour, so keep it neutral."
+  ]
+ },
+ "pictureFacts": {
+  "facts": [
+   {
+    "subject": "(c) Tokyo Rapid Railway 100-type car, 1938: livery",
+    "finding": "Confirmed two-tone, not yellow. Metro Archive Album (run by the Metro Cultural Foundation, which operates the Subway Museum) says: 「塗装は上半分が渋い黄色、下半分が濃緑色、屋根の色は銀色と塗り分けられていました」. That is a muted yellow (cream) upper half, a dark green lower half and a silver roof. A Metro Archive photo caption (KU1-04, car 117) says: 「車体は上がクリーム色、下が緑色のツートンカラー」, with the Tokyo Rapid Railway emblem on the side. The Subway Museum leaflet 地下鉄クロニクル 1-2 repeats the livery and contrasts it with the 1000-type's 「レモンイエロー一色」. The museum's car 129 was restored to its as-built look and is cream over green. The cars were repainted after the Eidan was formed in 1941.",
+    "sources": [
+     "https://metroarchive.jp/content/chronicle/04/",
+     "https://metroarchive.jp/pic_year/year1926_1940/ku1-04.html",
+     "https://www.tetsudo.com/column/825/",
+     "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E9%AB%98%E9%80%9F%E9%89%84%E9%81%93100%E5%BD%A2%E9%9B%BB%E8%BB%8A (pointer only)"
+    ],
+    "confidence": "high",
+    "implication": "Replace the board's 'neutral' placeholder with cream (muted yellow) over dark green and a silver roof for every 1938 car. Never use lemon yellow in a 1938 scene. Since the confirmed livery is not yellow, the board's doNotSay rule against yellow 1938 cars still applies."
+   },
+   {
+    "subject": "(c) 100-type: shape and dimensions",
+    "finding": "The Subway Museum leaflet gives: 30 cars (101-130), built in 1938 by Kawasaki Sharyo; all-steel two-bogie motor car; 16,000 mm long over the couplers, 2,590 mm wide, 3,495 mm high; 38.0 t; 120 passengers; 600 V third rail. The body is rounded and semi-streamlined, with tall windows and vertical-slit ventilators at the upper left and right of the front. Door and window positions are about the same as on the 1000-type, i.e. three single doors a side. In the 1938 Tokyu and Metro Archive photos the front has three windows, a single headlight on the roof centreline and a number and destination plate under the middle window.",
+    "sources": [
+     "https://metroarchive.jp/content/chronicle/04/ (leaflet page images 100type_01-03.jpg)",
+     "https://www.tokyu.co.jp/history/chapter01_3_2/ (photo 東京高速鉄道100形電車, img_sec03_003)"
+    ],
+    "confidence": "high",
+    "implication": "Model a rounded, short car (about 16 m). Put one headlight on the roof centre, not two, and give it three doors a side. Third rail, so no pantograph or trolley pole."
+   },
+   {
+    "subject": "(a) Tamaden Building: storeys, dates and floor uses",
+    "finding": "Tokyu says it was planned at 7 storeys and, because of wartime controls on materials, 「4階建てで留め置かれる」. In it: 「3階に地下鉄、2階に玉川線の駅を設け、1階に市電を取り込んで」. After the war it became the 11-storey Tokyu Kaikan, also called the Toyoko store West Building. Norimono (Edakubo, 2022) says work stopped once 「4階部分の地下鉄乗り場を覆う躯体が完成した時点」, and that the bare 4th-floor shell over the subway stayed a 'temporary roof' until Junzo Sakakura's 1954 extension. Shibuya Bunka says: 「1938年12月 渋谷駅西口に玉電ビル（東横店西館の一部）完成」 and 「２階から玉川線、３・4階から銀座線が飛び出し」. Tokyu gives the address as 渋谷区大和田町1. Wikipedia (pointer only) says the frame was reinforced concrete.",
+    "sources": [
+     "https://www.tokyu.co.jp/history/chapter01_3_2/",
+     "https://trafficnews.jp/post/122047/2",
+     "https://www.shibuyabunka.com/noend/past.html",
+     "https://www.shibuyabunka.com/report2022/memory.html"
+    ],
+    "confidence": "high",
+    "implication": "Draw the 1938 building at 4 storeys. The subway volume is the 3rd floor with the 4th-floor structure closed over it. Do not draw the 11-storey West Building in any 1938 scene."
+   },
+   {
+    "subject": "(a) Tamagawa Line moved onto the 2nd floor in 1939, not 1938",
+    "finding": "tetsudo.com: 「玉電ビルとして1938年に竣工し、翌1939年に玉川線のりばが2階に開設」. Railway Pressnet: 「翌1939年には、玉電が玉電ビル2階への乗り入れを開始」, which was also when the JR Tamagawa gate opened. Norimono: 「1938年から翌39年にかけ、それぞれの乗り場は開業」. Shibuya Bunka adds that the Tamagawa terminal was a dead-end layout with two platforms and two tracks and buffer stops. No source I read dates the city tram's ground-floor stop.",
+    "sources": [
+     "https://www.tetsudo.com/report/277/",
+     "https://news.railway-pressnet.com/archives/78982",
+     "https://trafficnews.jp/post/122047/2",
+     "https://www.shibuyabunka.com/report2022/remains.html"
+    ],
+    "confidence": "high",
+    "implication": "If the opening shot is December 1938, do not show a Tamagawa car on the 2nd floor. Label the three-railway cutaway 'by 1939' or leave it undated. The city tram on the ground floor can be shown undated."
+   },
+   {
+    "subject": "(a) Tamaden Building: facade and which side faced what",
+    "finding": "The Tokyu photo 「1937年ごろの東横百貨店と4階まで建設された玉電ビル」 shows a long, plain, light-coloured block with a flat roof. Regular vertical piers divide it into bays with small windows. Stubby piers stick up above the parapet, consistent with a building stopped short of 7 storeys. There are two round windows near one end and a lower wing in front. The taller 7-storey Toyoko department store, with its stepped tower, stands to the right. The building was at the west exit, on the west side of the JNR tracks, facing the station square (Hachiko side) to the north-west and the Dogenzaka/Tamagawa direction to the west. The 1958 plans in 汎交通 (reproduced by Railway Pressnet, north to the right) show the subway coming from the station's east side, over the tracks, into the west building at the 3rd floor, and the Tamagawa track leaving the 2nd floor westward from the middle of the building. Shibuya museum record CP14_118 (c.1937, from the Toyoko roof looking west) describes the building under construction, the Tokyo Rapid Railway viaduct and depot beyond it, the Tamaden running beside the depot and a city tram at lower right. I did not find which face the city tram used to enter.",
+    "sources": [
+     "https://www.tokyu.co.jp/history/chapter01_3_2/ (img_sec02_003)",
+     "http://jmapps.ne.jp/shibuyakyodo2/det.html?data_id=328",
+     "https://news.railway-pressnet.com/archives/78982",
+     "https://www.shibuyabunka.com/noend/past.html"
+    ],
+    "confidence": "medium",
+    "implication": "East face: the subway enters at the 3rd floor, from over the tracks. West: the Tamagawa track leaves the 2nd floor. Keep the facade a plain light block with piers and small windows. Facade details come from one distant photo, so keep them simple. Put the city tram in a ground-floor bay and do not tie it to a specific street."
+   },
+   {
+    "subject": "(a/d) Station footprint: the platforms spanned the JNR tracks",
+    "finding": "In the 1958 3rd-floor plan (汎交通, 1958/9, via Railway Pressnet) the subway's two platforms flank two east-west tracks. They run from the Toyoko department store on the east, over the JNR tracks, to the west station building, with the station office at the west end. Impress (Tokyo Metro briefing): the old station had a separate alighting platform and boarding platform, and Tokyo Metro's 2019 diagram marks the old platform's eastern part, by pier P3, as removed. Railway Gazette gives 6 m side platforms. The line also carried on west past the platforms to a depot on the Dogenzaka side (Tokyu plan; museum record CP14_118: 「車庫にはすでに車両が運び込まれている」).",
+    "sources": [
+     "https://news.railway-pressnet.com/archives/78982",
+     "https://travel.watch.impress.co.jp/docs/news/1227396.html",
+     "https://travel.watch.impress.co.jp/docs/news/1215168.html",
+     "https://www.railwaygazette.com/metro/shibuya-station-shift-sorted/55471.article",
+     "http://jmapps.ne.jp/shibuyakyodo2/det.html?data_id=328"
+    ],
+    "confidence": "medium",
+    "implication": "The '3rd floor' station was not wholly inside one squat building: the platform deck bridged the JNR tracks between the two buildings. Do not end the tracks at a blank west wall. They continue west toward the depot, or leave that end out of frame. The plan is from 1958; assume the 1938 layout was similar and label the scene a reconstruction."
+   },
+   {
+    "subject": "(b) Portal and open cutting, 1938",
+    "finding": "Tokyu photo 「東京高速鉄道100形電車 渋谷駅付近（1938年）」: a 100-type car comes out of a flat-topped rectangular concrete tunnel mouth under a road deck with a railing. It runs into an open cutting on double ballasted track with third-rail guard boards, a tall concrete retaining wall on one side, and houses and trees on the bank above. In today's OSM the tunnel ends at 35.65963 N, 139.70467 E. That is about 30 m south of the Miyamasu-zaka roadway: the line runs through the block south of the road (between Miyamasu-zaka and today's Kinno-zaka), not along the road. GSI ground height at that point is 29.7 m.",
+    "sources": [
+     "https://www.tokyu.co.jp/history/chapter01_3_2/ (img_sec03_002)",
+     "OpenStreetMap ways 888562790 / 759134300 via https://maps.mail.ru/osm/tools/overpass/api/interpreter (base 2026-12-23T13:35Z)"
+    ],
+    "confidence": "high",
+    "implication": "Opening image: put the tunnel mouth in the hillside beside Miyamasu-zaka mid-slope, as a box portal under a small road bridge, with an open cut before the viaduct starts. Do not run the train down the middle of the street."
+   },
+   {
+    "subject": "(b) Viaduct structure and route",
+    "finding": "It was steel, not concrete arches. The c.1955 photo (Kajima, credited to the Shibuya museum) shows a long steel plate-girder span on steel bents at 3rd-floor height across the east-exit area, running into an arched opening in the Toyoko department store, with tram tracks in the street below. The 2013 photo (Kajima) shows steel deck girders on steel portal frames with curved haunches, painted pale blue-grey, lattice walkway railings, and the train entering the West Building through an arch-topped opening. Museum record CP14_014 (1953) shows the Ginza viaduct beside Miyamasu-zaka, 「現在と変わりません」. Tokyu: the plan was 「宮益坂の中腹から地上に出て、高架で東横線と山手線を越えて道玄坂の車庫に至る」. The line ran through the Toyoko department store building: a Norimono caption shows the Ginza Line 「東館…から出てきた」, and Kajima's 1937 contract for the Toyoko extension covered work 「6電車線突入する3階まで」, finished April 1938. A 1938 engineering paper exists (羽土俊郎「渋谷驛に於ける東京高速鐵道橋脚築造の特殊工法に就いて」『土木建築工事画報』1938年5月号) but I did not find it online.",
+    "sources": [
+     "https://www.kajima.co.jp/gallery/kiseki/kiseki56/index-j.html (img56-36b, img56-29b)",
+     "http://jmapps.ne.jp/shibuyakyodo2/det.html?data_id=188",
+     "https://www.tokyu.co.jp/history/chapter01_3_2/",
+     "https://trafficnews.jp/post/92325/2"
+    ],
+    "confidence": "medium",
+    "implication": "Model the viaduct as steel girders on steel bents. Order from east to west: portal, open cut, steel viaduct over the street now called Meiji-dori, through the Toyoko department store at 3rd-floor level, over the Toyoko Line and Yamanote tracks, into the Tamaden Building. The 1955 photo is the closest image to 1938; the pale blue paint is documented only for 2013."
+   },
+   {
+    "subject": "(d) The building around the old platform in 2019",
+    "finding": "In 2019 the old platform was inside the 11-storey West Building: the 1938 Tamaden Building with Junzo Sakakura's 1954 extension. Norimono caption: 「坂倉準三設計の外観はのっぺりとした壁面に小窓が点在する」. The 2013 Kajima photo shows a white or pale wall with rounded tower-like volumes and an arched rail opening at the 3rd floor. The 1934 East Building closed in March 2013 (Kajima) and was demolished. In the 1952 Metro Archive platform photo there are exposed angle-steel roof trusses, globe lamps, a hanging clock, rendered walls with windows and crowds queuing. The caption does not say which part of the station it shows.",
+    "sources": [
+     "https://trafficnews.jp/post/122047/2",
+     "https://www.kajima.co.jp/gallery/kiseki/kiseki56/index-j.html",
+     "https://metroarchive.jp/pic_year/year1950/50n23-007.html"
+    ],
+    "confidence": "medium",
+    "implication": "Do not use the 4-storey 1938 shell in the 2019 shot. The 2019 platform sits in a tall, plain, pale building with small windows. The 1934 East Building should not appear after 2013."
+   },
+   {
+    "subject": "(e) 2020 elevated station over Meiji-dori",
+    "finding": "Impress, reporting Tokyo Metro's January 2020 briefing: the station moved about 130 m east from the department store's 3rd floor to above Meiji-dori, between JR Shibuya and Hikarie. The alighting and boarding platforms became 「一体とした島式」 (one island platform, two tracks), widened from about 6 m to about 12 m. Track 1 is a dead end on the Scramble Square side; track 2 continues through the old platform area to the depot. Tokyo Metro calls the roof 「M形屋根」 or 「M型アーチ状の屋根」, a long column-free span. First train on 3 January 2020 after a six-day closure that began after the last train on 27 December. In the Impress opening photos: white curving steel ribs vault over the platform, pale grey ceiling panels with lengthwise skylight strips, a grey platform with yellow tactile strips, and Ginza-orange panels at the Meiji-dori entrance (render).",
+    "sources": [
+     "https://travel.watch.impress.co.jp/docs/news/1227396.html",
+     "https://travel.watch.impress.co.jp/docs/news/1215168.html",
+     "https://www.railwaygazette.com/metro/shibuya-station-shift-sorted/55471.article"
+    ],
+    "confidence": "high",
+    "implication": "Payoff set: one island platform under rows of white M-profile ribs, raised over Meiji-dori and the bus terminal. Tokyo Metro said a future pedestrian deck would cross over the roof; leave it out unless the scene is dated after it opened (not checked)."
+   },
+   {
+    "subject": "(f) Present Ginza Line 1000 series livery",
+    "finding": "In service from 2012. Lemon yellow, modelled on the 1927 1000-type (tetsudo.com). Wikipedia (pointer to Tokyo Metro's release, which blocked automated access) adds: a full vinyl wrap, lemon-yellow body, red-lead (鉛丹色) roof film, and orange and white line-colour accents plus dark blue; two headlights on standard cars. Sets 39 and 40 (2017 special cars) have one headlight and wrap lines imitating window sills and headers. The 2020 Impress photos show this yellow 1000 series at the new platform.",
+    "sources": [
+     "https://www.tetsudo.com/column/825/",
+     "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E3%83%A1%E3%83%88%E3%83%AD1000%E7%B3%BB%E9%9B%BB%E8%BB%8A (pointer only)",
+     "https://travel.watch.impress.co.jp/docs/news/1227396.html"
+    ],
+    "confidence": "medium",
+    "implication": "Use lemon yellow only for the 2012-and-later 1000 series in the 2019 and 2020 shots, never for 1938. The roof and accent details rest on the Wikipedia pointer; the yellow is certain."
+   },
+   {
+    "subject": "(g) City tram and Tamagawa Line cars at Shibuya, late 1930s",
+    "finding": "City tram: Tokyu says it was extended in 1911 from Miyamasu-zaka-ue to the station front. Tokyu's map 図1-3-6 (c.1938) shows it running along Miyamasu-zaka to a 市電渋谷 terminus west of the tracks at the station's north side. Museum record CP14_014 shows a tram on Miyamasu-zaka in 1953. The c.1955 Kajima photo shows tram tracks in the street and a two-tone tram under the viaduct. I found no primary record of the 1930s colour. Hobbyist colour tables say the Tokyo City era was a pale yellow or cream upper over dark green, with some pale blue cars around 1939. Tamagawa Line: a single street tram with a trolley pole, entering the 2nd floor from the west from 1939. A 1969 photo (Railway Pressnet/PIXTA) shows car 104, two-tone, at the 2nd-floor platform under a steel canopy. No 1930s colour record found.",
+    "sources": [
+     "https://www.tokyu.co.jp/history/chapter01_3_2/ (img_sec04_001)",
+     "http://jmapps.ne.jp/shibuyakyodo2/det.html?data_id=188",
+     "https://www.kajima.co.jp/gallery/kiseki/kiseki56/index-j.html (img56-36b)",
+     "https://news.railway-pressnet.com/archives/78982",
+     "https://w.atwiki.jp/kobuchi/pages/72.html (hobbyist, low weight)"
+    ],
+    "confidence": "low",
+    "implication": "Keep both trams as background silhouettes: short single-car trams with trolley poles, three front windows and a desaturated two-tone. Do not assert their colours."
+   },
+   {
+    "subject": "Names, dates and anachronisms",
+    "finding": "In 1938 Omotesando station was Aoyama Rokuchome (later Jingumae, then Omotesando, per Metro Archive). The Aoyama Rokuchome-Shibuya section (1.1 km) opened on 20 December 1938 (Metro Archive; Shibuya Bunka). These did not exist in 1938: Tokyu Bunka Kaikan (1956), Hikarie (2012), Scramble Square (2019) and the 11-storey West Building (1954). Kinno-zaka, the Route 246 branch south of the Ginza tunnel, appears in today's OSM; I did not check its build date.",
+    "sources": [
+     "https://metroarchive.jp/content/ginza.html",
+     "https://www.shibuyabunka.com/noend/past.html",
+     "https://www.kajima.co.jp/gallery/kiseki/kiseki56/index-j.html"
+    ],
+    "confidence": "high",
+    "implication": "Label 1938 scenes 'Aoyama Rokuchome (today's Omotesando)'. Keep modern towers and Kinno-zaka out of 1938 sets. Use modern names only on the modern map."
+   },
+   {
+    "subject": "Image use and source-access notes (for the main session; worth remembering for later stories)",
+    "finding": "The Shibuya museum photo database forbids unauthorised use, and its image endpoint did not serve the files, so only its captions were used. Tokyo Metro (tokyometro.jp) returns 403 to both curl and WebFetch. tokyu.co.jp blocks plain curl, but WebFetch reads its text and some figure files download one at a time. Sending a browser user agent to get past those blocks was refused by the permission system and was not done. overpass-api.de resets connections; the maps.mail.ru mirror works but returns 504 on union or large queries, so small single queries are needed. GSI DEM tiles dem5a_png (z15) and dem1a_png (z17) download, and decoded values match the API.",
+    "sources": [
+     "http://jmapps.ne.jp/shibuyakyodo2/det.html?data_id=328",
+     "https://cyberjapandata.gsi.go.jp/xyz/dem1a_png/17/116399/51623.png"
+    ],
+    "confidence": "high",
+    "implication": "Use the photos only to learn shapes. No tracing, no copying, and keep likenesses out. These access notes could go into project memory."
+   }
+  ],
+  "elevation": {
+   "method": "GSI elevation API (https://cyberjapandata2.gsi.go.jp/general/dem/scripts/getelevation.php?lon=..&lat=..&outtype=JSON), queried 2026-12-23. Every point came back with hsrc '1m（レーザ）' (1 m laser DEM, bare ground). The route follows today's OSM Ginza Line geometry from the Omotesando station node under Aoyama-dori to the tunnel end and along the viaduct. Points along the Miyamasu-zaka roadway were added for the descent. Chainage is distance from the Omotesando station node, measured along the track, with road points snapped to the nearest track vertex; road points lie 20-55 m north of the track. Decoded GSI dem1a and dem5a tiles agree with the API (15.78 m at the old terminus, 33.58 m at Omotesando). Raw data is in /tmp/claude-0/s/115293782050/scratchpad/ginza-script/picfacts/profile_points.json.",
+   "points": [
+    {
+     "name": "0 m - Omotesando station (OSM node G02, Aoyama-dori x Omotesando)",
+     "lat": 35.66523,
+     "lon": 139.712393,
+     "elev_m": 33.6,
+     "source": "GSI getelevation 1m laser; OSM node 6219132765"
+    },
+    {
+     "name": "85 m - Aoyama-dori over the track, SW end of Omotesando station",
+     "lat": 35.664535,
+     "lon": 139.712006,
+     "elev_m": 34.1,
+     "source": "GSI getelevation 1m laser; OSM way 664885186"
+    },
+    {
+     "name": "214 m - Aoyama-dori over the track",
+     "lat": 35.663596,
+     "lon": 139.711158,
+     "elev_m": 33.6,
+     "source": "GSI getelevation 1m laser"
+    },
+    {
+     "name": "335 m - Aoyama-dori over the track (Aoyama Gakuin front)",
+     "lat": 35.662839,
+     "lon": 139.710213,
+     "elev_m": 33.4,
+     "source": "GSI getelevation 1m laser"
+    },
+    {
+     "name": "776 m - track near Miyamasu-zaka-ue",
+     "lat": 35.660408,
+     "lon": 139.706354,
+     "elev_m": 33.7,
+     "source": "GSI getelevation 1m laser"
+    },
+    {
+     "name": "845 m - Miyamasu-zaka-ue junction (road)",
+     "lat": 35.66016,
+     "lon": 139.70592,
+     "elev_m": 33.8,
+     "source": "GSI getelevation 1m laser; OSM 宮益坂/青山通り junction"
+    },
+    {
+     "name": "845 m - track at the top of Miyamasu-zaka",
+     "lat": 35.660055,
+     "lon": 139.705718,
+     "elev_m": 33.3,
+     "source": "GSI getelevation 1m laser"
+    },
+    {
+     "name": "845 m - Miyamasu-zaka road, upper slope",
+     "lat": 35.66007,
+     "lon": 139.70537,
+     "elev_m": 32,
+     "source": "GSI getelevation 1m laser; OSM way 375809353"
+    },
+    {
+     "name": "903 m - Miyamasu-zaka road",
+     "lat": 35.65997,
+     "lon": 139.70488,
+     "elev_m": 29.7,
+     "source": "GSI getelevation 1m laser"
+    },
+    {
+     "name": "952 m - tunnel ends, viaduct begins (OSM; portal area south of Miyamasu-zaka)",
+     "lat": 35.659631,
+     "lon": 139.704667,
+     "elev_m": 29.7,
+     "source": "GSI getelevation 1m laser; OSM ways 888562790/759134300"
+    },
+    {
+     "name": "952 m - Miyamasu-zaka road, mid-slope",
+     "lat": 35.6599,
+     "lon": 139.70452,
+     "elev_m": 27.9,
+     "source": "GSI getelevation 1m laser"
+    },
+    {
+     "name": "1002 m - ground under the viaduct",
+     "lat": 35.65952,
+     "lon": 139.704133,
+     "elev_m": 25.6,
+     "source": "GSI getelevation 1m laser"
+    },
+    {
+     "name": "1002 m - Miyamasu-zaka road",
+     "lat": 35.65979,
+     "lon": 139.70389,
+     "elev_m": 25.1,
+     "source": "GSI getelevation 1m laser"
+    },
+    {
+     "name": "1079 m - Miyamasu-zaka road, lower slope",
+     "lat": 35.65967,
+     "lon": 139.70319,
+     "elev_m": 21.8,
+     "source": "GSI getelevation 1m laser"
+    },
+    {
+     "name": "1079 m - ground under the viaduct, near Meiji-dori",
+     "lat": 35.659295,
+     "lon": 139.703323,
+     "elev_m": 21.4,
+     "source": "GSI getelevation 1m laser"
+    },
+    {
+     "name": "1149 m - Miyamasu-zaka-shita (junction with Meiji-dori)",
+     "lat": 35.65954,
+     "lon": 139.70237,
+     "elev_m": 17.9,
+     "source": "GSI getelevation 1m laser"
+    },
+    {
+     "name": "1149 m - Meiji-dori under the track (present 2020 station)",
+     "lat": 35.6591,
+     "lon": 139.70258,
+     "elev_m": 17.3,
+     "source": "GSI getelevation 1m laser; OSM way 759134299"
+    },
+    {
+     "name": "1261 m - ground under the JR Yamanote tracks on the Ginza alignment (old platform area; the 1958 plan shows the platforms spanning the JNR tracks)",
+     "lat": 35.65885,
+     "lon": 139.70138,
+     "elev_m": 15.4,
+     "source": "GSI getelevation 1m laser; OSM JR ways 211954421/211954427"
+    },
+    {
+     "name": "1261 m - JR Shibuya station node (reference)",
+     "lat": 35.65808,
+     "lon": 139.701765,
+     "elev_m": 14.9,
+     "source": "GSI getelevation 1m laser; OSM node 241896099"
+    },
+    {
+     "name": "1308 m - former West Building / Tamaden Building site, west of JR (estimate)",
+     "lat": 35.65873,
+     "lon": 139.70088,
+     "elev_m": 15.8,
+     "source": "GSI getelevation 1m laser; position estimated from OSM yard track 16688536 and the 130 m offset in Railway Gazette"
+    }
+   ],
+   "note": "The DEM agrees with the reported figures to within about 1.5 m. Near Omotesando, Aoyama-dori reads 33.3-34.1 m (33.6 m at the station node) against the reported 32.3 m, about 1.3 m higher. At Shibuya the readings are 14.9 m at the JR station node and 15.4-15.8 m at the old platform and West Building site, against the reported 14.7 m, 0.2-1.1 m higher. The total fall is about 18.7 m against the reported 17.6 m. The reported numbers probably use a different reference point (station datum or an older survey); that is a guess. The shape is the useful part for the cross-section. The plateau is flat (33-34 m) for the first ~850 m under Aoyama-dori. Almost all the drop happens in ~300 m: on the road, 33.8 m at Miyamasu-zaka-ue to 17.9 m at Miyamasu-zaka-shita, about 16 m over 328 m, roughly a 5% average grade. Below that the valley floor is flat at 15-17 m from Meiji-dori to the old terminus. The tunnel ends at 952 m, where the ground is 29.7 m. Use this profile for the terrain line, but print only the reported figures (32.3 m, 14.7 m, about 8 m down, platform about 12 m above the street), with the track labelled 'schematic' and the vertical exaggeration labelled. Never print GSI numbers beside the reported ones. Total length is about 1.31 km from the station node to the West Building site; Metro Archive gives 1.1 km for the 1938 Aoyama Rokuchome-Shibuya section, which is station to station."
+  },
+  "mapPlan": "Top-down map of real places for the first mention of Shibuya and Omotesando. Portrait 720x1280, north up, local equirectangular (or Web Mercator) projection. Centre about 35.6618 N, 139.7066 E. Scale about 2.1-2.3 m/px, so the 1.04 km east-west gap between the stations fits the 720 px width with margins and the frame covers about 2.7-2.9 km north-south. Old Shibuya terminus (35.6587, 139.7009) sits lower left, Omotesando station (35.66523, 139.71239) upper right, and the line runs as a SW-NE diagonal.\n\nBase layer is GSI elevation tint. Download GSI DEM PNG tiles, either dem1a_png at z17 (x 116398-116405, y 51619-51625) or dem5a_png at z15 (x 29099-29101, y 12904-12906), from cyberjapandata.gsi.go.jp/xyz/. Decode h = (R*65536 + G*256 + B) * 0.01 m, treating (128,0,0) as no data; this was verified against the API. Draw stepped painted tint bands every 2-3 m from about 12 m to about 38 m: warm cream and ochre on the Aoyama plateau (33-35 m), cooling to green and teal on the Shibuya valley floor (14-17 m). Add a soft hillshade computed from the same DEM so the Miyamasu-zaka slope and the Shibuya and Uda river valleys read at a glance.\n\nVector layers come from OpenStreetMap via the maps.mail.ru Overpass mirror, in small single queries. Roads: Aoyama-dori (Route 246, trunk), Miyamasu-zaka (tertiary, way 375809353 and others), Meiji-dori (Route 305), Dogenzaka. Rail: the JR Yamanote tracks. Ginza Line: dashed in tunnel under Aoyama-dori (ways 664885186/888562790), solid on the viaduct from the tunnel end at 35.65963, 139.70467 to the present station (759134299/807370560). Marker circles at Omotesando and Shibuya. Optional: the culverted Shibuya and Uda river lines, if OSM tags them, to trace the valley floor.\n\nLabels: only 'Omotesando' and 'Shibuya' at first mention, plus small 'Aoyama-dori' and 'Miyamasu-zaka' tags, a scale bar and a north arrow. Do not print elevation numbers on the map; the reported 32.3 m and 14.7 m belong to the cross-section. Attribution on screen: '© OpenStreetMap contributors; elevation: GSI (地理院タイル)'. The map shows today's streets. If it plays over 1938 narration, caption it 'today's streets' and leave out modern buildings such as Hikarie and Scramble Square. Kinno-zaka can stay as an ordinary road on the modern map only.\n\nAnimation: draw the Ginza line from Omotesando toward Shibuya along the plateau. Brighten the valley tint as the line reaches the Miyamasu-zaka slope. Then tilt or turn the camera so the same line becomes the locked side cross-section, keeping the left-right order (Shibuya left, Omotesando right, or flip both consistently).\n\nPipeline notes: overpass-api.de resets connections here, and the mail.ru mirror returns 504 on union or regex queries, so query per feature type.",
+  "staging": [
+   "1938 cars: cream (muted yellow) upper body, dark green lower, silver roof (Metro Archive and Subway Museum). Never lemon yellow in a 1938 shot. Short rounded body about 16 m long, three single doors a side, one headlight on the roof centre, three front windows, vertical-slit ventilators at the upper front corners, third-rail pickup (no pantograph or pole).",
+   "Tunnel mouth: a flat-topped concrete box portal in the hillside beside Miyamasu-zaka mid-slope, under a small road deck with a railing, opening into an open cutting with a tall concrete retaining wall before the viaduct starts. The line runs about 30 m south of the Miyamasu-zaka roadway, not down the street.",
+   "Viaduct: steel girders on steel bents (1955 and 2013 photos). Do not invent concrete arches. Order from east to west: portal, open cut, viaduct over the street now called Meiji-dori, through the 7-storey Toyoko department store at 3rd-floor level, over the Toyoko Line and Yamanote tracks, into the Tamaden Building.",
+   "Geography check for frame 0: from street level looking up Miyamasu-zaka you face the portal (east). The Tamaden Building is behind the camera, west across the JNR tracks, with the taller Toyoko department store in between. To show portal, viaduct and building in one image, use a high oblique view along the line, a side elevation, or a cut. Do not place the 4-storey building at the foot of the slope.",
+   "Tamaden Building in 1938: 4 storeys, a plain light-coloured flat-roofed block with vertical piers and small windows, standing west of the JNR tracks at the west exit. The subway enters its east side at the 3rd floor, under the closed-in 4th-floor shell. Keep facade details simple: they come from one distant photo.",
+   "The Tamagawa Line moved onto the 2nd floor in 1939. In any shot dated December 1938, show no Tamagawa car on the 2nd floor, or label the three-railway cutaway 'by 1939'. The Tamagawa track leaves the 2nd floor westward. Put the city tram in a ground-floor bay, undated, and do not tie it to a specific street.",
+   "Old platforms: two side platforms (about 6 m, one for alighting and one for boarding) flanking two tracks. They ran east-west and bridged the JNR tracks between the Toyoko department store and the Tamaden Building (1958 plan). Exposed steel roof trusses, globe lamps and a hanging clock are documented for 1952. The tracks continued west past the platforms toward the Dogenzaka depot; do not end them at a blank wall.",
+   "2019 shots: the platform is inside the 11-storey West Building (Sakakura's 1954 extension: tall, plain, pale walls with scattered small windows, rounded tower-like volumes, an arched rail opening at the 3rd floor). The 1934 East Building closed in 2013 and must not appear. Trains are the lemon-yellow 1000 series.",
+   "2020 payoff: one island platform about 12 m wide, raised over Meiji-dori and the east bus terminal about 130 m east of the old one, under rows of white curving M-profile steel ribs with pale grey panels and skylight strips. Grey platform with yellow tactile strips, Ginza-orange signage, lemon-yellow 1000 series. No pedestrian deck over the roof unless the shot is dated after it opened.",
+   "Trams: city tram and Tamagawa cars only as desaturated two-tone background silhouettes with trolley poles. Their 1930s colours are unverified, so assert none.",
+   "Names and anachronisms: label 1938 scenes 'Aoyama Rokuchome (today's Omotesando)'. Leave Tokyu Bunka Kaikan (1956), Hikarie (2012), Scramble Square (2019), the 11-storey West Building (1954) and Kinno-zaka out of 1938 sets. Modern names belong on the modern map, captioned 'today's streets' if it plays over 1938 narration.",
+   "Cross-section: shape the terrain from the GSI profile (flat 33-34 m plateau for about 850 m, a drop of about 16 m over about 300 m of Miyamasu-zaka, then a 15-17 m valley floor). Print only the reported figures (32.3 m, 14.7 m, about 8 m down, platform about 12 m above the street). Label the track 'schematic' and label the vertical exaggeration. Never print a computed track height or the GSI numbers.",
+   "Every 1938 and 2019 street, building and car is a reconstruction drawn from period photos. Use the photos only to learn shapes: no tracing, no copied photos, and keep likenesses out (the Shibuya museum explicitly forbids unauthorised use of its images). The stick-figure cast stays generic: no real staff or passengers.",
+   "On-screen and narration wording stays within scriptSafeClaims and doNotSay. Use 27 December 2019 as the last day of the old platform. Do not say Tokyo Metro or Hayakawa's company built the Shibuya end. Do not say the 1938 cars were yellow."
+  ]
+ }
+}

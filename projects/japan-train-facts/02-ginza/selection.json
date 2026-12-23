@@ -1,0 +1,172 @@
+{
+  "status": "Provisional. Recheck the evidence, write the narration and retime every cue to the approved take.",
+  "id": 2,
+  "duration": 58,
+  "timingReason": "The locked cross-section, where viewers read two reported elevations (32.3 m and 14.7 m) and watch the ground fall away under the train, sets the length; the three-railway building cutaway takes most of the rest.",
+  "focus": "japan",
+  "japan": {
+    "scope": "Ginza Line Shibuya terminus, built by the Tokyo Rapid Railway (now Tokyo Metro) on the Aoyama Rokuchome (today's Omotesando)–Shibuya section over Miyamasu-zaka, Meiji-dori and the JR Yamanote Line; the Tamaden Building (later the Toyoko department store West Building), Shibuya, Tokyo",
+    "period": "Planning from January 1935; Shibuya terminus opened December 1938 on the Tamaden Building's third floor; old platform used until 27 December 2019; present elevated station over Meiji-dori from January 2020; the line's first section (Ueno–Asakusa) opened 1927"
+  },
+  "directionReference": {
+    "name": "Ricks Clips",
+    "channel": "https://www.youtube.com/@RicksClips3000",
+    "sample": "https://www.youtube.com/shorts/PLe2Gu3FDuA",
+    "edit": "Try centring the edit about five frames after the clause starts at 30 fps. Keep the proof clear of the transition.",
+    "captions": "Time short cards to the take. Keep faces, hands and the clue clear."
+  },
+  "kind": "explanation",
+  "title": "Why Tokyo's oldest subway line used to end on a third floor: the Ginza Line at Shibuya",
+  "mystery": "Why would an underground railway arrive on the third floor of a building?",
+  "reveal": "Shibuya is a valley-floor town where the Uda and Shibuya rivers cut into the Musashino plateau (Nikkenren ACe). Omotesando station sits at 32.3 m above sea level and Shibuya at 14.7 m, and the tunnel near Omotesando is only about 8 m deep, so heading on toward Shibuya the track naturally comes out into the air (Norimono News). Tokyo Rapid Railway's plan had it emerge halfway down Miyamasu-zaka and cross the Toyoko and Yamanote lines on a viaduct; the Tamaden Building put the subway on its third floor (Tokyu).",
+  "depiction": "Present the test as an illustration. Do not imply that a staged incident happened.",
+  "evidence": [
+    {
+      "id": "source-1",
+      "publisher": "Tokyu Corporation, 東急100年史 第1章 第3節 第2項「鉄軌道事業の拡大」",
+      "url": "https://www.tokyu.co.jp/history/chapter01_3_2/",
+      "claim": "Operator history: from January 1935 Tokyo Rapid Railway asked Toyoko and Tamaden for help using their Shibuya station facilities. It planned to come above ground halfway down Miyamasu-zaka and cross the Toyoko and Yamanote lines on a viaduct. The Tamaden Building put the subway on the third floor and the Tamagawa Line station on the second and brought the city tram into the ground floor; built to four storeys in place of a planned seven, it later became the Toyoko department store West Building. Aoyama Rokuchome (now Omotesando)–Toranomon opened 18 Nov 1938 and the line reached Shibuya the next month. Tokyo Underground Railway opened Ueno–Asakusa in 1927.",
+      "role": "mechanism",
+      "locator": "1-3-2-2 東京横浜電鉄による玉川電気鉄道の吸収合併 (January 1935 request, Miyamasu-zaka plan, Tamaden Building floors, 4-storey building, West Building); 1-3-2-3 東京高速鉄道の設立と五島慶太 (1927 and 1938 openings)",
+      "passage": "",
+      "language": "ja",
+      "japanRecord": true,
+      "readOk": true,
+      "status": "pending review",
+      "checkedOn": "",
+      "limits": "",
+      "shots": []
+    },
+    {
+      "id": "source-2",
+      "publisher": "Norimono News (乗りものニュース), 枝久保達也「まもなく見納め「銀座線渋谷駅」の謎 東急百貨店3階発着の地下鉄 その81年の歴史」 (27 Dec 2019)",
+      "url": "https://trafficnews.jp/post/92325/",
+      "claim": "Omotesando station is 32.3 m above sea level and Shibuya 14.7 m. The tunnel near Omotesando is about 8 m deep, so heading toward Shibuya the track naturally comes out into the air, crosses Meiji-dori and the JR tracks, and reaches a platform 12 m above the street on the third floor of the Toyoko department store West Building. The platform opened in December 1938 and its service ended on 27 Dec 2019 after 81 years.",
+      "role": "mechanism",
+      "locator": "p.1 of 3, lead and section 「渋谷の地形ゆえ81年間変わらなかった立体構造」",
+      "passage": "",
+      "language": "ja",
+      "japanRecord": false,
+      "readOk": true,
+      "status": "pending review",
+      "checkedOn": "",
+      "limits": "",
+      "shots": []
+    },
+    {
+      "id": "source-3",
+      "publisher": "Japan Federation of Construction Contractors (日本建設業連合会), ACe建設業界 2015年8月号「現場発見」渋谷駅東口基盤整備工事（第一工区）",
+      "url": "https://www.nikkenren.com/publication/ACe/ce/ace1508/pdf/ACe1508-38-43.pdf",
+      "claim": "An independent account of the topography: Shibuya formed where the Uda and Shibuya rivers cut into the Musashino plateau, literally a valley-floor town, and the Ginza Line runs overhead at the station's east side.",
+      "role": "mechanism",
+      "locator": "p.38, lead text beside the title (東京・渋谷は…文字通り谷底の街だ。); p.39, photo caption (現場は渋谷ヒカリエに隣接し…上空には銀座線が走る。)",
+      "passage": "",
+      "language": "ja",
+      "japanRecord": false,
+      "readOk": true,
+      "status": "pending review",
+      "checkedOn": "",
+      "limits": "",
+      "shots": []
+    },
+    {
+      "id": "source-4",
+      "publisher": "Railway Gazette International (Metro Report): Shibuya station shift sorted (6 Jan 2020)",
+      "url": "https://www.railwaygazette.com/metro/shibuya-station-shift-sorted/55471.article",
+      "claim": "The present Ginza Line Shibuya station is still elevated, built above the bus terminal and Meiji-dori about 130 m east of the old terminus that was part of Tokyu's Toyoko department store. A 12 m island platform replaced the old 6 m side platforms, under an M-shaped roof. (Railway Gazette dates the closure from 28 December; the board uses Norimono's 27 December for the old platform's last day of service.)",
+      "role": "mechanism",
+      "locator": "Article body (paragraphs 1–3)",
+      "passage": "",
+      "language": "en",
+      "japanRecord": false,
+      "readOk": true,
+      "status": "pending review",
+      "checkedOn": "",
+      "limits": "",
+      "shots": []
+    }
+  ],
+  "recheck": [
+    "Recheck the Japanese names, dates and geography. Keep the claim within the documented scope and period.",
+    "Read each original source. Match claims to passages and shot IDs. Verify the mechanism independently of the incident.",
+    "Check quantities, units, variants and period details. Label reconstructions and remove unsupported specifics.",
+    "Link maps on first mention and verify models, geometry and usage rights against their records.",
+    "Split beats into actual shots. Check action, framing, continuity, contact, captions, sound and both mobile and master exports."
+  ],
+  "performance": {
+    "narrator": "Joel",
+    "perspective": "third person",
+    "characterVoices": [],
+    "beats": [
+      {
+        "shot": "opening",
+        "direction": "Curious and direct. Start on the odd detail.",
+        "line": ""
+      },
+      {
+        "shot": "test",
+        "direction": "Let the audience predict the outcome. Pause for the test.",
+        "line": ""
+      },
+      {
+        "shot": "result",
+        "direction": "Let the result land, then return to the opening detail.",
+        "line": ""
+      }
+    ]
+  },
+  "timing": {
+    "title": "Why Tokyo's oldest subway line used to end on a third floor: the Ginza Line at Shibuya",
+    "fps": 30,
+    "durationInFrames": 1740,
+    "throughline": "Why would an underground railway arrive on the third floor of a building? Shibuya is a valley-floor town where the Uda and Shibuya rivers cut into the Musashino plateau (Nikkenren ACe). Omotesando station sits at 32.3 m above sea level and Shibuya at 14.7 m, and the tunnel near Omotesando is only about 8 m deep, so heading on toward Shibuya the track naturally comes out into the air (Norimono News). Tokyo Rapid Railway's plan had it emerge halfway down Miyamasu-zaka and cross the Toyoko and Yamanote lines on a viaduct; the Tamaden Building put the subway on its third floor (Tokyu).",
+    "continuity": "Opening image — Frame 0, held 2 s: a street-level view up a sloping Shibuya street (Miyamasu-zaka) in late-1930s light. A subway car (body colour kept neutral until period photos confirm it) comes out of a tunnel mouth in the hillside into sunlight and runs along a viaduct straight toward the third floor of a squat four-storey building. At street level below, a city tram waits inside the same building. A subway, in daylight, heading upstairs. Returning detail — The sunlight at the tunnel mouth in frame 0 first reads as a mistake (a subway in daylight). At the end it reads as the exact point where the valley falls away beneath a tunnel that stayed near the same height.",
+    "scenes": [
+      {
+        "shot": "opening",
+        "cut": 0,
+        "transitionIn": "cut",
+        "action": "Hook: hold the silent image of the subway car leaving the hillside, then track it across the viaduct into the third-floor opening. A stick figure on the pavement tilts their head up, counting floors with a finger.",
+        "camera": "Show the clue and its stakes together on frame 0. Frame 0, held 2 s: a street-level view up a sloping Shibuya street (Miyamasu-zaka) in late-1930s light. A subway car (body colour kept neutral until period photos confirm it) comes out of a tunnel mouth in the hillside into sunlight and runs along a viaduct straight toward the third floor of a squat four-storey building. At street level below, a city tram waits inside the same building. A subway, in daylight, heading upstairs.",
+        "sound": "Start with the action. Leave space for the opening words.",
+        "verify": "Why would an underground railway arrive on the third floor of a building?"
+      },
+      {
+        "shot": "test",
+        "cut": 180,
+        "transitionIn": "cut",
+        "action": "Test: a locked side-on cross-section from Aoyama Rokuchome (today's Omotesando) to Shibuya, with a fixed sea-level datum and a track line labelled 'schematic'. Labels show only the reported figures: Omotesando station 32.3 m above sea level with the tunnel about 8 m down; Shibuya station 14.7 m. The ground profile falls away toward Shibuya's valley floor while the track line holds near the same height; the ground drops beneath the train and it is in open air, crossing Meiji-dori and the JR tracks on a viaduct to a platform about 12 m above the street. Then a cutaway of the 1938 Tamaden Building: city tram on the ground floor, Tamagawa Line on the second, subway on the third.",
+        "camera": "One locked side elevation with a fixed sea-level datum and a track line labelled 'schematic'; animate the terrain profile sliding past as the train advances, until the terrain drops away under it. Print only the reported figures (32.3 m, 14.7 m, about 8 m down, platform about 12 m above the street), never a computed track height. Cut to a building cutaway with floors 1–3 and three railways. The vertical scale is exaggerated and labelled. Move only to reveal new information. Hold the comparison at a fixed scale.",
+        "sound": "Keep the bed quiet and steady. Let the spoken phrase lead the change of view.",
+        "verify": "Watch the comparison muted. Can you see which condition changed?"
+      },
+      {
+        "shot": "result",
+        "cut": 1200,
+        "transitionIn": "cut",
+        "action": "Payoff and reaction: a date card '1938' becomes '2019' over the same platform as 81 years of crowds blur past; after 27 December 2019 the terminus moves about 130 m east onto a new elevated station over Meiji-dori under an M-shaped roof. The stick figure stands on the new platform, looks down at the street, then back toward the hill: the valley is still there.",
+        "camera": "Match the test angle. Hold on the consequence, then revisit the clue. The sunlight at the tunnel mouth in frame 0 first reads as a mistake (a subway in daylight). At the end it reads as the exact point where the valley falls away beneath a tunnel that stayed near the same height.",
+        "sound": "Align the accent with contact. Keep the last words clear.",
+        "verify": "Confirm the result on screen. Shibuya is a valley-floor town where the Uda and Shibuya rivers cut into the Musashino plateau (Nikkenren ACe). Omotesando station sits at 32.3 m above sea level and Shibuya at 14.7 m, and the tunnel near Omotesando is only about 8 m deep, so heading on toward Shibuya the track naturally comes out into the air (Norimono News). Tokyo Rapid Railway's plan had it emerge halfway down Miyamasu-zaka and cross the Toyoko and Yamanote lines on a viaduct; the Tamaden Building put the subway on its third floor (Tokyu). Revisit the clue. The sunlight at the tunnel mouth in frame 0 first reads as a mistake (a subway in daylight). At the end it reads as the exact point where the valley falls away beneath a tunnel that stayed near the same height."
+      }
+    ],
+    "phrases": [],
+    "review": [
+      {
+        "start": 0,
+        "end": 180,
+        "reason": "Why would an underground railway arrive on the third floor of a building?"
+      },
+      {
+        "start": 180,
+        "end": 1200,
+        "reason": "Watch the comparison muted. Can you see which condition changed?"
+      },
+      {
+        "start": 1200,
+        "end": 1740,
+        "reason": "Confirm the result on screen. Shibuya is a valley-floor town where the Uda and Shibuya rivers cut into the Musashino plateau (Nikkenren ACe). Omotesando station sits at 32.3 m above sea level and Shibuya at 14.7 m, and the tunnel near Omotesando is only about 8 m deep, so heading on toward Shibuya the track naturally comes out into the air (Norimono News). Tokyo Rapid Railway's plan had it emerge halfway down Miyamasu-zaka and cross the Toyoko and Yamanote lines on a viaduct; the Tamaden Building put the subway on its third floor (Tokyu). Revisit the clue. The sunlight at the tunnel mouth in frame 0 first reads as a mistake (a subway in daylight). At the end it reads as the exact point where the valley falls away beneath a tunnel that stayed near the same height."
+      }
+    ]
+  }
+}

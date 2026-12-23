@@ -1,0 +1,1322 @@
+{
+ "drafts": [
+  {
+   "angle": "first guess",
+   "answerSentence": "The Ginza Line ended up on a third floor because Shibuya sits at the bottom of a valley: near Omotesando the tunnel is only about 8 m down, so heading toward Shibuya the ground falls away beneath the track, the train comes out into the open air, and it crosses Meiji-dori and the Yamanote Line on a viaduct straight into a third-floor station.",
+   "scenes": [
+    {
+     "beat": "hook",
+     "shot": "hook-portal",
+     "at": 0.2,
+     "line": "Why is this subway train heading for the third floor?",
+     "picture": "Moving from frame 0, with sound from frame 0 (rumble and rail clack). High oblique view from the south, looking north, slow lateral drift. Bright painted 1938 Shibuya, tagged 'Reconstruction'. On the right, a 100-type car (cream over dark green, silver roof, one roof-centre headlight, three front windows) bursts out of the flat-topped box portal beside mid-slope Miyamasu-zaka into sunlight. It runs left through the open cut onto steel girders on steel bents. Ahead on the left: the viaduct runs over the street, through the 7-storey Toyoko store at third-floor level, over the JNR tracks, toward the plain 4-storey Tamaden Building. A desaturated city-tram silhouette passes in the street below. No Tamagawa car on any upper floor. On 'subway train' the camera eases toward the car, with no cut. On 'third floor' it settles on the buildings. The stick figure on the valley pavement tilts his head up to follow the car and counts floors with one finger, 1-2-3, with a tick per floor."
+    },
+    {
+     "beat": "hook",
+     "shot": "hook-locator",
+     "at": 3,
+     "line": "Shibuya, 1938.",
+     "picture": "The car booms across the girders over the figure, who turns his head to follow it. A card stamps into the upper third, 'Shibuya, Tokyo · December 1938', and holds about 1.9 s. Beside it sits a small real north-up locator inset (OSM outlines over GSI tint) with a dot at Shibuya. This is the first-mention map for Shibuya; the full map comes at 9.6 s."
+    },
+    {
+     "beat": "test",
+     "shot": "guess-shoppers",
+     "at": 4.9,
+     "line": "To drop off shoppers?",
+     "picture": "Close on the figure: head about 0.25 H, face centre about 0.4 H, clear of the caption dock. On 'shoppers' a thought bubble pops up with a soft tok. Inside it, generic stick passengers with plain shopping bags step off a train onto a high ledge. No store names or signs. The figure raises an eyebrow and tilts his head. The bubble reads as his guess and is never marked right or wrong."
+    },
+    {
+     "beat": "test",
+     "shot": "guess-traffic",
+     "at": 6.3,
+     "line": "To skip the traffic?",
+     "picture": "On 'traffic' a second bubble pops up: the little train hops over a jam of trams and carts, with a boing, then a clack as it lands. The figure taps his chin and looks from one bubble to the other. Neither bubble gets a tick or a cross."
+    },
+    {
+     "beat": "test",
+     "shot": "hint-ground",
+     "at": 7.8,
+     "line": "Hint: look at the ground.",
+     "picture": "On 'Hint' both bubbles pop away. On 'ground' the figure looks down at his feet and the camera tilts down with him. The pavement clearly slopes, his shoe skids, and he windmills his arms (scuff). The camera then rises straight up out of the street with a whoosh, and an 8-frame dissolve at the top resolves the painted view into the real map."
+    },
+    {
+     "beat": "test",
+     "shot": "map-omotesando",
+     "at": 9.6,
+     "line": "The next stop, Omotesando, sits up on a plateau.",
+     "picture": "Real north-up map in portrait: OSM streets and stations over a stepped GSI elevation tint with soft hillshade. High ground is warm cream and ochre; low ground cools to teal. Tags: 'today's streets', '© OpenStreetMap contributors; elevation: GSI', scale bar, north arrow. On 'Omotesando' a station pin drops at upper right with a thunk, labelled beside its own dot 'Omotesando (1938: Aoyama Rokuchome)'. On 'plateau' the warm band brightens. A tiny map-scale figure stands on the pin, hands on hips."
+    },
+    {
+     "beat": "test",
+     "shot": "map-shibuya",
+     "at": 13,
+     "line": "And Shibuya?",
+     "picture": "The tiny figure turns and peers down to the left. On 'Shibuya' a second pin drops at lower left with a thunk, labelled 'Shibuya'. The line starts drawing from Omotesando toward Shibuya, dashed under Aoyama-dori to show it is in tunnel, with small tags 'Ginza Line' and 'Aoyama-dori'."
+    },
+    {
+     "beat": "test",
+     "shot": "map-valley",
+     "at": 14.1,
+     "line": "At the bottom of a valley, where two rivers meet.",
+     "picture": "On 'valley' the teal low ground around Shibuya glows. On 'rivers' two thin glowing threads run down the two valley floors visible in the DEM and join near Shibuya, with a soft trickle and the tag 'two river valleys'. The Ginza line turns solid as it reaches the slope (tag 'Miyamasu-zaka'). The tiny figure slides on his seat down the slope from the plateau toward the Shibuya pin."
+    },
+    {
+     "beat": "test",
+     "shot": "map-tip",
+     "at": 17.2,
+     "line": "Tip it on its side.",
+     "picture": "The figure plants both hands on the map's south edge and pushes. On 'side' the map tips away (paper creak, then a thump) and the camera swings into a locked side view looking north: Shibuya on the left, Omotesando on the right, so left and right stay as they were on the map. The terrain comes from the GSI profile: a flat plateau across most of the width on the right, a short steep drop through Miyamasu-zaka, and a flat valley floor on the left. It sits over a fixed sea-level datum line. Tags: 'sea level', 'vertical scale exaggerated', 'track: schematic', 'profile: GSI elevation data'."
+    },
+    {
+     "beat": "test",
+     "shot": "section-omotesando",
+     "at": 18.6,
+     "line": "The ground at Omotesando: 32.3 metres above sea level.",
+     "picture": "The figure stands on the plateau at right. On '32.3' he drops a measuring tape from the surface to the sea-level line: zip, then a clack at the bottom. Beside its dot: 'Ground level at Omotesando station: 32.3 m above sea level · Norimono News'."
+    },
+    {
+     "beat": "test",
+     "shot": "section-shibuya",
+     "at": 22.5,
+     "line": "At Shibuya, just 14.7.",
+     "picture": "Same locked scale. On 'Shibuya' the left dot lights and a visibly shorter tape drops to the datum with a clack: 'Ground level at Shibuya station: 14.7 m'. At the plateau edge the figure leans over and slowly tilts his head, looking down the drop. No difference or subtraction is printed."
+    },
+    {
+     "beat": "test",
+     "shot": "section-tunnel",
+     "at": 24.6,
+     "line": "Near Omotesando, the tunnel's only about 8 metres down.",
+     "picture": "On 'tunnel' the ground under the plateau turns into a cutaway. A tunnel tube appears just below the surface at right with the 1938 car inside, and a bracket from surface to tunnel reads 'about 8 m down'. On 'down' the figure stamps on the surface (thud) and the car below him rocks slightly."
+    },
+    {
+     "beat": "test",
+     "shot": "section-falls",
+     "at": 28.1,
+     "line": "Head for Shibuya, and the ground falls away beneath the track,",
+     "picture": "On 'Head' the car rolls left along the schematic track while the figure walks above it on the surface. On 'falls away' the ground line drops down the Miyamasu-zaka slope. The figure skids down it on his heels with a scrape, arms out. A highlighted wedge opens between the track and the falling ground. No track height is printed, and nothing calls the track level."
+    },
+    {
+     "beat": "test",
+     "shot": "section-air",
+     "at": 31.3,
+     "line": "and the train pops out into the open air.",
+     "picture": "On 'pops' the car bursts from the portal into blue sky in the section, with a puff of air and a rail clack. Tag: 'tunnel ends'. At the foot of the slope the figure glances ahead, then does a double take straight up at the train overhead, his face changing in one frame."
+    },
+    {
+     "beat": "test",
+     "shot": "viaduct-cross",
+     "at": 33.8,
+     "line": "It crosses Meiji-dori and the Yamanote Line on a viaduct,",
+     "picture": "8-frame dissolve on 'crosses' back into the painted 1938 reconstruction, from the frame-0 side but closer, train still moving left. The car rumbles over steel girders above the street (label 'today's Meiji-dori'), through the Toyoko store at third-floor level, and over the JNR tracks. On 'Yamanote' a Yamanote Line train passes underneath (labels 'Yamanote Line', 'Toyoko Line'). On 'viaduct' the camera drops below the girders and the figure in the street ducks as the car booms overhead."
+    },
+    {
+     "beat": "test",
+     "shot": "third-floor",
+     "at": 37,
+     "line": "and rolls in on the third floor.",
+     "picture": "The car rolls onto the station deck at third-floor level beside the 4-storey Tamaden Building and stops with a brake squeal. Label: 'platform about 12 m above the street · Norimono News'. Calling back the hook, the figure counts floors with one finger, 1-2-3, ticking on each, and nods."
+    },
+    {
+     "beat": "payoff",
+     "shot": "building-three",
+     "at": 38.8,
+     "line": "One building, three railways:",
+     "picture": "Cut on 'building' to a cutaway of the 4-storey Tamaden Building. The front wall slides off with a scrape, showing a plain light block with piers and small windows, and the closed 4th-floor shell over the subway floor. Floor tags '1F', '2F', '3F' run up the left edge. Corner tag 'Reconstruction'. On 'three' the figure holds up three fingers."
+    },
+    {
+     "beat": "payoff",
+     "shot": "building-floors",
+     "at": 40.5,
+     "line": "trams at street level, another line on the second floor, the subway on the third.",
+     "picture": "Each floor lights on its word. On 'trams' a desaturated two-tone city-tram silhouette with a trolley pole slides into the street-level bay, ringing its bell. On 'another line' a Tamagawa Line car silhouette rolls into 2F from the west, labelled 'Tamagawa Line · from 1939'. On 'subway' the cream-and-green car slides into 3F from the east. The figure points floor by floor and ends pointing up at 3F."
+    },
+    {
+     "beat": "payoff",
+     "shot": "platform-years",
+     "at": 45.2,
+     "line": "Trains stopped up there for 81 years,",
+     "picture": "Dissolve on 'Trains' to the old 3F platform: side platforms, exposed steel roof trusses, globe lamps, a hanging clock. On 'stopped' a flip counter in the upper third starts rolling from 1938. In time-lapse, generic stick crowds blur, cars flicker in and out as neutral blurs (no claimed liveries), and the building grows up around the platform into the tall, pale 11-storey West Building (from 1954). The figure stands in the middle, his head turning to follow trains. The counter shows '81 years' on '81'."
+    },
+    {
+     "beat": "payoff",
+     "shot": "platform-last",
+     "at": 47.3,
+     "line": "until 27 December 2019.",
+     "picture": "The counter lands on '27 December 2019' with a clunk. The last lemon-yellow 1000 series pulls out and the platform lights switch off bank by bank (click, click). The figure gives a small wave. Tag: 'last day of service · Norimono News'."
+    },
+    {
+     "beat": "payoff",
+     "shot": "station-east",
+     "at": 49.7,
+     "line": "Today's Ginza Line station sits about 130 metres east, right over Meiji-dori.",
+     "picture": "Cut on 'station' to a side elevation in present-day colours, with the same left-right order as the cross-section. The station box lifts off the old spot and slides right (east) along the viaduct beside a ruler tag 'about 130 m east · Railway Gazette'. On 'Meiji-dori' it settles over the street and bus terminal with a thunk, and white M-profile roof ribs pop up one by one. Tag: 'new station from 3 January 2020'. No pedestrian deck over the roof."
+    },
+    {
+     "beat": "payoff",
+     "shot": "platform-air",
+     "at": 54.5,
+     "line": "Still up in the air.",
+     "picture": "Inside the new station: one island platform under white curving ribs, a grey floor with yellow tactile strips, Ginza-orange signs. A lemon-yellow 1000 series glides in. The figure walks to the railing at the platform end and looks down. The camera tilts down past him to buses and traffic on Meiji-dori far below."
+    },
+    {
+     "beat": "payoff",
+     "shot": "moved",
+     "at": 55.9,
+     "line": "The station moved.",
+     "picture": "The figure glances left (west) toward the old site. A dotted outline of the old station flickers there, tagged 'old station', and he shrugs."
+    },
+    {
+     "beat": "payoff",
+     "shot": "valley-end",
+     "at": 57.1,
+     "line": "The valley didn't.",
+     "picture": "He turns right (east) and looks up at the hill. The viaduct runs back toward the tunnel mouth in the Miyamasu-zaka hillside, and a thin chalk line of the GSI terrain profile traces the slope over the view. Hold on his look, then cut dead about 0.4 s after 'didn't'. The loop returns to frame 0, where the train bursts out of that same hillside."
+    }
+   ],
+   "tagged": "[curious] Why is this subway train heading for the third floor? Shibuya, 1938.\n\n[mischievously] To drop off shoppers? To skip the traffic?\n\nHint: look at the ground.\n\nThe next stop, Omotesando, sits up on a plateau. And Shibuya? At the bottom of a valley, where two rivers meet.\n\nTip it on its side. The ground at Omotesando: 32.3 metres above sea level. [surprised] At Shibuya, just 14.7.\n\nNear Omotesando, the tunnel's only about 8 metres down. Head for Shibuya, and the ground falls away beneath the track, [excited] and the train pops out into the open air.\n\nIt crosses Meiji-dori and the Yamanote Line on a viaduct, and rolls in on the third floor.\n\nOne building, three railways: trams at street level, another line on the second floor, the subway on the third.\n\n[softly] Trains stopped up there for 81 years, until 27 December 2019.\n\nToday's Ginza Line station sits about 130 metres east, right over Meiji-dori. Still up in the air.\n\n[warmly] The station moved. [short pause] The valley didn't.",
+   "wordCount": 163,
+   "estSeconds": 58.4,
+   "notes": "CLEAN TEXT (163 words): Why is this subway train heading for the third floor? Shibuya, 1938. To drop off shoppers? To skip the traffic? Hint: look at the ground. The next stop, Omotesando, sits up on a plateau. And Shibuya? At the bottom of a valley, where two rivers meet. Tip it on its side. The ground at Omotesando: 32.3 metres above sea level. At Shibuya, just 14.7. Near Omotesando, the tunnel's only about 8 metres down. Head for Shibuya, and the ground falls away beneath the track, and the train pops out into the open air. It crosses Meiji-dori and the Yamanote Line on a viaduct, and rolls in on the third floor. One building, three railways: trams at street level, another line on the second floor, the subway on the third. Trains stopped up there for 81 years, until 27 December 2019. Today's Ginza Line station sits about 130 metres east, right over Meiji-dori. Still up in the air. The station moved. The valley didn't.\n\nCHECKS: The Clyde checker (scripts/check-narration.mjs clean.txt tagged.txt --report) reports that the narration matches, with 163 spoken words, 7 cues (curious, mischievously, surprised, excited, softly, warmly, short pause) and no warnings about stacked or dangling cues. Spoken Japanese names: exactly five (Shibuya, Omotesando, Meiji-dori, Yamanote, Ginza). 'Tokyo' is never spoken; Miyamasu-zaka, Tamaden, Toyoko, Tamagawa and Aoyama-dori appear only as labels.\n\nTIMING: The 'at' values come from a word-duration and pause model fitted to Joel's story 1 take in words.js (0.090 s + 0.114 s per syllable, with mean gaps of 0.41 s after '.', 0.54 s after '?' and 0.31 s after ','). It reproduces story 1's 61.23 s span exactly. For this draft the voice runs 0.2-57.9 s; the closing [short pause] adds about 0.2 s and the cut comes 0.4 s after the last word, so about 58.4 s in all. The flat 2.97 words/s rule gives 55.5 s instead, because this script holds more numbers (1938, 32.3, 14.7, 81, 27, 2019, 130), which take longer to say. A slightly quicker, livelier read should land around 56-58 s. The question is complete by about 2.5 s. Beat boundaries come out as hook 0-4.9 s, test 4.9-38.8 s (the guesses are the prediction) and payoff 38.8-58.4 s, close to the board's 6/40/58. If the take runs long, the safe cuts are 'right' (line 21) and 'Hint:'.\n\nSOURCES PER LINE: 'next stop' comes from Norimono (隣り合う表参道と渋谷). 'Plateau' and 'valley where two rivers meet' come from Nikkenren ACe p.38. Calling Omotesando 'up on a plateau' is an inference from Nikkenren's Musashino plateau plus the flat 33-34 m GSI profile and Norimono's 32.3 m. Swap in 'high ground' if the reviewer wants a strict quote. The 32.3 m, 14.7 m and 'about 8 m down' figures, 'pops out into the open air', 'crosses Meiji-dori and the JR tracks' and '81 years until 27 December 2019' are all Norimono 92325. 'Viaduct' and the three floors are Tokyu; label the 2nd floor 'from 1939' (Tamagawa moved in that year). 'About 130 m east, over Meiji-dori' is Railway Gazette plus the MLIT i-Construction file. 'Still up in the air' is RG ('elevated') plus Norimono 92628 (third-floor level). The 1938 opening is MLIT (20 Dec 1938).\n\ndoNotSay: The narration avoids 'rival', superlatives, 'level' or 'same height', computed heights, 'department store' for 1938, yellow 1938 cars, any builder name, Tokyo Metro, and 28 December. The shoppers and traffic lines are posed only as the figure's thought-bubble guesses and are never confirmed or refuted; the ground clue replaces them without calling them wrong. 'Meiji-dori' is a modern street name, so label it 'today's Meiji-dori' in 1938 shots. The 1938 car livery (cream over dark green, silver roof) comes from the picture research (Metro Archive and the Subway Museum leaflet). The hook keeps the city tram in the street rather than inside the building, because the date of its ground-floor stop is unsourced.\n\nLOOP: 'The valley didn't.' leads into 'Why is this subway train heading for the third floor?', and frame 0 shows the train leaving that same hillside.\n\nFILES (scratch only, nothing written in the repo): /tmp/claude-0/s/115293782050/scratchpad/ginza-script/draft/clean.txt, /tmp/claude-0/s/115293782050/scratchpad/ginza-script/draft/tagged.txt, /tmp/claude-0/s/115293782050/scratchpad/ginza-script/draft/v5.json (the lines), /tmp/claude-0/s/115293782050/scratchpad/ginza-script/draft/est.py and /tmp/claude-0/s/115293782050/scratchpad/ginza-script/draft/calib.py (the timing model).\n\nMEMORY: The only note read was the project note: make all ten board stories one at a time, in board order. No script content came from memory, and nothing new needs saving."
+  },
+  {
+   "angle": "The ground fell away. The land is the character. The question in the first 3 s is why a subway would end on a third floor. The map shows the Ginza Line running from the plateau down into Shibuya's valley. The map turns on its side into a cross-section with only the reported heights. The stick figure walks downhill beside the train, the ground drops away, the train comes out into daylight, and the figure ends up looking up at it. The script never says the track stays level or never climbs: the land does all the work. A viaduct carries the train into the third floor of the four-storey Tamaden Building, with three railways stacked inside. The payoff: 81 years, then a move of about 130 m east, a joking \"Down to street level at last? Nope\", and back to the valley. The last line (\"still ends up in the air\") leads straight into the first (\"Why would a subway end on a third floor?\"). The last image is a train heading into the same hillside that the 1938 car bursts out of on frame 0.",
+   "answerSentence": "The Ginza Line ended on the third floor of a building at Shibuya because Shibuya sits at the bottom of a valley. The ground at Omotesando station is 32.3 m above sea level and at Shibuya station 14.7 m (Norimono). The tunnel near Omotesando is only about 8 m down, so toward Shibuya the ground drops away and the track comes out into the open air. A viaduct then carried it over a road and two railway lines into the third floor of the Tamaden Building, about 12 m above the street (Tokyu; Norimono). Trains stopped there for 81 years, until 27 December 2019. The station then moved about 130 m east, over Meiji-dori, and it is still up in the air (Railway Gazette; MLIT).",
+   "scenes": [
+    {
+     "beat": "hook",
+     "shot": "portal-burst-chase",
+     "at": 0.2,
+     "line": "Why would a subway end on a third floor?",
+     "picture": "Frame 0 is already moving. Corner label '1938 · reconstruction', top left. High oblique view looking west along the line from above the Miyamasu-zaka slope. A Tokyo Rapid Railway 100-type car (cream over dark green, silver roof, one headlight at the roof centre, three front windows, no pantograph) is half out of a flat-topped concrete box portal under a small road deck. It runs into sunlight, through the open cutting and onto steel girders on steel bents. The camera chases it down the viaduct, past the 7-storey Toyoko department store and over the JNR tracks. It settles on the east face of the plain four-storey Tamaden Building as the car enters the 3rd-floor opening on 'third floor'. On the street under the viaduct by the station square, the stick figure hears the rumble, looks up and does a double take at about 1.0 s. Sounds: portal rush and rail-joint clacks at f0, and a girder boom when the car reaches the viaduct."
+    },
+    {
+     "beat": "hook",
+     "shot": "count-floors",
+     "at": 3.2,
+     "line": "Tokyo's oldest subway line did, right inside this building.",
+     "picture": "Cut on 'subway line' to a low angle from the figure's spot: the car's tail slides into the 3rd-floor opening. The figure counts up the facade with a raised finger, 1, 2, 3, one tick per floor, head tilting further back each time. On 'building', a slow pull-back shows all four storeys, with the 4th a closed-in shell over the subway. Label 'Tamaden Building' beside it. Small source tag at top centre: 'the capital's oldest metro line: Railway Gazette'. The figure's mouth drops open."
+    },
+    {
+     "beat": "test",
+     "shot": "map-line-draw",
+     "at": 6.3,
+     "line": "Here's the Ginza Line, from Omotesando down to Shibuya.",
+     "picture": "8-frame dissolve, centred on 'Ginza Line', to the real north-up map: OpenStreetMap streets over a stepped GSI elevation tint with soft hillshade. Tag 'today's streets', north arrow, scale bar, and the attribution '© OpenStreetMap contributors; elevation: GSI'. The Ginza Line enters from the upper right edge, so it clearly carries on beyond the frame. On 'Omotesando' a dot and its label pop beside the station (upper right). The line draws south-west, dashed in tunnel under Aoyama-dori (small tag). On 'Shibuya' the second dot and label pop at lower left, above the bottom quarter. Slow camera creep in."
+    },
+    {
+     "beat": "test",
+     "shot": "map-valley-rivers",
+     "at": 9.3,
+     "line": "Shibuya sits at the bottom of a valley, where two rivers meet.",
+     "picture": "On 'valley' the tint bands animate. The Aoyama plateau stays warm cream and ochre, the Shibuya end sinks into green and teal, and the Shibuya dot settles into it. The hillshade sharpens the slope (small tag 'Miyamasu-zaka'). On 'rivers', two thin blue lines trace down their valleys and meet at Shibuya with a small splash. Draw them from OSM if the culverted rivers are tagged; otherwise label them 'rivers (schematic)'. Small tags: 'Shibuya River', 'Uda River'. A tiny stick figure on the Omotesando dot leans over the plateau edge and peers down at the valley, head tilted. Source tag: 'ACe, Japan Federation of Construction Contractors'."
+    },
+    {
+     "beat": "test",
+     "shot": "map-tilts-to-section",
+     "at": 13.3,
+     "line": "Turn it on its side.",
+     "picture": "The figure grabs the map's lower edge. On 'Turn' the camera swings and the map tilts back and turns until the Ginza line runs across the frame, with Shibuya on the left and Omotesando on the right (the same order as on the map). The terrain along the line rises out of the paper as a side-on profile and lands with a paper whump on 'side'. New labels, all in the upper 70% of the frame: 'sea level' on a fixed datum line, 'vertical scale exaggerated', 'track: schematic'."
+    },
+    {
+     "beat": "test",
+     "shot": "section-omotesando-height",
+     "at": 15,
+     "line": "The ground at Omotesando station is 32.3 metres above sea level.",
+     "picture": "Locked cross-section shaped from the GSI profile: flat plateau on the right, the steep Miyamasu-zaka drop, flat valley floor on the left. The figure stands on the plateau at Omotesando and pulls a measuring tape up from the sea-level line to their feet. On '32.3' a label pops beside the dot: 'Ground level at Omotesando station: 32.3 m above sea level'. Source tag: 'Norimono News'."
+    },
+    {
+     "beat": "test",
+     "shot": "section-shibuya-height",
+     "at": 18.9,
+     "line": "At Shibuya, just 14.7 metres.",
+     "picture": "After the short beat, a second tape snaps down onto the valley floor on the left. On '14.7' a dot and label appear: 'Ground level at Shibuya station: 14.7 m'. The figure looks from one label to the other, leans over the drop and gulps. Both labels stay up through the next line, readable for well over 1.5 s. No difference figure is printed."
+    },
+    {
+     "beat": "test",
+     "shot": "section-tunnel-depth",
+     "at": 20.6,
+     "line": "Near Omotesando, the tunnel's only about 8 metres down.",
+     "picture": "On 'tunnel's' a tunnel bore draws in under the plateau, and the cream-and-green car slides into it heading left. A short dimension arrow runs from the surface down to the tunnel: 'tunnel: about 8 m down'. The figure stamps on the ground above it (thump on contact), and the car's roof passes just beneath their feet."
+    },
+    {
+     "beat": "test",
+     "shot": "section-walk-ground-drops",
+     "at": 23.6,
+     "line": "Walk toward Shibuya, and the ground just drops away,",
+     "picture": "On 'Walk' the figure strides left along the surface and the car keeps pace in the tunnel below. The camera trucks left at the same locked scale. On 'drops away' the surface tips down the Miyamasu-zaka slope: the figure walks downhill and the hatched earth over the tunnel thins toward nothing. The figure is now lower than the schematic track line."
+    },
+    {
+     "beat": "test",
+     "shot": "portal-daylight",
+     "at": 26.7,
+     "line": "until the train bursts out into daylight,",
+     "picture": "In the section, where the cover runs out, the car pops out of the tunnel mouth and sky shows under the track. Cut on 'daylight' to the 3D reconstruction from the side. The box portal sits in the hillside beside Miyamasu-zaka, mid-slope and set back from the road. The car bursts out into sun along the open cutting with a whoosh."
+    },
+    {
+     "beat": "test",
+     "shot": "figure-looks-up",
+     "at": 29,
+     "line": "and you're looking up at it.",
+     "picture": "The figure has kept walking down the Miyamasu-zaka pavement to the bottom of the slope. The car rolls onto the steel viaduct and passes overhead. On 'looking up' the figure's head tips all the way back, mouth open, and they take a step back for balance as the girder's shadow slides across them."
+    },
+    {
+     "beat": "test",
+     "shot": "viaduct-crossing",
+     "at": 31,
+     "line": "A viaduct carries it over a road and two railway lines,",
+     "picture": "Cut on 'viaduct' to a high side elevation of the steel viaduct (girders on bents), corner label '1938 · reconstruction'. The car crosses the road (label 'today's Meiji-dori', with a tram silhouette below), runs through the Toyoko department store at 3rd-floor level, then out over the tracks. On 'two railway lines', labels tick on beside each track, 'Toyoko Line' and 'Yamanote Line', as a train clatters underneath."
+    },
+    {
+     "beat": "test",
+     "shot": "tamaden-third-floor",
+     "at": 34.7,
+     "line": "straight into the third floor of a building.",
+     "picture": "The car enters the 3rd floor of the four-storey Tamaden Building. On 'building' the facade swings open into a cutaway with floors labelled 1F, 2F and 3F (ground floor = 1F). The car stops at a 3rd-floor platform with a brake squeal and a buffer bump. A vertical arrow from the street to the platform reads 'platform about 12 m above the street'. At street level the figure counts the floors again with a finger, 1, 2, 3, as a callback to the hook."
+    },
+    {
+     "beat": "test",
+     "shot": "three-railway-stack",
+     "at": 37.4,
+     "line": "Trams came in at street level, and another railway on the second floor.",
+     "picture": "On 'Trams' a desaturated two-tone city tram with a trolley pole rolls into the ground-floor bay (bell, plus a spark at the wire contact). On 'another railway' a Tamagawa Line car rolls into the 2nd floor from the west (label 'Tamagawa Line'). The subway car sits on 3F. Corner card 'by 1939', because the Tamagawa Line moved in in 1939. The figure's eyes climb floor by floor, and they hold up three fingers and grin."
+    },
+    {
+     "beat": "payoff",
+     "shot": "years-roll-2019",
+     "at": 41.8,
+     "line": "Trains stopped up there for 81 years, until December 2019.",
+     "picture": "Match into the 3rd-floor platform: exposed steel roof trusses, globe lamps and a hanging clock. On 'Trains' a flip-digit year counter at top centre starts rolling from 1938. Crowds streak past in time-lapse, and the cream-and-green cars give way to lemon-yellow 1000 series. A quick exterior insert shows the 4-storey block growing into the tall, pale 11-storey West Building. On '2019' the counter lands on '27 Dec 2019 · last day' and the platform lights clunk off."
+    },
+    {
+     "beat": "payoff",
+     "shot": "station-slides-east",
+     "at": 45.2,
+     "line": "Then the station moved about 130 metres east, over Meiji-dori.",
+     "picture": "Dissolve, centred on 'station', back to the real north-up map, zoomed to the station area and tagged 'today's streets'. The old terminus dot sits west of the JR tracks. On 'moved' it slides east, with a bracket 'about 130 m east'. On 'Meiji-dori' the road label appears and the new dot lands over it. Card: 'new station: 3 Jan 2020'. The map then lifts into the 3D present-day station on its viaduct over Meiji-dori and the bus terminal, under rows of white M-profile ribs."
+    },
+    {
+     "beat": "payoff",
+     "shot": "street-level-tease",
+     "at": 48.5,
+     "line": "Down to street level at last?",
+     "picture": "Street level on Meiji-dori, present day. The figure stands at the kerb, rocking on their heels and cupping a hand to their ear, looking hopefully up and down the road for a train at ground level."
+    },
+    {
+     "beat": "payoff",
+     "shot": "nope-overhead",
+     "at": 50.8,
+     "line": "Nope.",
+     "picture": "A shadow sweeps over the figure. They look up and do a double take as a lemon-yellow 1000 series glides overhead into the station above the street, with a rumble on the girders."
+    },
+    {
+     "beat": "payoff",
+     "shot": "valley-still-there",
+     "at": 51.1,
+     "line": "Shibuya's still at the bottom of its valley,",
+     "picture": "On the new island platform: white M ribs, grey floor, yellow tactile strips, orange signs. The figure walks to the edge and looks down at the street far below, then turns toward the hill. The camera pans east up Miyamasu-zaka to the plateau, and a faint ghost of the cross-section's terrain line draws over the real slope (tag 'valley floor')."
+    },
+    {
+     "beat": "payoff",
+     "shot": "loop-into-hill",
+     "at": 53.8,
+     "line": "so the line still ends up in the air.",
+     "picture": "A lemon-yellow train pulls out east, high on the viaduct over the street ('in the air'), and heads for the tunnel mouth in the hillside. The camera follows it up toward the portal. The film cuts about 0.4 s after 'air', as the train meets the dark of the portal. The loop then lands on frame 0, where the 1938 car bursts out of the same hillside."
+    }
+   ],
+   "tagged": "[curious] Why would a subway end on a third floor? Tokyo's oldest subway line did, right inside this building.\n\nHere's the Ginza Line, from Omotesando down to Shibuya. Shibuya sits at the bottom of a valley, where two rivers meet.\n\n[excited] Turn it on its side. The ground at Omotesando station is 32.3 metres above sea level. [short pause] At Shibuya, just 14.7 metres.\n\nNear Omotesando, the tunnel's only about 8 metres down. Walk toward Shibuya, and the ground just drops away, [surprised] until the train bursts out into daylight, and you're looking up at it.\n\nA viaduct carries it over a road and two railway lines, straight into the third floor of a building. Trams came in at street level, and another railway on the second floor.\n\nTrains stopped up there for 81 years, until December 2019. Then the station moved about 130 metres east, over Meiji-dori.\n\n[mischievously] Down to street level at last? [short pause] Nope. Shibuya's still at the bottom of its valley, [warmly] so the line still ends up in the air.",
+   "wordCount": 167,
+   "estSeconds": 57.2,
+   "notes": "CHECKS\n- The clyde checker (check-narration.mjs, run on clean.json and on clean.txt) passed: the tagged text matches the clean text. 167 spoken words, 7 cues (curious, excited, short pause x2, surprised, mischievously, warmly), none stacked, none dangling.\n- Scratch files: /tmp/claude-0/s/115293782050/scratchpad/ginza-script/draft/clean.json, /tmp/claude-0/s/115293782050/scratchpad/ginza-script/draft/clean.txt, /tmp/claude-0/s/115293782050/scratchpad/ginza-script/draft/tagged.txt and /tmp/claude-0/s/115293782050/scratchpad/ginza-script/draft/lines.txt. Nothing was written inside gwyn-studio.\n\nTIMING\n- Grid: start time = 0.2 s + words so far / 2.97, plus 0.2 s for each [short pause]. The last word ends at about 56.8 s, so the film runs about 57.2 s (about 1716 frames).\n- Beats: hook 0-6.3 s, test 6.3-41.8 s, payoff 41.8-57.2 s. The test runs about 1.8 s past the pitch's 40 s.\n- On the 2.97 grid the opening question ends at 3.2 s. In story 1, Joel read a 9-word question (\"Why put it on a wall in the sea?\") in 1.43 s, so on the take it should land by about 2-2.5 s.\n- The recorded take sets the real times.\n\nNAMES\n- Japanese names spoken: Tokyo, Ginza, Omotesando, Shibuya, Meiji-dori. That is five, the cap.\n- Labels only: Miyamasu-zaka, Aoyama-dori, Tamaden Building, Toyoko, Tamagawa, Yamanote.\n- Tokyo Rapid Railway is not spoken. It can label the 1938 car. The word 'rival' is not used anywhere.\n- 'Omotesando' and 'Shibuya' are first spoken on the map shot.\n\nSOURCE FOR EACH LINE\n- 'Tokyo's oldest subway line': Railway Gazette ('the capital's oldest metro line'), credited on screen.\n- Valley and the two rivers meeting: Nikkenren ACe p.38.\n- 32.3 m, 14.7 m and about 8 m down: Norimono p.1. They are labelled as ground level and credited.\n- Coming out into the air: Norimono ('自然と空中に飛び出てしまう').\n- Viaduct over a road and two railway lines: Tokyu's plan names the Toyoko and Yamanote lines; Norimono says the built line crossed Meiji-dori and the JR tracks.\n- Third floor, trams on the ground floor, the other line on the 2nd floor: Tokyu.\n- 81 years and the 27 Dec 2019 card: Norimono.\n- About 130 m east, over Meiji-dori: Railway Gazette and MLIT.\n- New station from 3 Jan 2020: Railway Gazette and Norimono 92628.\n\nDO-NOT-SAY RULES KEPT\n- The angle's 'the train never climbs' is never said, because doNotSay forbids 'level' and 'never had to climb'. Only the land moves in the words.\n- The 1938 cars are cream over dark green with a silver roof (from the picture research), never lemon yellow. Lemon yellow appears only in the 2019 and 2020 shots.\n- The 1938 building is the 4-storey Tamaden Building, not a department store. The 11-storey West Building appears only in the time-lapse.\n- 27 December appears only as a card. Railway Gazette's 28 December is not used.\n- No computed heights and no '15 m lower' are printed. The only 12 m on screen is the platform height (about 12 m above the street). The new platform's 12 m width is not shown, to avoid a second 12 m.\n\nTO REVIEW\n- 'so the line still ends up in the air' says the valley causes the 2020 station to be elevated. No source states that for 2020. It is my inference from Norimono's topography explanation, the same hillside portal (OSM) and Railway Gazette's 'elevated'. A stricter version with the same word count: 'and the line still ends up in the air'.\n- 'Down to street level at last? Nope.' is a joking false guess, answered at once. Narration never says 'third floor' about the 2020 station, though Norimono 92628 places it at 3rd-floor level.\n- The 'by 1939' card covers the Tamagawa Line on the 2nd floor.\n- Floors use Japanese and US counting (ground floor = 1F), so the labels read 1F/2F/3F. British viewers would call 3F the second floor.\n- Draw the river lines only if OSM tags the culverted rivers; otherwise mark them 'schematic'.\n- Every narration verb has a visible action. About 40 planned picture changes over 57 s, roughly 6 per 10 s. No map or diagram holds more than about 4 s without a change.\n- Labels and the subject stay above the bottom quarter. The loop works by meaning ('still ends up in the air' leads into 'Why would a subway end on a third floor?') and by picture (the last train heads into the hillside portal; frame 0 has the 1938 car bursting out of it).\n\nMEMORY\n- The memory tools are not available to this subagent, so nothing here comes from memory. Nothing new needs saving from this step."
+  },
+  {
+   "angle": "Three railways in one building. The film opens on the 1930s Tamaden Building in cutaway: city trams on the ground floor, Tamagawa trams on the second and the subway on the third. A real map and a locked cross-section then show why the subway sits at the top: it comes in from high ground at Omotesando and the ground falls away under it toward Shibuya. The film ends on the 81 years and the January 2020 move to a station 130 m east that is still up in the air over the street. The last line ('Still at the bottom') leads back into the first ('...and the subway's on top?').",
+   "answerSentence": "Shibuya sits at the bottom of a valley. Near Omotesando, the ground is 32.3 m above sea level and the tunnel is only about 8 m down, while at Shibuya the ground is 14.7 m. So as the line heads for Shibuya the ground drops away, and the track comes out into the air, crosses the street and the Yamanote Line on a viaduct, and arrives on the Tamaden Building's third floor, about 12 m above the street and above the two tram lines on the floors below.",
+   "scenes": [
+    {
+     "beat": "hook",
+     "shot": "stack-oner",
+     "at": 0.2,
+     "line": "One building, three railways, and the subway's on top?",
+     "picture": "Frame 0 is already moving: a slow push of about 0.004 W/f. Bright painted reconstruction from street level south of the four-storey Tamaden Building, looking north, so east is screen right. The building is a doll's-house cutaway: a plain, light, flat-roofed block with vertical piers and small windows, and a bare 4th-floor shell closed over the 3rd floor. In the ground-floor bay, a desaturated two-tone city tram with a trolley pole. On the 2nd floor, a Tamagawa tram with a trolley pole at a dead-end platform, its track leaving to screen left (west). On the 3rd floor, a 1938 Tokyo Rapid Railway 100-type car glides in from screen right off a steel-girder viaduct that crosses the JNR tracks. The car is cream over dark green with a silver roof, one roof-centre headlight and three doors a side, and has no pole. The taller Toyoko department store is beyond the tracks on the right. The stick figure stands on the pavement in the upper-middle band, out of the bottom quarter. It holds up one finger on 'building' and three fingers on 'railways', follows the car up with its eyes, and double-takes with its head tipped back on 'top?'. The camera cranes up floor by floor and settles on the 3rd floor as 'top?' lands. Sounds: a tram bell clang at about frame 8 (the bell visibly swings) and a wheel clack as the car crosses the last girder joint on 'top'. Top corner label: 'Reconstruction · Tamaden Building, Shibuya · by 1939' (the Tamagawa platform opened in 1939)."
+    },
+    {
+     "beat": "hook",
+     "shot": "stack-floors",
+     "at": 3.23,
+     "line": "Trams on the ground floor. More trams on the second.",
+     "picture": "The same oner continues. On 'Trams' the camera tilts down to the ground floor, settling by 'floor'. The city-tram bell clangs and its folding door claps. A label sits beside the bay: 'City tram · ground floor'. On 'More trams' the camera rises to the 2nd floor, where the Tamagawa tram's trolley wheel sparks on the wire (crackle on contact). Label: 'Tamagawa Line · 2nd floor'. The figure ticks off the floors on its fingers, then points up as the 3rd-floor label pops on: 'Subway · 3rd floor (Tokyo Rapid Railway; its line is now the Ginza Line)'. All three labels sit together for at least 1.5 s, in the upper two thirds of the frame."
+    },
+    {
+     "beat": "test",
+     "shot": "stairs-gag",
+     "at": 6.6,
+     "line": "Since when do subways take the stairs?",
+     "picture": "Cut on 'subways' to the figure in MCU: head about 0.25 H, face centre about 0.42 H, above the caption band. It scratches its head. On 'stairs' a thought bubble pops in, tagged 'Illustration'. Inside, the cream-and-green car hops up a staircase one step at a time, with a clunk on each step contact. The figure shrugs and the bubble bursts with a soft pip. This plays as an obvious joke and claims nothing."
+    },
+    {
+     "beat": "test",
+     "shot": "map-follow",
+     "at": 8.95,
+     "line": "Follow the Ginza Line, Tokyo's oldest subway line, from Omotesando to Shibuya.",
+     "picture": "An 8-frame dissolve centred on 'Ginza' opens the real north-up map: OSM streets over GSI elevation tint with hillshade, centred about 35.6618 N, 139.7066 E, at about 2.2 m/px. On 'Ginza Line' an orange line starts to draw. The Omotesando dot pops upper right on its word. The line draws dashed (in tunnel) under Aoyama-dori toward the lower left, and the Shibuya dot pops on 'Shibuya' at the old terminus. A tiny inked figure token walks along the line as it draws, with soft footstep taps. Labels: 'Omotesando', 'Shibuya', small 'Aoyama-dori' and 'Miyamasu-zaka' tags, scale bar, north arrow, the caption 'today's streets' and '© OpenStreetMap contributors; elevation: GSI (地理院タイル)'. A source tag appears on 'oldest': 'Tokyo's oldest subway line: Railway Gazette'. No elevation numbers and no modern towers on the map."
+    },
+    {
+     "beat": "test",
+     "shot": "map-valley",
+     "at": 12.99,
+     "line": "Shibuya sits at the bottom of a valley, where two rivers meet.",
+     "picture": "The map tilts to a low perspective so the GSI relief rises; the vertical exaggeration is labelled. On 'valley' the stepped tint bands brighten: warm cream and ochre on the Aoyama plateau, cool green and teal on the Shibuya valley floor. The orange line turns solid where the tunnel ends on the Miyamasu-zaka slope. On 'two rivers meet' two thin blue river courses draw in and join at Shibuya. Use OSM lines only if OSM tags them; otherwise use two blue arrows down the valley floors. Source tag: 'Nikkenren, ACe 2015'. The token slides down the slope into the valley, lands with a bump and looks back up at the plateau."
+    },
+    {
+     "beat": "test",
+     "shot": "section-omotesando",
+     "at": 17.04,
+     "line": "At Omotesando station, the ground is 32.3 metres above sea level.",
+     "picture": "In camera, the map rotates edge-on into the locked side cross-section, settling by 'ground'. Shibuya is on the left and Omotesando on the right, the same order as the map. The terrain line follows the GSI profile: a long flat plateau on the right, a steep drop along Miyamasu-zaka, then a flat valley floor on the left. No GSI numbers are printed. A sea-level datum line labelled 'Sea level' sits at about 60% of frame height, above the caption band. Corner tags: 'Vertical scale exaggerated ×N' (state the factor) and 'Illustration'. The right-hand dot is labelled 'Omotesando station (Aoyama Rokuchome in 1938)'. On '32.3' a label pops beside that dot: 'Ground level at Omotesando station: 32.3 m above sea level · Norimono News'. The full-size stick figure stands on the plateau and plants a tall measuring staff, with a thunk on contact."
+    },
+    {
+     "beat": "test",
+     "shot": "section-shibuya",
+     "at": 20.74,
+     "line": "At Shibuya, just 14.7 metres.",
+     "picture": "Same locked frame. The figure rides the staff down the slope to the left with a skid whoosh and bumps to a stop at the Shibuya dot on 'Shibuya'. On '14.7' a label pops beside the left dot: 'Ground level at Shibuya station: 14.7 m'. Both elevation labels then stay up together at a fixed scale. The figure looks back up at the plateau, eyebrows raised."
+    },
+    {
+     "beat": "test",
+     "shot": "section-tunnel",
+     "at": 22.42,
+     "line": "Near Omotesando, the tunnel's only about 8 metres down.",
+     "picture": "Same frame. Under the right-hand plateau the ground cuts away to show the tunnel tube with the 1938 car inside, headlight on. Beside the tube: 'Tunnel: about 8 m below ground'. A track line runs from it, labelled 'Track (schematic)', with no height figures. The figure hops back up to the plateau, kneels over the tunnel and knocks twice on the ground. Each knock is heard on contact and sends dust puffs."
+    },
+    {
+     "beat": "test",
+     "shot": "section-drop",
+     "at": 25.45,
+     "line": "Keep heading for Shibuya, and watch the ground drop away,",
+     "picture": "The frame stays locked. On 'heading' the car rolls left along the schematic track, with rail-joint clicks. The figure strides along the surface above it. On 'drop away' the ground under the figure's feet falls down the Miyamasu-zaka slope: the figure windmills its arms and slides, and the widening gap between the ground line and the track is highlighted. Nothing on screen calls the track level or prints a computed height."
+    },
+    {
+     "beat": "test",
+     "shot": "portal-daylight",
+     "at": 28.82,
+     "line": "until the track is out in the open air.",
+     "picture": "After the short pause, the car reaches the point where the ground line crosses the track, and 'Tunnel ends' pops there. An 8-frame dissolve centred on 'air' moves to 3D: a high oblique view of a flat-topped concrete box portal in the hillside beside mid-slope Miyamasu-zaka, under a small road deck with a railing. The cream-green car bursts into sunshine onto an open cutting with a tall retaining wall, and a light flare crosses the lens. The figure, now on the road deck, double-takes as the car passes beneath. The tunnel rumble opens into open-air clatter. Label: 'Reconstruction · Miyamasu-zaka, 1938'. The line runs beside the road, not down the middle of it."
+    },
+    {
+     "beat": "test",
+     "shot": "viaduct-run",
+     "at": 32.15,
+     "line": "Out of the hillside, across the street, over the Yamanote Line, and straight into the third floor.",
+     "picture": "One continuous tracking move with the car, moving screen right to left (east to west). On 'hillside' it leaves the cutting onto a steel-girder viaduct on steel bents (no concrete arches). On 'street' the camera cranes up as the viaduct crosses the street below, labelled 'today's Meiji-dori'. The car passes through the 7-storey Toyoko department store at 3rd-floor level, labelled 'Toyoko department store'. On 'Yamanote Line' it crosses the JNR tracks while a period Yamanote train passes beneath; labels 'Yamanote Line' and a small 'Toyoko Line'. On 'third floor' it enters the east face of the four-storey Tamaden Building, labelled 'Tamaden Building · 3rd floor'. Sounds: girder drumming and joint clacks. The figure runs along the street below, then stops at the building. No Hikarie, Scramble Square, Tokyu Bunka Kaikan or 11-storey West Building."
+    },
+    {
+     "beat": "test",
+     "shot": "twelve-metres",
+     "at": 37.87,
+     "line": "About 12 metres above the street.",
+     "picture": "The camera settles into a side elevation of the viaduct end and the building. On '12 metres' a vertical dimension arrow draws from the street up to the 3rd-floor platform: 'Platform about 12 m above the street · Norimono News'. At street level the figure cranes its neck and counts the floors with a finger, one, two, three, with a soft tick on each floor line."
+    },
+    {
+     "beat": "payoff",
+     "shot": "section-answer",
+     "at": 39.89,
+     "line": "So the subway's on top because Shibuya's at the bottom.",
+     "picture": "An 8-frame dissolve on 'subway's' returns to the identical locked cross-section, with the 32.3 m and 14.7 m labels still up. The four-storey building is now drawn at the Shibuya end, with trams on the ground and 2nd floors and the schematic subway track coming in off the plateau at the 3rd floor. On 'top' the subway car glows on the 3rd floor. During the short pause the figure looks up, then down. On 'bottom' the valley floor under the building glows, and the figure taps a foot on it (tap on contact) and nods."
+    },
+    {
+     "beat": "payoff",
+     "shot": "platform-years",
+     "at": 43.56,
+     "line": "Trains pulled in up there from December 1938 until 27 December 2019.",
+     "picture": "A 10-frame dissolve on 'Trains' (a jump in place and time) goes inside the old 3rd-floor station, a reconstruction: two side platforms flanking two tracks, exposed steel roof trusses, globe lamps and a hanging clock. The cream-green 100-type car pulls in, with a brake squeal and a door thunk. A date card in the top third reads 'December 1938'. On 'until' a time-lapse starts: crowds blur, the clock hands spin, and by the end the car has become the lemon-yellow 1000 series. The card flips, with a flap click per step, to 'Last day: 27 December 2019 · Norimono News'. Each card stays up for at least 1.5 s. Corner tag: 'Reconstruction'."
+    },
+    {
+     "beat": "payoff",
+     "shot": "eighty-one",
+     "at": 47.6,
+     "line": "81 years.",
+     "picture": "A card reading '81 years' drops under the date card with a clunk. The platform empties. The figure, alone at the platform edge, gives a small wave as the lights switch off bank by bank, with a switch clack on each."
+    },
+    {
+     "beat": "payoff",
+     "shot": "map-move-east",
+     "at": 48.27,
+     "line": "A week later, the station reopened about 130 metres east,",
+     "picture": "On 'week' a wall calendar on the dark platform flips seven pages, with a flip sound on each, and lands on the card '3 January 2020'. A dissolve on 'station' opens a close north-up real map of Shibuya station: OSM, captioned 'today's streets', with attribution. It shows the old terminus dot west of the JR tracks and a new dot over Meiji-dori. On 'east' an arrow slides right, labelled 'about 130 m east · Railway Gazette'. The tiny figure token picks up the station marker, carries it east and sets it down with a thunk. Labels: 'JR Shibuya Station' and 'Meiji-dori'."
+    },
+    {
+     "beat": "payoff",
+     "shot": "new-station",
+     "at": 51.64,
+     "line": "still up in the air, right over the street.",
+     "picture": "An 8-frame dissolve on 'air' opens the 2020 station in 3D: one island platform under rows of white curving M-profile steel ribs, with pale grey panels and skylight strips, a grey floor with yellow tactile strips and Ginza-orange signs. A lemon-yellow 1000 series slides in, with a door-slide sound on contact. The camera cranes down past the platform edge to show Meiji-dori and the bus terminal below, with buses and an air-brake hiss. The figure walks to the edge and looks down at the street. Label: 'Ginza Line Shibuya station, from 3 January 2020'. No pedestrian deck over the roof. No platform-width figure is shown, so the two different 12 m figures stay apart."
+    },
+    {
+     "beat": "payoff",
+     "shot": "look-back",
+     "at": 54.67,
+     "line": "And Shibuya? Still at the bottom.",
+     "picture": "On 'Shibuya?' the figure turns from the street and looks east (screen right) back up toward the hill, with a head tilt. The Miyamasu-zaka slope rises behind and the viaduct runs up toward it. On 'bottom' the camera pulls back and up, still moving, until the painted valley reads: high ground rising behind on the right and the station low in the valley, with a faint ghost of the GSI tint. The figure gives a small grin and shrug. The cut comes about 0.4 s after 'bottom.' (about 57.1 s) and loops straight into frame 0's moving stack shot."
+    }
+   ],
+   "tagged": "[curious] One building, three railways, and the subway's on top? Trams on the ground floor. More trams on the second. [mischievously] Since when do subways take the stairs?\n\nFollow the Ginza Line, Tokyo's oldest subway line, from Omotesando to Shibuya. Shibuya sits at the bottom of a valley, where two rivers meet.\n\nAt Omotesando station, the ground is 32.3 metres above sea level. At Shibuya, just 14.7 metres.\n\n[thoughtful] Near Omotesando, the tunnel's only about 8 metres down. Keep heading for Shibuya, and watch the ground drop away, [short pause] until the track is out in the open air.\n\n[excited] Out of the hillside, across the street, over the Yamanote Line, and straight into the third floor. About 12 metres above the street.\n\nSo the subway's on top [short pause] because Shibuya's at the bottom.\n\n[warmly] Trains pulled in up there from December 1938 until 27 December 2019. 81 years.\n\nA week later, the station reopened about 130 metres east, still up in the air, right over the street.\n\n[mischievously] And Shibuya? Still at the bottom.",
+   "wordCount": 166,
+   "estSeconds": 57.1,
+   "notes": "The draft is 166 spoken words with 8 cues, and the Clyde checker passes: 'Narration matches. Recognized performance cues: 8'. Scratch copies are in /tmp/claude-0/s/115293782050/scratchpad/ginza-script/draft/ (narration-clean.txt and narration-tagged.txt; lines.py holds the timing calculation). Nothing was written inside gwyn-studio.\n\nTiming: voice from 0.2 s at 2.97 words/s, plus 0.3 s for each [short pause]. Speech ends at about 56.7 s and the cut at about 57.1 s (1713 frames). The hook question ends at about 3.2 s at story 1's pace; a livelier first line puts 'top?' just before 3 s. The hook runs to 6.6 s, about 0.6 s past the pitch's 6 s. The answer line starts the payoff at 39.9 s. If Joel reads at about 3.15 words/s the take comes to about 54 s; reaction holds can absorb that, or the tail can shorten. If the take runs long, cut 'Tokyo's oldest subway line,' first (4 words).\n\nNames said aloud: Ginza, Tokyo, Omotesando, Shibuya, Yamanote (five). Tamagawa, Tamaden, Toyoko, Miyamasu-zaka, Meiji-dori and Aoyama Rokuchome appear as labels only.\n\nSources by line:\n- Floors: Tokyu.\n- Oldest line: Railway Gazette, credited on screen.\n- Valley where two rivers meet: Nikkenren ACe.\n- 32.3 m, 14.7 m, about 8 m, open air and about 12 m: Norimono, credited on screen and labelled as ground level.\n- Route: Tokyu plan plus Norimono.\n- December 1938 to 27 December 2019, and 81 years: Norimono and MLIT.\n- 'A week later': 27 December 2019 to 3 January 2020 (RG, Norimono 92628).\n- About 130 m east, over the street: RG and MLIT.\n\ndoNotSay checks:\n- No 'rival' and no builder's name.\n- Nothing calls the track level and no line says it never climbs. The stairs line is a thought-bubble joke and claims nothing.\n- No motive involving shoppers.\n- No colour for the 1938 car is spoken. On screen it is cream over dark green with a silver roof, as the picture research confirmed.\n- The station's width is never mentioned, so the two different 12 m figures stay apart.\n- I dropped 'that same street' because I could not confirm the 1938 street was today's Meiji-dori.\n- The stack shot is not dated in the narration. On screen it is labelled 'by 1939', because the Tamagawa platform opened in 1939.\n\nScreen direction: east-to-west travel always runs right to left (map, section, viaduct). The move east goes right.\n\nMemory: I used the project note that the ten board stories are made one at a time in board order. Nothing new to save from this step."
+  }
+ ],
+ "merged": {
+  "title": "The Subway on the Third Floor",
+  "answerSentence": "The old Ginza Line terminus at Shibuya was on a third floor because Shibuya sits at the bottom of a valley. The ground at Omotesando is 32.3 m above sea level and at Shibuya 14.7 m (Norimono). Near Omotesando the tunnel is only about 8 m down, so heading for Shibuya the ground falls away beneath the track and the train comes out into the open air. A viaduct then carries it over Meiji-dori and the Yamanote Line into the third floor of the Tamaden Building, about 12 m above the street (Tokyu; Norimono). Trains pulled in there for 81 years, until 27 December 2019. Today's station is about 130 m east, over Meiji-dori, and still up in the air (Railway Gazette; MLIT).",
+  "throughline": "A subway train coming out of a hillside into sunlight and heading for a third floor looks like a mistake. A real map and a locked cross-section show why it isn't. Omotesando sits on the plateau, Shibuya at the bottom of a valley where two rivers meet, and a shallow tunnel heading downhill runs out of ground above it. The track ends up in the air, and a viaduct carries it into a building's third floor. After 81 years the station moved 130 m east and is still in the air. The station moved; the valley didn't.",
+  "recurringDetail": "The sunlit tunnel mouth in the Miyamasu-zaka hillside, together with the stick figure counting floors 1-2-3 with one finger. On frame 0 a subway in daylight reads as an oddity. The floor count comes back at 'straight into the third floor'. In the last shot the figure looks back east from the 2020 platform at that same hillside, now understood as the place where the ground falls away beneath the track. The loop then returns to the car bursting out of it. The spoken echo is 'out into the open air' answered by 'Still up in the air.'",
+  "scenes": [
+   {
+    "beat": "hook",
+    "shot": "hook-portal",
+    "at": 0.2,
+    "line": "Why is this subway train heading for the third floor?",
+    "picture": "Picture and sound running from frame 0 (rumble, rail clack, no silent hold). High oblique view from the south looking north along the line, slow lateral drift, east = screen right. Bright painted 1938 Shibuya, corner tag 'Reconstruction · 1938'. On the right, a Tokyo Rapid Railway 100-type car bursts out of a flat-topped concrete box portal into sunlight. Car: cream upper, dark green lower, silver roof, one roof-centre headlight, three front windows, three doors a side, no pole or pantograph. The portal is in the hillside beside mid-slope Miyamasu-zaka, about 30 m south of the roadway, under a small road deck with a railing. The car runs through the open cut with its tall retaining wall onto steel girders on steel bents. Ahead on the left: over the street, through the 7-storey Toyoko department store at 3rd-floor level, over the JNR tracks, to the plain 4-storey Tamaden Building (flat roof, piers, small windows). A desaturated city-tram silhouette in the street below. No Tamagawa car on any upper floor (December 1938). On 'subway train' the camera eases toward the car without a cut; on 'third floor' it settles on the buildings. The stick figure on the valley pavement (upper-middle band, clear of the bottom quarter) tilts his head up to follow the car and counts floors with one finger, 1-2-3, a soft tick per floor."
+   },
+   {
+    "beat": "hook",
+    "shot": "hook-locator",
+    "at": 3.04,
+    "line": "Shibuya, 1938.",
+    "picture": "The car booms across the girders above the figure, who turns his head with it (girder boom on contact). A card stamps into the upper third, 'Shibuya, Tokyo · December 1938', and holds about 1.9 s. Beside it, a small real north-up locator inset (OSM outlines over GSI tint, tag 'today's streets') with a dot labelled 'Shibuya'. This is the first-mention map for Shibuya."
+   },
+   {
+    "beat": "hook",
+    "shot": "stairs-gag",
+    "at": 4.85,
+    "line": "Since when do subways take the stairs?",
+    "picture": "Cut on 'subways', about 5 frames after the phrase starts, to the figure in MCU: head about 0.25 H, face centre about 0.4 H, clear of the caption band. He scratches his head. On 'stairs' a thought bubble pops in (soft tok), tagged 'Illustration'. Inside, the little cream-and-green car hops up a staircase one step at a time, a clunk on each step contact. He raises an eyebrow and shrugs. It plays as an obvious joke; nothing is confirmed or ruled out, and no later line answers it with 'it never climbed'."
+   },
+   {
+    "beat": "test",
+    "shot": "hint-ground",
+    "at": 6.95,
+    "line": "Hint: look at the ground.",
+    "picture": "On 'Hint' the bubble bursts (pip). On 'ground' the figure looks down at his feet and the camera tilts down with him. The pavement visibly slopes, his shoe skids (scuff) and he windmills his arms. The camera then rises straight up out of the street (whoosh). An 8-frame dissolve, centred about 5 frames after 'One stop back' begins, turns the painted view into the real map."
+   },
+   {
+    "beat": "test",
+    "shot": "map-omotesando",
+    "at": 8.69,
+    "line": "One stop back, Omotesando sits up on a plateau.",
+    "picture": "Real north-up map in portrait: OSM streets and stations over a stepped GSI elevation tint with soft hillshade, centred about 35.6618 N, 139.7066 E at about 2.2 m/px. Warm cream and ochre on high ground, cooling to teal on low ground. Tags: 'today's streets', '© OpenStreetMap contributors; elevation: GSI (地理院タイル)', scale bar, north arrow. No elevation numbers and no modern towers. On 'Omotesando' a station pin drops at upper right (thunk), labelled beside its own dot 'Omotesando (1938: Aoyama Rokuchome)'. On 'plateau' the warm band brightens. A tiny map-scale figure stands on the pin, hands on hips."
+   },
+   {
+    "beat": "test",
+    "shot": "map-shibuya",
+    "at": 11.84,
+    "line": "And Shibuya?",
+    "picture": "The tiny figure turns and peers down to the lower left. On 'Shibuya' a second pin drops at the old terminus (thunk), lower left but above the bottom quarter, labelled 'Shibuya'. The line draws from Omotesando toward Shibuya, dashed under Aoyama-dori to show the tunnel, with small tags 'Ginza Line' and 'Aoyama-dori'."
+   },
+   {
+    "beat": "test",
+    "shot": "map-valley",
+    "at": 12.9,
+    "line": "At the bottom of a valley, where two rivers meet.",
+    "picture": "On 'valley' the teal low ground around Shibuya glows and the hillshade sharpens the slope (tag 'Miyamasu-zaka'). The Ginza line turns solid where the tunnel ends on the slope. On 'rivers' two thin blue threads run down the two valley floors and join near Shibuya (soft trickle). Draw them from OSM if the culverted rivers are tagged; otherwise label them 'rivers (schematic)'. Source tag 'Nikkenren, ACe 2015'. The tiny figure slides on his seat down the slope to the Shibuya pin and bumps to a stop."
+   },
+   {
+    "beat": "test",
+    "shot": "map-tip",
+    "at": 16.03,
+    "line": "Now tip the map on its side.",
+    "picture": "The figure plants both hands on the map's south edge and pushes. On 'side' the map tips away (paper creak, then a thump) and the camera swings in one move to a locked side view looking north: Shibuya left, Omotesando right, the same order as on the map. The terrain follows the GSI profile: a long flat plateau on the right, the short steep Miyamasu-zaka drop, a flat valley floor on the left. A fixed sea-level datum line sits above the caption band. Tags, all in the upper 70% of the frame: 'sea level', 'vertical scale exaggerated ×N' (state the factor), 'track: schematic', 'profile: GSI elevation data'. No GSI numbers printed."
+   },
+   {
+    "beat": "test",
+    "shot": "section-omotesando",
+    "at": 17.88,
+    "line": "The ground at Omotesando: 32.3 metres above sea level.",
+    "picture": "The full-size figure stands on the plateau at right. On '32.3' he drops a measuring tape from the surface to the sea-level line (zip, then a clack at the bottom). Beside its dot: 'Ground level at Omotesando station: 32.3 m above sea level · Norimono News'."
+   },
+   {
+    "beat": "test",
+    "shot": "section-shibuya",
+    "at": 21.71,
+    "line": "At Shibuya, just 14.7 metres.",
+    "picture": "Same locked scale. On 'Shibuya' the left dot lights and a visibly shorter tape drops to the datum (clack): 'Ground level at Shibuya station: 14.7 m'. Both labels stay up together through the next line. At the plateau edge the figure leans over and slowly tilts his head down the drop. No difference or subtraction is printed."
+   },
+   {
+    "beat": "test",
+    "shot": "section-tunnel",
+    "at": 24.14,
+    "line": "Near Omotesando, the tunnel's only about 8 metres down.",
+    "picture": "On 'tunnel's' the ground under the plateau cuts away to show a tunnel tube just below the surface, with the 1938 car inside, headlight on. A bracket from surface to tunnel reads 'tunnel: about 8 m down'. On 'down' the figure stamps on the surface (thud) and the car below him rocks slightly."
+   },
+   {
+    "beat": "test",
+    "shot": "section-falls",
+    "at": 27.63,
+    "line": "Head for Shibuya, and the ground falls away beneath the track,",
+    "picture": "On 'Head' the car rolls left along the schematic track (joint clicks) while the figure walks above it on the surface; the camera trucks left at the same locked scale. On 'falls away' the ground line drops down the Miyamasu-zaka slope. The figure skids down on his heels (scrape), arms out, and a highlighted wedge opens between track and ground. Draw the schematic track as a plain line that is not dead level (a gentle rise toward Shibuya is fine), with no height label. Nothing on screen calls it level."
+   },
+   {
+    "beat": "test",
+    "shot": "section-air",
+    "at": 30.86,
+    "line": "until the train pops out into the open air.",
+    "picture": "On 'pops' the car bursts from the portal into blue sky inside the section (puff of air, rail clack). The tag 'tunnel ends' sits beside the point where the ground line drops below the track. At the foot of the slope the figure glances ahead, then double-takes straight up at the train overhead."
+   },
+   {
+    "beat": "test",
+    "shot": "viaduct-cross",
+    "at": 33.47,
+    "line": "A viaduct carries it over Meiji-dori and the Yamanote Line,",
+    "picture": "8-frame dissolve centred on 'viaduct' back into the painted 1938 reconstruction, from the frame-0 side but lower and closer, with the train still moving right to left. The car rumbles along steel girders on steel bents (no concrete arches). It passes over the street (label 'today's Meiji-dori', a tram silhouette below) and through the Toyoko department store at 3rd-floor level (label 'Toyoko department store'). On 'Yamanote' it crosses the JNR tracks as a period Yamanote train passes underneath (labels 'Yamanote Line' and a small 'Toyoko Line'). The figure in the street ducks as the car booms overhead. Corner tag 'Reconstruction · 1938'."
+   },
+   {
+    "beat": "test",
+    "shot": "third-floor",
+    "at": 36.76,
+    "line": "straight into the third floor.",
+    "picture": "The car rolls into the east face of the 4-storey Tamaden Building at 3rd-floor level, under the closed-in 4th-floor shell, and stops with a brake squeal. A vertical arrow runs from street to platform: 'platform about 12 m above the street · Norimono News'. Calling back the hook, the figure counts floors with one finger, 1-2-3, with a tick on each, and nods."
+   },
+   {
+    "beat": "payoff",
+    "shot": "building-three",
+    "at": 38.32,
+    "line": "One building, three railways:",
+    "picture": "Cut on 'building' to a cutaway of the 4-storey Tamaden Building. The front wall slides off (scrape) to show the plain light block with piers and small windows, and the 4th-floor shell over the subway floor. Floor tags '1F', '2F', '3F' run up the left edge; corner tag 'Reconstruction'. On 'three' the figure holds up three fingers."
+   },
+   {
+    "beat": "payoff",
+    "shot": "building-floors",
+    "at": 39.99,
+    "line": "trams at street level, another line on the second floor, the subway on the third.",
+    "picture": "Each floor lights on its word. 'trams': a desaturated two-tone city-tram silhouette with a trolley pole slides into the street-level bay (bell). 'another line': a Tamagawa Line car silhouette rolls into 2F from the west, labelled 'Tamagawa Line · from 1939'. 'subway': the cream-and-green car sits on 3F, having entered from the east. The figure's finger climbs floor by floor and ends pointing up at 3F. No tram colours are asserted."
+   },
+   {
+    "beat": "payoff",
+    "shot": "platform-years",
+    "at": 44.68,
+    "line": "Trains pulled in up there for 81 years,",
+    "picture": "10-frame dissolve on 'Trains' to the old 3rd-floor station, a reconstruction: two side platforms flanking two tracks, exposed steel roof trusses, globe lamps, a hanging clock. On 'pulled in' the cream-and-green car arrives (brake squeal) and a flip counter in the upper third starts rolling from 1938. Time-lapse: generic stick crowds blur and the clock hands spin. Middle-era trains are neutral blurs and the last ones are the lemon-yellow 1000 series. A quick exterior insert shows the 4-storey block growing into the tall, pale 11-storey West Building (from 1954). The figure stands in the middle, head turning with the trains. On '81' a card reads '81 years'."
+   },
+   {
+    "beat": "payoff",
+    "shot": "platform-last",
+    "at": 46.99,
+    "line": "until 27 December 2019.",
+    "picture": "The counter lands with a clunk on '27 December 2019 · last day of service · Norimono News' and holds at least 1.5 s. The last lemon-yellow 1000 series pulls out and the platform lights switch off bank by bank (click, click). The figure gives a small wave."
+   },
+   {
+    "beat": "payoff",
+    "shot": "station-east",
+    "at": 49.37,
+    "line": "Today's Ginza Line station sits about 130 metres east, right over Meiji-dori.",
+    "picture": "Dissolve centred on 'station' to a close real north-up map of Shibuya station (OSM, tag 'today's streets', attribution). The old terminus dot sits west of the JR tracks, labelled 'old station'. On 'east' the dot slides right with a bracket 'about 130 m east · Railway Gazette'. On 'Meiji-dori' the road label appears and the dot lands over it (thunk). The map then lifts in camera into the 3D present-day station on its viaduct over Meiji-dori and the bus terminal. White M-profile roof ribs pop up one by one, and a card reads 'new station from 3 January 2020'. No pedestrian deck over the roof."
+   },
+   {
+    "beat": "payoff",
+    "shot": "platform-air",
+    "at": 54.16,
+    "line": "Still up in the air.",
+    "picture": "Inside the new station: one island platform under white curving ribs, pale grey panels with skylight strips, a grey floor with yellow tactile strips, Ginza-orange signs. A lemon-yellow 1000 series glides in (door slide). The figure walks to the railing at the platform end and looks down. The camera tilts past him to buses and traffic on Meiji-dori far below (air-brake hiss). No platform-width figure on screen, so the two 12 m figures never meet."
+   },
+   {
+    "beat": "payoff",
+    "shot": "moved",
+    "at": 55.6,
+    "line": "The station moved.",
+    "picture": "The figure glances left (west) toward the old site. A dotted outline of the old station flickers there, tagged 'old station, 1938–2019'. He shrugs."
+   },
+   {
+    "beat": "payoff",
+    "shot": "valley-end",
+    "at": 57.05,
+    "line": "The valley didn't.",
+    "picture": "He turns right (east) and looks up at the hill. The viaduct runs back up toward the tunnel mouth in the Miyamasu-zaka hillside, and a thin chalk line of the GSI terrain profile traces the slope over the view. Hold on his look, then cut about 0.4 s after 'didn't' (about 58.2 s). The loop lands on frame 0, where the 1938 car bursts out of that same hillside into sunlight."
+   }
+  ],
+  "tagged": "[curious] Why is this subway train heading for the third floor? Shibuya, 1938.\n\n[mischievously] Since when do subways take the stairs?\n\nHint: look at the ground.\n\nOne stop back, Omotesando sits up on a plateau. And Shibuya? At the bottom of a valley, where two rivers meet.\n\nNow tip the map on its side. The ground at Omotesando: 32.3 metres above sea level. [surprised] At Shibuya, just 14.7 metres.\n\nNear Omotesando, the tunnel's only about 8 metres down. Head for Shibuya, and the ground falls away beneath the track, [excited] until the train pops out into the open air.\n\nA viaduct carries it over Meiji-dori and the Yamanote Line, straight into the third floor.\n\nOne building, three railways: trams at street level, another line on the second floor, the subway on the third.\n\n[softly] Trains pulled in up there for 81 years, until 27 December 2019.\n\nToday's Ginza Line station sits about 130 metres east, right over Meiji-dori. Still up in the air.\n\n[warmly] The station moved. [short pause] The valley didn't.",
+  "wordCount": 164,
+  "estSeconds": 58.2,
+  "voiceDirection": "Joel, off-camera, third person, conversational, bright and curious. Read a little quicker and livelier than story 1: about 3.1 words per second overall, with sentence gaps nearer 0.35 s than 0.43 s and comma breaths short. Land the opening question by about 2.5 s with a real upward lift. Play the stairs line as a dry aside, not a gag voice. Give each number its full, even weight: 'thirty-two point three metres', 'fourteen point seven metres', 'about eight metres', 'eighty-one years', 'twenty-seventh December, twenty nineteen', 'a hundred and thirty metres'. Add no words. Speak the Japanese names plainly and evenly stressed. 'The station moved.' and 'The valley didn't.' are two separate beats with a small breath between them. Finish cleanly on 'didn't' with no trailing breath: the film cuts 0.4 s later and loops. No character voices and no quotations.",
+  "performanceArc": "0-6 s: curious and quick on the question, then a dry, mischievous aside on the stairs. 7-16 s: matter-of-fact on the clue and the map, with a light lift on 'And Shibuya?'. 16-27 s: steady and deliberate through the numbers, with a small, genuine surprise on 'just 14.7 metres'. 27-38 s: building momentum down the slope, a lift on 'until the train pops out into the open air', then brisk through the viaduct to 'straight into the third floor'. 38-44 s: counting the three floors with a smile. 44-49 s: softer and a little nostalgic on the 81 years and the last day. 49-56 s: plain present tense for today's station, with a light smile on 'Still up in the air.' 56-58 s: warm and resolved, two short beats, ending on the valley.",
+  "pronunciations": [
+   {
+    "word": "Shibuya",
+    "guidance": "shee-boo-yah: three even syllables, no strong stress"
+   },
+   {
+    "word": "Omotesando",
+    "guidance": "oh-moh-teh-sahn-doh: five even syllables; not 'omo-TEES-ando'"
+   },
+   {
+    "word": "Meiji-dori",
+    "guidance": "may-jee doh-ree"
+   },
+   {
+    "word": "Yamanote",
+    "guidance": "yah-mah-noh-teh: four syllables; never 'yama-note'"
+   },
+   {
+    "word": "Ginza",
+    "guidance": "geen-zah, hard g"
+   },
+   {
+    "word": "plateau",
+    "guidance": "PLAT-oh"
+   },
+   {
+    "word": "32.3",
+    "guidance": "thirty-two point three"
+   },
+   {
+    "word": "14.7",
+    "guidance": "fourteen point seven"
+   },
+   {
+    "word": "1938",
+    "guidance": "nineteen thirty-eight"
+   },
+   {
+    "word": "27 December 2019",
+    "guidance": "twenty-seventh December, twenty nineteen (add no words)"
+   },
+   {
+    "word": "130",
+    "guidance": "a hundred and thirty"
+   },
+   {
+    "word": "81",
+    "guidance": "eighty-one"
+   }
+  ],
+  "judging": "SCORES, 1-5, in this order: factual safety / reads aloud / muted viewer and listener reach the same answer / ending and loop / visual density and reactions / fit to 55-59 s and 158-172 words / cue placement. Runtimes come from draft 1's timing model (it reproduces story 1's measured 61.23 s span), which I ran on all three drafts.\n- Draft 1, 'first guess': 4/4/4/5/5/5/5 = 32. Strengths: it follows the board's opening image (a sunlit portal, the train heading upstairs), uses 'Ginza Line' only for today's station, and has the best ending ('The station moved. The valley didn't.'). 163 words, about 58.3 s. Weaknesses: 'To drop off shoppers?' poses the doNotSay motive and nothing ever answers it. 'To skip the traffic?' is half true, since the viaduct does cross traffic. 'The next stop, Omotesando' gets the direction wrong: the hook train is arriving from Omotesando. '14.7.' has no unit for listeners. 'Tip it on its side' leaves 'it' unclear. Two sentences chain 'and... and'.\n- Draft 2, 'the ground fell away': 4/3/4/4/4/5/3 = 27. Its loop wording is good ('ends up in the air' leading into 'end on a third floor'), and it has a clean viaduct sentence. But 'so the line still ends up in the air' claims a cause for the 2020 station that no source gives. 'and another railway on the second floor' is an ellipsis that trips the ear. 'you're looking up at it' switches to second person. 'still... still' repeats. The street-level tease spends 7 words restating 'still in the air'. [excited] sits on an instruction ('Turn it on its side'). There is no first guess. 167 words, about 56 s.\n- Draft 3, 'three railways': 4/4/4/4/4/4/4 = 28. It has the best clean gag ('Since when do subways take the stairs?') and the clearer verb 'pulled in'. But it opens on the cutaway, so the board's sunlit-portal return detail is lost. 'So the subway's on top because Shibuya's at the bottom' restates the explanation, and 'on top' is loose because a 4th-floor shell sat over the subway. 'Ginza Line, Tokyo's oldest subway line' repeats 'line'. 'street' comes three times near the end. About 58.8 s with its two pauses, and the hook runs to 6.6 s.\nBASE: Draft 1.\nGRAFTS: The stairs gag from draft 3 replaces the shoppers and traffic guesses: it claims nothing and hands straight to 'Hint: look at the ground'. 'Trains pulled in up there' from draft 3 replaces 'stopped', which could mean 'stopped running'. '14.7 metres' (drafts 2 and 3) adds the unit. Draft 2's sentence shape 'A viaduct carries it over... straight into the third floor' lets the cut land on 'viaduct' at the start of the phrase and echoes the hook.\nEDITOR FIXES: 'One stop back' replaces 'The next stop'. 'Now tip the map on its side' makes the action clear to listeners. 'until the train pops out' removes the double 'and' and keeps the 'open air' / 'Still up in the air' echo.\nCUT: both draft 1 guesses, plus the other drafts' repeating lines (draft 3's 'So the subway's on top...', draft 2's 'Down to street level at last? Nope' and 'Shibuya's still at the bottom of its valley').\nFINAL SCRIPT: 164 words. The Clyde checker passes ('Narration matches. Recognized performance cues: 7'; curious, mischievously, surprised, excited, softly, warmly, short pause; no stacked or dangling cues). Five Japanese names are spoken: Shibuya, Omotesando, Meiji-dori, Yamanote, Ginza. 'Tokyo' is never spoken; Miyamasu-zaka, Aoyama-dori, Tamaden, Toyoko and Tamagawa appear as labels only. Estimated voice 0.2-57.8 s, cut at about 58.2 s (about 1746 frames). Beats: hook 0-6.4 s, with the question complete at about 2.5 s; test 6.9-37.9 s; payoff 38.3-58.2 s.\nSOURCES BY LINE: 1938 (MLIT: 20 Dec 1938). Valley and two rivers (Nikkenren ACe p.38). 32.3 m, 14.7 m, about 8 m down, 'pops out into the open air', crossing Meiji-dori and the JR tracks, platform about 12 m above the street, 81 years to 27 December 2019 (Norimono 92325, confirmed by Norimono 92628). The viaduct over the Yamanote and Toyoko lines and the three floors (Tokyu); the 2nd floor is labelled 'from 1939'. About 130 m east, over Meiji-dori, still elevated (Railway Gazette and the MLIT i-Construction file). New station on 3 January 2020 (RG; Norimono 92628).\ndoNotSay: none of these appear: 'rival', a builder's name, Tokyo Metro, an uncredited superlative, 'level' or 'same height', a computed height, 'department store' for 1938, yellow 1938 cars, 28 December, any motive involving shoppers.\nREVIEWER WATCH-POINTS: 'plateau' is a gloss from Nikkenren's Musashino plateau plus the flat GSI profile; swap in 'high ground' for a strict reading. 'Meiji-dori' is spoken over the 1938 picture, so keep the 'today's Meiji-dori' label. The stairs gag must never be answered with 'it never climbed', so draw the schematic track not dead level. If the take runs long, cut 'Now' and 'right' first, then 'Hint:'.\nTITLE: 'The Subway on the Third Floor' (29 characters).\nFILES (scratch only; nothing written in gwyn-studio): /tmp/claude-0/s/115293782050/scratchpad/ginza-script/edit/narration-clean.txt, /tmp/claude-0/s/115293782050/scratchpad/ginza-script/edit/narration-tagged.txt, /tmp/claude-0/s/115293782050/scratchpad/ginza-script/edit/final_lines.json, /tmp/claude-0/s/115293782050/scratchpad/ginza-script/edit/est2.py (the timing model, with number expansion fixed for tokens that end in punctuation).\nMEMORY: I saw only the memory index line (the user wants the ten board stories made one at a time). I did not open the note, nothing in the script comes from memory, and nothing new needs saving from this step."
+ },
+ "facts": {
+  "claims": [
+   {
+    "n": 1,
+    "text": "\"Shibuya, 1938.\" The scene is dated to 1938, and the card reads 'Shibuya, Tokyo · December 1938'. Claim: the line reached Shibuya in December 1938.",
+    "verdict": "supported",
+    "sources": [
+     "https://www.mlit.go.jp/common/001000724.pdf",
+     "https://www.tokyu.co.jp/history/chapter01_3_2/",
+     "https://trafficnews.jp/post/92325/",
+     "https://www.railwaygazette.com/metro/shibuya-station-shift-sorted/55471.article"
+    ],
+    "passage": "MLIT p.1: 「東京高速鉄道㈱ 銀座線 表参道・渋谷 1.1 １３．１２．２０」. Tokyu 1-3-2-3: 「1938年11月18日に最初の開業区間である青山六丁目（現、表参道）～虎ノ門間が開業し、翌月には渋谷まで乗り入れた。」 Norimono 92325 p.1: 「1938（昭和13）年12月に開業し、…」. RG: 'the old station dating from December 1938'.",
+    "limits": "The exact day, 20 Dec 1938 (Showa 13), comes only from the MLIT table. Any shot dated December 1938 has to show the line after 20 Dec, with no Tamagawa car on the 2nd floor (see claim 18).",
+    "fix": "None.",
+    "shots": [
+     "hook-portal",
+     "hook-locator",
+     "viaduct-cross"
+    ]
+   },
+   {
+    "n": 2,
+    "text": "\"One stop back, Omotesando\". Omotesando is the stop before Shibuya; the map label reads 'Omotesando (1938: Aoyama Rokuchome)'.",
+    "verdict": "supported",
+    "sources": [
+     "https://trafficnews.jp/post/92325/",
+     "https://www.tokyu.co.jp/history/chapter01_3_2/",
+     "https://www.mlit.go.jp/common/001000724.pdf"
+    ],
+    "passage": "Norimono 92325 p.1: 「ひとつ手前の表参道駅は地下なのに、渋谷駅では地上12mのホームに到着するのはなぜなのでしょうか。」 and 「隣り合う表参道と渋谷の標高を比較すると…」. Tokyu: 「青山六丁目（現、表参道）」. MLIT: 表参道・渋谷 1.1 km, opened 13.12.20.",
+    "limits": "In 1938 the station was called Aoyama Rokuchome, and the label already covers that. Norimono 92325 was read through WebFetch today because curl got a Cloudflare 403.",
+    "fix": "None.",
+    "shots": [
+     "map-omotesando"
+    ]
+   },
+   {
+    "n": 3,
+    "text": "\"Omotesando sits up on a plateau.\"",
+    "verdict": "overreach",
+    "sources": [
+     "https://www.nikkenren.com/publication/ACe/ce/ace1508/pdf/ACe1508-38-43.pdf",
+     "https://www.kensetsu.metro.tokyo.lg.jp/content/000060264.pdf",
+     "https://trafficnews.jp/post/92325/"
+    ],
+    "passage": "ACe p.38: 「東京・渋谷は武蔵野台地を侵食して走る宇田川と渋谷川の合流地点に形成された、文字通り谷底の街だ。」 Tokyo Metropolitan Government (都土木技術支援・人材育成センター年報 2022): 「渋谷川・古川は、淀橋台地の中を流れる河川である。」 Norimono gives only 表参道駅 海抜32.3m against 渋谷 14.7m. On Norimono p.1, 台地, 青山 and 高台 do not appear.",
+    "limits": "The sources say the Shibuya valley is cut into the Musashino (Yodobashi) plateau, and that Omotesando's ground is about 17.6 m higher. None of the pages I read says Omotesando itself stands on a plateau. The flat 33-34 m GSI profile fits the idea, but it is our own inference.",
+    "fix": "\"One stop back, Omotesando sits up on high ground.\" If 'plateau' is kept, note in the source log that it is an inference from ACe and TMG.",
+    "shots": [
+     "map-omotesando"
+    ]
+   },
+   {
+    "n": 4,
+    "text": "\"And Shibuya? At the bottom of a valley\"",
+    "verdict": "supported",
+    "sources": [
+     "https://www.nikkenren.com/publication/ACe/ce/ace1508/pdf/ACe1508-38-43.pdf",
+     "https://www.ur-net.go.jp/toshisaisei/press/lrmhph000001i6l5-att/lrmhph000001i6m1.pdf"
+    ],
+    "passage": "ACe p.38: 「…文字通り谷底の街だ。谷の底には人が集まる。」 Tokyu/UR release of 2020-08-19, p.1: 「渋谷駅周辺は、すり鉢状の地形であるため、降雨時の雨水が溜まりやすいという課題がありました。」",
+    "limits": "This is present tense and still true.",
+    "fix": "None.",
+    "shots": [
+     "map-shibuya",
+     "map-valley",
+     "valley-end"
+    ]
+   },
+   {
+    "n": 5,
+    "text": "\"where two rivers meet\"",
+    "verdict": "supported",
+    "sources": [
+     "https://www.nikkenren.com/publication/ACe/ce/ace1508/pdf/ACe1508-38-43.pdf"
+    ],
+    "passage": "ACe p.38: 「宇田川と渋谷川の合流地点に形成された」. ACe p.39 caption: 「既存の渋谷川を導流するカルバートもほぼ完成していた。」",
+    "limits": "The confluence is real, but near the station the rivers now run largely in culverts (ACe p.39). The spoken line is fine. The picture should not draw them as open streams on the 'today's streets' map (see pictureIssues).",
+    "fix": "None to narration. Add the 'Nikkenren, ACe 2015' tag as planned.",
+    "shots": [
+     "map-valley"
+    ]
+   },
+   {
+    "n": 6,
+    "text": "\"The ground at Omotesando: 32.3 metres above sea level.\" On screen: 'Ground level at Omotesando station: 32.3 m above sea level · Norimono News'.",
+    "verdict": "supported",
+    "sources": [
+     "https://trafficnews.jp/post/92325/"
+    ],
+    "passage": "Norimono 92325 p.1: 「隣り合う表参道と渋谷の標高を比較すると、表参道駅が海抜32.3mなのに対し、渋谷駅は海抜14.7m。渋谷の方が、土地が15m以上も低いことが分かります。」",
+    "limits": "This rests on one secondary source (Norimono; the author is a former Tokyo Metro PR officer). 土地 shows the figure means ground or site height. A GSI DEM check reads about 33.6 m, so the source credit has to stay on screen.",
+    "fix": "None.",
+    "shots": [
+     "section-omotesando"
+    ]
+   },
+   {
+    "n": 7,
+    "text": "\"At Shibuya, just 14.7 metres.\" On screen: 'Ground level at Shibuya station: 14.7 m'.",
+    "verdict": "supported",
+    "sources": [
+     "https://trafficnews.jp/post/92325/"
+    ],
+    "passage": "Norimono 92325 p.1: 「…渋谷駅は海抜14.7m。渋谷の方が、土地が15m以上も低いことが分かります。」",
+    "limits": "Same single source as claim 6. No difference should be printed. The script already avoids this.",
+    "fix": "None.",
+    "shots": [
+     "section-shibuya"
+    ]
+   },
+   {
+    "n": 8,
+    "text": "\"Near Omotesando, the tunnel's only about 8 metres down.\"",
+    "verdict": "supported",
+    "sources": [
+     "https://trafficnews.jp/post/92325/"
+    ],
+    "passage": "Norimono 92325 p.1: 「表参道付近のトンネルは地下8mですから、そのまま渋谷方面に向かえば、自然と空中に飛び出てしまうというわけです。」",
+    "limits": "Norimono does not say whether 8 m is measured to the rail or to the tunnel crown. 'About' covers that. Never turn it into a track height.",
+    "fix": "None.",
+    "shots": [
+     "section-tunnel"
+    ]
+   },
+   {
+    "n": 9,
+    "text": "\"Head for Shibuya, and the ground falls away beneath the track,\"",
+    "verdict": "supported",
+    "sources": [
+     "https://trafficnews.jp/post/92325/",
+     "https://www.tokyu.co.jp/history/chapter01_3_2/"
+    ],
+    "passage": "Norimono p.1: 「渋谷の方が、土地が15m以上も低い」 and 「そのまま渋谷方面に向かえば、自然と空中に飛び出てしまう」. Tokyu (plan): 「東京高速鉄道は宮益坂の中腹から地上に出て、…」",
+    "limits": "This paraphrases Norimono's explanation. Nothing in it claims the track is level or never climbed. The picture must not settle the track's gradient either way (see pictureIssues on section-falls and valley-end).",
+    "fix": "None.",
+    "shots": [
+     "section-falls"
+    ]
+   },
+   {
+    "n": 10,
+    "text": "\"until the train pops out into the open air.\"",
+    "verdict": "supported",
+    "sources": [
+     "https://trafficnews.jp/post/92325/",
+     "https://www.tokyu.co.jp/history/chapter01_3_2/"
+    ],
+    "passage": "Norimono p.1: 「…自然と空中に飛び出てしまうというわけです。」 and 「地上に飛び出た線路は高さをいかし、…」. Tokyu photo caption: 「東京高速鉄道100形電車 渋谷駅付近（1938年）」 (the car leaving the tunnel mouth).",
+    "limits": "Norimono's 空中 ('into mid-air') is its own explanatory framing. The real exit is a portal into an open cut before the viaduct, and the picture already shows this.",
+    "fix": "None.",
+    "shots": [
+     "section-air",
+     "hook-portal"
+    ]
+   },
+   {
+    "n": 11,
+    "text": "\"A viaduct carries it over Meiji-dori\"",
+    "verdict": "supported",
+    "sources": [
+     "https://trafficnews.jp/post/92325/",
+     "https://www.tokyu.co.jp/history/chapter01_3_2/",
+     "https://ja.wikipedia.org/wiki/明治通り_(東京都)"
+    ],
+    "passage": "Norimono p.1: 「地上に飛び出た線路は高さをいかし、そのまま明治通りとJRの線路を乗り越え、東急百貨店東横店西館3階に設けられたホームに到着します。」 and 「この立体構造は、基本的には81年前の開業時から変わっていません。」 Tokyu: 「高架で東横線と山手線を越えて…」. Wikipedia (pointer only): the road from near Shibuya station to Jingumae was finished in 1928 (1928年（昭和3年）に完成).",
+    "limits": "'Meiji-dori' is the road's later popular name, and the date it was given was not found. The road itself seems to have existed in 1938, but only a pointer source says so. The line is spoken over the 1938 picture, so keep the 'today's Meiji-dori' label.",
+    "fix": "None. Keep the label 'today's Meiji-dori'.",
+    "shots": [
+     "viaduct-cross"
+    ]
+   },
+   {
+    "n": 12,
+    "text": "\"...and the Yamanote Line,\"",
+    "verdict": "supported",
+    "sources": [
+     "https://www.tokyu.co.jp/history/chapter01_3_2/",
+     "https://trafficnews.jp/post/92325/",
+     "https://www.kajima.co.jp/gallery/kiseki/kiseki56/index-j.html"
+    ],
+    "passage": "Tokyu 1-3-2-2: 「東京高速鉄道は宮益坂の中腹から地上に出て、高架で東横線と山手線を越えて道玄坂の車庫に至る計画で、…」 Norimono p.1: 「明治通りとJRの線路を乗り越え」. Kajima (quoting the 1937 鹿島組月報): 「高速度鉄道、東横電鐵、省線、玉電、帝都電鉄、市電の6電車線突入する3階まで」.",
+    "limits": "Tokyu describes the plan and Norimono describes the built line ('basically unchanged'). In 1938 the Yamanote Line was a Ministry of Railways line (省線). 'JNR' (1949) must not appear on screen in 1938 shots.",
+    "fix": "None to narration.",
+    "shots": [
+     "viaduct-cross"
+    ]
+   },
+   {
+    "n": 13,
+    "text": "\"straight into the third floor.\" The train enters a building's third floor.",
+    "verdict": "supported",
+    "sources": [
+     "https://www.tokyu.co.jp/history/chapter01_3_2/",
+     "https://trafficnews.jp/post/92325/3/",
+     "https://www.kajima.co.jp/gallery/kiseki/kiseki56/index-j.html"
+    ],
+    "passage": "Tokyu: 「こうして玉電ビルは3階に地下鉄、2階に玉川線の駅を設け、1階に市電を取り込んで、…」 Norimono p.3: 「その2階に玉川電気鉄道の渋谷駅、3階に東京高速鉄道の渋谷駅が入り」. Kajima: 「ビルの中腹に地下鉄の電車が吸い込まれていく様子は人々の度肝を抜いた。」 and the 2013 caption 「東急百貨店西館3階に吸い込まれる地下鉄銀座線」.",
+    "limits": "No narrowing needed.",
+    "fix": "None.",
+    "shots": [
+     "third-floor",
+     "hook-portal"
+    ]
+   },
+   {
+    "n": 14,
+    "text": "On-screen arrow: 'platform about 12 m above the street · Norimono News'.",
+    "verdict": "supported",
+    "sources": [
+     "https://trafficnews.jp/post/92325/"
+    ],
+    "passage": "Norimono p.1: 「渋谷駅では地上12mのホームに到着するのはなぜなのでしょうか。」",
+    "limits": "Norimono's 地上12m means 12 m above ground, so 'above the street' is a fair gloss. Keep it apart from the 12 m width of the new island platform. The script already does.",
+    "fix": "None.",
+    "shots": [
+     "third-floor"
+    ]
+   },
+   {
+    "n": 15,
+    "text": "Implied cause, from the hook question plus 'Hint: look at the ground': the valley is why the train arrives at a third floor. The answerSentence states it as 'The old Ginza Line terminus at Shibuya was on a third floor because Shibuya sits at the bottom of a valley.'",
+    "verdict": "overreach",
+    "sources": [
+     "https://trafficnews.jp/post/92325/",
+     "https://trafficnews.jp/post/92325/2/"
+    ],
+    "passage": "Norimono p.1 explains the height by terrain: 「銀座線渋谷駅のひとつ目の謎は、地下鉄でありながら地上に駅があることです。…その答えは、渋谷駅周辺の地形から見えてきます。」 and 「地上に飛び出た線路は高さをいかし、…西館3階に設けられたホームに到着します。」 Norimono p.2 treats the building as a separate, deliberate choice: 「ふたつ目の謎は、…銀座線のホームが、東急百貨店のなかにあることです。」, 「東京横浜電鉄は、地下鉄ホームと駅ビルと一体化させて、渋谷をさらに発展させたいと考えていました。」 and 「そこで、渋谷駅西口に計画されていた駅ビルのなかにホームを設置することにしました。」",
+    "limits": "The spoken narration follows Norimono's own chain (pops out, uses its height, over Meiji-dori and the JR tracks to the 3rd floor), so it is acceptable. Only the answerSentence turns the terrain into the reason the station was inside a building's third floor. Norimono says that was Toyoko's business choice. No shoppers motive is stated anywhere, and none should be added.",
+    "fix": "answerSentence: \"The old Ginza Line terminus at Shibuya sat up at third-floor height, about 12 m above the street, because Shibuya sits at the bottom of a valley.\" Narration needs no change.",
+    "shots": [
+     "hook-portal",
+     "hint-ground",
+     "third-floor"
+    ]
+   },
+   {
+    "n": 16,
+    "text": "\"One building, three railways:\"",
+    "verdict": "supported",
+    "sources": [
+     "https://www.tokyu.co.jp/history/chapter01_3_2/"
+    ],
+    "passage": "Tokyu: 「こうして玉電ビルは3階に地下鉄、2階に玉川線の駅を設け、1階に市電を取り込んで、東横線と山手線さらには帝都電鉄（現、京王井の頭線）に連絡する「ユニオン・ステーション（総合駅）」（営業報告書より）となったのである。」",
+    "limits": "Counting the city tram as a 'railway' is a loose but fair use of the word.",
+    "fix": "None.",
+    "shots": [
+     "building-three"
+    ]
+   },
+   {
+    "n": 17,
+    "text": "\"trams at street level,\"",
+    "verdict": "supported",
+    "sources": [
+     "https://www.tokyu.co.jp/history/chapter01_3_2/"
+    ],
+    "passage": "Tokyu: 「1階に市電を取り込んで」",
+    "limits": "No page I read dates the city tram's ground-floor stop, and the tram's 1930s colours are unverified. Keep it undated and desaturated, as the picture plans.",
+    "fix": "None.",
+    "shots": [
+     "building-floors"
+    ]
+   },
+   {
+    "n": 18,
+    "text": "\"another line on the second floor,\" (the Tamagawa Line), with the label 'Tamagawa Line · from 1939'.",
+    "verdict": "supported",
+    "sources": [
+     "https://www.tokyu.co.jp/history/chapter01_3_2/",
+     "https://trafficnews.jp/post/92325/3/",
+     "https://www.tetsudo.com/report/277/"
+    ],
+    "passage": "Tokyu: 「2階に玉川線の駅を設け」. Norimono p.3: 「その2階に玉川電気鉄道の渋谷駅…が入り」. tetsudo.com: 「玉電ビルとして1938年に竣工し、翌1939年に玉川線のりばが2階に開設されました。」",
+    "limits": "The narration comes straight after '...1938' scenes but is not itself dated. The Tamagawa platform opened in 1939, so the 'from 1939' label is required.",
+    "fix": "None. Keep the 'from 1939' label.",
+    "shots": [
+     "building-floors"
+    ]
+   },
+   {
+    "n": 19,
+    "text": "\"the subway on the third.\"",
+    "verdict": "supported",
+    "sources": [
+     "https://www.tokyu.co.jp/history/chapter01_3_2/",
+     "https://trafficnews.jp/post/92325/3/"
+    ],
+    "passage": "Tokyu: 「3階に地下鉄」. Norimono p.3: 「3階に東京高速鉄道の渋谷駅が入り」.",
+    "limits": "No narrowing needed.",
+    "fix": "None.",
+    "shots": [
+     "building-floors"
+    ]
+   },
+   {
+    "n": 20,
+    "text": "Pictured building heights: the Tamaden Building at 4 storeys in 1938, and the Toyoko department store at 7 storeys (labelled 'Toyoko department store').",
+    "verdict": "supported",
+    "sources": [
+     "https://www.tokyu.co.jp/history/chapter01_3_2/",
+     "https://trafficnews.jp/post/92325/3/",
+     "https://www.kajima.co.jp/gallery/kiseki/kiseki56/index-j.html"
+    ],
+    "passage": "Tokyu: 「当初7階建てで計画された玉電ビルは4階建てで留め置かれることとなった」 and photo caption 「1937年ごろの東横百貨店と4階まで建設された玉電ビル」. Norimono p.3: 「工事は4階でストップ。」 Kajima: 「渋谷川を跨いで地下1階地上7階の東横百貨店本館を新築し」 (opened 1 Nov 1934).",
+    "limits": "Kajima also says the first-phase contract for the station building ran 「3階まで」 and finished at the end of April 1938. Use 4 storeys, per Tokyu and Norimono, and never state a storey count aloud (the script does not). Seven storeys belongs only to the Toyoko store, never to the Tamaden Building.",
+    "fix": "None.",
+    "shots": [
+     "hook-portal",
+     "viaduct-cross",
+     "third-floor",
+     "building-three"
+    ]
+   },
+   {
+    "n": 21,
+    "text": "\"Trains pulled in up there for 81 years,\" with an '81 years' card.",
+    "verdict": "supported",
+    "sources": [
+     "https://trafficnews.jp/post/92325/",
+     "https://trafficnews.jp/post/92628",
+     "https://www.railwaygazette.com/metro/shibuya-station-shift-sorted/55471.article"
+    ],
+    "passage": "Norimono 92325 p.1: 「1938（昭和13）年12月に開業し、…東京メトロ銀座線渋谷駅の現行ホームが、まもなく81年の歴史に幕を下ろします。」 and 「この立体構造は、基本的には81年前の開業時から変わっていません。」 Norimono 92628: 「旧銀座線渋谷駅は1938（昭和13）年12月の開業以来、百貨店の3階にあるという立地などから大きな改修が行われておらず、…」",
+    "limits": "'Up there' means the third-floor station, not one unchanged platform. Norimono says 'basically' unchanged. December 1938 to December 2019 is 81 years.",
+    "fix": "None.",
+    "shots": [
+     "platform-years"
+    ]
+   },
+   {
+    "n": 22,
+    "text": "\"until 27 December 2019.\" with the card '27 December 2019 · last day of service · Norimono News'.",
+    "verdict": "supported",
+    "sources": [
+     "https://trafficnews.jp/post/92325/",
+     "https://trafficnews.jp/post/92628",
+     "https://www.railwaygazette.com/metro/shibuya-station-shift-sorted/55471.article"
+    ],
+    "passage": "Norimono 92325 p.1 (dated 2019.12.27, future tense): 「現在のホームでの営業は12月27日（金）をもって終了。」 Norimono 92628 (2020.01.03): 「2019年12月28日（土）から、…列車を運休させての第3回線路切り替え、ホーム移設が行われていました。」",
+    "limits": "RG says 'partially suspended following the end of service on December 28', which conflicts in wording. Keep 27 December, credited to Norimono, and never show 28 December.",
+    "fix": "None.",
+    "shots": [
+     "platform-last"
+    ]
+   },
+   {
+    "n": 23,
+    "text": "\"Today's Ginza Line station sits about 130 metres east,\"",
+    "verdict": "supported",
+    "sources": [
+     "https://www.railwaygazette.com/metro/shibuya-station-shift-sorted/55471.article",
+     "https://www.mlit.go.jp/tec/i-construction/pdf/2019award/22_tokyu.pdf",
+     "https://maps.mail.ru/osm/tools/overpass/api/interpreter (OSM way 759134299)"
+    ],
+    "passage": "RG: 'The elevated metro station has been built above the bus terminal and Meiji Dori street, approximately 130 m east of the old Ginza Line terminus…'. MLIT i-Construction p.3: 「これまでの停車場位置を東へ１３０ｍ移設する」 and p.6: 「① ホーム移設（130m東側・明治通り上へ）」.",
+    "limits": "The present tense rests on 2019-2020 records plus OSM data with a base of 2026-12-23T14:24Z. OSM shows way 759134299, 東京メトロ銀座線, tagged bridge=viaduct, covered=yes, level=3, centred at 35.65918 N, 139.70287 E. Tokyo Metro's own site was not read (403). Keep 'about'.",
+    "fix": "None.",
+    "shots": [
+     "station-east"
+    ]
+   },
+   {
+    "n": 24,
+    "text": "\"right over Meiji-dori.\"",
+    "verdict": "supported",
+    "sources": [
+     "https://www.railwaygazette.com/metro/shibuya-station-shift-sorted/55471.article",
+     "https://www.mlit.go.jp/tec/i-construction/pdf/2019award/22_tokyu.pdf",
+     "https://trafficnews.jp/post/92628"
+    ],
+    "passage": "RG: 'built above the bus terminal and Meiji Dori street'. MLIT: 「130m東側・明治通り上へ」. Norimono 92628: 「新しい銀座線の渋谷駅はJR渋谷駅の東側、明治通りの上空（3階）に移動します。」",
+    "limits": "No narrowing needed.",
+    "fix": "None.",
+    "shots": [
+     "station-east"
+    ]
+   },
+   {
+    "n": 25,
+    "text": "Card: 'new station from 3 January 2020'.",
+    "verdict": "supported",
+    "sources": [
+     "https://www.railwaygazette.com/metro/shibuya-station-shift-sorted/55471.article",
+     "https://trafficnews.jp/post/92628",
+     "https://www.ur-net.go.jp/toshisaisei/news/lrmhph000001q4g6-att/20210309shibuya.pdf"
+    ],
+    "passage": "RG: 'Tokyo Metro's Ginza Line services began using a new station at Shibuya on January 3'. Norimono 92628: 「東京メトロ銀座線が、2020年1月3日（金）から「新しい渋谷駅」の使用を開始しました。」 UR/Tokyu 2021, p.3: 「令和 2 年 1 月 東京メトロ銀座線ホーム移設」.",
+    "limits": "The government-agency record gives the month only.",
+    "fix": "None.",
+    "shots": [
+     "station-east"
+    ]
+   },
+   {
+    "n": 26,
+    "text": "\"Still up in the air.\" (the present station is elevated)",
+    "verdict": "supported",
+    "sources": [
+     "https://www.railwaygazette.com/metro/shibuya-station-shift-sorted/55471.article",
+     "https://trafficnews.jp/post/92628",
+     "https://maps.mail.ru/osm/tools/overpass/api/interpreter (OSM way 759134299)"
+    ],
+    "passage": "RG: 'The elevated metro station has been built above the bus terminal and Meiji Dori street'. Norimono 92628: 「明治通りの上空（3階）に移動します。」 OSM (2026-12-23): bridge=viaduct, level=3.",
+    "limits": "This is present-tense status. See claim 23.",
+    "fix": "None.",
+    "shots": [
+     "platform-air"
+    ]
+   },
+   {
+    "n": 27,
+    "text": "\"The station moved.\" and the tag 'old station, 1938–2019'.",
+    "verdict": "supported",
+    "sources": [
+     "https://www.mlit.go.jp/tec/i-construction/pdf/2019award/22_tokyu.pdf",
+     "https://www.railwaygazette.com/metro/shibuya-station-shift-sorted/55471.article",
+     "https://trafficnews.jp/post/92325/"
+    ],
+    "passage": "MLIT: 「東京メトロ銀座線渋谷駅移設工事」 and 「駅の老朽化（昭和13年12月開業）」. RG: 'the site of the old station has been used to provide extra stabling space'.",
+    "limits": "The old site is still railway space (stabling and track to the depot). It is not abandoned, so it should not be shown as a working passenger platform after 2019.",
+    "fix": "None.",
+    "shots": [
+     "moved"
+    ]
+   },
+   {
+    "n": 28,
+    "text": "\"The valley didn't.\"",
+    "verdict": "supported",
+    "sources": [
+     "https://www.nikkenren.com/publication/ACe/ce/ace1508/pdf/ACe1508-38-43.pdf",
+     "https://www.ur-net.go.jp/toshisaisei/press/lrmhph000001i6l5-att/lrmhph000001i6m1.pdf"
+    ],
+    "passage": "ACe p.38: 「文字通り谷底の街だ。」 UR 2020: 「渋谷駅周辺は、すり鉢状の地形であるため」.",
+    "limits": "This is a rhetorical line and true as stated.",
+    "fix": "None.",
+    "shots": [
+     "valley-end"
+    ]
+   },
+   {
+    "n": 29,
+    "text": "Pictured 1938 livery: a Tokyo Rapid Railway 100-type car, cream (muted yellow) over dark green with a silver roof.",
+    "verdict": "supported",
+    "sources": [
+     "https://metroarchive.jp/content/chronicle/04/",
+     "https://metroarchive.jp/pic_year/year1926_1940/ku1-04.html",
+     "https://www.tetsudo.com/column/825/"
+    ],
+    "passage": "Metro Archive (Metro Cultural Foundation), chronicle 04: 「塗装は上半分が渋い黄色、下半分が濃緑色、屋根の色は銀色と塗り分けられていました。」 Metro Archive KU1-04 caption: 「100形車両　側面に東京高速鉄道の社章があり、車体は上がクリーム色、下が緑色のツートンカラーであった」. tetsudo.com: 「100形では、下半分が緑色、上半分がクリーム色」.",
+    "limits": "The upper colour is a muted cream or yellow (渋い黄色 / クリーム色), never lemon. The single roof headlight, three doors and three front windows come from the picture research (a Tokyu photo and Subway Museum leaflet images). I did not recheck those details. Cars were repainted after 1941, so mid-era trains should stay neutral, as planned.",
+    "fix": "None.",
+    "shots": [
+     "hook-portal",
+     "stairs-gag",
+     "section-tunnel",
+     "section-air",
+     "viaduct-cross",
+     "third-floor",
+     "building-floors",
+     "platform-years"
+    ]
+   },
+   {
+    "n": 30,
+    "text": "Pictured 2019 and 2020 trains: the lemon-yellow 1000 series. Pictured insert: the 4-storey block grows into the 11-storey West Building in 1954.",
+    "verdict": "supported",
+    "sources": [
+     "https://www.tetsudo.com/column/825/",
+     "https://trafficnews.jp/post/92325/3/"
+    ],
+    "passage": "tetsudo.com: 「現在銀座線で活躍しているのは、2012年にデビューした1000系。」 and 「現行車両の外観は「レモンイエロー」となっています。」 Norimono p.3: 「戦争を生き延びた玉電ビルは、1954（昭和29）年に戦前の計画を上回る地上11階建てのビルに増築され、「東急会館（東急百貨店東横店西館）」に改称されました。」",
+    "limits": "Lemon yellow appears only from 2012 on. Roof and accent details rest on a Wikipedia pointer from the picture research.",
+    "fix": "None.",
+    "shots": [
+     "platform-years",
+     "platform-last",
+     "platform-air"
+    ]
+   },
+   {
+    "n": 31,
+    "text": "throughline (not spoken): 'After 81 years the station moved 130 m east' and 'a shallow tunnel heading downhill runs out of ground above it'.",
+    "verdict": "overreach",
+    "sources": [
+     "https://www.railwaygazette.com/metro/shibuya-station-shift-sorted/55471.article",
+     "https://trafficnews.jp/post/92325/"
+    ],
+    "passage": "RG: 'approximately 130 m east'. Norimono: 「そのまま渋谷方面に向かえば、自然と空中に飛び出てしまう」 says nothing about the tunnel heading downhill.",
+    "limits": "Two problems: 'about' is missing, and 'tunnel heading downhill' can be read as the tunnel descending, which no source says.",
+    "fix": "\"After 81 years the station moved about 130 m east\" and \"a shallow tunnel heading toward lower ground runs out of ground above it\".",
+    "shots": [
+     "station-east",
+     "section-falls"
+    ]
+   }
+  ],
+  "pictureIssues": [
+   "section-falls: the note 'a gentle rise toward Shibuya is fine' puts in the picture a track gradient that no source states. It comes from our own arithmetic on the reported figures (about 24 m against about 27 m), and a visible climb would also answer the stairs gag ('it did climb'). Draw the schematic track with no readable slope either way and no height label, keep 'track: schematic', and let the ground line carry the drop.",
+   "valley-end: 'The viaduct runs back up toward the tunnel mouth' would show the track climbing eastward. That claims a gradient no source gives, and it contradicts the section-falls note (a rise toward Shibuya). Reword to 'the viaduct leads back east toward the tunnel mouth in the hillside', and draw the hill rising, not the viaduct.",
+   "map-tip, section-omotesando and section-shibuya: the terrain drawn from the GSI profile reads about 33.6 m at Omotesando and about 15.4-15.8 m at the old Shibuya site, against the labelled 32.3 m and 14.7 m. With vertical exaggeration, the drawn surface will visibly overshoot the ends of the tapes. Anchor the two station points of the drawn profile to the reported figures (rescale or offset the GSI shape), or end each tape exactly on the drawn surface. Never print GSI values.",
+   "hook-portal and viaduct-cross: the descriptions say 'JNR tracks' for 1938. JNR dates from 1949. In 1938 the Yamanote Line was a Ministry of Railways line (Kajima's 1937 quote lists 省線). No 'JNR' marking or label may appear on 1938 trains, signs or tags. 'Yamanote Line' is fine.",
+   "hook-portal and viaduct-cross: the car passing 'through the 7-storey Toyoko department store at 3rd-floor level' is documented in the c.1955 and 2013 photos (Kajima caption; Norimono p.2 caption 東館…から出てきた銀座線), not in a 1938 record I read. Keep it inside the 'Reconstruction · 1938' tag and do not feature it. The 7 storeys belong to the Toyoko store only (Kajima: 地下1階地上7階); the Tamaden Building stays at 4.",
+   "third-floor: do not show the whole old station inside the squat 4-storey block, and do not end the tracks at a blank west wall. The 1958 plan cited in the picture research has the platforms bridging the JNR tracks between the Toyoko store and the west building, with track continuing west to the depot. Kajima also says the building's first phase went up 「3階まで」 by April 1938. Use 4 storeys per Tokyu and keep the facade simple and tagged 'Reconstruction'.",
+   "map-valley: near Shibuya the Uda and Shibuya rivers now run largely in culverts (ACe p.39: 渋谷川を導流するカルバート). On a map tagged 'today's streets', open blue streams would show something that is not there. Draw the culverted stretches dashed, or tag them 'rivers (schematic)' or 'now underground'.",
+   "building-floors and hook-portal: no Tamagawa car may appear on the 2nd floor in any shot dated December 1938; its platform opened in 1939 (tetsudo.com). The 'from 1939' label in building-floors must stay. Tram colours stay unasserted (desaturated silhouettes).",
+   "platform-last and moved: after 3 January 2020 the old site is used for stabling and for track to the depot (RG). Do not show passengers, lit platforms or trains in service there after 27 December 2019. A dotted outline is fine.",
+   "platform-years: the roof trusses, globe lamps and hanging clock come from a 1952 photo whose caption does not say which part of the station it shows. They are fine inside the 'reconstruction' tag, but should not be presented as the documented 1938 look. Crowds stay generic stick figures with no likenesses (the Shibuya museum forbids unauthorised use of its photos).",
+   "No issue found for these: the confirmed cream-over-dark-green 1938 livery, the 4-storey Tamaden Building, the 11-storey West Building dated 1954, the lemon-yellow 1000 series only in 2019 and 2020, the label 'Omotesando (1938: Aoyama Rokuchome)', 'today's Meiji-dori', 'about 130 m east · Railway Gazette', 'new station from 3 January 2020', no platform-width figure, no computed height, no superlative, no 'rival', no Tokyo Metro builder, no 28 December."
+  ]
+ },
+ "ear": {
+  "issues": [
+   {
+    "line": "voiceDirection: 'about 3.1 words per second overall, with sentence gaps nearer 0.35 s'",
+    "problem": "This pace target doesn't match the runtime window or the script's own estimate. 164 words at 3.1 words/s is 52.9 s of voice, so the film ends at about 53.5 s, under 55 s. The script's 58.2 s estimate works out to about 2.85 words/s. Story 1's 2.97 words/s does not carry over to this script because it is denser per word: 1.61 syllables per word against 1.54, 8 spoken numbers against 4, and 23 short phrases. I refit a pace model on story 1's words.js (0.110 s + 0.099 s per syllable + 0.20 s per number token; it reproduces the 61.25 s span). It gives these film ends: about 59.6 s at story 1's speed and pauses; 57.4 s at the same speed with pauses like the reference's (0.35 s sentence, 0.45 s question, 0.24 s comma); 56.0 s if 3% faster; 55.1 s if 5% faster. Each includes about 0.15 s for the [short pause]. If the iPad speed slider is raised, the take drops below 55 s.",
+    "fix": "Rewrite the pace sentence as: 'Same word speed as story 1. Make it livelier with pitch, attack and shorter breaths (sentence gaps about 0.35 s, commas about 0.24 s). Leave the speed setting at default. Expect about 56-58 s.' Keep the editor's trim order for a take over 59 s ('Now', then 'right', then 'Hint:'). A short take comes from speeding up, not from the word count.",
+    "severity": "should"
+   },
+   {
+    "line": "A viaduct carries it over Meiji-dori and the Yamanote Line,",
+    "problem": "'Yamanote' is the name ElevenLabs is most likely to misread here. English voices sometimes say 'YAM-a-note', rhyming the end with 'boat'. A phonetic respelling would also change the captions.",
+    "fix": "Check this word first in every take. If two takes in a row get it wrong, change 'the Yamanote Line' to 'the train tracks'. That keeps 3 words, avoids clashing with 'three railways' two lines later, and drops the spoken Japanese names to 4. The 'Yamanote Line' and 'Toyoko Line' labels stay on screen, so the fact is still shown.",
+    "severity": "should"
+   },
+   {
+    "line": "until 27 December 2019.",
+    "problem": "Three numbers arrive within about 2.5 s ('81 years, until 27 December 2019'), which blurs together by ear. ElevenLabs may also add or change words: 'twenty-seven December', 'the twenty-seventh of December' or 'two thousand nineteen'. The direction's 'add no words' can't make it comply, and extra 'the' or 'of' would break the word-to-caption match with the clean text.",
+    "fix": "Say 'until December 2019.' and keep the exact day on the counter card ('27 December 2019 · last day of service · Norimono News'). The fact stays within Norimono, the count goes to 163 words and the take gets about 0.7 s shorter (about 58.9 s at story 1's pace, about 56.7 s with the directed delivery). Update the pronunciation line to match. If the day stays spoken, the caption timing builder must accept inserted 'the' and 'of'.",
+    "severity": "should"
+   },
+   {
+    "line": "[surprised] At Shibuya, just 14.7 metres.",
+    "problem": "The cue sits before 'At Shibuya', so it colours the place name, not the number. The surprise is also weak because 'bottom of a valley' was already said. In v3, [surprised] can add a gasp or a pitch jump that squashes 'fourteen point seven', and the direction asks for even weight on every number.",
+    "fix": "Remove the cue and let 'just' carry the point. Or use the guide's discovery move: 'At Shibuya, [short pause] just 14.7 metres.' That keeps 7 cues and adds about 0.2 s, which helps with the risk of a short take.",
+    "severity": "nit"
+   },
+   {
+    "line": "[softly] Trains pulled in up there for 81 years, until 27 December 2019. / Today's Ginza Line station sits about 130 metres east, right over Meiji-dori. Still up in the air.",
+    "problem": "The paragraph after [softly] has no cue, so the soft read may carry over and flatten 'Still up in the air.' The arc wants a plain present tense and a light smile there. It is also the only place where a soft stretch isn't followed by a new cue (story 1 always reset).",
+    "fix": "Listen to this join in the preview. If the softness carries over, put [happy] before 'Today's' (8 cues, still within 5-8). Don't use [curious] there: it may make the statement sound like a question.",
+    "severity": "nit"
+   },
+   {
+    "line": "One stop back, Omotesando sits up on a plateau.",
+    "problem": "'sits up' can be heard as the posture verb ('sit up'). 'Up' also appears in 'pulled in up there' and 'Still up in the air', which weakens the final echo. 'Sits' comes back in 'station sits about 130 metres east'.",
+    "fix": "Use 'One stop back, Omotesando sits on a plateau.' (163 words, or 162 with the December change). That saves 'up' for the 81-years line and the payoff. Keep 'Near Omotesando' in the tunnel line, even though the name repeats, because the 8 m figure is sourced only for near Omotesando. Do not change it to 'up on the plateau'.",
+    "severity": "nit"
+   },
+   {
+    "line": "Trains pulled in up there for 81 years,",
+    "problem": "The preposition run 'pulled in up there' is slightly clunky ('pulled-inup'). It still reads clearly and is better than 'stopped', which could mean 'stopped running'.",
+    "fix": "Leave it, or if 'up' goes from line 5, keep it as written. Only revisit if the take blurs 'in up'.",
+    "severity": "nit"
+   },
+   {
+    "line": "Why is this subway train heading for the third floor? / Since when do subways take the stairs?",
+    "problem": "Two questions in a row ask the same thing, and the second is a joke version of the first. The script has no plausible first guess, which the Clyde study suggests (question, guess, visible test). This was a deliberate choice, since the only guesses on hand were doNotSay or half-true. It is a structural note, not an ear fault.",
+    "fix": "No change needed. Keep the stairs line dry and make sure nothing later answers it with 'it never climbed' (the editor has already noted this).",
+    "severity": "nit"
+   },
+   {
+    "line": "Shibuya, 1938. (hook-locator picture)",
+    "problem": "In about 1.8 s the viewer gets a card reading 'December 1938', an inset tagged 'today's streets', a girder boom and a head turn. '1938' and 'today's' compete to be read at the same moment.",
+    "fix": "Label the inset 'Shibuya' only, with the 'today's streets' tag tiny or left off. Let the full map at 'Omotesando' carry the tag and attribution.",
+    "severity": "nit"
+   },
+   {
+    "line": "straight into the third floor. / One building, three railways: / trams at street level...",
+    "problem": "Three counting gestures land within about 5 s: the 1-2-3 floor count, three fingers held up, then a finger climbing floor by floor. The hook's floor count pays off best if it happens once.",
+    "fix": "Keep the 1-2-3 count on 'third floor'. On 'One building, three railways' have him step back and sweep an arm across the cutaway. Keep the climbing finger on the list.",
+    "severity": "nit"
+   },
+   {
+    "line": "Hint: look at the ground. (hint-ground picture)",
+    "problem": "In the hook he stands on the valley pavement, but here the pavement slopes. The GSI profile shows the valley floor flat at 15-17 m; only Miyamasu-zaka slopes. There are also about six actions (pop, look down, skid, windmill, rise, dissolve) in about 1.7 s.",
+    "fix": "Put him on lower Miyamasu-zaka under the girders from frame 0. Cut the windmill so the look down and the skid each read clearly.",
+    "severity": "nit"
+   },
+   {
+    "line": "Today's Ginza Line station sits about 130 metres east, right over Meiji-dori. (station-east picture)",
+    "problem": "The card 'new station from 3 January 2020' comes late in a 4.8 s shot that already has the map slide, the lift into 3D and the ribs. It may stay up less than 1.5 s, and it competes with 'right over Meiji-dori'. Two unspoken date cards (27 Dec 2019 and 3 Jan 2020) also appear within about 6 s and can be mixed up. In platform-years, the rolling year counter and the '81 years' card put two numbers on screen in 2.3 s.",
+    "fix": "Show the 3 January 2020 tag in the map part of the shot, right after 'east', as a small corner tag that carries into platform-air for at least 1.5 s. In platform-years, drop the separate '81 years' card or the exterior insert.",
+    "severity": "nit"
+   }
+  ],
+  "wordCount": 164,
+  "estSeconds": 57.4,
+  "cueReview": "FIDELITY: The tagged copy (from the task text and from /tmp/claude-0/s/115293782050/scratchpad/ginza-script/edit/narration-tagged.txt, which are identical) gives exactly the clean text once cues are removed. Same 164 tokens, punctuation and order, and it matches the 23 scene lines joined with spaces. It also equals narration-clean.txt and final_lines.json. Cues: 7, all from the allowed set, none stacked, none dangling.\n\nEACH CUE: [curious] opens the hook question, which suits it (the guide's hook move; story 1 used the same pattern on its dateline). [mischievously] fits the dry aside (the guide's turn move, used in story 1's guess line); keep the direction 'dry, not a gag voice'. [surprised] is weak: see the issue; drop it or use 'At Shibuya, [short pause] just 14.7 metres'. [excited] mid-sentence before 'until the train pops out' is fine: it is the discovery and the thought turns there, and the guide allows a mid-paragraph shift. Expect a small pitch reset after the comma. [softly] on the 81 years is good; check in preview whether it carries into the untagged 130 m paragraph. [warmly] plus [short pause] on the two closing beats is good. In story 1, a [short pause] added only about 0.06-0.16 s over a normal gap. Cue spacing (about 0.2, 4.6, 20, 29, 42, 52, 53 s) leaves the matter-of-fact map and number stretch untagged, as the factual plan asks.\n\nEAR: No tongue-twisters. Pronouns are clear: 'it' is the train, 'its side' is the map, 'Still up in the air' is the station. ElevenLabs risks, from high to low: Yamanote > '27 December 2019' > Omotesando (5 syllables, said 3 times; check it is said the same way each time) > Meiji-dori. The decimals '32.3' and '14.7' and the numbers 8, 81, 130 and 1938 are low risk (story 1's '2.7' and years read cleanly). 'Still up in the air' is also an idiom for 'undecided'; the picture settles the literal meaning, and the double meaning plays as a light pun. Played as a smile, not a question, it is fine. The Omotesando-Shibuya-Omotesando-Shibuya back-and-forth in the section lines is acceptable. The listener follows it because each sentence names its place. Sentences with two ideas: none that strain the ear. The 20-word 'Head for Shibuya... open air' is one idea in one breath. Repeats: 'third floor' x2 plus 'the third' (a deliberate echo) and 'Meiji-dori' x2 (a deliberate callback) are fine. 'sits' x2 and 'up' x3 are minor. Spoken Japanese names: 5 (Shibuya, Omotesando, Meiji-dori, Yamanote, Ginza), within the limit. No doNotSay item appears.\n\nPICTURE AGAINST WORDS: No contradictions. Direction checks out across map, section and painted views: east is screen right, the train moves right to left, Shibuya is on the left. 'One stop back' matches the hook train arriving from Omotesando. Every spoken verb (look, sits, tip, falls away, pops out, carries, pulled in, moved) has a visible action, and edits fall on the nouns. The only problems are density and repetition (see the nits).\n\nLOOP: 'The valley didn't.' leading into 'Why is this subway train heading for the third floor?' loops by meaning, because the answer comes just before the question, and by picture, because the last look east at the hillside cuts to the car bursting out of it. It does not loop by syntax. It works; no change needed. Joel should finish cleanly on the final 't' of 'didn't' with no breath, then cut 0.4 s later.\n\nTIMING: 164 words, within 158-172. The question is complete at about 2.2-2.4 s, under 3 s. The locator card gets about 1.75-1.8 s and the last-day card about 2 s, both over 1.5 s. Runtime estimate from a syllable-and-number model refit on story 1's words.js (it reproduces the 61.25 s span), with 0.2 s lead-in, 0.4 s tail and the short pause: about 59.6 s at story 1's exact speed and pauses (just over the window); about 57.4 s with the directed delivery (same word speed, sentence gaps 0.35 s, commas 0.24 s); about 56.0 s if 3% faster; about 55.1 s if 5% faster. The central estimate is 57.4 s. With 'until December 2019' every figure drops by about 0.7 s (58.9 / 56.7 / 55.3 / 54.4). The voiceDirection's 3.1 words/s would give about 53.5 s, so change that number.\n\nFILES (scratch only, nothing written in gwyn-studio): /tmp/claude-0/s/115293782050/scratchpad/ginza-script/ear/est3.py (refit model and scenarios), /tmp/claude-0/s/115293782050/scratchpad/ginza-script/ear/check.py (cue and fidelity check), /tmp/claude-0/s/115293782050/scratchpad/ginza-script/ear/cal.py (story 1 gap stats: sentence median 0.43 s, question 0.60 s, comma 0.35 s).\n\nMEMORY: I used only the index line (the user wants the ten board stories made one at a time). Nothing in this review comes from memory. A possible project note, measured today from story 1's words.js: Joel's take fits 0.110 s + 0.099 s per syllable + 0.20 s per number token, with mean gaps of 0.405 s at sentences, 0.54 s at questions and 0.31 s at commas. For number-heavy scripts, time the read by syllables, not by the 2.97 words/s figure.",
+  "cleanEqualsTagged": true
+ },
+ "fixed": {
+  "changes": [
+   "Line 5: 'One stop back, Omotesando sits up on a plateau.' became 'One stop back, Omotesando sits on high ground.' This fixes fact claim 3 (no page read says Omotesando stands on a plateau; Norimono backs the relative height) and the ear nit on 'sits up'. It also saves 'up' for 'up there' and 'Still up in the air'. The picture cue moved from 'plateau' to 'high ground' and the 'plateau' pronunciation line was removed.",
+   "Line 19: 'until 27 December 2019.' became 'until December 2019.' (ear 'should'). The exact day stays on the counter card ('27 December 2019 · last day of service · Norimono News'). This removes a three-number run and the risk of ElevenLabs inserting 'the' or 'of'. The pronunciation line now reads 'December, twenty nineteen'.",
+   "Tagged copy: removed [surprised] and wrote 'At Shibuya, [short pause] just 14.7 metres.' (ear nit, discovery move). Cues stay at 7 and the change adds about 0.15 s, which helps against a short take. The checker passes.",
+   "answerSentence: now says the terminus 'sat up at third-floor height, about 12 m above the street, because Shibuya sits at the bottom of a valley' (fact claim 15). The terrain no longer explains why the station was inside a building. The answerSentence also uses 'high ground' and 'one stop back'.",
+   "throughline: 'moved 130 m east' became 'moved about 130 m east', and 'a shallow tunnel heading downhill' became 'a shallow tunnel heading toward lower ground' (fact claim 31).",
+   "voiceDirection: replaced 'about 3.1 words per second' with story 1's word speed at the default speed setting. Liveliness now comes from pitch, attack and shorter gaps (0.35 / 0.45 / 0.24 s), with an expected 56-59 s and a warning not to speed up (ear 'should'). Added: check 'Yamanote' first, with the fallback 'the train tracks' after two misses (ear 'should'); the short-breath instruction for 14.7; Omotesando said the same way each time; and a preview rule to add [happy] before 'Today's' only if [softly] carries over.",
+   "section-falls picture: removed 'a gentle rise toward Shibuya is fine'. The track is a plain inked schematic line with no readable gradient either way and no height label, and the ground line carries the drop (fact-check picture issue).",
+   "valley-end picture: 'the viaduct runs back up toward the tunnel mouth' became 'the viaduct leads back east toward the tunnel mouth; the hill rises, the viaduct is not drawn climbing', and the chalk profile carries no numbers (picture issue).",
+   "map-tip, section-omotesando and section-shibuya: the GSI profile shape is rescaled so the drawn surface passes exactly through 32.3 m and 14.7 m at the station points, and the tapes end on the surface. The vertical exaggeration is fixed at ×20 for every section shot and stated in the tag (picture issue plus the editor's 'state the factor').",
+   "hook-portal and viaduct-cross: removed 'JNR' (it dates from 1949). The tracks are now government-railway Yamanote and Toyoko tracks with no 'JNR' marking, and the period train is a neutral silhouette (picture issue).",
+   "hook-portal and viaduct-cross: the pass-through of the Toyoko department store is now kept small, in the background and unlabelled, inside 'Reconstruction · 1938'. The 'Toyoko department store' label was removed, and 7 storeys stays with the Toyoko store only (picture issue).",
+   "third-floor: the car stops on the 3rd-floor platform deck that bridges the Yamanote tracks, with its front inside the Tamaden Building's east face under the 4th-floor shell. The track carries on west out of frame: no blank end wall, and the whole station is not crammed into the 4-storey block (picture issue).",
+   "map-valley: the rivers are always drawn as dashed threads tagged 'rivers (schematic)', never as open streams on the 'today's streets' map (picture issue: culverts).",
+   "platform-last and moved: after 27 December 2019 the old site shows no passengers, lit platforms or trains in service; the dotted outline is empty (picture issue: the old site is now stabling).",
+   "platform-years: the 1952-photo details (trusses, globe lamps, clock) stay generic inside 'Reconstruction' and are not presented as the 1938 look (picture issue). The separate '81 years' card is dropped and the captions carry it (ear nit). The West Building insert gets a small 'from 1954' tag.",
+   "hook-locator: the inset is labelled 'Shibuya' only, with a tiny 'today's streets · © OSM · GSI' corner tag. The full tag and attribution move to the map at 'Omotesando' (ear nit).",
+   "building-three: three fingers replaced by stepping back and sweeping an arm across the cutaway, so the hook's floor count returns only once, at 'third floor' (ear nit). recurringDetail was updated to match.",
+   "hook-portal and hint-ground: the figure stands on the sloping lower Miyamasu-zaka ground beside the viaduct from frame 0, so the skid is on a real slope (the valley floor is flat). The arm windmill is cut so the look down and the skid each read (ear nit).",
+   "station-east and platform-air: the 'new station from 3 January 2020' tag now appears as a small corner tag right after 'east' and carries into platform-air for at least 1.5 s (ear nit).",
+   "Timing recomputed with the ear reviewer's refit model (story 1's words.js, syllables plus number tokens): 162 words. Film end 56.6 s central (directed gaps), 58.8 s at story 1's gaps, 55.2 s if 3% faster. All 23 'at' values recomputed from the central run. wordCount 164 became 162 and estSeconds 58.2 became 56.6. The cut is about 56.6 s (frame 1697).",
+   "performanceArc and pronunciations retimed and updated ('8' and 'December 2019' added; '27 December 2019' and 'plateau' removed; Yamanote fallback noted).",
+   "Built 30 evidence records (c01-c30) for every spoken claim and every factual card, label or model in the final text. Each passage was checked verbatim on 2026-12-23 against today's text extracts of Norimono 92325 p.1 and p.3, Norimono 92628, Tokyu 1-3-2, Nikkenren ACe p.38, the MLIT opening list, the MLIT i-Construction file, the UR/Tokyu releases, Railway Gazette, tetsudo.com 277 and 825, and Metro Archive chronicle 04."
+  ],
+  "rejected": [
+   "Ear nit: add [happy] before 'Today's'. Deferred to the preview rather than applied. The reviewer made it conditional on hearing the soft read carry over, and [happy] could make the plain present-tense line chirpy. The rule is written into the voice direction (it would make 8 cues, still within 5-8).",
+   "Ear 'should': change 'the Yamanote Line' to 'the train tracks'. Not applied now, because the reviewer made it conditional on two failed takes. The fallback is written into the voice direction and evidence record c12. It keeps the word count, and Norimono's JRの線路 supports it equally.",
+   "Ear nit option: drop [surprised] with no replacement. I chose the reviewer's other option, '[short pause] just 14.7 metres', which keeps the discovery beat and adds about 0.15 s against the short-take risk.",
+   "Ear nit option: drop the exterior West Building insert in platform-years. I dropped the '81 years' card instead. The captions already carry '81 years', and the insert sets up the 11-storey building for the 2019 shots.",
+   "Fact-check alternative: keep 'plateau' and note it as an inference in the source log. Rejected in favour of 'high ground', which Norimono's 32.3 m versus 14.7 m (土地が15m以上も低い) supports directly without inference.",
+   "Ear nits on 'pulled in up there' and on the two back-to-back hook questions: no change, following the reviewer's own advice (it reads clearly and is better than 'stopped'; the stairs gag was a deliberate replacement for doNotSay or half-true guesses).",
+   "Editor's note 'a gentle rise toward Shibuya is fine' in section-falls: withdrawn. No source gives the track gradient, and a visible climb would answer the stairs gag.",
+   "Cutting more words to reach a lower runtime: not done. The central estimate of 56.6 s sits inside 55-59 s, and the ear review says a short take comes from speed, not word count."
+  ]
+ }
+}

@@ -1,0 +1,449 @@
+{
+ "checkedOn": "2026-12-23",
+ "records": [
+  {
+   "id": "c01",
+   "claim": "'Shibuya, 1938.' The line reached Shibuya in December 1938 (spoken year; card 'Shibuya, Tokyo · December 1938').",
+   "url": "https://www.mlit.go.jp/common/001000724.pdf",
+   "publisher": "Ministry of Land, Infrastructure, Transport and Tourism (国土交通省), ≪地下鉄・空港アクセス鉄道等開業一覧≫（Ｈ25.4.1現在）",
+   "locator": "p.1 of 5, table, 昭和13年 rows (東京高速鉄道㈱ 銀座線 表参道・渋谷)",
+   "passage": "東京高速鉄道㈱ 銀座線 表参道・渋谷 1.1 １３．１２．２０",
+   "checkedOn": "2026-12-23",
+   "limits": "S13.12.20 is 20 December 1938. Tokyu gives only 翌月 after 18 Nov 1938 (「1938年11月18日に最初の開業区間である青山六丁目（現、表参道）～虎ノ門間が開業し、翌月には渋谷まで乗り入れた。」), and Norimono gives 1938（昭和13）年12月. Only the year is spoken and the month is on the card; the day is never printed. Any shot dated December 1938 shows no Tamagawa car on the 2nd floor (c17).",
+   "shots": [
+    "hook-portal",
+    "hook-locator",
+    "viaduct-cross"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "c02",
+   "claim": "The subway's Shibuya station was on the third floor of the Tamaden Building (the hook question 'heading for the third floor'; 'straight into the third floor'; 'the subway on the third').",
+   "url": "https://www.tokyu.co.jp/history/chapter01_3_2/",
+   "publisher": "Tokyu Corporation (東急株式会社), 東急100年史 第1章 第3節 第2項「鉄軌道事業の拡大」",
+   "locator": "1-3-2-2 東京横浜電鉄による玉川電気鉄道の吸収合併",
+   "passage": "こうして玉電ビルは3階に地下鉄、2階に玉川線の駅を設け、1階に市電を取り込んで、東横線と山手線さらには帝都電鉄（現、京王井の頭線）に連絡する「ユニオン・ステーション（総合駅）」（営業報告書より）となったのである。",
+   "checkedOn": "2026-12-23",
+   "limits": "Norimono p.3 agrees: 「その2階に玉川電気鉄道の渋谷駅、3階に東京高速鉄道の渋谷駅が入り」. The platform deck spanned the government-railway tracks between the Toyoko store and the Tamaden Building (1958 plan via Railway Pressnet, assumed similar in 1938), so the whole station is not drawn inside the 4-storey block and the track does not end at a blank wall. Putting the station inside a building was Toyoko's plan (Norimono p.2), not a result of the terrain; nothing spoken says otherwise, and no shoppers motive is stated.",
+   "shots": [
+    "hook-portal",
+    "third-floor",
+    "building-floors"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "c03",
+   "claim": "Omotesando is the stop before Shibuya ('One stop back'). In 1938 it was called Aoyama Rokuchome (map label 'Omotesando (1938: Aoyama Rokuchome)').",
+   "url": "https://trafficnews.jp/post/92325/",
+   "publisher": "Norimono News (乗りものニュース), 枝久保達也「まもなく見納め「銀座線渋谷駅」の謎 東急百貨店3階発着の地下鉄 その81年の歴史」 (2019.12.27)",
+   "locator": "p.1 of 3, opening paragraph before the section 「渋谷の地形ゆえ81年間変わらなかった立体構造」",
+   "passage": "ひとつ手前の表参道駅は地下なのに、渋谷駅では地上12mのホームに到着するのはなぜなのでしょうか。",
+   "checkedOn": "2026-12-23",
+   "limits": "The 1938 name comes from Tokyu 1-3-2-3: 「青山六丁目（現、表参道）」. The MLIT list gives the adjacent section 表参道・渋谷 as 1.1 km. Secondary source, but the adjacency is not in doubt.",
+   "shots": [
+    "map-omotesando"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "c04",
+   "claim": "Omotesando sits on high ground compared with Shibuya.",
+   "url": "https://trafficnews.jp/post/92325/",
+   "publisher": "Norimono News (乗りものニュース), 枝久保達也 (2019.12.27)",
+   "locator": "p.1, section 「渋谷の地形ゆえ81年間変わらなかった立体構造」, paragraph 2",
+   "passage": "隣り合う表参道と渋谷の標高を比較すると、表参道駅が海抜32.3mなのに対し、渋谷駅は海抜14.7m。渋谷の方が、土地が15m以上も低いことが分かります。",
+   "checkedOn": "2026-12-23",
+   "limits": "'High ground' is relative: Norimono says Shibuya's ground is more than 15 m lower. Nikkenren ACe p.38 says the Shibuya valley was cut into the Musashino plateau (武蔵野台地), but no page read says Omotesando itself stands on a plateau, so 'plateau' was dropped. The GSI 1 m DEM shows a flat 33-34 m surface under Aoyama-dori; that is our own plausibility check and is never printed. Single secondary source (the author is a former Tokyo Metro PR officer).",
+   "shots": [
+    "map-omotesando"
+   ],
+   "status": "verified with attribution"
+  },
+  {
+   "id": "c05",
+   "claim": "Shibuya sits at the bottom of a valley ('And Shibuya? At the bottom of a valley').",
+   "url": "https://www.nikkenren.com/publication/ACe/ce/ace1508/pdf/ACe1508-38-43.pdf",
+   "publisher": "日本建設業連合会 (Nikkenren), ACe建設業界 2015年8月号, 現場発見「渋谷駅街区土地区画整理事業に伴う渋谷駅東口基盤整備工事（第一工区）」, pp.38-43",
+   "locator": "printed p.38, lead paragraph",
+   "passage": "東京・渋谷は武蔵野台地を侵食して走る宇田川と渋谷川の合流地点に形成された、文字通り谷底の街だ。",
+   "checkedOn": "2026-12-23",
+   "limits": "The PDF is encrypted with copying disabled; the text was read with pdftotext and the line breaks were rejoined. Present tense and still true. The UR/Tokyu 2020 release independently calls the station area bowl-shaped (c25). Do not quote the ACe line 崖から中空に飛び出る.",
+   "shots": [
+    "map-shibuya",
+    "map-valley"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "c06",
+   "claim": "'...where two rivers meet.' Shibuya formed where the Uda and Shibuya rivers meet.",
+   "url": "https://www.nikkenren.com/publication/ACe/ce/ace1508/pdf/ACe1508-38-43.pdf",
+   "publisher": "日本建設業連合会 (Nikkenren), ACe建設業界 2015年8月号, pp.38-43",
+   "locator": "printed p.38, lead paragraph",
+   "passage": "東京・渋谷は武蔵野台地を侵食して走る宇田川と渋谷川の合流地点に形成された、文字通り谷底の街だ。",
+   "checkedOn": "2026-12-23",
+   "limits": "Neither river is named aloud. A caption on ACe p.39 describes a culvert carrying the Shibuya River near the station, so the map draws both rivers as dashed threads tagged 'rivers (schematic)', never as open streams on a 'today's streets' map. On-screen source tag: 'Nikkenren, ACe 2015'.",
+   "shots": [
+    "map-valley"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "c07",
+   "claim": "The ground at Omotesando is 32.3 metres above sea level (on screen: 'Ground level at Omotesando station: 32.3 m above sea level · Norimono News').",
+   "url": "https://trafficnews.jp/post/92325/",
+   "publisher": "Norimono News (乗りものニュース), 枝久保達也 (2019.12.27)",
+   "locator": "p.1, section 「渋谷の地形ゆえ81年間変わらなかった立体構造」, paragraph 2",
+   "passage": "隣り合う表参道と渋谷の標高を比較すると、表参道駅が海抜32.3mなのに対し、渋谷駅は海抜14.7m。渋谷の方が、土地が15m以上も低いことが分かります。",
+   "checkedOn": "2026-12-23",
+   "limits": "This is the ground (site) elevation: Norimono glosses it as 土地. It is not a track or platform height. Single secondary source, so the 'Norimono News' credit stays on screen. The GSI DEM reads about 33.6 m nearby; that value is never printed. The drawn surface is anchored to 32.3 m so the tape ends on it. Never add the 8 m to it.",
+   "shots": [
+    "section-omotesando"
+   ],
+   "status": "verified with attribution"
+  },
+  {
+   "id": "c08",
+   "claim": "At Shibuya the ground is just 14.7 metres above sea level (on screen: 'Ground level at Shibuya station: 14.7 m').",
+   "url": "https://trafficnews.jp/post/92325/",
+   "publisher": "Norimono News (乗りものニュース), 枝久保達也 (2019.12.27)",
+   "locator": "p.1, section 「渋谷の地形ゆえ81年間変わらなかった立体構造」, paragraph 2",
+   "passage": "隣り合う表参道と渋谷の標高を比較すると、表参道駅が海抜32.3mなのに対し、渋谷駅は海抜14.7m。渋谷の方が、土地が15m以上も低いことが分かります。",
+   "checkedOn": "2026-12-23",
+   "limits": "Same single source as c07. No difference or subtraction is printed. The GSI DEM reads 14.9-15.8 m near the station; that value is never printed. The drawn surface is anchored to 14.7 m.",
+   "shots": [
+    "section-shibuya"
+   ],
+   "status": "verified with attribution"
+  },
+  {
+   "id": "c09",
+   "claim": "Near Omotesando, the tunnel is only about 8 metres down (bracket 'tunnel: about 8 m down').",
+   "url": "https://trafficnews.jp/post/92325/",
+   "publisher": "Norimono News (乗りものニュース), 枝久保達也 (2019.12.27)",
+   "locator": "p.1, section 「渋谷の地形ゆえ81年間変わらなかった立体構造」, paragraph 2",
+   "passage": "表参道付近のトンネルは地下8mですから、そのまま渋谷方面に向かえば、自然と空中に飛び出てしまうというわけです。",
+   "checkedOn": "2026-12-23",
+   "limits": "Norimono does not say whether the 8 m is measured to the rail or to the tunnel crown; 'about' covers that. Never turn it into a track height. The figure is sourced only for 'near Omotesando', so the line keeps that phrase.",
+   "shots": [
+    "section-tunnel"
+   ],
+   "status": "verified with attribution"
+  },
+  {
+   "id": "c10",
+   "claim": "Heading for Shibuya, the ground falls away beneath the track until the train comes out into the open air ('pops out into the open air').",
+   "url": "https://trafficnews.jp/post/92325/",
+   "publisher": "Norimono News (乗りものニュース), 枝久保達也 (2019.12.27)",
+   "locator": "p.1, section 「渋谷の地形ゆえ81年間変わらなかった立体構造」, paragraph 2",
+   "passage": "渋谷の方が、土地が15m以上も低いことが分かります。表参道付近のトンネルは地下8mですから、そのまま渋谷方面に向かえば、自然と空中に飛び出てしまうというわけです。",
+   "checkedOn": "2026-12-23",
+   "limits": "This paraphrases Norimono's explanation, and 空中 is its own framing. The real exit is a box portal into an open cut (Tokyu photo caption 「東京高速鉄道100形電車 渋谷駅付近（1938年）」). No page says the track was level, climbed or fell, so the schematic track shows no readable gradient and no height label, and nothing on screen calls it level.",
+   "shots": [
+    "section-falls",
+    "section-air",
+    "hook-portal"
+   ],
+   "status": "verified with attribution"
+  },
+  {
+   "id": "c11",
+   "claim": "A viaduct carries the train over Meiji-dori.",
+   "url": "https://trafficnews.jp/post/92325/",
+   "publisher": "Norimono News (乗りものニュース), 枝久保達也 (2019.12.27)",
+   "locator": "p.1, section 「渋谷の地形ゆえ81年間変わらなかった立体構造」, paragraphs 2-3",
+   "passage": "地上に飛び出た線路は高さをいかし、そのまま明治通りとJRの線路を乗り越え、東急百貨店東横店西館3階に設けられたホームに到着します。この立体構造は、基本的には81年前の開業時から変わっていません。",
+   "checkedOn": "2026-12-23",
+   "limits": "This describes the line as built, 'basically' unchanged since opening. 'Meiji-dori' is today's name; the date the name came in was not found, so the 1938 shot labels the road 'today's Meiji-dori'. The viaduct is drawn as steel girders on steel bents from c.1955 and 2013 photos (Kajima), inside 'Reconstruction · 1938'.",
+   "shots": [
+    "viaduct-cross"
+   ],
+   "status": "verified with attribution"
+  },
+  {
+   "id": "c12",
+   "claim": "The viaduct crosses the Yamanote Line (labels 'Yamanote Line' and 'Toyoko Line').",
+   "url": "https://www.tokyu.co.jp/history/chapter01_3_2/",
+   "publisher": "Tokyu Corporation (東急株式会社), 東急100年史 第1章 第3節 第2項「鉄軌道事業の拡大」",
+   "locator": "1-3-2-2 東京横浜電鉄による玉川電気鉄道の吸収合併",
+   "passage": "東京高速鉄道は宮益坂の中腹から地上に出て、高架で東横線と山手線を越えて道玄坂の車庫に至る計画で、駅は東横線と国鉄の乗り換えに便利な位置を考えていた。",
+   "checkedOn": "2026-12-23",
+   "limits": "This is the mid-1930s plan. Norimono confirms the built line crosses 明治通りとJRの線路 (c11). Do not show or say that the Dogenzaka depot was built. In 1938 the Yamanote was a Ministry of Railways (省線) line, so no 'JNR' marking appears in 1938 shots. Voice fallback: if 'Yamanote' is misread in two takes, 'the train tracks' is equally supported (Norimono: JRの線路), and the labels stay.",
+   "shots": [
+    "viaduct-cross"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "c13",
+   "claim": "The old platform was about 12 m above the street (arrow label 'platform about 12 m above the street · Norimono News').",
+   "url": "https://trafficnews.jp/post/92325/",
+   "publisher": "Norimono News (乗りものニュース), 枝久保達也 (2019.12.27)",
+   "locator": "p.1, opening paragraph before the section 「渋谷の地形ゆえ81年間変わらなかった立体構造」",
+   "passage": "ひとつ手前の表参道駅は地下なのに、渋谷駅では地上12mのホームに到着するのはなぜなのでしょうか。",
+   "checkedOn": "2026-12-23",
+   "limits": "地上12m means 12 m above ground, so 'above the street' is a fair gloss. It is not spoken. Keep it apart from the new island platform's 12 m width (RG, MLIT), which never appears on screen.",
+   "shots": [
+    "third-floor"
+   ],
+   "status": "verified with attribution"
+  },
+  {
+   "id": "c14",
+   "claim": "'One building, three railways': the Tamaden Building brought three lines together.",
+   "url": "https://www.tokyu.co.jp/history/chapter01_3_2/",
+   "publisher": "Tokyu Corporation (東急株式会社), 東急100年史 第1章 第3節 第2項「鉄軌道事業の拡大」",
+   "locator": "1-3-2-2 東京横浜電鉄による玉川電気鉄道の吸収合併",
+   "passage": "こうして玉電ビルは3階に地下鉄、2階に玉川線の駅を設け、1階に市電を取り込んで、東横線と山手線さらには帝都電鉄（現、京王井の頭線）に連絡する「ユニオン・ステーション（総合駅）」（営業報告書より）となったのである。",
+   "checkedOn": "2026-12-23",
+   "limits": "Counting the city tram as a 'railway' is a loose but fair use of the word. The cutaway is tagged 'Reconstruction'. The building is not called a department store in 1938.",
+   "shots": [
+    "building-three"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "c15",
+   "claim": "Trams came in at street level (city tram on the ground floor).",
+   "url": "https://www.tokyu.co.jp/history/chapter01_3_2/",
+   "publisher": "Tokyu Corporation (東急株式会社), 東急100年史 第1章 第3節 第2項「鉄軌道事業の拡大」",
+   "locator": "1-3-2-2 東京横浜電鉄による玉川電気鉄道の吸収合併",
+   "passage": "こうして玉電ビルは3階に地下鉄、2階に玉川線の駅を設け、1階に市電を取り込んで、…",
+   "checkedOn": "2026-12-23",
+   "limits": "No page read dates the city tram's ground-floor stop or gives its 1930s colours, so it is shown undated as a desaturated silhouette with a trolley pole.",
+   "shots": [
+    "building-floors"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "c16",
+   "claim": "Another line (the Tamagawa Line) used the second floor.",
+   "url": "https://www.tokyu.co.jp/history/chapter01_3_2/",
+   "publisher": "Tokyu Corporation (東急株式会社), 東急100年史 第1章 第3節 第2項「鉄軌道事業の拡大」",
+   "locator": "1-3-2-2 東京横浜電鉄による玉川電気鉄道の吸収合併",
+   "passage": "こうして玉電ビルは3階に地下鉄、2階に玉川線の駅を設け、…",
+   "checkedOn": "2026-12-23",
+   "limits": "Norimono p.3 agrees: 「その2階に玉川電気鉄道の渋谷駅、3階に東京高速鉄道の渋谷駅が入り」. The Tamagawa Line is not named aloud; it appears only as a label. Its 2nd-floor platform opened in 1939 (c17).",
+   "shots": [
+    "building-floors"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "c17",
+   "claim": "Label 'Tamagawa Line · from 1939': the Tamagawa platform opened on the 2nd floor in 1939, so no Tamagawa car appears there in December 1938 shots.",
+   "url": "https://www.tetsudo.com/report/277/",
+   "publisher": "鉄道コム (tetsudo.com), 「廃止される渋谷駅「玉川改札」の由来は、かつて在った路面電車」",
+   "locator": "body text, paragraph on the Tamaden Building and the Tamagawa gate",
+   "passage": "玉電ビルとして1938年に竣工し、翌1939年に玉川線のりばが2階に開設されました。",
+   "checkedOn": "2026-12-23",
+   "limits": "Secondary source. Railway Pressnet and Norimono (2022) also give 1939 (Norimono: 「1938年から翌39年にかけ、それぞれの乗り場は開業」). The narration line itself is undated, and the label carries the year.",
+   "shots": [
+    "building-floors",
+    "hook-portal"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "c18",
+   "claim": "Trains pulled in at the third-floor station for 81 years.",
+   "url": "https://trafficnews.jp/post/92325/",
+   "publisher": "Norimono News (乗りものニュース), 枝久保達也 (2019.12.27)",
+   "locator": "p.1, section 「渋谷の地形ゆえ81年間変わらなかった立体構造」, paragraph 1",
+   "passage": "1938（昭和13）年12月に開業し、長らく渋谷と都心の橋渡し役を担ってきた東京メトロ銀座線渋谷駅の現行ホームが、まもなく81年の歴史に幕を下ろします。",
+   "checkedOn": "2026-12-23",
+   "limits": "'Up there' means the third-floor station. Norimono says the structure was only 'basically' unchanged (基本的には), so it was not one untouched platform. December 1938 to December 2019 is 81 years. The article was written before the closure, and Norimono 92628 confirms it. There is no '81 years' card; the captions carry it.",
+   "shots": [
+    "platform-years"
+   ],
+   "status": "verified with attribution"
+  },
+  {
+   "id": "c19",
+   "claim": "The old station served until December 2019 (spoken). Card: '27 December 2019 · last day of service · Norimono News'.",
+   "url": "https://trafficnews.jp/post/92325/",
+   "publisher": "Norimono News (乗りものニュース), 枝久保達也 (2019.12.27)",
+   "locator": "p.1, section 「渋谷の地形ゆえ81年間変わらなかった立体構造」, paragraph 1",
+   "passage": "現在のホームでの営業は12月27日（金）をもって終了。",
+   "checkedOn": "2026-12-23",
+   "limits": "Only the month is spoken; the day is on the card. The article (dated 2019.12.27) is in the future tense. Norimono 92628 (2020.01.03) confirms the shutdown began on 28 Dec: 「2019年12月28日（土）から、この年末年始をまたぐ形で、工事の最終段階として列車を運休させての第3回線路切り替え、ホーム移設が行われていました。」 Railway Gazette's 'end of service on December 28' marks the start of the shutdown, so 28 December is never shown. After 27 December 2019 the old site shows no passengers, lit platforms or trains in service.",
+   "shots": [
+    "platform-last"
+   ],
+   "status": "verified with attribution"
+  },
+  {
+   "id": "c20",
+   "claim": "Today's Ginza Line station sits about 130 metres east of the old one (bracket 'about 130 m east · Railway Gazette').",
+   "url": "https://www.railwaygazette.com/metro/shibuya-station-shift-sorted/55471.article",
+   "publisher": "Railway Gazette International (Metro Report International), 'Shibuya station shift sorted', 6 January 2020",
+   "locator": "body, paragraph 3",
+   "passage": "The elevated metro station has been built above the bus terminal and Meiji Dori street, approximately 130 m east of the old Ginza Line terminus which was incorporated into Tokyu Railway’s Toyoko department store.",
+   "checkedOn": "2026-12-23",
+   "limits": "The MLIT i-Construction file agrees: 「これまでの停車場位置を東へ１３０ｍ移設する」. Keep 'about'. The present tense rests on 2019-2020 records plus OSM data (way 759134299, bridge=viaduct, level=3) read on 2026-12-23. Tokyo Metro's own site could not be read (HTTP 403).",
+   "shots": [
+    "station-east"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "c21",
+   "claim": "Today's station is right over Meiji-dori.",
+   "url": "https://www.mlit.go.jp/tec/i-construction/pdf/2019award/22_tokyu.pdf",
+   "publisher": "Ministry of Land, Infrastructure, Transport and Tourism (国土交通省), i-Construction大賞 令和元年度 entry 「東京メトロ銀座線渋谷駅移設工事におけるBIM/CIMの実践」 (client 東京地下鉄株式会社)",
+   "locator": "PDF p.6, 改良後の渋谷駅",
+   "passage": "改良後の渋谷駅 ① ホーム移設（130m東側・明治通り上へ）",
+   "checkedOn": "2026-12-23",
+   "limits": "Railway Gazette ('above the bus terminal and Meiji Dori street') and Norimono 92628 (「明治通りの上空（3階）に移動します」) agree. The page number comes from the earlier recheck; the text was matched today.",
+   "shots": [
+    "station-east"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "c22",
+   "claim": "Card: 'new station from 3 January 2020'.",
+   "url": "https://www.railwaygazette.com/metro/shibuya-station-shift-sorted/55471.article",
+   "publisher": "Railway Gazette International (Metro Report International), 'Shibuya station shift sorted', 6 January 2020",
+   "locator": "lead paragraph",
+   "passage": "Tokyo Metro’s Ginza Line services began using a new station at Shibuya on January 3, following the successful completion of a six-day blockade to realign the tracks and connect up the new platforms.",
+   "checkedOn": "2026-12-23",
+   "limits": "Norimono 92628 reported it the same day: 「東京メトロ銀座線が、2020年1月3日（金）から「新しい渋谷駅」の使用を開始しました。」 The UR/Tokyu 2021 timeline gives only the month (令和 2 年 1 月 東京メトロ銀座線ホーム移設). Shown as a small corner tag for at least 1.5 s.",
+   "shots": [
+    "station-east",
+    "platform-air"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "c23",
+   "claim": "'Still up in the air.' Today's station is elevated, at third-floor level over Meiji-dori.",
+   "url": "https://trafficnews.jp/post/92628",
+   "publisher": "Norimono News (乗りものニュース), 「銀座線渋谷駅が移転開業 JR東側ヒカリエ前に ホーム広く分かりやすく 乗換どうなる？」 (2020.01.03)",
+   "locator": "p.1",
+   "passage": "新しい銀座線の渋谷駅はJR渋谷駅の東側、明治通りの上空（3階）に移動します。",
+   "checkedOn": "2026-12-23",
+   "limits": "Railway Gazette: 'The elevated metro station has been built above the bus terminal and Meiji Dori street'. Present-tense status comes from OSM on 2026-12-23 (way 759134299, bridge=viaduct, level=3), not from Tokyo Metro (403). No pedestrian deck over the roof is shown (its opening was not checked), and no platform-width figure is shown.",
+   "shots": [
+    "platform-air"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "c24",
+   "claim": "'The station moved.' Tag: 'old station, 1938–2019'.",
+   "url": "https://www.mlit.go.jp/tec/i-construction/pdf/2019award/22_tokyu.pdf",
+   "publisher": "Ministry of Land, Infrastructure, Transport and Tourism (国土交通省), i-Construction大賞 令和元年度 entry 「東京メトロ銀座線渋谷駅移設工事におけるBIM/CIMの実践」",
+   "locator": "PDF p.3 (工事内容) and p.4 (渋谷駅の現状)",
+   "passage": "これまでの停車場位置を東へ１３０ｍ移設すると共に、橋脚数の減少（７基から３基）および相対式ホームから１面２線の島式ホームを築造する工事 / ▲ 駅の老朽化（昭和13年12月開業）",
+   "checkedOn": "2026-12-23",
+   "limits": "The old site is still railway space. Railway Gazette, paragraph 4: 'the site of the old station has been used to provide extra stabling space'. It therefore appears only as an empty dotted outline. The tag's end year refers to the last day of service, 27 December 2019 (c19).",
+   "shots": [
+    "moved"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "c25",
+   "claim": "'The valley didn't.' The ground around Shibuya station is still a valley floor (bowl-shaped).",
+   "url": "https://www.ur-net.go.jp/toshisaisei/press/lrmhph000001i6l5-att/lrmhph000001i6m1.pdf",
+   "publisher": "東急株式会社 and UR都市機構 (Urban Renaissance Agency), press release 2020年8月19日 「渋谷駅東口雨水貯留施設の整備が完了します！」",
+   "locator": "p.1, paragraph 4",
+   "passage": "渋谷駅周辺は、すり鉢状の地形であるため、降雨時の雨水が溜まりやすいという課題がありました。",
+   "checkedOn": "2026-12-23",
+   "limits": "A rhetorical line that is true as stated: a 2020 primary record still describes the station area as bowl-shaped, and ACe calls it 文字通り谷底の街 (c05). The chalk line in valley-end follows the GSI shape and carries no numbers.",
+   "shots": [
+    "valley-end"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "c26",
+   "claim": "Model: the Tamaden Building is drawn at 4 storeys in 1938, a plain light block, with the subway on the 3rd floor under a closed-in 4th-floor shell.",
+   "url": "https://www.tokyu.co.jp/history/chapter01_3_2/",
+   "publisher": "Tokyu Corporation (東急株式会社), 東急100年史 第1章 第3節 第2項「鉄軌道事業の拡大」",
+   "locator": "1-3-2-2, paragraph after the union-station sentence; photo caption 「1937年ごろの東横百貨店と4階まで建設された玉電ビル」",
+   "passage": "当初7階建てで計画された玉電ビルは4階建てで留め置かれることとなったが、「総合駅」としては形を成し、東横と目黒蒲田電鉄の本社も玉電ビルに移転した。",
+   "checkedOn": "2026-12-23",
+   "limits": "Norimono p.3: 「工事は4階でストップ。」 Kajima says the first-phase contract ran 「3階まで」 (to April 1938), and smtrc.jp says 3 storeys. The model uses 4 per Tokyu, and no storey count is said aloud. Seven storeys belongs only to the Toyoko department store (Kajima: 地下1階地上7階). The facade comes from one distant c.1937 photo, so it stays plain and tagged 'Reconstruction'.",
+   "shots": [
+    "hook-portal",
+    "viaduct-cross",
+    "third-floor",
+    "building-three",
+    "building-floors"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "c27",
+   "claim": "Model: the 1938 Tokyo Rapid Railway 100-type car is cream (muted yellow) above, dark green below, with a silver roof.",
+   "url": "https://metroarchive.jp/content/chronicle/04/",
+   "publisher": "メトロアーカイブアルバム (Metro Archive Album, メトロ文化財団 / 地下鉄博物館), 「東京高速鉄道の車両 100形」",
+   "locator": "chronicle 04, body text paragraph 1",
+   "passage": "塗装は上半分が渋い黄色、下半分が濃緑色、屋根の色は銀色と塗り分けられていました。",
+   "checkedOn": "2026-12-23",
+   "limits": "The Metro Archive KU1-04 caption agrees: 「車体は上がクリーム色、下が緑色のツートンカラー」. The upper colour is a muted cream, never lemon yellow. The cars were repainted after 1941, so mid-era trains in platform-years stay neutral blurs. The single roof headlight, three doors a side and three front windows come from the picture research (Tokyu photo, Subway Museum leaflet) and were not rechecked in this step.",
+   "shots": [
+    "hook-portal",
+    "stairs-gag",
+    "section-tunnel",
+    "section-air",
+    "viaduct-cross",
+    "third-floor",
+    "building-floors",
+    "platform-years"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "c28",
+   "claim": "Model: the 2019 and 2020 trains are the lemon-yellow 1000 series, in service since 2012.",
+   "url": "https://www.tetsudo.com/column/825/",
+   "publisher": "鉄道コム (tetsudo.com), 「銀座線の「黄色」はどこが由来？　実は約100年の歴史で「変わってしまった」色をたどる」",
+   "locator": "body text, section on the current cars",
+   "passage": "現在銀座線で活躍しているのは、2012年にデビューした1000系。 / 現行車両の外観は「レモンイエロー」となっています。",
+   "checkedOn": "2026-12-23",
+   "limits": "Lemon yellow is used only for scenes from 2012 on, never in 1938. Roof and accent details rest on a Wikipedia pointer, because the Tokyo Metro release blocked automated access.",
+   "shots": [
+    "platform-years",
+    "platform-last",
+    "platform-air"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "c29",
+   "claim": "Model: the building grew into the 11-storey West Building in 1954 (platform-years insert, tag 'from 1954'), and the 2019 platform sits inside it.",
+   "url": "https://trafficnews.jp/post/92325/3/",
+   "publisher": "Norimono News (乗りものニュース), 枝久保達也 (2019.12.27), p.3",
+   "locator": "p.3, paragraph on the Tamaden Building after the war",
+   "passage": "戦争を生き延びた玉電ビルは、1954（昭和29）年に戦前の計画を上回る地上11階建てのビルに増築され、「東急会館（東急百貨店東横店西館）」に改称されました。",
+   "checkedOn": "2026-12-23",
+   "limits": "Tokyu says only 'after the war' (戦後). Not spoken. The 1934 East Building closed in 2013 (Kajima) and does not appear after that.",
+   "shots": [
+    "platform-years"
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "c30",
+   "claim": "The tunnel comes out partway down Miyamasu-zaka (portal in the mid-slope hillside; tags 'Miyamasu-zaka' and 'tunnel ends').",
+   "url": "https://www.tokyu.co.jp/history/chapter01_3_2/",
+   "publisher": "Tokyu Corporation (東急株式会社), 東急100年史 第1章 第3節 第2項「鉄軌道事業の拡大」",
+   "locator": "1-3-2-2 東京横浜電鉄による玉川電気鉄道の吸収合併",
+   "passage": "東京高速鉄道は宮益坂の中腹から地上に出て、高架で東横線と山手線を越えて道玄坂の車庫に至る計画で、…",
+   "checkedOn": "2026-12-23",
+   "limits": "Tokyu describes the mid-1930s plan. The built tunnel end is placed from OSM ways 888562790 and 759134300 (about 30 m south of the Miyamasu-zaka roadway, at 35.65963 N, 139.70467 E) and from the 1938 Tokyu photo of a 100-type car leaving a box portal. The train is never shown running down the street.",
+   "shots": [
+    "hook-portal",
+    "map-valley",
+    "section-air"
+   ],
+   "status": "verified"
+  }
+ ]
+}
