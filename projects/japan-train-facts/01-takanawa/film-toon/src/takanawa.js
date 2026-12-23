@@ -786,6 +786,57 @@ export function train(parent) {
 }
 
 // Generic Edo-Bay sculled boat (temma type, 5.2 x 1.5 x 0.42 m, transom stern, raked stem). Reconstruction.
+// Heights in the boat's own frame (y = 0 at the bottom planks): floorboards over the bilge, rising toward the
+// stem, and a raised stern deck where the sculler stands. Both sit above the sea plane however the boat is
+// set (y -0.12 moored, 0 under way) and rocked, so the sea is never drawn inside the hull.
+export const BOAT = { floor: 0.2, deck: 0.34, deckFrom: 1.0 }
+// One hull section (t = 0 at the stem, 1 at the transom): bottom and sheer half-widths, sheer height, stem rake.
+function hullSection(t, L = 5.2, B = 1.5, D = 0.42) {
+  const x = -L / 2 + t * L,
+    bowK = clamp((0.25 - t) / 0.25)
+  return {
+    x,
+    bowK,
+    half: (B / 2) * (1 - 0.92 * bowK ** 1.6) * (t > 0.9 ? 1 - (t - 0.9) * 1.2 : 1),
+    bottom: 0.18 * (1 - bowK * 0.9),
+    sheer: D + 0.18 * bowK ** 2,
+    bx: x - 0.35 * bowK,
+  }
+}
+// A flat board filling the hull at height y(bowK) between x0 and x1, inset from the planking.
+function hullBoard(sections, y, x0, x1, inset = 0.975) {
+  const edge = []
+  for (let i = 0; i <= sections; i++) {
+    const h = hullSection(i / sections),
+      yy = y(h.bowK),
+      k = clamp(yy / h.sheer)
+    edge.push([h.x + (h.bx - h.x) * k, (h.bottom + (h.half - h.bottom) * k) * inset, yy])
+  }
+  const at = (x) => {
+    let i = 0
+    while (i < edge.length - 2 && edge[i + 1][0] < x) i++
+    const [ax, aw, ay] = edge[i],
+      [bx, bw, by] = edge[i + 1],
+      k = clamp((x - ax) / (bx - ax))
+    return [x, aw + (bw - aw) * k, ay + (by - ay) * k]
+  }
+  x0 = max(x0, edge[0][0])
+  x1 = min(x1, edge[edge.length - 1][0])
+  const xs = [x0, ...edge.map((e) => e[0]).filter((x) => x > x0 && x < x1), x1].map(at)
+  const pos = [],
+    uv = [],
+    idx = []
+  xs.forEach(([x, w, yy], i) => {
+    pos.push(x, yy, -w, x, yy, w)
+    uv.push(x, -w, x, w)
+    if (i) idx.push(2 * i - 2, 2 * i - 1, 2 * i, 2 * i - 1, 2 * i + 1, 2 * i)
+  })
+  const g = new T.BufferGeometry()
+  g.setAttribute('position', new T.Float32BufferAttribute(pos, 3))
+  g.setAttribute('uv', new T.Float32BufferAttribute(uv, 2))
+  g.setIndex(idx)
+  return finish(g)
+}
 export function boat(parent) {
   const g = new T.Group(),
     m = materials()
@@ -799,13 +850,7 @@ export function boat(parent) {
     uv = [],
     idx = []
   for (let i = 0; i <= sections; i++) {
-    const t = i / sections,
-      x = -L / 2 + t * L,
-      bowK = clamp((0.25 - t) / 0.25),
-      half = (B / 2) * (1 - 0.92 * bowK ** 1.6) * (t > 0.9 ? 1 - (t - 0.9) * 1.2 : 1),
-      bottom = 0.18 * (1 - bowK * 0.9) * (t > 0.9 ? 1 : 1),
-      sheer = D + 0.18 * bowK ** 2,
-      bx = x - 0.35 * bowK
+    const { x, half, bottom, sheer, bx } = hullSection(i / sections, L, B, D)
     const ring = [
       [bx, sheer, -half],
       [x, 0, -bottom],
@@ -835,6 +880,17 @@ export function boat(parent) {
   const hull = new T.Mesh(hg, hullMat)
   hull.castShadow = hull.receiveShadow = true
   g.add(hull)
+  // Floorboards (a shade darker than the planking so they read as a floor) and the stern deck with its riser.
+  const floorMat = hullMat.clone()
+  floorMat.color = new T.Color('#dcc7a6')
+  const boards = new T.Mesh(hullBoard(sections, (k) => BOAT.floor + 0.1 * k * k, -L / 2 - 0.4, L / 2 - 0.03), floorMat)
+  const deck = new T.Mesh(hullBoard(sections, () => BOAT.deck, BOAT.deckFrom, L / 2 - 0.03), floorMat)
+  for (const o of [boards, deck]) {
+    o.castShadow = o.receiveShadow = true
+    g.add(o)
+  }
+  const riserW = 2 * (0.18 + (B / 2 - 0.18) * (BOAT.floor / D)) * 0.97
+  box(g, floorMat, BOAT.deckFrom, (BOAT.floor + BOAT.deck) / 2, 0, 0.03, BOAT.deck - BOAT.floor, riserW)
   // Transom and thwarts.
   box(g, m.wood, L / 2 - 0.02, 0.22, 0, 0.05, 0.42, B * 0.72)
   for (const x of [-0.6, 0.7]) box(g, m.wood, x, D - 0.06, 0, 0.18, 0.05, B * 0.9)
@@ -1010,11 +1066,14 @@ export function city(parent, { year = 2026, clear = [] } = {}) {
   return g
 }
 // The ground today, with the excavation pit cut out, as a few tiles (none longer than about 40 m near the pit).
-export function groundNow(parent, p = NOW.pit) {
+export function groundNow(parent, p = NOW.pit, { damp = false, yard = false } = {}) {
   const m = materials(),
     g = group(parent),
     s = NOW.slope
-  const conc = surface('concrete_wall_009', { repeat: [1 / 4, 1 / 4], noTile: true, tint: '#c9c5bd' })
+  // Pale paving (lit about #D9D2C8, as planned); its shade comes from the site fill in shots.js siteNow().
+  const conc = surface('concrete_wall_009', { repeat: [1 / 4, 1 / 4], noTile: true, tint: '#f2efea' })
+  // 2020: the excavation stands in a works yard of older, darker slab
+  if (yard) conc.color.multiplyScalar(0.5)
   const tiles = []
   const R = 1000
   // around the pit: four big slabs, then the pit rim strips
@@ -1069,7 +1128,8 @@ export function groundNow(parent, p = NOW.pit) {
     mk(p.z1 + s, true)
   }
   // pit floor: wet sand and mud
-  const mud = surface('brown_mud_02', { repeat: [1 / 3, 1 / 3], tint: '#c4ad8c' })
+  const mud = surface('brown_mud_02', { repeat: [1 / 3, 1 / 3], tint: '#c9c2b9' })
+  if (damp) mud.color.multiply(new T.Color(0.6, 0.6, 0.63))
   const fl = new T.PlaneGeometry(p.x1 - p.x0, p.z1 - p.z0)
   fl.rotateX(-PI / 2)
   fl.translate((p.x0 + p.x1) / 2, f, (p.z0 + p.z1) / 2)
@@ -1081,10 +1141,23 @@ export function groundNow(parent, p = NOW.pit) {
   add(g, fl, mud, 'pit floor')
   return g
 }
+let RM = null
+function remainsMaterials() {
+  if (RM) return RM
+  const m = materials(),
+    aged = (k) => {
+      const c = m[k].clone()
+      c.color.multiplyScalar(0.86)
+      return c
+    }
+  RM = { ...m, stone: aged('stone'), abut: aged('abut') }
+  return RM
+}
 // What survives of the 1872 work in the pit: the lower sea-face courses, the No. 7 abutments without their
 // upper courses, the channel with paving and puddles, wave-break pile stubs, and the later land-side wall.
 export function remains(parent, { gap = true, z0 = NOW.pit.z0 + 1, z1 = NOW.pit.z1 - 1 } = {}) {
-  const m = materials(),
+  // The uncovered stone is weathered: a little darker than the 1872 courses (lit about L* 84, still the brightest).
+  const m = remainsMaterials(),
     g = group(parent),
     top = 1.5 // surviving height, about TP +1.5 (upper courses lost to later foundations)
   const cut = [EMB.seaToe - (6.0 * (top + 0.8)) / 3.8, top]
@@ -1094,31 +1167,36 @@ export function remains(parent, { gap = true, z0 = NOW.pit.z0 + 1, z1 = NOW.pit.
         [EMB.gap, z1],
       ]
     : [[z0, z1]]
-  const core = surface('excavated_soil_wall', { repeat: [1 / 2.5, 1 / 2.5], tint: '#8f7a64' })
+  // The core in plan: dark clay with rubble backing (土丹 core, 裏込め stones), so the cut facing courses stay the
+  // brightest masonry and the wall reads as excavated stonework, not a sheet roof.
+  const core = surface('embankment_core', { repeat: [1 / 4, 1 / 4] })
+  // One section for the ribbons and for every end face, so nothing overhangs and no slit opens into the shell.
+  const crest = [cut[0] - 0.6, top + 0.15],
+    land = [-9.5, top + 0.1],
+    outline = [[EMB.seaToe, NOW.floor], [EMB.seaToe, -0.8], cut, crest, land, [-10.2, NOW.floor]]
   for (const [a, b] of runs) {
+    add(g, ribbon([[EMB.seaToe, NOW.floor], [EMB.seaToe, -0.8]], a, b), m.stone, 'base course')
     add(g, ribbon([[EMB.seaToe, -0.8], cut], a, b), m.stone, 'sea face remains')
-    add(g, ribbon([cut, [cut[0] - 0.6, top + 0.15], [-9.5, top + 0.1]], a, b), core, 'core')
+    add(g, ribbon([cut, crest, land], a, b), core, 'core')
     // later land-side wall (1899 widening), near vertical
-    add(g, ribbon([[-9.5, top + 0.1], [-10.2, NOW.floor]], a, b), m.stone, 'land wall 1899')
+    add(g, ribbon([land, [-10.2, NOW.floor]], a, b), m.stone, 'land wall 1899')
   }
+  // Ends of the uncovered runs (inside the pit), closed with the same section.
+  add(g, cap(outline, z0, true), m.abut, 'remains end')
+  add(g, cap(outline, z1, false), m.abut, 'remains end')
   if (gap) {
-    const outline = [
-      [EMB.seaToe, NOW.floor],
-      [EMB.seaToe, -0.8],
-      [cut[0], top],
-      [-12.5, top],
-      [-12.5, NOW.floor],
-    ]
     add(g, cap(outline, -EMB.gap, false), m.abut, 'north abutment')
     add(g, cap(outline, EMB.gap, true), m.abut, 'south abutment')
     // channel bed: partial stone paving and standing water
     const pave = surface('japanese_stone_wall', { repeat: [1 / 1.2, 1 / 1.2], tint: '#9c968c' })
     box(g, pave, -2, NOW.floor + 0.06, 0, 9, 0.12, 2 * EMB.gap - 0.2)
-    const wet = physical('wet', { from: materials().stone, color: '#5d5a54' })
+    // Damp patches, not standing water: small, a little darker than the stone or mud under them, barely reflective,
+    // so the dry channel never reads as a stream (the 2026 site is 'dry now').
+    const wet = new T.MeshStandardMaterial({ color: '#4a4541', roughness: 0.55, metalness: 0, envMapIntensity: 0.25, transparent: true, opacity: 0.38, depthWrite: false })
     for (const [x, z, w, d] of [
-      [1.5, 0.6, 4.2, 2.6],
-      [-6.5, -1.2, 3.0, 1.8],
-      [6.2, -0.4, 2.2, 3.4],
+      [1.4, 0.8, 2.2, 1.4],
+      [-5.2, -1.4, 1.6, 1.0],
+      [5.6, -1.2, 1.1, 1.4],
     ]) {
       const shape = new T.Shape()
       for (let i = 0; i <= 24; i++) {
@@ -1126,17 +1204,18 @@ export function remains(parent, { gap = true, z0 = NOW.pit.z0 + 1, z1 = NOW.pit.
           r = 1 + 0.22 * sin(a * 3 + x) + 0.12 * sin(a * 5 + z)
         i ? shape.lineTo(cos(a) * r, sin(a) * r) : shape.moveTo(cos(a) * r, sin(a) * r)
       }
-      const pud = new T.Mesh(new T.ShapeGeometry(shape), new T.MeshPhysicalMaterial({ color: '#59625f', roughness: 0.02, metalness: 0.1, envMapIntensity: 1.4 }))
+      const pud = new T.Mesh(new T.ShapeGeometry(shape), wet)
       pud.rotation.x = -PI / 2
       pud.scale.set(w / 2, d / 2, 1)
-      pud.position.set(x, NOW.floor + 0.135, z)
+      // on the paving slab (x -6.5 to 2.5) or just above the mud floor
+      pud.position.set(x, NOW.floor + (x - w / 2 > -6.5 && x + w / 2 < 2.5 ? 0.135 : 0.015), z)
       pud.receiveShadow = true
       g.add(pud)
     }
   }
-  // later concrete bases on the core (identity unstated in sources)
+  // later concrete bases on the core (identity unstated in sources): flat low pads, not blocks
   const conc = surface('concrete_wall_009', { repeat: [1, 1], tint: '#b9b5ad' })
-  for (const z of [-30, -17, 16, 29]) box(g, conc, -3 + rand(z) * 2, top + 0.6, z, 2.2, 1.2, 2.2)
+  for (const z of [-30, -17, 16, 29]) box(g, conc, -3 + rand(z) * 2, top + 0.2, z, 2.2, 0.3, 2.2)
   piles(g, { z0, z1, stubs: true })
   return g
 }

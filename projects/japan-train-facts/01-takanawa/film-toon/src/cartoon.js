@@ -189,11 +189,13 @@ function grass({ base = '#7fb348', seed = 9 } = {}) {
   })
 }
 // Ground with pebbles: road, gravel, sand, soil and mud differ in colour and pebble count.
-function ground({ base = '#d8b98a', pebbles = 260, size = [2, 6], seed = 11, strata = 0 } = {}) {
+function ground({ base = '#d8b98a', pebbles = 260, size = [2, 6], seed = 11, strata = 0, mottle = 0 } = {}) {
   return paint(512, 512, (q, n) => {
     const r = rng(seed)
     q.fillStyle = base
     q.fillRect(0, 0, n, n)
+    // Soft irregular patches (no regular bands, which read as corrugated sheet from a distance).
+    if (mottle) blots(q, n, r, mottle, base)
     for (let s = 0; s < strata; s++) {
       q.fillStyle = shade(base, s % 2 ? 0.06 : -0.07)
       const y = (s + 0.3 * r()) * (n / strata)
@@ -213,6 +215,62 @@ function ground({ base = '#d8b98a', pebbles = 260, size = [2, 6], seed = 11, str
         q.beginPath()
         q.ellipse(x, y, rad, rad * 0.8, 0, 0, 2 * PI)
         q.fill()
+      })
+    }
+  })
+}
+// Large soft blots a little lighter or darker than the base, wrap-safe, in random directions.
+function blots(q, n, r, count, base) {
+  for (let i = 0; i < count; i++) {
+    const x = r() * n,
+      y = r() * n,
+      a = 18 + r() * 46,
+      b = a * (0.45 + r() * 0.4),
+      rot = r() * PI,
+      tone = shade(base, (r() - 0.5) * 0.09)
+    q.fillStyle = tone
+    wrapped(q, n, n, () => {
+      q.beginPath()
+      q.ellipse(x, y, a, b, rot, 0, 2 * PI)
+      q.fill()
+    })
+  }
+}
+// Earth-and-rubble fill seen in plan: dark slate-grey hard clay (土丹, the embankment's core) packed with irregular
+// grey rubble stones, each with a dark lower edge and a lighter top. No bands or ribs. (The cut facing stones stay the brightest masonry on the excavated wall.)
+function rubble({ base = '#59606c', stones = ['#7c7d80', '#88878a', '#6e7074', '#807d7f', '#918f8f'], count = 95, size = [10, 26], seed = 23 } = {}) {
+  return paint(512, 512, (q, n) => {
+    const r = rng(seed)
+    q.fillStyle = base
+    q.fillRect(0, 0, n, n)
+    blots(q, n, r, 26, base)
+    speckle(q, n, n, r, 260, [shade(base, -0.08), shade(base, 0.06)], [1, 3])
+    for (let i = 0; i < count; i++) {
+      const x = r() * n,
+        y = r() * n,
+        rad = size[0] + r() * (size[1] - size[0]),
+        k = 6 + floor(r() * 4),
+        rot = r() * 2 * PI,
+        tone = stones[floor(r() * stones.length)],
+        pts = []
+      for (let j = 0; j < k; j++) {
+        const a = rot + (j / k) * 2 * PI,
+          rr = rad * (0.7 + r() * 0.35)
+        pts.push([Math.cos(a) * rr, Math.sin(a) * rr * 0.8])
+      }
+      const poly = (dx, dy, s = 1) => {
+        q.beginPath()
+        pts.forEach(([px, py], j) => (j ? q.lineTo(x + dx + px * s, y + dy + py * s) : q.moveTo(x + dx + px * s, y + dy + py * s)))
+        q.closePath()
+        q.fill()
+      }
+      wrapped(q, n, n, () => {
+        q.fillStyle = shade(base, -0.08)
+        poly(1.5, 2.5)
+        q.fillStyle = tone
+        poly(0, 0)
+        q.fillStyle = shade(tone, 0.035)
+        poly(-rad * 0.15, -rad * 0.18, 0.55)
       })
     }
   })
@@ -299,8 +357,11 @@ const PAINT = {
   japanese_wooden_wall: () => planks({ base: '#8a5a3a', vertical: true, battens: true, boards: 10, seed: 6 }),
   clay_plaster: () => slab({ base: '#f4ecdc' }),
   grey_roof_tiles: () => tiles(),
-  excavated_soil_wall: () => ground({ base: '#c98f55', pebbles: 140, size: [2, 6], strata: 6, seed: 15 }),
-  brown_mud_02: () => ground({ base: '#a97a50', pebbles: 90, size: [2, 6], seed: 16 }),
+  excavated_soil_wall: () => ground({ base: '#c98f55', pebbles: 140, size: [2, 6], mottle: 34, seed: 15 }),
+  // Present-day only: the excavated embankment's clay-and-rubble core (no photographed source; painted in cartoon mode).
+  embankment_core: () => rubble(),
+  // Present-day pit floor: grey-brown silt of the old seabed, so the ochre pit walls are the only orange in the dig.
+  brown_mud_02: () => ground({ base: '#9d958c', pebbles: 90, size: [2, 6], mottle: 20, seed: 16 }),
   concrete_wall_009: () => slab({ base: '#a39d93', joints: 2, holes: true }),
   corrugated_iron_03: () => ribs({ base: '#dfe4e8' }),
   asphalt_02: () => ground({ base: '#5d6570', pebbles: 400, size: [0.8, 2], seed: 18 }),

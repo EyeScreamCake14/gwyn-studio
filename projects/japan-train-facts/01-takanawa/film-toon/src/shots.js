@@ -25,13 +25,16 @@ function wf(word, shot, n = 0) {
 // Ease in over d frames starting at frame a (global F).
 const on = (a, d = 8) => clamp((F - a) / d)
 const ease = (a, d = 8) => s(0, 1, on(a, d))
-// Small corner tag, top-left, clear of the caption dock and the Shorts UI.
+// Small corner tag, top-left, clear of the caption dock and the Shorts UI. Keyed by its text, so the same tag
+// on both sides of a dissolve stays put while the other overlays fade (src/film.js).
 function corner(text, alpha = 1) {
-  fx.push(() => {
+  const tag = () => {
     I.fade(alpha)
     I.label(text, 96, 118, text.length * 8.6 + 26, 15, '#ffffff', 5, COL.ink)
     I.end()
-  })
+  }
+  tag.key = 'corner ' + text
+  fx.push(tag)
 }
 // A card in the upper third (white, ink outline), with an optional smaller source line below it.
 function card(text, sub, alpha = 1, y = 170) {
@@ -86,40 +89,176 @@ function bay1872(opt = {}) {
   const blockers = [emb, shore]
   return { set, emb, shore, train, boat, beached, boatman, blockers }
 }
-// Place the boat (bow along -x when heading in to the shore) and the boatman on it.
-function sail(w, x, z, heading = 0, f = F) {
+// Arm array [wristX, wristY, elbowX, elbowY] that puts the ink-ball hand of one side on a card point (feet
+// coordinates), with the elbow bowed down and out from the shoulder-wrist line.
+const inkClock = {}
+function armTo(side, [tx, ty], o) {
+  // The rig's hand includes the breathing bob of this frame: set the ink clock first (as player() does).
+  I.ink(inkClock, F)
+  const sh = I.RIG.shoulders[side < 0 ? 0 : 1],
+    sx = sh[0],
+    sy = sh[1] - I.RIG.armShift
+  const v = [tx * (o.dir ?? 1), ty + I.RIG.hip - I.RIG.armShift, 0, 0]
+  for (let n = 0; n < 5; n++) {
+    const dx = v[0] - sx,
+      dy = v[1] - sy,
+      len = Math.hypot(dx, dy) || 1
+    let px = -dy / len,
+      py = dx / len
+    if (py < 0) (px = -px), (py = -py)
+    v[2] = sx + dx / 2 + px * 0.22 * len + side * 4
+    v[3] = sy + dy / 2 + py * 0.22 * len
+    const [hx, hy] = I.RIG.hand(side, v, o)
+    v[0] += (tx - hx) * (o.dir ?? 1)
+    v[1] += ty - hy
+  }
+  return v
+}
+// The sculling oar (ro): a 3D shaft from the handle over the peg on the starboard stern quarter, down astern
+// into the sea, with a blade under the surface and a ripple ring where it enters. Built once per set.
+function oarRig(w) {
+  if (w.oar) return w.oar
+  const wood = new T.MeshStandardMaterial({ color: '#7b5a3c', roughness: 0.8 }),
+    shaft = new T.Mesh(new T.CylinderGeometry(0.032, 0.032, 1, 10), wood),
+    blade = new T.Mesh(new T.BoxGeometry(0.17, 1, 0.03), wood),
+    ring = new T.Mesh(
+      new T.RingGeometry(0.11, 0.17, 32),
+      new T.MeshBasicMaterial({ color: '#eef8ff', transparent: true, opacity: 0.6, depthWrite: false }),
+    ),
+    ring2 = new T.Mesh(ring.geometry, ring.material.clone())
+  for (const o of [shaft, blade]) {
+    // Thin casters alias into blobs in the far shadow cascade, so the oar receives light but casts none.
+    o.castShadow = false
+    o.receiveShadow = true
+    scene.add(o)
+  }
+  for (const r of [ring, ring2]) {
+    r.rotation.x = -PI / 2
+    r.renderOrder = 2
+    scene.add(r)
+  }
+  return (w.oar = { shaft, blade, ring, ring2 })
+}
+const UP = new T.Vector3(0, 1, 0)
+function stick(o, a, b) {
+  const d = b.clone().sub(a)
+  o.position.copy(a).add(b).multiplyScalar(0.5)
+  o.quaternion.setFromUnitVectors(UP, d.clone().normalize())
+  o.scale.set(1, d.length(), 1)
+}
+// The share of the boatman (feet to hat) in shadow: rays to the sun that meet a shadow-casting part of the wall
+// or the No. 7 (its deck casts none in this world, so the hull and the water under it stay sunlit too).
+const sunRay = new T.Raycaster()
+function shadeOf(w, feet) {
+  w.casters ??= [w.emb, scene.getObjectByName('No. 7 bridge')].filter(Boolean)
+  const dir = scene.userData.photoreal.dir
+  let hit = 0
+  for (const h of [0.15, 0.55, 0.95, 1.3, 1.6]) {
+    sunRay.set(new T.Vector3(feet.x, feet.y + h, feet.z), dir)
+    sunRay.far = 60
+    if (sunRay.intersectObjects(w.casters, true).some((i) => i.object.castShadow)) hit++
+  }
+  return hit / 5
+}
+// How far the hull reaches to -z from the boat's origin (negative) at heading h, over its planking.
+function hullReach(w, h) {
+  const p = w.boat.children[0].geometry.attributes.position
+  let m = 0
+  for (let i = 0; i < p.count; i++) m = Math.min(m, -p.getX(i) * sin(h) + p.getZ(i) * cos(h))
+  return m
+}
+// Place the boat (bow along -x when heading in to the shore) and the boatman on it. Pass the shot's camera
+// pose v when the boat is in view: the hands are put on the oar as this camera sees it.
+function sail(w, x, z, heading = 0, f = F, v = null) {
   w.boat.position.set(x, 0, z)
   w.boat.rotation.set(0, heading, 0.02 * sin(f * 0.21))
-  const aft = new T.Vector3(1.35, 0.42, 0).applyEuler(w.boat.rotation).add(w.boat.position)
+  w.boat.updateMatrixWorld()
+  const B = (lx, ly, lz) => w.boat.localToWorld(new T.Vector3(lx, ly, lz))
+  // He stands on the stern deck, beside the oar.
+  const aft = B(1.35, K.BOAT.deck, 0)
   const stroke = sin(f * 0.16)
-  // Under the No. 7 deck (x within ±2.6 on the gap line) the boatman is in shadow like the hull.
-  const under = abs(aft.z) < K.EMB.gap ? clamp((3.4 - abs(aft.x)) / 0.8) : 0
-  w.boatman.o.material.color.setScalar(1 - 0.45 * under)
-  w.boatman(aft.x, aft.y, aft.z, {
-    j: 3,
-    em: 'calm',
-    dir: 1,
-    bend: 0.12 + 0.06 * stroke,
-    left: [44 + 10 * stroke, -46, 10, -50],
-    right: [52 + 10 * stroke, -40, 30, -60],
-  }, (q) => {
-    // The sculling oar (ro): from both hands down and aft into the water.
-    const o = { j: 3, dir: 1, bend: 0.12 + 0.06 * stroke },
-      L = I.RIG.hand(-1, [44 + 10 * stroke, -46, 10, -50], o),
-      R = I.RIG.hand(1, [52 + 10 * stroke, -40, 30, -60], o),
-      hx = (L[0] + R[0]) / 2,
-      hy = (L[1] + R[1]) / 2
+  // The oar: the handle, aft of him on his left, sweeps athwartships (turning at each stroke end, where
+  // sin(0.16 F) = ±1); the shaft crosses in front of him to the peg on the starboard quarter and runs astern
+  // until it meets the sea.
+  const handle = B(1.6, 1.12 + 0.03 * cos(f * 0.16), 0.22 + 0.13 * stroke),
+    peg = B(2.42, 0.47, -0.5),
+    along = peg.clone().sub(handle).normalize(),
+    sea = K.TP.sea,
+    tip = peg.clone().addScaledVector(along, (peg.y - sea) / -along.y),
+    reach = tip.distanceTo(handle),
+    on = (d) => handle.clone().addScaledVector(along, d)
+  // The card plane: the camera this frame (v), or for a parked boat out of view a fixed view from astern.
+  let C, R, U, N
+  if (v) {
+    camera(v.pos, v.at, v.fov, v.roll ?? 0)
+    const e = cam.matrixWorld.elements
+    C = cam.position.clone()
+    R = new T.Vector3(e[0], e[1], e[2])
+    U = new T.Vector3(e[4], e[5], e[6])
+    N = new T.Vector3(-e[8], -e[9], -e[10])
+  } else {
+    N = B(-1, 0, 0).sub(w.boat.position).normalize()
+    R = N.clone().cross(UP).normalize()
+    U = R.clone().cross(N)
+    C = aft.clone().addScaledVector(N, -30)
+  }
+  const k = w.boatman.k,
+    card = (p) => {
+      const t = N.dot(aft.clone().sub(C)) / N.dot(p.clone().sub(C)),
+        o = C.clone().addScaledVector(p.clone().sub(C), t).sub(aft)
+      return [o.dot(R) / k, -o.dot(U) / k]
+    }
+  // Two grips 0.46 m apart on the shaft. The part he holds is inked on his card, so both hands sit on it; from
+  // the lower hand (or where the shaft comes out in front of his card) it is solid, down past the hull into
+  // the water, so the stern and the sea hide and show it correctly.
+  const grip = [0.05, 0.51],
+    cross = N.dot(aft.clone().sub(handle)) / N.dot(along)
+  let solid = grip[1] + 0.07
+  if (cross > solid && cross < reach - 0.3) solid = cross
+  const oar = oarRig(w)
+  stick(oar.shaft, on(solid - 0.04), tip)
+  stick(oar.blade, tip.clone().addScaledVector(along, -0.14), tip.clone().addScaledVector(along, 0.75))
+  oar.blade.rotateY(0.6 * stroke)
+  const swell = 0.5 + 0.5 * cos(f * 0.32)
+  oar.ring.position.set(tip.x, sea + 0.012, tip.z)
+  oar.ring.scale.setScalar(1 + 0.25 * swell)
+  oar.ring2.position.set(tip.x, sea + 0.01, tip.z)
+  oar.ring2.scale.setScalar(1.7 + 0.6 * (1 - swell))
+  oar.ring2.material.opacity = 0.25 + 0.15 * swell
+  const o = { j: 3, dir: 1, bend: 0.12 + 0.06 * stroke },
+    top = card(on(grip[0])),
+    low = card(on(grip[1])),
+    left = armTo(-1, top, o),
+    right = armTo(1, low, o),
+    held0 = card(on(-0.07)),
+    held1 = card(on(solid)),
+    width = (2 * 0.032) / k
+  // He is lit unless something that casts a shadow in this world (the wall, not the shadowless deck) shades him.
+  w.boatman.o.material.color.setScalar(1 - 0.45 * shadeOf(w, aft))
+  w.boatman(aft.x, aft.y, aft.z, { ...o, em: 'calm', left, right }, (q) => {
     q.save()
     q.lineCap = 'round'
-    q.strokeStyle = '#312426'
-    q.lineWidth = 9
     q.beginPath()
-    q.moveTo(hx - 14, hy - 15)
-    q.lineTo(hx + 150, hy + 162)
+    q.moveTo(...held0)
+    q.lineTo(...held1)
+    q.strokeStyle = '#312426'
+    q.lineWidth = width + 3
     q.stroke()
-    q.strokeStyle = '#7b5a3c'
-    q.lineWidth = 4.5
+    q.strokeStyle = '#c07c45'
+    q.lineWidth = width
     q.stroke()
+    // The ink-ball hands over the shaft (the rig drew them under it).
+    for (const [side, arm] of [[-1, left], [1, right]]) {
+      const [hx, hy] = I.RIG.hand(side, arm, o)
+      q.fillStyle = '#312426'
+      q.beginPath()
+      q.arc(hx, hy, 6.7, 0, 2 * PI)
+      q.fill()
+      q.fillStyle = '#3d2e33'
+      q.beginPath()
+      q.arc(hx, hy, 6.27, 0, 2 * PI)
+      q.fill()
+    }
     q.restore()
   })
   return aft
@@ -366,9 +505,18 @@ function mapShot(kind) {
 }
 
 // The site today. 2019: a small trench near Shinagawa Station; 2020: the full excavation; 2026: the closed site.
+// One light for all six present-day shots. The painted sky alone fills shade navy on the pale paving (and the
+// tower shades the whole 2026 site in the morning), so the sky environment stays at the world's 1.0 and a warm
+// sky-and-ground fill brings shade on paving and soil to a plum or warm grey at about half the lit value.
+const SITE_FILL = { environment: 1.0, sky: '#ffe5d1', ground: '#8c7f98', intensity: 2.7 }
 function siteNow(year, pit = K.NOW.pit, opt = {}) {
-  const set = realWorld({ shadow: { area: 140, center: [0, 0, 0] }, ...opt })
-  K.groundNow(scene, pit)
+  const set = realWorld({ shadow: { area: 140, center: [0, 0, 0] }, environment: SITE_FILL.environment, ...opt })
+  const fill = new T.HemisphereLight(SITE_FILL.sky, SITE_FILL.ground, SITE_FILL.intensity)
+  fill.name = 'site fill'
+  scene.add(fill)
+  // The 2019 trench and the 2020 excavation are freshly dug, so their floor is damp darker silt; by 2026 it is dry.
+  // In 2020 the pit sits in a works yard of darker slab; the 2019 plaza and the 2026 site are pale paving.
+  K.groundNow(scene, pit, { damp: year < 2024, yard: year === 2020 })
   const rem = K.remains(scene, year === 2019 ? { gap: false, z0: pit.z0 + 0.5, z1: pit.z1 - 0.5 } : {})
   const hoard = K.hoarding(scene, { pit, open: year === 2020 ? 'none' : 'east' })
   K.city(scene, { year })
@@ -477,6 +625,41 @@ const bay = (view) => () => causeway(view)
 const mixv = (a, b, k) => a.map((v, i) => v + (b[i] - v) * k)
 const ss5 = (k) => ((k = clamp(k)), k * k * k * (k * (k * 6 - 15) + 10))
 const outC = (k) => 1 - (1 - clamp(k)) ** 3
+// Smooth trapezoid: speed eases up over the first ramp a (a fraction of the move), holds, and eases down over the
+// last ramp b (the plan's 9-11 f ease-in and ease-out), so a long move peaks lower than smootherstep's 1.875x.
+function trapz(t, a, b = a) {
+  t = clamp(t)
+  const A = 1 - (a + b) / 2
+  if (t < a) return (a * ((t / a) ** 3 - (t / a) ** 4 / 2)) / A
+  if (t <= 1 - b) return (t - a / 2) / A
+  const y = (1 - t) / b
+  return 1 - (b * (y ** 3 - y ** 4 / 2)) / A
+}
+// A long move between two framings with a nearly even image speed: the distance to the aim shrinks on a power
+// mean (p 0.2, close to geometric), and the aim, view direction and lens follow the distance, not the clock.
+function glide(a, b, k, p = 0.2) {
+  const L0 = a.pos.map((v, i) => v - a.at[i]),
+    L1 = b.pos.map((v, i) => v - b.at[i]),
+    D0 = Math.hypot(...L0),
+    D1 = Math.hypot(...L1),
+    D = ((1 - k) * D0 ** p + k * D1 ** p) ** (1 / p),
+    g = (D0 - D) / (D0 - D1),
+    u0 = L0.map((v) => v / D0),
+    u1 = L1.map((v) => v / D1),
+    om = Math.acos(Math.min(1, Math.max(-1, u0[0] * u1[0] + u0[1] * u1[1] + u0[2] * u1[2]))),
+    dir = u0.map((v, i) => (Math.sin((1 - g) * om) * v + Math.sin(g * om) * u1[i]) / Math.sin(om)),
+    at = mixv(a.at, b.at, g)
+  return { pos: at.map((v, i) => v + D * dir[i]), at, fov: lerp(a.fov, b.fov, g), roll: 0 }
+}
+// Ease with a cruise: sine ramps over the first and last r of the move, constant speed between
+// (peak speed 1/(1-r) of the mean, against 1.875 for smootherstep).
+function cruise(t, r = 0.4) {
+  t = clamp(t)
+  const k = 1 / (1 - r)
+  if (t < r) return k * (t / 2 - (r / (2 * PI)) * sin((PI * t) / r))
+  if (t > 1 - r) return 1 - cruise(1 - t, r)
+  return k * (t - r / 2)
+}
 // Camera keys [frame, pos, at, fov, easing, roll]. The easing names the segment that starts at that key:
 // 'lin' for creep and tracking, 'out' for reveals that stop dead, anything else smootherstep.
 function keyed(keys, f = F) {
@@ -489,6 +672,49 @@ function keyed(keys, f = F) {
     k = a[4] === 'lin' ? t : a[4] === 'out' ? outC(t) : ss5(t)
   return { pos: mixv(a[1], b[1], k), at: mixv(a[2], b[2], k), fov: lerp(a[3], b[3], k), roll: lerp(a[5] ?? 0, b[5] ?? 0, k) }
 }
+// Monotone cubic through [frame, value] keys (Fritsch-Carlson), with the end slopes given: a move whose speed
+// is continuous at every key and never overshoots.
+function pchip(keys, n, m0, m1) {
+  const N = keys.length,
+    d = keys.slice(1).map((k, i) => (k[1] - keys[i][1]) / (k[0] - keys[i][0])),
+    m = keys.map((_, i) => (i === 0 ? m0 : i === N - 1 ? m1 : d[i - 1] * d[i] <= 0 ? 0 : (2 * d[i - 1] * d[i]) / (d[i - 1] + d[i])))
+  if (n <= keys[0][0]) return keys[0][1]
+  let i = 0
+  while (i < N - 2 && keys[i + 1][0] < n) i++
+  if (n >= keys[N - 1][0]) return keys[N - 1][1] + m1 * (n - keys[N - 1][0])
+  const h = keys[i + 1][0] - keys[i][0],
+    t = (n - keys[i][0]) / h,
+    t2 = t * t,
+    t3 = t2 * t
+  return (2 * t3 - 3 * t2 + 1) * keys[i][1] + (t3 - 2 * t2 + t) * h * m[i] + (-2 * t3 + 3 * t2) * keys[i + 1][1] + (t3 - t2) * h * m[i + 1]
+}
+// Camera x through the No. 7 for gap-trip, frames after 1153 (the deck spans x = ±2.65 at TP +2.2 to +3.0).
+// Solved for image speed: over the open water and while the abutments sweep out of frame it stays near
+// 0.075 of the frame width a frame (about 0.54 v / (x - 4) for camera speed v in metres a frame); under the
+// deck, where the sea and the boat fill most of the frame, it can run faster; it leaves the deck at about 1177.
+const GAP_TRIP = [
+  [0, 21.0],
+  [2, 20.37],
+  [4, 18.94],
+  [6, 16.72],
+  [8, 13.85],
+  [10, 11.36],
+  [12, 9.51],
+  [14, 8.12],
+  [16, 7.08],
+  [17, 6.47],
+  [18, 5.6],
+  [19, 4.45],
+  [20, 3.3],
+  [21, 2.2],
+  [22, 1.1],
+  [23, 0.08],
+  [24, -0.85],
+  [25, -1.6],
+  [26, -2.15],
+  [27, -2.5],
+  [28, -2.72],
+]
 // A push creep of rate per frame, by narrowing the lens: the same framing a little tighter.
 const creep = (fov, frames, rate = 0.002) => fov / (1 + rate * frames)
 // Snap a card or label on two frames before its word; it stays while its claim is on screen.
@@ -620,7 +846,7 @@ function bayRemake(view) {
         close2 = { pos: [27, 1.5, 1.4], at: [0, 2.3, -1.0], fov: 42 },
         wide = { pos: [58, 46, 84], at: [-36, 2, -10], fov: 46 },
         med = onFace(SPOT, { frac: 0.12, fov: 30, yaw: 0.5 })
-      v = keyed([
+      const keys = [
         [0, FRAME0.pos, FRAME0.at, FRAME0.fov, 'lin'],
         [34, [FRAME0.pos[0], FRAME0.pos[1], FRAME0.pos[2] - 1.0], [FRAME0.at[0], FRAME0.at[1], FRAME0.at[2] - 1.0], creep(FRAME0.fov, 34, 0.001)],
         K_(66, close, 'lin'),
@@ -629,19 +855,30 @@ function bayRemake(view) {
         [200, wide.pos, wide.at, creep(wide.fov, 35, 0.0012)],
         K_(231, med, 'lin'),
         [254, med.pos, med.at, creep(med.fov, 23, 0.002)],
-      ])
-      sail(w, lerp(19.5, 13, u), lerp(-0.6, 0.2, u), 0)
+      ]
+      // 190-231: the glide down across the water to the onlooker, 41 f with 10 f ease-in and ease-out and an
+      // even image speed (peak about 0.08 W/f), landing on the same framing at 231 ('there.').
+      v = F > 190 && F < 231 ? glide(keyed(keys, 190), med, trapz((F - 190) / 41, 10 / 41)) : keyed(keys)
+      sail(w, lerp(19.5, 13, u), lerp(-0.6, 0.2, u), 0, F, v)
       pose = { ...pose, dir: F < 20 ? -1 : 1, em: faceAt([[0, 'calm'], [242, 'puzzled']]) }
       corner('Reconstruction')
-      if (F <= 200) later.push(() => sightline(cam, 'train', [0, 4.6, clamp(w.train.position.z + 2, -40, 40)], 40, w.blockers))
+      // The No. 7 deck stays in the sightline until the glide swings away from it to the shore.
+      if (F < 194) later.push(() => sightline(cam, 'train', [0, 4.6, clamp(w.train.position.z + 2, -40, 40)], 40, w.blockers))
       else if (F < 231) later.push(() => guard('shore road', v.at[0], v.at[1], v.at[2], 30))
     } else if (view === 'why') {
       // Solved so the onlooker sits left of centre and the No. 7 right of it: 13° apart settling to 8.6°.
       const a = { pos: [-80.4, 3.4, 9.0], at: [0, 2.2, -9.6], fov: 36 },
         b = { pos: [-80.6, 3.4, 8.15], at: [0, 2.4, -6.2], fov: 36 }
       v = keyed([K_(255, a, 'out'), K_(277, b, 'lin'), [290, b.pos, b.at, b.fov, 'lin'], [317, b.pos, b.at, creep(b.fov, 27, 0.003)]])
-      // The boat noses up to the No. 7 abutment and touches it at 304 (the wood knock).
-      sail(w, 6 + 6 * (1 - ss5((F - 255) / 49)), 0.2, 0)
+      // The boat comes in through the channel, turns its bow toward the north abutment and drifts across onto
+      // it: the bow shoulder knocks the channel face at 304 (the wood knock) while still moving, rebounds a
+      // few centimetres and settles against the stone. Seen from inland, the drift is the sideways part.
+      const hE = -0.35,
+        gapZ = -K.EMB.gap + 0.005 - hullReach(w, hE),
+        tz = clamp((F - 262) / 42),
+        back = F > 304 && F < 313 ? 0.1 * sin((PI * (F - 304)) / 9) * Math.exp(-(F - 304) / 6) : 0,
+        heading = hE * ss5((F - 255) / 45) + 0.3 * back
+      sail(w, lerp(12, 6.4, ss5((F - 255) / 43)), lerp(0.2, gapZ, 0.3 * ss5(tz) + 0.7 * tz * tz * (2 - tz)) + back, heading, F, v)
       const shrug = F >= 290
       pose = {
         ...pose,
@@ -653,16 +890,23 @@ function bayRemake(view) {
       }
       corner('Reconstruction')
     } else if (view === 'g1' || view === 'g2' || view === 'g3') {
+      // Through the burst a slow pan carries him toward the centre (about 1.5 px/f) on top of the push creep, so each
+      // hold reads as moving. The close-up keeps the whole hat in frame with the face near 0.37 W, which also keeps
+      // the jacket's button column well left of the caption (no stray colon beside 'off?').
       const frac = view === 'g1' ? 0.12 : view === 'g2' ? 0.2 : 0.29,
         fov = view === 'g1' ? 34 : view === 'g2' ? 32 : 30,
-        base = onFace(SPOT, { frac, fov, yaw: GUESS_YAW, dx: view === 'g1' ? -0.5 : -0.25 }),
+        faceY = view === 'g3' ? 0.44 : 0.42,
+        base = onFace(SPOT, { frac, fov, yaw: GUESS_YAW, faceY, dx: view === 'g1' ? -0.5 : view === 'g2' ? -0.26 : -0.135 }),
+        fin = onFace(SPOT, { frac, fov, yaw: GUESS_YAW, faceY, dx: view === 'g1' ? -0.34 : view === 'g2' ? -0.17 : -0.135 }),
         n = sc.cut,
         end = sc.cut + (view === 'g1' ? 24 : view === 'g2' ? 30 : 31),
-        rate = view === 'g1' ? 0.002 : view === 'g2' ? 0.0025 : 0.003
+        rate = view === 'g1' ? 0.0035 : 0.003
       if (view === 'g3') {
-        const low = { ...base, at: [base.at[0], base.at[1] - 0.18, base.at[2]] }
-        v = keyed([[n, base.pos, base.at, base.fov, 'lin'], [388, base.pos, base.at, creep(fov, 16, rate)], [400, low.pos, low.at, creep(fov, 28, rate), 'lin'], [end, low.pos, low.at, creep(fov, 31, rate)]])
-      } else v = keyed([[n, base.pos, base.at, base.fov, 'lin'], [end, base.pos, base.at, creep(fov, end - n, rate)]])
+        // A slow tilt down through the shot with a short, quicker tilt past the chin (388-400, 0.11 m) on the swish
+        // at 398; the creep runs straight through, so the camera never stops. The hat crown stays clear of the tag.
+        const tilt = 0.11 * ss5((F - 388) / 12) + 0.0016 * (F - n)
+        v = { pos: base.pos, at: [base.at[0], base.at[1] - tilt, base.at[2]], fov: creep(fov, F - n, rate), roll: 0 }
+      } else v = keyed([[n, base.pos, base.at, base.fov, 'lin'], [end, fin.pos, fin.at, creep(fov, end - n, rate)]])
       camera(v.pos, v.at, v.fov, v.roll ?? 0)
       const count = view === 'g1' ? 1 : view === 'g2' ? 2 : 3
       pose = {
@@ -691,17 +935,24 @@ function bayRemake(view) {
         bubble(view === 'g1' ? 'ruler' : view === 'g2' ? 'coin' : 'loco', hx + (view === 'g1' ? 96 : view === 'g2' ? 128 : 150), hy - (view === 'g1' ? 92 : 128), view === 'g1' ? 0.9 : view === 'g2' ? 1.05 : 1.2)
       })
     } else if (view === 'hard') {
-      const a = onFace(SPOT, { frac: 0.2, fov: 34, yaw: 0.25, dx: 0.1, faceY: 0.47 }),
-        b = onFace(SPOT, { frac: 0.2, fov: 34, yaw: 0.31, dx: 0.1, faceY: 0.47 })
+      // He stands right of centre and a little higher, so the jacket's button column sits above and right of the
+      // caption, clear of every word (no 'hard:' or 'get.:').
+      const a = onFace(SPOT, { frac: 0.2, fov: 34, yaw: 0.25, dx: 0.24, faceY: 0.41 }),
+        b = onFace(SPOT, { frac: 0.2, fov: 34, yaw: 0.31, dx: 0.24, faceY: 0.41 })
       v = keyed([[556, a.pos, a.at, a.fov, 'lin'], [592, b.pos, b.at, creep(34, 36, 0.002)]])
       pose = { ...pose, dir: F < 559 ? -1 : 1, em: faceAt([[556, 'calm'], [562, 'worry']]), sweat: F >= 570 ? 1 : 0 }
       sail(w, 40, 60, 0)
       corner('Reconstruction')
       upperCard('hard to acquire', 'Agency for Cultural Affairs', snap(562))
     } else if (view === 'defence') {
-      const a = onFace(SPOT, { frac: 0.24, fov: 38, yaw: 0.45, lift: -0.9, faceY: 0.5 }),
-        b = onFace(SPOT, { frac: 0.27, fov: 38, yaw: 0.45, lift: -0.95, faceY: 0.5 })
-      v = keyed([K_(727, a), [750, b.pos, b.at, b.fov, 'lin'], [774, b.pos, b.at, creep(38, 24, 0.0015)]])
+      // An eased push (727-750) on top of a steady creep and a slow truck left (7 cm) that run through the whole
+      // shot, so the camera never stops: about 1.5 px/f after the push. A truck, not a pan: the sun is almost in the
+      // plane of this view, and turning the camera a degree would flip his lit side mid-shot.
+      const push = ss5((F - 727) / 23),
+        c = onFace(SPOT, { frac: lerp(0.24, 0.27, push), fov: 38, yaw: 0.45, lift: lerp(-0.9, -0.95, push), faceY: 0.5 }),
+        tr = -0.07 * clamp((F - 727) / 47),
+        side = [-tr * Math.sin(0.45), 0, tr * Math.cos(0.45)]
+      v = { pos: c.pos.map((x, i) => x + side[i]), at: c.at.map((x, i) => x + side[i]), fov: creep(38, F - 727, 0.0025) }
       pose = { ...pose, em: faceAt([[727, 'deadpan'], [734, 'eyepop'], [749, 'shock'], [761, 'blink'], [763, 'deadpan']]) }
       sail(w, 40, 60, 0)
       corner('Reconstruction')
@@ -710,10 +961,21 @@ function bayRemake(view) {
       // From top-down and north-up (the map's angle) down to water level beside the train on the wall.
       w.train.position.z = 16 - 0.2 * (F - 899)
       const tz = w.train.position.z + 4,
-        top = { pos: [0.4, 150, 1.2], at: [0, 0, 0], fov: 50 },
         low = { pos: [30, 3.1, tz + 15], at: [0, 3.6, tz - 2], fov: creep(44, Math.max(0, F - 936), 0.0015) },
-        k = outC((F - 899) / (936 - 899))
-      v = { pos: mixv(top.pos, low.pos, k), at: mixv(top.at, low.at, k), fov: lerp(top.fov, low.fov, k), roll: lerp(-0.4, 0, k) }
+        L = low.pos.map((x, i) => x - low.at[i]),
+        D1 = Math.hypot(...L),
+        D0 = Math.hypot(0.4, 150, 1.2),
+        // 899-947: eases in under the dissolve (10 f), cranes down at an even image speed (peak about 0.07 W/f) and
+        // eases out (14 f) into the close view before the first deck-joint clack (954). The camera swings round on a
+        // sphere about the aim, so the top-down view turns smoothly (no snap of the heading at the top), the roll is
+        // gone before the horizon shows, and most of the descent happens while it is still high.
+        k = trapz((F - 899) / 48, 10 / 48, 14 / 48),
+        D = ((1 - k) * Math.sqrt(D0) + k * Math.sqrt(D1)) ** 2,
+        g = (D0 - D) / (D0 - D1),
+        th = lerp(Math.atan2(1.2, 0.4), Math.atan2(L[2], L[0]), k),
+        ph = lerp(Math.asin(150 / D0), Math.asin(L[1] / D1), 1 - (1 - g) ** 1.5),
+        at = low.at.map((x) => x * g)
+      v = { pos: [at[0] + D * cos(ph) * cos(th), at[1] + D * sin(ph), at[2] + D * cos(ph) * sin(th)], at, fov: lerp(50, low.fov, g), roll: lerp(-0.4, 0, ss5(k / 0.65)) }
       sail(w, 40, 60, 0)
       corner('Reconstruction')
       card('Inoue Masaru, railway pioneer', '(later recollection)', snap(948), 158)
@@ -726,43 +988,78 @@ function bayRemake(view) {
       v = keyed([[1080, a.pos, a.at, a.fov, 'lin'], [1108, b.pos, b.at, creep(34, 28, 0.002)]])
       pose = { ...pose, dir: F < 1095 ? 1 : -1, em: faceAt([[1080, 'calm'], [1085, 'puzzled']]), bend: F < 1095 ? 0.1 : 0 }
       // A local fishing boat out on the inner water, its fisherman mending a net; a wave rocks it at 1092.
+      // The wave rolls it about its keel, so the floorboards stay above the sea.
       const rock = F >= 1090 ? Math.exp(-(F - 1090) / 10) * sin((F - 1090) * 0.5) : 0
       const fb = w.beached[2]
       fb.position.set(-62 + 0.01 * (F - 1080), -0.12, 16)
-      fb.rotation.set(0, 0.5, 0.02 * sin(F * 0.21) + 0.06 * rock)
+      fb.rotation.order = 'YXZ'
+      fb.rotation.set(0.03 * sin(F * 0.21) + 0.09 * rock, 0.5, 0.015 * sin(F * 0.17))
+      fb.updateMatrixWorld()
+      // Lighter, finer shadows for this high close view: the cascade is fitted to the near beach, the full
+      // shadow on the sand is about half the sunlit sand, and it starts at his soles (the default bias spans
+      // 0.16 m along the sun's rays over the cascades' depth, which left a gap under his feet).
+      const csm = w.set.scene.userData.photoreal.csm
+      if (csm && csm.maxFar !== 100) {
+        csm.maxFar = 100
+        for (const l of csm.lights) {
+          l.shadow.intensity = 0.8
+          l.shadow.normalBias = 0.012
+          l.shadow.bias = -0.00003
+        }
+      }
       menders.forEach((m, i) => {
-        const b = fb
-        const mend = sin(F * 0.25 + i * 2)
-        m(b.position.x + 0.2, b.position.y + 0.42, b.position.z, {
-          j: 4 + i,
-          em: 'calm',
-          dir: i ? -1 : 1,
-          bend: 0.35,
-          left: [40 + 6 * mend, -30, 20, -50],
-          right: [60 - 6 * mend, -34, 34, -52],
-        }, (q) => {
-          // A net strung between the two ink-ball hands and sagging below them.
-          const o = { j: 4 + i, dir: i ? -1 : 1, bend: 0.35 },
-            [ax, ay] = I.RIG.hand(-1, [40 + 6 * mend, -30, 20, -50], o),
-            [bx, by] = I.RIG.hand(1, [60 - 6 * mend, -34, 34, -52], o),
-            sag = 34
+        const mend = sin(F * 0.25 + i * 2),
+          feet = fb.localToWorld(new T.Vector3(0.18, K.BOAT.floor, 0.1)),
+          o = { j: 4 + i, dir: i ? -1 : 1, bend: 0.35 },
+          // Hands apart and level in front of the torso, working the net taut and slack.
+          left = armTo(-1, [-48 + 5 * mend, -158 - 3 * mend], o),
+          right = armTo(1, [52 - 5 * mend, -160 + 3 * mend], o)
+        m(feet.x, feet.y, feet.z, { ...o, em: 'calm', left, right }, (q) => {
+          // The net strung between the two ink-ball hands, sagging below them and draping down into the boat.
+          const [ax, ay] = I.RIG.hand(-1, left, o),
+            [bx, by] = I.RIG.hand(1, right, o),
+            rows = 6,
+            cols = 9,
+            drop = 96,
+            // Each row hangs a little deeper in the middle than the one above: a curtain from the head rope.
+            P = (u, r) => {
+              const spread = 1 + 0.45 * r,
+                y0 = ay + (by - ay) * u + (18 + 26 * r) * 4 * u * (1 - u)
+              return [(ax + bx) / 2 + ((ax - bx) / 2) * (1 - 2 * u) * spread, y0 + drop * r + 4 * r * sin(u * 7 + F * 0.2)]
+            }
           q.save()
-          q.strokeStyle = '#7a6a52'
-          q.lineWidth = 2
-          for (let k = 0; k <= 5; k++) {
-            const y0 = (k / 5) * sag
+          q.lineCap = q.lineJoin = 'round'
+          // A faint fill so the mesh reads as one net at phone size.
+          q.fillStyle = 'rgba(110,92,66,0.34)'
+          q.beginPath()
+          for (let k = 0; k <= cols; k++) q.lineTo(...P(k / cols, 0))
+          for (let k = cols; k >= 0; k--) q.lineTo(...P(k / cols, 1))
+          q.fill()
+          q.strokeStyle = '#4e3f2e'
+          q.lineWidth = 2.6
+          for (let r = 1; r <= rows; r++) {
             q.beginPath()
-            q.moveTo(ax, ay + y0)
-            q.quadraticCurveTo((ax + bx) / 2, (ay + by) / 2 + y0 + 10, bx, by + y0)
+            for (let k = 0; k <= cols; k++) q.lineTo(...P(k / cols, r / rows))
             q.stroke()
           }
-          for (let k = 0; k <= 6; k++) {
-            const u = k / 6,
-              x = ax + (bx - ax) * u,
-              y = ay + (by - ay) * u + 10 * 4 * u * (1 - u)
+          for (let k = 0; k <= cols; k++) {
             q.beginPath()
-            q.moveTo(x, y)
-            q.lineTo(x, y + sag)
+            for (let r = 0; r <= rows; r++) q.lineTo(...P(k / cols, r / rows))
+            q.stroke()
+          }
+          // The head rope between the hands, with cork floats.
+          q.strokeStyle = '#312426'
+          q.lineWidth = 4.5
+          q.beginPath()
+          for (let k = 0; k <= cols; k++) q.lineTo(...P(k / cols, 0))
+          q.stroke()
+          q.fillStyle = '#f2dcae'
+          q.lineWidth = 2.5
+          for (let k = 1; k < cols; k += 2) {
+            const [x, y] = P(k / cols, 0)
+            q.beginPath()
+            q.ellipse(x, y, 6, 4.5, 0, 0, 2 * PI)
+            q.fill()
             q.stroke()
           }
           q.restore()
@@ -774,11 +1071,26 @@ function bayRemake(view) {
       // The frame-0 boat is sculled in through the No. 7; the camera follows it through the gap.
       // Aimed low so the boat rides above the caption dock on both sides of the gap.
       const sea1 = { pos: [26, 1.5, 0.8], at: [0, 0.5, 0], fov: 46 },
-        sea2 = { pos: [21, 1.5, 0.6], at: [0, 0.5, 0], fov: 46 },
-        land = { pos: [-6, 1.6, 0.3], at: [-30, -1.2, 0], fov: 50 },
-        land2 = { pos: [-7.5, 1.65, 0.3], at: [-31, -1.2, 0], fov: 50 }
-      v = keyed([K_(1109, sea1, 'lin'), K_(1153, sea2), K_(1170, land, 'lin'), [1181, land2.pos, land2.at, creep(50, 11, 0.002)]])
-      const aft = sail(w, 13 - 0.45 * (F - 1109), 0.15, 0)
+        sea2 = { pos: [21, 1.5, 0.6], at: [0, 0.5, 0], fov: 46 }
+      v = keyed([K_(1109, sea1, 'lin'), K_(1153, sea2)])
+      // The trip through the gap, 1153-1181: one continuous push that leaves the sea-side creep at its own speed,
+      // runs fastest over open water, eases while the deck comes overhead (so the image never whips) and settles
+      // into a creep on the land side. Progress along the move also carries the aim down the boat's path and the
+      // slight widening of the lens.
+      if (F > 1153) {
+        const x = pchip(GAP_TRIP, F - 1153, -(sea1.pos[0] - sea2.pos[0]) / 44, -0.12),
+          end = GAP_TRIP[GAP_TRIP.length - 1][1],
+          q = (sea2.pos[0] - x) / (sea2.pos[0] - end),
+          to = { pos: [end, 1.62, 0.3], at: [end - 24, -1.2, 0], fov: 50 }
+        v = { pos: [x, lerp(sea2.pos[1], to.pos[1], q), lerp(sea2.pos[2], to.pos[2], q)], at: mixv(sea2.at, to.at, q), fov: lerp(sea2.fov, to.fov, q) }
+      }
+      // The track's rail chairs over the span cast their shadows through the shadowless deck onto the open water
+      // as two rows of dark blobs (1160-1166): in this view the chairs cast no shadow.
+      if (!w.chairsQuiet) {
+        scene.getObjectByName('track')?.traverse((o) => o.isInstancedMesh && (o.castShadow = false))
+        w.chairsQuiet = true
+      }
+      const aft = sail(w, 13 - 0.45 * (F - 1109), 0.15, 0, F, v)
       corner('Reconstruction')
       const lab = snap(1126) * (F < 1153 ? 1 : 0)
       fx.push(() => {
@@ -808,7 +1120,7 @@ function mapRemake(kind) {
     south = LINE[LINE.length - 1]
   const MC = centre(MD.parcel_ministry)
   const order = { A: 1, gate: 2, offshore: 3, okuma: 4, reclamation: 5 }[kind]
-  return (u, d, sc) => {
+  return () => {
     camera([MAP_C[0], MAP_H, MAP_C[1] + 1], [MAP_C[0], 0, MAP_C[1]], 50)
     // The line is drawn from 'Tamachi' to the end of 'Shinagawa,', so it is whole before the number.
     let drawn = order > 3 ? 1 : 0
@@ -843,13 +1155,16 @@ function mapRemake(kind) {
       m.buried.visible = sink > 0
       m.buried.material.opacity = sink
     } else m.fill(0)
-    let satA = order >= 3 ? 0.55 : 1,
+    // Back on the map after the defence close-up, the parcels, their labels and 'approximate' tags and the gate are
+    // as the last map left them (parcels dimmed); they retire together on 'to' (810) while the line is drawn, before
+    // 'Shinagawa station, 1872' takes the label row and the approach line reaches the gate. Later maps leave them out.
+    const retire = kind === 'offshore' ? 1 - ease(wf('to', 'map-offshore') - 2, 6) : order >= 3 ? 0 : 1
+    let satA = order >= 3 ? 0.55 * retire : 1,
       milA = satA
     if (kind === 'A') {
       satA = snap(469)
       milA = snap(512)
     }
-    if (kind === 'reclamation') satA = milA = 0.55 * (1 - ease(at_('reclaimed'), 14))
     m.shoreGlow.material.opacity = kind === 'A' ? 0.9 * snap(433) : 0
     m.satsuma.material.opacity = satA
     m.ministry.material.opacity = milA
@@ -857,17 +1172,22 @@ function mapRemake(kind) {
     const stamp = (f0) => (F >= f0 - 2 && F < f0 + 1 ? 1.06 - 0.02 * (F - f0 + 2) : 1)
     m.satsuma.scale.setScalar(kind === 'A' ? stamp(469) : 1)
     m.ministry.scale.setScalar(kind === 'A' ? stamp(512) : 1)
-    // Holder labels name the parcels while they are the subject; from the offshore line on the parcels stay, unlabelled.
+    // Holder labels name the parcels while they are the subject; a parcel is never drawn without its 'approximate'.
     // Screen: Ministry parcel x 30-123, y 649-748; Shinagawa (today) dot (99, 662). Map captions dock at y 540.
-    if (order <= 2) {
-      tag('Former Satsuma estate', [-341, -1301], { dy: 0, size: 16, fill: '#ffe3bd', alpha: satA })
-      tag('approximate', [-341, -1238], { dy: 0, size: 12, alpha: satA * 0.9 })
-      tag('Ministry of War land', MC, { dx: 40, dy: -74, size: 16, fill: '#dcefcf', alpha: milA })
-      tag('approximate', MC, { dx: 0, dy: 0, size: 12, alpha: milA * 0.9 })
+    if (order <= 3) {
+      // Text at full strength while its parcel shows (the offshore parcels are dimmed, their names are not).
+      const satT = order === 3 ? retire : satA,
+        milT = order === 3 ? retire : milA
+      tag('Former Satsuma estate', [-341, -1301], { dy: 0, size: 16, fill: '#ffe3bd', alpha: satT })
+      tag('approximate', [-341, -1238], { dy: 0, size: 12, alpha: satT * 0.9 })
+      tag('Ministry of War land', MC, { dx: 40, dy: -74, size: 16, fill: '#dcefcf', alpha: milT })
+      // With the gate on the parcel, its 'approximate' sits under the label (as the Satsuma pair), clear of the gate.
+      tag('approximate', MC, { dx: order >= 2 ? -4 : 0, dy: order >= 2 ? -54 : 0, size: 12, alpha: milT * 0.9 })
     }
     if (kind === 'gate' || kind === 'offshore') {
-      const src = kind === 'gate' ? 1 : F < sc.cut + 6 ? 1 : 0
-      gate(MC, kind === 'gate' ? s(0, 1, clamp((F - at_('refused')) / 14)) : 1, kind === 'gate' ? 1 : 1)
+      // The source card returns with the map and clears on 'from' (787) over 6 frames.
+      const src = kind === 'gate' ? 1 : 1 - ease(at_('from') - 2, 6)
+      gate(MC, kind === 'gate' ? s(0, 1, clamp((F - at_('refused')) / 14)) : 1, kind === 'gate' ? 1 : retire)
       tag('Refused to hand over the land, citing national defence', [120, -330], { size: 14, alpha: src, width: 380 })
       tag('Minato City Local History Museum', [120, -270], { size: 12, alpha: src, width: 250 })
     }
@@ -894,7 +1214,8 @@ function mapRemake(kind) {
       dot(MD.shinagawa_station_1872, 6, COL.line, st)
     }
     if (kind === 'offshore' || kind === 'okuma') {
-      const a = kind === 'offshore' ? snap(843) : F < sc.cut + 6 ? 1 : 0
+      // The card belongs to the offshore map; the crane shot between the two maps does not carry it on.
+      const a = kind === 'offshore' ? snap(843) : 0
       tag('about 2.7 km', [560, -700], { size: 20, fill: '#ffe2a8', alpha: a, width: 150 })
       tag('of a roughly 29 km line', [560, -640], { size: 15, fill: '#ffe2a8', alpha: a, width: 210 })
     }
@@ -924,7 +1245,7 @@ function presentRemake(view) {
   const LONG = { x0: -16, x1: 17.6, z0: -150, z1: 150 },
     TODAY = { x0: -16, x1: 44, z0: -44, z1: 44 }
   const year = view === 'dig' ? 2019 : view === 'overhead' ? 2020 : 2026
-  const site = siteNow(year, view === 'dig' ? SHIN : view === 'overhead' ? LONG : TODAY, view === 'dig' ? { environment: 1.9, shadow: { area: 80, center: [8, 0, 598] } } : view === 'overhead' ? {} : { environment: 1.9 })
+  const site = siteNow(year, view === 'dig' ? SHIN : view === 'overhead' ? LONG : TODAY, view === 'dig' ? { shadow: { area: 80, center: [8, 0, 598] } } : {})
   if (view === 'dig') {
     K.barrier(scene, SHIN.x1 + K.NOW.slope + 0.25, SHIN.z0 + 1, 598.8)
     K.barrier(scene, SHIN.x1 + K.NOW.slope + 0.25, 602.0, SHIN.z1 - 1)
@@ -941,8 +1262,14 @@ function presentRemake(view) {
     lamp.position.set(10.6, 2.8, 598.4)
     scene.add(lamp)
   }
-  const pebble = new T.Mesh(new T.IcosahedronGeometry(0.06, 1), new T.MeshStandardMaterial({ color: '#b9a98d', roughness: 0.9 }))
+  // In the trench the pebble is a dark grey-brown, a little darker than the stone it lands on, so it reads as a pebble.
+  const pebble = new T.Mesh(new T.IcosahedronGeometry(0.06, 1), new T.MeshStandardMaterial({ color: view === 'dig' ? '#7d6e60' : '#b9a98d', roughness: 0.9 }))
   pebble.castShadow = true
+  // In the trench it takes the trench wall's shade like the stone, and is a little larger so it reads on a phone.
+  if (view === 'dig') {
+    pebble.receiveShadow = true
+    pebble.scale.setScalar(1.2)
+  }
   pebble.visible = false
   scene.add(pebble)
   return (u, d, sc) => {
@@ -956,26 +1283,61 @@ function presentRemake(view) {
       const towers = { pos: [24, 6, 626], at: [-6, 52, 560], fov: 56 },
         // Aimed low enough that his feet stand clear above the caption band.
         full = { pos: [22.2, G + 1.7, 606.2], at: [16.4, G + 0.6, 599.6], fov: 48 },
-        over = { pos: [16.4, 8.6, 604.2], at: [9.4, 0.6, 597.6], fov: 48 },
-        stone = { pos: [13.6, 2.6, 600.4], at: [8.4, 0.0, 596.8], fov: 46 }
+        stone = { pos: [13.79, 2.93, 600.47], at: [8.86, 0.34, 596.38], fov: 46 }
       v = keyed([
         [1304, towers.pos, towers.at, towers.fov, 'lin'],
         [1309, towers.pos, towers.at, creep(56, 5, 0.001), 'out'],
         K_(1350, full, 'lin'),
-        [1408, full.pos, full.at, creep(48, 58, 0.0015)],
-        // Up and over his head, then down into the trench onto the stone (never brushing past him).
-        [1421, over.pos, over.at, over.fov],
-        K_(1434, stone, 'lin'),
-        [1460, stone.pos, stone.at, creep(46, 26, 0.002)],
+        [1397, full.pos, full.at, creep(48, 47, 0.0015)],
+        K_(1427, stone, 'lin'),
+        [1460, stone.pos, stone.at, creep(46, 33, 0.002)],
       ])
+      // On 'part' one smooth path (no stop) rises up and over his head, so he leaves straight down through the bottom of the frame
+      // just right of the caption, then comes down into the trench onto the stone, settled by 1427 before the pebble falls.
+      if (F > 1397 && F < 1427) {
+        const bez = (p0, c1, c2, p3, t) => p0.map((q, i) => (1 - t) ** 3 * q + 3 * (1 - t) ** 2 * t * c1[i] + 3 * (1 - t) * t * t * c2[i] + t ** 3 * p3[i]),
+          t = cruise((F - 1397) / 30, 0.48)
+        v = {
+          pos: bez(full.pos, [23.38, 11.62, 610.07], [19.48, 10.85, 598.92], stone.pos, t),
+          at: bez(full.at, [13.35, 1.71, 596.47], [0.93, -2.03, 588.59], stone.at, t),
+          fov: lerp(creep(48, 47, 0.0015), stone.fov, t),
+        }
+      }
+      // The crane pans in a little to the left (8 degrees at most), so he rises right of the short '2019,' caption,
+      // then drifts slowly back to the centre of the frame, settling as the rise begins.
+      // The same small pan (1.6 degrees) keeps his hat clear of the 'part' caption as he passes beside it on the rise.
+      const pan = ((8 * PI) / 180) * ss5((F - 1309) / 17) * (1 - ss5((F - 1330) / 70)) + ((1.6 * PI) / 180) * sin((PI * clamp((F - 1401) / 22))) ** 2
+      if (pan) {
+        const a = pan,
+          dx = v.at[0] - v.pos[0],
+          dz = v.at[2] - v.pos[2]
+        v = { ...v, at: [v.pos[0] + cos(a) * dx + sin(a) * dz, v.at[1], v.pos[2] - sin(a) * dx + cos(a) * dz] }
+      }
+      // On the stone a slow sideways creep (about 0.0075 m/f, eased in over 8 frames) along the wall.
+      if (F > 1427) {
+        const q = F - 1427,
+          o = 0.0075 * (q < 8 ? q / 2 - (8 / (2 * PI)) * sin((PI * q) / 8) : q - 4),
+          side = [0.638 * o, 0, -0.769 * o]
+        v = { ...v, pos: v.pos.map((w, i) => w + side[i]), at: v.at.map((w, i) => w + side[i]) }
+      }
       const peer = ease(at_('uncovered') - 6, 10)
       pose = { ...pose, dir: -1, em: faceAt([[1304, 'calm'], [1389, 'eyepop'], [1411, 'joy']]), bend: 0.3 * peer, ...(peer > 0.5 ? ARMS.peer : {}) }
       card('April 2019', 'near Shinagawa Station', snap(1309))
       corner('Illustration')
-      // The pebble falls from the trench lip onto the stone at 1434.
-      const t = clamp((F - 1424) / 10)
-      pebble.visible = F >= 1424
-      pebble.position.set(lerp(10.8, 8.7, t), lerp(2.2, 0.28, t * t), lerp(597.6, 597.1, t))
+      // The pebble sits on the stone-soil lip, left of the card, drops off it at 1425 and lands on the stone at 1434
+      // (the clink), with one tiny bounce. It is 6 m from the work lamp, so the lamp lights it like the stone around it.
+      {
+        const k = 2.3 / 3.63, // the sea face: 1:1.58, from the lip (5.57, 1.5) down to the toe
+          rest = (x) => 1.5 - k * (x - 5.57) + 0.072 / cos(Math.atan(k)),
+          drop = (1434 - 1425) / 30,
+          vx = (4.9 * drop) / k,
+          t = drop * clamp((F - 1425) / (1434 - 1425)),
+          b = clamp((F - 1434) / 4),
+          x = 5.57 + vx * t + 0.06 * b
+        pebble.visible = true
+        pebble.position.set(x, F <= 1434 ? rest(5.57) - 4.9 * t * t : rest(x) + 0.03 * sin(PI * b), 595.5 + 0.02 * b)
+        pebble.rotation.set(0, 0.4, -9 * t - 0.8 * b)
+      }
       if (F >= 1422) later.push(() => sightline(cam, 'stone', [8.6, 0.2, 597], 30, [site.hoard]))
       else if (F >= 1414) later.push(() => guard('trench', v.at[0], v.at[1], v.at[2], 30))
       else if (F < 1350) later.push(() => guard('towers', v.at[0], v.at[1], v.at[2], 40))
@@ -1000,9 +1362,14 @@ function presentRemake(view) {
     } else if (view === 'barrier') {
       P = RIM
       // From just inside the west fence: he stands at the barrier with the dry pit and the No. 7 beyond him.
-      const a = onFace(P, { frac: 0.24, fov: 50, yaw: 2.83, lift: 1.2, dx: 0.3, faceY: 0.32 }),
-        b = onFace(P, { frac: 0.24, fov: 50, yaw: 2.95, lift: 1.2, dx: 0.3, faceY: 0.32 })
-      v = keyed([[1585, a.pos, a.at, a.fov, 'lin'], [1664, b.pos, b.at, creep(50, 79, 0.0012)]])
+      // A slow lateral track along the fence (he drifts from right of centre to the centre, the rails slide behind him),
+      // easing out by 1664. Aimed low enough that his hat stays well below the Spring 2028 card.
+      const a = onFace(P, { frac: 0.24, fov: 50, yaw: 2.44, lift: 1.2, dx: 0.4, faceY: 0.41 }),
+        b = onFace(P, { frac: 0.24, fov: 50, yaw: 3.1, lift: 1.2, dx: 0, faceY: 0.41 }),
+        // constant speed (the shot enters moving), then a quarter-sine ease-out over the last 30 %
+        t = clamp((F - 1585) / 79),
+        k = (t < 0.7 ? t : 0.7 + ((0.6 / PI) * sin(((t - 0.7) / 0.3) * (PI / 2)))) / (0.7 + 0.6 / PI)
+      v = { pos: mixv(a.pos, b.pos, k), at: mixv(a.at, b.at, k), fov: creep(50, Math.min(F, 1664) - 1585, 0.0012) }
       pose = { ...pose, dir: 1, em: faceAt([[1585, 'calm'], [1590, 'smile'], [1609, 'joy'], [1628, 'deadpan']]) }
       if (F >= 1655) P = [RIM[0] - 0.35 * ease(1655, 8), RIM[1], RIM[2]]
       card('Spring 2028 · planned', 'news report, Oct 2026', snap(1590))
@@ -1033,10 +1400,15 @@ function presentRemake(view) {
       later.push(() => sightline(cam, 'gap', [9.6, 0.3, 0], 24, [site.rem, site.hoard]))
     } else if (view === 'ground') {
       P = [1.2, G, 318.5]
-      const a = onFace(P, { frac: 0.22, fov: 40, yaw: 1.3, lift: -0.55 }),
-        b = { ...a, fov: creep(40, 111, 0.0015) },
-        c = { pos: b.pos, at: [b.at[0], b.at[1] - 0.9, b.at[2]], fov: b.fov }
-      v = keyed([[1740, a.pos, a.at, a.fov, 'lin'], K_(1851, b), K_(1870, c), K_(1872, c)])
+      // Through the hold a slow creep: push in, an arc round him (17 degrees) and a drift that moves him from just right
+      // of centre to just left (lead room once he turns to face right at 1762), all at constant speed and easing out
+      // over 1850-1872; on 'and then' a small slow tilt toward his feet (0.27 m at the aim, 1850-1872) that keeps his
+      // whole head and hat in frame, so the shot has settled for the dissolve.
+      const hold = clamp((F - 1740) / 132),
+        arc = (hold < 110 / 132 ? hold : 110 / 132 + ((44 / PI) * sin(((hold * 132 - 110) / 22) * (PI / 2))) / 132) / ((110 + 44 / PI) / 132),
+        a = onFace(P, { frac: 0.22, fov: 40, yaw: 1.3 + 0.3 * arc, lift: -0.55, dx: 0.07 - 0.19 * arc }),
+        tilt = 0.27 * cruise((F - 1850) / 22, 0.35)
+      v = { pos: a.pos, at: [a.at[0], a.at[1] - tilt, a.at[2]], fov: creep(40, 111 * arc, 0.0015) }
       pose = {
         ...pose,
         dir: F >= 1762 ? 1 : -1,

@@ -186,7 +186,7 @@ Determined; turns toward where the sea was; small frown; smug half-smile on "lan
 
 The onlooker stands in the gap where the boat floated, facing camera; smile on "it." The dry No. 7 from just behind the frame-0 key, creeping forward to land on it exactly at 2019. Music cadences on the dominant at 2019. Frame 2019 camera equals frame 0: the replay loops dry to wet.
 
-### Review · 00:00:00,000 – 00:00:06,667 (exclusive)
+### Review · 00:00:00,000 – 00:00:06,467 (exclusive)
 
 Inspect this interval. Check visibility of train. Keep this action continuous.
 

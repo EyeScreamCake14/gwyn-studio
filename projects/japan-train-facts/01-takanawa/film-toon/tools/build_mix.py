@@ -68,7 +68,7 @@ CUES = [
     (469, 'synth', 'impact', ('pk', -20), {'lowpass': 700}, '6: Satsuma parcel stamps in (soft, low-passed)'),
     (512, 'synth', 'impact', ('pk', -20), {'lowpass': 700}, '6: Ministry parcel stamps in (soft, low-passed)'),
     (570, 'sound', 'plink', ('pk', -27), {}, '7: sweat drop appears (tiny plink)'),
-    (593, 'synth', 'click', ('pk', -22), {}, '8: source card snaps (low)'),
+    (595, 'synth', 'click', ('pk', -22), {}, '8: source card snaps at the dissolve centre (low)'),
     (675, 'synth', 'clack', ('pk', -13), {}, '8: the inked gate slams (kept)'),
     (797, 'synth', 'pencil', ('pk', -21), {'sync': 0}, '10: the line starts drawing (kept, starting at 797)'),
     (817, 'synth', 'click', ('pk', -20), {}, '10: Shinagawa pin'),

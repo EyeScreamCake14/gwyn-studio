@@ -252,13 +252,13 @@
       "startSample": 911904
     },
     {
-      "frame": 593,
+      "frame": 595,
       "source": "synth:click",
       "sha256": "fdd3e326100ce28747957a8378aab2e350da5f93f1b1367da3b7aeae3e7a5a63",
       "licence": "original (synthesized by mix.mjs)",
       "sync": 0,
       "gain": -6,
-      "startSample": 948800
+      "startSample": 952000
     },
     {
       "frame": 675,
@@ -664,7 +664,7 @@
     "gain": 0.6,
     "limitedByPeak": false,
     "limiter": {
-      "ceiling": -1.7,
+      "ceiling": -1.5,
       "attackMs": 1.5,
       "releaseMs": 80,
       "oversample": 4
@@ -680,7 +680,7 @@
   },
   "output": {
     "file": "assets/sound.m4a",
-    "sha256": "bf82c05b25a5326417ed1e5b4af8ee6d802655ee18bc2429fb17edef496f9ca0",
+    "sha256": "33ca813c599dc16881e5049677ed827cc6791ae3ad01a8bb1ab9629d4ad5815e",
     "duration": 67.333,
     "codec": "aac",
     "channels": 2
