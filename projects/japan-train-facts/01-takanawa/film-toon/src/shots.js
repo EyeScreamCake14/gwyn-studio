@@ -1509,7 +1509,8 @@ function presentRemake(view) {
       // (0.15 m across the frame and 0.9 m away from the camera, about 13 px left and 9 px up), its toe meets the
       // pebble on 1719 (the click) and it slides back by 1724 while the other foot stays planted. The pebble rolls on
       // from the touch, away from him and a little left, and rests by 1733 (the second click). It is 1.3x the old
-      // size and lies behind his feet, so it sits above the caption, not on its top edge.
+      // size and lies 1.5 m behind and 0.32 m left of his feet, so through the walk-in it sits at least 8 px above the
+      // caption ink and clear of the dot of 'is' (closer, it read as a second dot on the 'i').
       {
         const pf = s(0, 1, (1719 - 1667) / 72),
           fwd = new T.Vector3(
@@ -1520,8 +1521,8 @@ function presentRemake(view) {
           side = new T.Vector3(-fwd.z, 0, fwd.x),
           R = 0.078,
           toe = 14.5 * fig.k,
-          reach = 0.15,
-          deep = 0.9,
+          reach = 0.32,
+          deep = 1.5,
           // Placed from where he stops (walk = 1), so the pebble lies still on the floor while he walks in.
           STOP = [8.2, FL + 0.06, 0.3],
           spot = (lat, dep, y) => [STOP[0] + side.x * lat + fwd.x * dep, y, STOP[2] + side.z * lat + fwd.z * dep],
