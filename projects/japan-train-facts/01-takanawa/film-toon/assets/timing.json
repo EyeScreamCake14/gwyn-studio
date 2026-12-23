@@ -2021,104 +2021,460 @@
    "file": "input/narration.mp3",
    "at": 69
   },
-  "bed": {
-   "style": "steady",
-   "under": 19
+  "bed": false,
+  "seed": 304231371,
+  "sounds": {
+   "amb-city": {
+    "file": "assets/sound/amb-city.wav",
+    "sha256": "b78fff0a44ba0022bebab0a60b9d2563da24bc080c851ffadd99b958b22dbb0a",
+    "licence": "original (this project)",
+    "source": "tools/ambience.py city(): a far city hum, envelope baked in",
+    "sync": 0
+   },
+   "amb-sea": {
+    "file": "assets/sound/amb-sea.wav",
+    "sha256": "0b3d4cc620c02f99259e4fe46b0567db7a1b4164358343650fbe03dc7c694488",
+    "licence": "original (this project)",
+    "source": "tools/ambience.py sea(): a calm bay washing against stone, envelope baked in",
+    "sync": 0
+   },
+   "clink": {
+    "file": "assets/sound/clink.wav",
+    "sha256": "061228235cdc30f93ecadfc50a774bf0cb787a690e0cb9b798996e14d9f64928",
+    "licence": "original (this project)",
+    "source": "tools/sfx.py clink(): a pebble on dressed stone",
+    "sync": 0
+   },
+   "horn": {
+    "file": "assets/sound/horn.wav",
+    "sha256": "4ff28228a07aedd8e9b091355dfe0c3f7ee7d89903aa0555250d1227f6333539",
+    "licence": "original (this project)",
+    "source": "tools/sfx.py horn(): a short, low, far train horn (steady reed dyad)",
+    "sync": 0
+   },
+   "lap": {
+    "file": "assets/sound/lap.wav",
+    "sha256": "a72397a9496d8ee0111c45fc2e5cfccd14f6294ae9764389f045fd36a98e6752",
+    "licence": "original (this project)",
+    "source": "tools/sfx.py lap(): a small water lap against stone",
+    "sync": 0.065
+   },
+   "loop": {
+    "file": "assets/sound/loop.wav",
+    "sha256": "79509acd139bba55889e3a3f07a1c320c92d9c0783b775e06f9a955ee428d196",
+    "licence": "original (this project)",
+    "source": "tools/loop.py: Karplus-Strong pluck over a soft pad, F major, 99.802 BPM, 7 cycles of 4 bars, thinning baked in at frames 1663-1740",
+    "sync": 0
+   },
+   "plink": {
+    "file": "assets/sound/plink.wav",
+    "sha256": "f8622aff83552dec149b8f5ffe68805bd1b0a259177f5e2da18b98e42314e41a",
+    "licence": "original (this project)",
+    "source": "tools/sfx.py plink(): a drip into a puddle",
+    "sync": 0.002
+   },
+   "plunge": {
+    "file": "assets/sound/plunge.wav",
+    "sha256": "c6fe350a505056e7891da4f48ebb6566c46399f375e3db76a6bd8018e20d3fb0",
+    "licence": "original (this project)",
+    "source": "tools/sfx.py plunge(): an oar blade entering water",
+    "sync": 0
+   },
+   "rumble": {
+    "file": "assets/sound/rumble.wav",
+    "sha256": "2d49e929c8b0e62ee60c88ffa3bec9bacdd8c7848dfa309086a418c08dea22ca",
+    "licence": "original (this project)",
+    "source": "tools/sfx.py rumble(): a far electric train passing (4.5 s, no wheel accents)",
+    "sync": 0
+   },
+   "rumble-short": {
+    "file": "assets/sound/rumble-short.wav",
+    "sha256": "69fe491a33a35fa76d8b2bff2a068b2913e26a2b3044295d58251c614d2170af",
+    "licence": "original (this project)",
+    "source": "tools/sfx.py rumble_short(): a short far train pass (2.6 s with its recession, soft wheel accents)",
+    "sync": 0
+   },
+   "splash": {
+    "file": "assets/sound/splash.wav",
+    "sha256": "aded79ffd1ad7eb28471b6b68aa615f668d47c6e74ef7efaa4650096899d4d56",
+    "licence": "original (this project)",
+    "source": "tools/sfx.py splash(): a wave slapping a stone abutment",
+    "sync": 0
+   },
+   "woodknock": {
+    "file": "assets/sound/woodknock.wav",
+    "sha256": "ccc661cc4c4ec02f12badbccf4130bb7da65fa9964b3afe60bf5bf57a881c2e8",
+    "licence": "original (this project)",
+    "source": "tools/sfx.py woodknock(): a wooden hull or oar knock",
+    "sync": 0
+   }
   },
-  "target": -21,
-  "tolerance": 1,
   "cues": [
+   {
+    "frame": 0,
+    "sound": "amb-city",
+    "gain": -11.0
+   },
+   {
+    "frame": 0,
+    "sound": "amb-sea",
+    "gain": -10.0
+   },
+   {
+    "frame": 0,
+    "sound": "loop",
+    "gain": -16.5
+   },
+   {
+    "frame": 0,
+    "sound": "splash",
+    "gain": -8.0
+   },
    {
     "frame": 8,
     "synth": "steam",
-    "gain": -14
+    "gain": -9.0
    },
    {
     "frame": 34,
     "synth": "whistle",
-    "gain": -20
+    "gain": -6.0
    },
    {
-    "frame": 316,
-    "synth": "pop",
-    "gain": -16
+    "frame": 52,
+    "synth": "swish",
+    "gain": -6.0
    },
    {
-    "frame": 338,
-    "synth": "pop",
-    "gain": -16
+    "frame": 66,
+    "synth": "clack",
+    "gain": -6.5
    },
    {
-    "frame": 366,
+    "frame": 71,
+    "synth": "clack",
+    "gain": -6.5
+   },
+   {
+    "frame": 75,
+    "sound": "lap",
+    "gain": -18.0
+   },
+   {
+    "frame": 94,
+    "synth": "clack",
+    "gain": -6.5
+   },
+   {
+    "frame": 103,
+    "synth": "clack",
+    "gain": -6.5
+   },
+   {
+    "frame": 114,
+    "synth": "clack",
+    "gain": -6.5
+   },
+   {
+    "frame": 123,
+    "synth": "clack",
+    "gain": -6.5
+   },
+   {
+    "frame": 146,
+    "synth": "swish",
+    "gain": -4.0
+   },
+   {
+    "frame": 248,
+    "sound": "lap",
+    "gain": -19.0
+   },
+   {
+    "frame": 293,
+    "synth": "rub",
+    "gain": -10.0
+   },
+   {
+    "frame": 304,
+    "sound": "woodknock",
+    "gain": -20.0
+   },
+   {
+    "frame": 318,
     "synth": "pop",
-    "gain": -16
+    "gain": 1.0
+   },
+   {
+    "frame": 342,
+    "synth": "pop",
+    "gain": 1.0
+   },
+   {
+    "frame": 372,
+    "synth": "pop",
+    "gain": 1.0
+   },
+   {
+    "frame": 398,
+    "synth": "swish",
+    "gain": -6.0
+   },
+   {
+    "frame": 409,
+    "synth": "click",
+    "gain": -7.0
+   },
+   {
+    "frame": 469,
+    "synth": "impact",
+    "gain": -10.0,
+    "lowpass": 700
+   },
+   {
+    "frame": 512,
+    "synth": "impact",
+    "gain": -10.0,
+    "lowpass": 700
+   },
+   {
+    "frame": 570,
+    "sound": "plink",
+    "gain": -24.0
+   },
+   {
+    "frame": 593,
+    "synth": "click",
+    "gain": -6.0
    },
    {
     "frame": 675,
     "synth": "clack",
-    "gain": -8
+    "gain": 1.5
+   },
+   {
+    "frame": 734,
+    "synth": "pop",
+    "gain": -5.0
    },
    {
     "frame": 797,
     "synth": "pencil",
-    "gain": -12
+    "gain": 2.0,
+    "sync": 0
+   },
+   {
+    "frame": 817,
+    "synth": "click",
+    "gain": -4.0
+   },
+   {
+    "frame": 915,
+    "synth": "swish",
+    "gain": -3.0
+   },
+   {
+    "frame": 940,
+    "sound": "splash",
+    "gain": -11.0
+   },
+   {
+    "frame": 954,
+    "synth": "clack",
+    "gain": -4.5
+   },
+   {
+    "frame": 962,
+    "synth": "clack",
+    "gain": -4.5
+   },
+   {
+    "frame": 968,
+    "synth": "steam",
+    "gain": -12.0
+   },
+   {
+    "frame": 973,
+    "synth": "clack",
+    "gain": -4.5
+   },
+   {
+    "frame": 988,
+    "synth": "clack",
+    "gain": -4.5
    },
    {
     "frame": 1040,
-    "synth": "ping",
-    "gain": -16
+    "synth": "click",
+    "gain": -8.0
+   },
+   {
+    "frame": 1092,
+    "sound": "lap",
+    "gain": -20.0
+   },
+   {
+    "frame": 1092,
+    "sound": "woodknock",
+    "gain": -18.0
+   },
+   {
+    "frame": 1129,
+    "sound": "plunge",
+    "gain": -14.0
+   },
+   {
+    "frame": 1149,
+    "sound": "woodknock",
+    "gain": -16.0
+   },
+   {
+    "frame": 1176,
+    "sound": "lap",
+    "gain": -17.0
    },
    {
     "frame": 1199,
-    "synth": "strain",
-    "gain": -16
+    "synth": "impact",
+    "gain": -5.0,
+    "lowpass": 400
+   },
+   {
+    "frame": 1232,
+    "synth": "clack",
+    "gain": -7.5
+   },
+   {
+    "frame": 1236,
+    "synth": "clack",
+    "gain": -7.5
+   },
+   {
+    "frame": 1240,
+    "synth": "clack",
+    "gain": -7.5
    },
    {
     "frame": 1282,
-    "synth": "rub",
-    "gain": -12
+    "synth": "impact",
+    "gain": -3.0,
+    "lowpass": 500
    },
    {
     "frame": 1309,
     "synth": "click",
-    "gain": -14
+    "gain": -2.0
    },
    {
-    "frame": 1388,
-    "synth": "pop",
-    "gain": -14
+    "frame": 1331,
+    "synth": "rub",
+    "gain": -2.0
    },
    {
-    "frame": 1551,
-    "synth": "chime",
-    "gain": -16
+    "frame": 1371,
+    "synth": "clack",
+    "gain": -5.5
    },
    {
-    "frame": 1677,
+    "frame": 1434,
+    "sound": "clink",
+    "gain": -12.0
+   },
+   {
+    "frame": 1538,
+    "synth": "swish",
+    "gain": -4.0
+   },
+   {
+    "frame": 1590,
+    "synth": "click",
+    "gain": -6.0
+   },
+   {
+    "frame": 1655,
     "synth": "step",
-    "gain": -14
+    "gain": -6.0
+   },
+   {
+    "frame": 1673,
+    "synth": "step",
+    "gain": -9.0
+   },
+   {
+    "frame": 1682,
+    "synth": "step",
+    "gain": -6.0
    },
    {
     "frame": 1690,
-    "synth": "step",
-    "gain": -14
+    "sound": "rumble-short",
+    "gain": -17.5
    },
    {
-    "frame": 1703,
+    "frame": 1691,
     "synth": "step",
-    "gain": -14
+    "gain": -6.0
    },
    {
-    "frame": 1716,
+    "frame": 1700,
     "synth": "step",
-    "gain": -14
+    "gain": -6.0
    },
    {
-    "frame": 1868,
-    "synth": "bell",
-    "gain": -16
+    "frame": 1709,
+    "synth": "step",
+    "gain": -6.0
+   },
+   {
+    "frame": 1719,
+    "synth": "click",
+    "gain": -8.0
+   },
+   {
+    "frame": 1733,
+    "synth": "click",
+    "gain": -16.0
+   },
+   {
+    "frame": 1765,
+    "synth": "rub",
+    "gain": -6.0
+   },
+   {
+    "frame": 1800,
+    "synth": "clack",
+    "gain": -11.5
+   },
+   {
+    "frame": 1874,
+    "sound": "rumble",
+    "gain": -16.5
+   },
+   {
+    "frame": 1880,
+    "sound": "horn",
+    "gain": -25.0
+   },
+   {
+    "frame": 1930,
+    "synth": "clack",
+    "gain": -12.5
+   },
+   {
+    "frame": 1960,
+    "synth": "clack",
+    "gain": -12.5
+   },
+   {
+    "frame": 1985,
+    "synth": "clack",
+    "gain": -12.5
    }
-  ]
+  ],
+  "target": -16,
+  "tolerance": 1,
+  "truePeak": -1,
+  "limit": true
  },
  "proof": {
   "kind": "event",

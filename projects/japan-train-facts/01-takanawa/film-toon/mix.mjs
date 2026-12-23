@@ -433,7 +433,7 @@ export function wavFloat(samples, rate) {
   return b
 }
 
-const MIX_KEYS = ['voice', 'bed', 'sounds', 'cues', 'seed', 'target', 'tolerance', 'truePeak', 'normalize']
+const MIX_KEYS = ['voice', 'bed', 'sounds', 'cues', 'seed', 'target', 'tolerance', 'truePeak', 'normalize', 'limit']
 const isObject = (x) => x !== null && typeof x === 'object' && !Array.isArray(x)
 const number = (value, fallback, lo, hi, name) => {
   const x = value ?? fallback
@@ -536,12 +536,14 @@ export function mixConfig(plan, { voice: cliVoice } = {}) {
       [kinds[0]]: c[kinds[0]],
       gain: number(c.gain, 0, -60, 24, where + '.gain'),
       sync: syncOf(c.sync, where),
+      ...(c.lowpass === undefined ? {} : { lowpass: number(c.lowpass, undefined, 40, 20000, where + '.lowpass (Hz)') }),
     }
   })
   const target = number(m.target, MIX_DEFAULTS.target, -24, -10, 'mix.target')
   const tolerance = number(m.tolerance, MIX_DEFAULTS.tolerance, 0.5, 3, 'mix.tolerance')
   const truePeak = number(m.truePeak, MIX_DEFAULTS.truePeak, -9, -0.1, 'mix.truePeak')
   ok(m.normalize === undefined || typeof m.normalize === 'boolean', 'mix.normalize must be true or false')
+  ok(m.limit === undefined || typeof m.limit === 'boolean', 'mix.limit must be true or false')
   ok(take || bed || cues.length, 'Nothing to mix: add a voice, a bed or cues')
   return {
     frames: n,
@@ -555,6 +557,7 @@ export function mixConfig(plan, { voice: cliVoice } = {}) {
     tolerance,
     truePeak,
     normalize: m.normalize ?? MIX_DEFAULTS.normalize,
+    limit: m.limit ?? false,
   }
 }
 
@@ -696,10 +699,11 @@ export function mixSound(plan, opts = {}) {
       seed: cfg.seed,
     }
   const work = mkdtempSync(join(tmpdir(), 'clyde-mix-'))
-  const place = (path, start, gain, trim = 0) => {
+  const place = (path, start, gain, trim = 0, lowpass = 0) => {
     inputs.push(path)
     chains.push(
       CHAIN +
+        (lowpass ? ',lowpass=f=' + lowpass + ':p=2' : '') +
         (trim ? ',atrim=start_sample=' + trim + ',asetpts=PTS-STARTPTS' : '') +
         (start ? ',adelay=' + start + 'S:all=1' : '') +
         ',volume=' +
@@ -777,7 +781,7 @@ export function mixSound(plan, opts = {}) {
       sync = cue.sync ?? sync
       const at = cue.frame * PER_FRAME - Math.round(sync * RATE),
         trim = Math.max(0, -at)
-      place(path, Math.max(0, at), cue.gain, trim)
+      place(path, Math.max(0, at), cue.gain, trim, cue.lowpass)
       return {
         frame: cue.frame,
         source,
@@ -785,6 +789,7 @@ export function mixSound(plan, opts = {}) {
         licence,
         sync,
         gain: cue.gain,
+        ...(cue.lowpass ? { lowpass: cue.lowpass } : {}),
         startSample: at,
       }
     })
@@ -803,20 +808,41 @@ export function mixSound(plan, opts = {}) {
     const before = loudness(pre)
     ok(before.integrated > -70, 'The mix is silent')
     // One deterministic gain to the target, capped so the true peak keeps its margin under the ceiling.
+    // With mix.limit the gain goes all the way to the target and a look-ahead peak limiter (run at 4x the
+    // rate, so it holds inter-sample peaks) keeps the true peak under the ceiling instead.
     let gain = 0,
-      limited = false
+      limited = false,
+      ceiling = round2(cfg.truePeak - MARGIN)
     if (cfg.normalize) {
       const toTarget = cfg.target - before.integrated,
         toCeiling = cfg.truePeak - MARGIN - before.truePeak
-      limited = toCeiling < toTarget
-      gain = round2(Math.min(toTarget, toCeiling))
+      limited = !cfg.limit && toCeiling < toTarget
+      gain = round2(cfg.limit ? toTarget : Math.min(toTarget, toCeiling))
     }
+    const master = () =>
+      'volume=' +
+      db(gain) +
+      (cfg.limit
+        ? ',aresample=192000,alimiter=limit=' +
+          (10 ** (ceiling / 20)).toFixed(6) +
+          ':attack=1.5:release=80:level=0:latency=1,aresample=48000'
+        : '')
     const aac = join(work, 'sound.m4a')
     let after
     for (let pass = 0; ; pass++) {
       rmSync(aac, { force: true })
-      ffmpeg(['-v', 'error', '-i', pre, '-af', 'volume=' + db(gain), ...AAC, ...BITEXACT, aac])
+      ffmpeg(['-v', 'error', '-i', pre, '-af', master(), ...AAC, ...BITEXACT, aac])
       after = loudness(aac)
+      if (cfg.normalize && cfg.limit) {
+        // The limiter takes a little loudness with the peaks: make it up, and lower the ceiling if AAC overshot
+        // (keeping 0.2 dB clear of the gate, since ebur128 reports a tenth of a dB).
+        const short = round2(cfg.target - after.integrated),
+          over = after.truePeak - (cfg.truePeak - 0.2)
+        if ((over <= 0 && Math.abs(short) <= 0.1) || pass === 3) break
+        if (over > 0) ceiling = round2(ceiling - over - 0.1)
+        if (Math.abs(short) > 0.1) gain = round2(gain + short)
+        continue
+      }
       if (!cfg.normalize || after.truePeak <= cfg.truePeak || pass === 2) break
       // AAC overshot the ceiling: take the excess off and encode again.
       gain = round2(gain - (after.truePeak - cfg.truePeak) - 0.1)
@@ -842,7 +868,12 @@ export function mixSound(plan, opts = {}) {
       'The AAC length ' + info?.duration + ' s does not match the plan within one frame',
     )
     Object.assign(report, {
-      normalize: { enabled: cfg.normalize, gain, limitedByPeak: limited },
+      normalize: {
+        enabled: cfg.normalize,
+        gain,
+        limitedByPeak: limited,
+        ...(cfg.limit ? { limiter: { ceiling, attackMs: 1.5, releaseMs: 80, oversample: 4 } } : {}),
+      },
       loudness: { ...after, target: cfg.target, tolerance: cfg.tolerance, ceiling: cfg.truePeak },
       output: {
         file: out,
