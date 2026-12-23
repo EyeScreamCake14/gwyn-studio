@@ -1143,7 +1143,7 @@ export function remains(parent, { gap = true, z0 = NOW.pit.z0 + 1, z1 = NOW.pit.
 // Works hoarding: white steel panels on posts, about 3 m high (undocumented; illustrative), with an open side.
 export function hoarding(parent, { open = 'east', pit = NOW.pit, x0 = pit.x0 - 6, x1 = pit.x1 + 6, z0 = pit.z0 - 6, z1 = pit.z1 + 6 } = {}) {
   const g = group(parent),
-    panel = surface('corrugated_iron_03', { repeat: [1 / 1.2, 1 / 3], tint: '#e9e9e4' }),
+    panel = surface('corrugated_iron_03', { repeat: [1 / 1.2, 1 / 3], tint: '#c4ced6' }),
     post = new T.MeshStandardMaterial({ color: '#8d9093', metalness: 0.6, roughness: 0.5 })
   const sides = {
     west: [[x0, z0], [x0, z1]],

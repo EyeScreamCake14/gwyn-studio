@@ -24,7 +24,8 @@ export function layout(ctx, film, q, f) {
     scale,
     width,
     x: s.x ?? (film.proof ? 239 : 270),
-    y: s.y ?? q.y ?? (film.proof ? 636 : (film.scenes.findLast((sc) => sc.cut <= f)?.captionY ?? 695)),
+    // A phrase's own dock wins over the film-wide style (map shots dock captions over open sea).
+    y: q.y ?? s.y ?? (film.proof ? 636 : (film.scenes.findLast((sc) => sc.cut <= f)?.captionY ?? 695)),
     half: (Math.min(max, width) / 2 + pad) * scale,
     height: ((lines.length * step) / 2 + pad) * scale,
   }

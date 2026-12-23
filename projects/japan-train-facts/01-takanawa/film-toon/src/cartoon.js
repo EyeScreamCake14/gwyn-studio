@@ -288,7 +288,7 @@ function facade({ wall = '#dfe6ee', glass = '#5f9fd6', cols = 14, floors = 8, ba
 
 // Photographed texture sets mapped to their painted replacements.
 const PAINT = {
-  paving: () => slab({ base: '#d9d2c8', joints: 4, seed: 21 }),
+  paving: () => slab({ base: '#b9b1a5', joints: 4, seed: 21 }),
   japanese_stone_wall: () => stone(),
   mossy_stone_wall: () => stone({ base: '#b9b4a0', moss: 1, seed: 4 }),
   grass_ground: () => grass(),
@@ -301,12 +301,12 @@ const PAINT = {
   grey_roof_tiles: () => tiles(),
   excavated_soil_wall: () => ground({ base: '#c98f55', pebbles: 140, size: [2, 6], strata: 6, seed: 15 }),
   brown_mud_02: () => ground({ base: '#a97a50', pebbles: 90, size: [2, 6], seed: 16 }),
-  concrete_wall_009: () => slab({ base: '#c9c4ba', joints: 2, holes: true }),
-  corrugated_iron_03: () => ribs(),
+  concrete_wall_009: () => slab({ base: '#a39d93', joints: 2, holes: true }),
+  corrugated_iron_03: () => ribs({ base: '#dfe4e8' }),
   asphalt_02: () => ground({ base: '#5d6570', pebbles: 400, size: [0.8, 2], seed: 18 }),
   exterior_wall_cladding_03: () => planks({ base: '#d9dde2', boards: 6, seed: 19 }),
-  facade001: () => facade({ wall: '#cfd8e2', glass: '#4f95d4', cols: 14, floors: 8, band: 0.12 }),
-  facade006: () => facade({ wall: '#f1ede4', glass: '#6aa6d8', cols: 28, floors: 7, ribbon: true, band: 0.3 }),
+  facade001: () => facade({ wall: '#b9c6d4', glass: '#4f95d4', cols: 14, floors: 8, band: 0.12 }),
+  facade006: () => facade({ wall: '#dcd6c8', glass: '#5a98d0', cols: 28, floors: 7, ribbon: true, band: 0.3 }),
   facade021a: () => facade({ wall: '#e2c79c', glass: '#5d8fc0', cols: 18, floors: 10, band: 0.3 }),
   facade005: () => facade({ wall: '#3b4f66', glass: '#3f7fbf', cols: 12, floors: 7, band: 0.1 }),
 }

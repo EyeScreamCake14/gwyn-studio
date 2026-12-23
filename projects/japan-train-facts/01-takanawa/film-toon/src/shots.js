@@ -838,13 +838,13 @@ function mapRemake(kind) {
     const stamp = (f0) => (F >= f0 - 2 && F < f0 + 1 ? 1.06 - 0.02 * (F - f0 + 2) : 1)
     m.satsuma.scale.setScalar(kind === 'A' ? stamp(469) : 1)
     m.ministry.scale.setScalar(kind === 'A' ? stamp(512) : 1)
-    if (order >= 1 && order <= 4) {
+    // Holder labels name the parcels while they are the subject; from the offshore line on the parcels stay, unlabelled.
+    // Screen: Ministry parcel x 30-123, y 649-748; Shinagawa (today) dot (99, 662). Map captions dock at y 540.
+    if (order <= 2) {
       tag('Former Satsuma estate', [-341, -1301], { dy: 0, size: 16, fill: '#ffe3bd', alpha: satA })
-      tag('Ministry of War land', [-161, 946], { dx: -10, dy: -120, size: 16, fill: '#dcefcf', alpha: milA })
-    }
-    if (order >= 1 && order <= 3) {
       tag('approximate', [-341, -1238], { dy: 0, size: 12, alpha: satA * 0.9 })
-      tag('approximate', [-161, 946], { dx: -10, dy: -96, size: 12, alpha: milA * 0.9 })
+      tag('Ministry of War land', MC, { dx: 40, dy: -74, size: 16, fill: '#dcefcf', alpha: milA })
+      tag('approximate', MC, { dx: 0, dy: 0, size: 12, alpha: milA * 0.9 })
     }
     if (kind === 'gate' || kind === 'offshore') {
       const src = kind === 'gate' ? 1 : F < sc.cut + 6 ? 1 : 0
@@ -867,11 +867,11 @@ function mapRemake(kind) {
     const tam = kind === 'offshore' ? snap(797) : 1
     tag('Tamachi', MD.stations['田町'], { dx: -58, dy: 0, size: 16, alpha: kind === 'offshore' || order > 3 ? tam : 1 })
     dot(MD.stations['田町'], kind === 'offshore' && F >= 795 && F < 799 ? 7 : 4)
-    tag('Shinagawa Sta. (today)', MD.stations['品川'], { dx: 124, dy: -70, size: 15 })
+    tag('Shinagawa Sta. (today)', MD.stations['品川'], { dx: 124, dy: 0, size: 15 })
     dot(MD.stations['品川'], 4)
     const st = kind === 'offshore' ? snap(817) : order > 3 ? 1 : 0
     if (st > 0) {
-      tag('Shinagawa station, 1872', MD.shinagawa_station_1872, { dx: 118, dy: -112, size: 16, fill: '#ffd8cc', alpha: st })
+      tag('Shinagawa station, 1872', MD.shinagawa_station_1872, { dx: 112, dy: -126, size: 16, fill: '#ffd8cc', alpha: st })
       dot(MD.shinagawa_station_1872, 6, COL.line, st)
     }
     if (kind === 'offshore' || kind === 'okuma') {
@@ -905,7 +905,7 @@ function presentRemake(view) {
   const LONG = { x0: -16, x1: 17.6, z0: -150, z1: 150 },
     TODAY = { x0: -16, x1: 44, z0: -44, z1: 44 }
   const year = view === 'dig' ? 2019 : view === 'overhead' ? 2020 : 2026
-  const site = siteNow(year, view === 'dig' ? SHIN : view === 'overhead' ? LONG : TODAY, view === 'dig' ? { environment: 1.9, shadow: { area: 80, center: [8, 0, 598] } } : {})
+  const site = siteNow(year, view === 'dig' ? SHIN : view === 'overhead' ? LONG : TODAY, view === 'dig' ? { environment: 1.9, shadow: { area: 80, center: [8, 0, 598] } } : view === 'overhead' ? {} : { environment: 1.9 })
   if (view === 'dig') {
     K.barrier(scene, SHIN.x1 + K.NOW.slope + 0.25, SHIN.z0 + 1, 598.8)
     K.barrier(scene, SHIN.x1 + K.NOW.slope + 0.25, 602.0, SHIN.z1 - 1)
