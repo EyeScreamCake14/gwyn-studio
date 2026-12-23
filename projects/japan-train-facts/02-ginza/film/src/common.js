@@ -183,3 +183,235 @@ export function faceAt(list, fallback = 'calm') {
   return em
 }
 // Thought bubble beside the head with a plain pictogram (ruler, coin, little locomotive). Neutral: never crossed out.
+
+// ---------- story 2 overlay pieces (2D layer, 540 x 960 virtual frame) ----------
+// Project a world point to the virtual frame.
+export const proj = (x, y, z) => {
+  const [X, Y, Z] = screen(x, y, z)
+  return { x: X, y: Y, z: Z }
+}
+// A white rounded tag with an ink outline at a world point (offset in virtual px).
+export function tagAt(text, p, { dx = 0, dy = -26, size = 16, fill = '#ffffff', alpha = 1, width } = {}) {
+  if (alpha <= 0) return
+  const q = proj(...p)
+  if (q.z > 1) return
+  fx.push(() => {
+    I.fade(alpha)
+    I.label(text, q.x + dx, q.y + dy, width ?? Math.min(330, text.length * size * 0.56 + 22), size, fill, 5, COL.ink)
+    I.end()
+  })
+}
+// A tag at a fixed virtual-frame position.
+export function tag2(text, x, y, { size = 16, fill = '#ffffff', alpha = 1, width } = {}) {
+  if (alpha <= 0) return
+  fx.push(() => {
+    I.fade(alpha)
+    I.label(text, x, y, width ?? Math.min(470, text.length * size * 0.56 + 22), size, fill, 5, COL.ink)
+    I.end()
+  })
+}
+// An inked arrow between two virtual points with a pale casing, growing with k (0..1); heads at the end.
+export function arrow2(a, b, k = 1, alpha = 1, both = false) {
+  if (alpha <= 0 || k <= 0) return
+  fx.push((c) => {
+    const ex = a.x + (b.x - a.x) * k,
+      ey = a.y + (b.y - a.y) * k,
+      ang = Math.atan2(ey - a.y, ex - a.x)
+    c.save()
+    c.globalAlpha *= alpha
+    c.lineCap = c.lineJoin = 'round'
+    const head = (x, y, t) => {
+      c.beginPath()
+      c.moveTo(x - 11 * Math.cos(t - 0.5), y - 11 * Math.sin(t - 0.5))
+      c.lineTo(x, y)
+      c.lineTo(x - 11 * Math.cos(t + 0.5), y - 11 * Math.sin(t + 0.5))
+      c.stroke()
+    }
+    for (const [col, lw] of [['#fff8e8', 7], [COL.ink, 3]]) {
+      c.strokeStyle = col
+      c.lineWidth = lw
+      c.beginPath()
+      c.moveTo(a.x, a.y)
+      c.lineTo(ex, ey)
+      c.stroke()
+      head(ex, ey, ang)
+      if (both) head(a.x, a.y, ang + PI)
+    }
+    c.restore()
+  })
+}
+// A chalk line through virtual points, drawn to progress k (0..1).
+export function chalk(pts, k = 1, alpha = 1, color = '#fffdf2', width = 3.5) {
+  if (alpha <= 0 || k <= 0 || pts.length < 2) return
+  fx.push((c) => {
+    let L = 0
+    const seg = []
+    for (let i = 1; i < pts.length; i++) {
+      const d = Math.hypot(pts[i].x - pts[i - 1].x, pts[i].y - pts[i - 1].y)
+      seg.push(d)
+      L += d
+    }
+    let left = L * clamp(k)
+    c.save()
+    c.globalAlpha *= alpha
+    c.lineCap = c.lineJoin = 'round'
+    c.strokeStyle = 'rgba(32,25,42,0.35)'
+    c.lineWidth = width + 3
+    const draw = () => {
+      let r = left
+      c.beginPath()
+      c.moveTo(pts[0].x, pts[0].y)
+      for (let i = 1; i < pts.length && r > 0; i++) {
+        const t = Math.min(1, r / seg[i - 1])
+        c.lineTo(pts[i - 1].x + (pts[i].x - pts[i - 1].x) * t, pts[i - 1].y + (pts[i].y - pts[i - 1].y) * t)
+        r -= seg[i - 1]
+      }
+      c.stroke()
+    }
+    draw()
+    c.strokeStyle = color
+    c.lineWidth = width
+    draw()
+    c.restore()
+  })
+}
+// A dashed outline (closed polygon of virtual points) that flickers in (alpha 0..1, seeded flicker by frame).
+export function ghost(pts, alpha = 1, color = '#ffffff') {
+  if (alpha <= 0) return
+  const flick = alpha < 1 ? (Math.sin(F * 2.7) > -0.2 ? 1 : 0.45) : 1
+  fx.push((c) => {
+    c.save()
+    c.globalAlpha *= alpha * flick
+    c.setLineDash([10, 7])
+    c.lineJoin = 'round'
+    for (const [col, lw] of [['rgba(32,25,42,0.55)', 5], [color, 2.5]]) {
+      c.strokeStyle = col
+      c.lineWidth = lw
+      c.beginPath()
+      pts.forEach((p, i) => (i ? c.lineTo(p.x, p.y) : c.moveTo(p.x, p.y)))
+      c.closePath()
+      c.stroke()
+    }
+    c.restore()
+  })
+}
+// A flip counter for a year (upper third). `year` may be fractional: the last digit flips through.
+export function flipCounter(year, x = 270, y = 190, alpha = 1, scale = 1) {
+  if (alpha <= 0) return
+  const Y = Math.floor(year),
+    frac = year - Y,
+    digits = String(Y).split(''),
+    next = String(Y + 1).split('')
+  fx.push((c) => {
+    c.save()
+    c.globalAlpha *= alpha
+    c.translate(x, y)
+    c.scale(scale, scale)
+    const w = 46,
+      h = 66,
+      gap = 6,
+      x0 = (-(w + gap) * digits.length + gap) / 2
+    c.font = '800 46px Montserrat'
+    c.textAlign = 'center'
+    c.textBaseline = 'middle'
+    digits.forEach((d, i) => {
+      const px = x0 + i * (w + gap)
+      c.fillStyle = '#2b2333'
+      c.strokeStyle = '#fff8e8'
+      c.lineWidth = 3
+      c.beginPath()
+      c.roundRect(px, -h / 2, w, h, 7)
+      c.fill()
+      c.stroke()
+      const flipping = next[i] !== d && frac > 0
+      c.fillStyle = '#fff3d6'
+      if (!flipping) c.fillText(d, px + w / 2, 3)
+      else {
+        // top half shows the next digit sliding down, the old one shrinking
+        const k = frac
+        c.save()
+        c.beginPath()
+        c.rect(px, -h / 2, w, h)
+        c.clip()
+        c.fillText(d, px + w / 2, 3 + k * h * 0.9)
+        c.fillText(next[i], px + w / 2, 3 - (1 - k) * h * 0.9)
+        c.restore()
+      }
+      c.strokeStyle = 'rgba(0,0,0,0.5)'
+      c.lineWidth = 2
+      c.beginPath()
+      c.moveTo(px + 2, 0)
+      c.lineTo(px + w - 2, 0)
+      c.stroke()
+    })
+    c.restore()
+  })
+}
+// Thought bubble with the little cream-and-green 1938 car hopping up a flight of steps (an Illustration gag).
+export function stairsBubble(x, y, scale = 1, alpha = 1, hop = 0) {
+  if (alpha <= 0) return
+  fx.push((c) => {
+    c.save()
+    c.globalAlpha *= alpha
+    c.translate(x, y)
+    c.scale(scale, scale)
+    c.lineJoin = c.lineCap = 'round'
+    c.fillStyle = '#ffffff'
+    c.strokeStyle = COL.ink
+    c.lineWidth = 4
+    for (const [bx, by, r] of [[-52, 64, 7], [-34, 44, 11]]) {
+      c.beginPath()
+      c.arc(bx, by, r, 0, 2 * PI)
+      c.fill()
+      c.stroke()
+    }
+    c.beginPath()
+    c.ellipse(18, -8, 74, 52, 0, 0, 2 * PI)
+    c.fill()
+    c.stroke()
+    // steps, rising to the right
+    c.fillStyle = '#d9cfc0'
+    c.lineWidth = 3
+    c.beginPath()
+    c.moveTo(-40, 26)
+    for (let i = 0; i < 4; i++) {
+      c.lineTo(-40 + i * 24, 26 - i * 12 - 12)
+      c.lineTo(-16 + i * 24, 26 - i * 12 - 12)
+    }
+    c.lineTo(56, 26)
+    c.closePath()
+    c.fill()
+    c.stroke()
+    // the car on the step it has reached (hop 0..4, fractional = mid-hop arc)
+    const k = clamp(hop / 4) * 4,
+      i = Math.min(3, Math.floor(k)),
+      f = k - Math.floor(k),
+      cx = -34 + i * 24 + f * 24,
+      cy = 26 - (i + 1) * 12 - (f > 0 && k < 4 ? Math.sin(f * PI) * 14 + f * 12 : 0)
+    c.save()
+    c.translate(cx, cy)
+    c.rotate(-0.12)
+    c.fillStyle = COL.green
+    c.beginPath()
+    c.roundRect(-16, -12, 32, 12, 3)
+    c.fill()
+    c.stroke()
+    c.fillStyle = COL.cream
+    c.beginPath()
+    c.roundRect(-16, -24, 32, 12, [6, 6, 0, 0])
+    c.fill()
+    c.stroke()
+    c.fillStyle = '#ffe680'
+    c.beginPath()
+    c.arc(0, -26, 2.6, 0, 2 * PI)
+    c.fill()
+    c.fillStyle = COL.ink
+    for (const wx of [-9, 9]) {
+      c.beginPath()
+      c.arc(wx, 1, 3.4, 0, 2 * PI)
+      c.fill()
+    }
+    c.restore()
+    c.restore()
+  })
+}

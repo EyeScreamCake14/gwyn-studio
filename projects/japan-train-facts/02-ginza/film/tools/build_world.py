@@ -68,6 +68,7 @@ for r in ev:
 t = json.load(open('assets/timing.json'))
 p = t['proof']
 p['sources'] = src
+t['title'] = 'The Subway on the Third Floor'
 p['limits'] = ('The 1938 street, portal, open cut, viaduct, Toyoko store, Tamaden Building, cars, trams and the old platform '
                'are reconstructions learned from period photographs (none traced); tram colours are not asserted; the '
                'cross-section is a diagram (GSI shape rescaled through the reported 32.3 m and 14.7 m, vertical x20) with a '

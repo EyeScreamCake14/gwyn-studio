@@ -1,1458 +1,2033 @@
 {
-  "title": "Why Tokyo's oldest subway line used to end on a third floor: the Ginza Line at Shibuya",
-  "fps": 30,
-  "durationInFrames": 1634,
-  "throughline": "Why would an underground railway arrive on the third floor of a building? Shibuya is a valley-floor town where the Uda and Shibuya rivers cut into the Musashino plateau (Nikkenren ACe). Omotesando station sits at 32.3 m above sea level and Shibuya at 14.7 m, and the tunnel near Omotesando is only about 8 m deep, so heading on toward Shibuya the track naturally comes out into the air (Norimono News). Tokyo Rapid Railway's plan had it emerge halfway down Miyamasu-zaka and cross the Toyoko and Yamanote lines on a viaduct; the Tamaden Building put the subway on its third floor (Tokyu).",
-  "continuity": "Opening image — Frame 0, held 2 s: a street-level view up a sloping Shibuya street (Miyamasu-zaka) in late-1930s light. A subway car (body colour kept neutral until period photos confirm it) comes out of a tunnel mouth in the hillside into sunlight and runs along a viaduct straight toward the third floor of a squat four-storey building. At street level below, a city tram waits inside the same building. A subway, in daylight, heading upstairs. Returning detail — The sunlight at the tunnel mouth in frame 0 first reads as a mistake (a subway in daylight). At the end it reads as the exact point where the valley falls away beneath a tunnel that stayed near the same height.",
-  "scenes": [
-    {
-      "shot": "hook-portal",
-      "cut": 0,
-      "transitionIn": "cut",
-      "camera": "Oner. Frame 0 already moving: low behind the onlooker on lower Miyamasu-zaka, looking east up the slope at the box portal; slow push. 17-35 eased push toward the car as it bursts out (\"subway train\"). 36-60 the car passes overhead on the girders (a foreground wipe) and the camera swings west with it, craning up; settles on the line running over the street, through the Toyoko store and over the tracks to the Tamaden Building by \"third floor\".",
-      "action": "Car bursts out of the portal into sunlight on frame 0; the onlooker tilts his head up and turns to follow it; counts the Tamaden floors 1-2-3 with one finger on \"third floor?\".",
-      "sound": "Rumble and rail clack from frame 0; portal boom; girder boom overhead; ticks on each counted floor.",
-      "verify": "Frame 0 moving with sound; car continuous through the swing; no 1938 anachronism in view."
-    },
-    {
-      "shot": "hook-locator",
-      "cut": 90,
-      "transitionIn": "dissolve",
-      "transitionFrames": 6,
-      "camera": "Lower and closer: the onlooker in the street under the viaduct, the car crossing overhead toward the station; creep.",
-      "action": "Card \"Shibuya, Tokyo · December 1938\" stamps in on \"Shibuya\" with the small north-up locator inset (one dot).",
-      "sound": "Girder boom; stamp thud on the card.",
-      "verify": "Card readable at least 1.5 s; inset tag present."
-    },
-    {
-      "shot": "stairs-hint",
-      "cut": 163,
-      "transitionIn": "dissolve",
-      "transitionFrames": 5,
-      "camera": "MCU of the onlooker (head about 0.25 H); on \"Hint\" an eased pull back and tilt down to his feet on the slope (lands on \"ground.\"); then a fast crane straight up out of the street (whoosh) into the map dissolve.",
-      "action": "Scratches head; thought bubble on \"stairs\" with the little cream-and-green car hopping up steps; eyebrow; shrug. Bubble bursts on \"Hint\"; looks down on \"ground\", shoe skids on the slope.",
-      "sound": "Tok as the bubble pops in; clunk per step; pip as it bursts; scuff on the skid; whoosh on the crane.",
-      "verify": "Face clear of the caption band; nothing confirms or rules out the stairs joke."
-    },
-    {
-      "shot": "map",
-      "cut": 264,
-      "transitionIn": "dissolve",
-      "transitionFrames": 8,
-      "camera": "Real north-up map, Omotesando to Shibuya (OSM over a GSI elevation tint and hillshade): framed on the Omotesando end; eased pan down-left with the line on \"Shibuya?\"; push toward the valley on \"valley\"; on \"tip\" the map tips about its east-west axis and the camera swings to look north; the map goes edge-on (the hidden switch).",
-      "action": "Omotesando pin on \"Omotesando\" (1938 name tag); warm band brightens on \"high ground\"; the tiny onlooker turns and peers; Shibuya pin on \"Shibuya?\"; line draws, dashed under Aoyama-dori; valley glows on \"valley\"; schematic rivers on \"rivers\"; he slides down to the Shibuya pin; plants hands and pushes on \"tip\".",
-      "sound": "Thunk per pin; pencil scratch as the line draws; trickle on the rivers; slide and bump; paper creak and thump on the tip.",
-      "verify": "Labels beside their own dots; nothing in the bottom quarter; attribution tag present."
-    },
-    {
-      "shot": "section-wide",
-      "cut": 503,
-      "transitionIn": "cut",
-      "camera": "Side view looking north, Shibuya left, Omotesando right, vertical scale x20 with a sea-level datum; eased push toward the Omotesando plateau for \"32.3\", then a truck left to the Shibuya end and a widen on \"14.7\" so both tapes read together.",
-      "action": "Onlooker on the plateau drops a tape from the surface to sea level on \"32.3\"; the Shibuya dot lights and a shorter tape clacks home on \"14.7\"; he leans over the plateau edge and peers down the drop.",
-      "sound": "Tape zip and clack; second zip and clack.",
-      "verify": "Tapes end on the drawn surface; tags in the upper 70%; no printed difference or track height."
-    },
-    {
-      "shot": "section-run",
-      "cut": 695,
-      "transitionIn": "dissolve",
-      "transitionFrames": 5,
-      "camera": "Closer on the plateau near Omotesando; the ground cuts away to the tunnel on \"tunnel's\"; on \"Head\" the camera trucks left with the car at the same locked scale; the ground line drops down the slope on \"falls away\".",
-      "action": "Tunnel tube with the 1938 car (headlight on); bracket \"tunnel: about 8 m down\"; he stamps on \"down\" and the car rocks; the car rolls left; he walks, then skids down the slope on his heels; the wedge between track and ground opens.",
-      "sound": "Thud on the stamp; joint clicks as the car rolls; scrape on the skid.",
-      "verify": "Track a plain schematic line with no gradient read either way."
-    },
-    {
-      "shot": "section-portal",
-      "cut": 892,
-      "transitionIn": "cut",
-      "camera": "Hard cut closer on the portal in the section as the car comes out; small push; tilt up for the double take.",
-      "action": "Car bursts from the portal into blue sky on \"pops\"; tag \"tunnel ends\"; he glances ahead, then double-takes up.",
-      "sound": "Puff of air; rail clack.",
-      "verify": "Car continuous across the cut direction (right to left)."
-    },
-    {
-      "shot": "viaduct-cross",
-      "cut": 950,
-      "transitionIn": "dissolve",
-      "transitionFrames": 8,
-      "camera": "Painted 1938 again, from the frame-0 side but lower and closer: the car rumbles right to left along steel girders on steel bents over the street (label \"today's Meiji-dori\") and the government-railway tracks (label \"Yamanote Line\"); slow truck with it.",
-      "action": "Tram silhouette below on \"Meiji-dori\"; a neutral period train passes under on \"Yamanote\"; the onlooker ducks.",
-      "sound": "Rumble; boom overhead; tram bell; period-train whistle far off.",
-      "verify": "No JNR marking; no Tamagawa car; Toyoko store unlabelled in the background."
-    },
-    {
-      "shot": "third-floor",
-      "cut": 1037,
-      "transitionIn": "dissolve",
-      "transitionFrames": 5,
-      "camera": "Medium-wide on the Tamaden Building east face at 3rd-floor height; the car rolls onto the covered deck and stops with its front inside; slight push.",
-      "action": "Brake squeal as it stops on \"floor.\"; arrow \"platform about 12 m above the street\"; onlooker counts floors 1-2-3 on \"third floor\" and nods.",
-      "sound": "Brake squeal; ticks on the count.",
-      "verify": "Track continues west out of frame (no blank end wall)."
-    },
-    {
-      "shot": "building",
-      "cut": 1094,
-      "transitionIn": "cut",
-      "camera": "Cutaway of the 4-storey Tamaden Building, front wall slides off; slow tilt up floor by floor with each line.",
-      "action": "Arm sweep on \"three railways\"; 1F tram silhouette slides in on \"trams\"; 2F \"Tamagawa Line · from 1939\" on \"another line\"; 3F the cream-and-green car on \"subway\"; his finger climbs floor by floor.",
-      "sound": "Scrape as the wall slides; tram bell; rumble; rumble.",
-      "verify": "Floor tags 1F 2F 3F; corner tag \"Reconstruction\"."
-    },
-    {
-      "shot": "platform-years",
-      "cut": 1263,
-      "transitionIn": "dissolve",
-      "transitionFrames": 10,
-      "camera": "Old 3rd-floor station (reconstruction): two side platforms, two tracks, steel trusses; the camera drifts along the platform.",
-      "action": "Cream-and-green car arrives on \"pulled in\"; flip counter from 1938 starts rolling in the upper third; crowds blur.",
-      "sound": "Brake squeal; flip ticks.",
-      "verify": "Details generic inside \"Reconstruction\"."
-    },
-    {
-      "shot": "west-building",
-      "cut": 1301,
-      "transitionIn": "cut",
-      "camera": "Exterior insert: the 4-storey block grows into the tall pale West Building (tag \"from 1954\"); creep.",
-      "action": "Counter keeps rolling over the insert.",
-      "sound": "Flip ticks; a soft swell.",
-      "verify": "No 1938 shot shows the tall building."
-    },
-    {
-      "shot": "platform-last",
-      "cut": 1341,
-      "transitionIn": "cut",
-      "camera": "Back on the platform, now 2019: lemon-yellow 1000 series; camera holds with a creep.",
-      "action": "Counter lands with a clunk on \"December\": \"27 December 2019 · last day of service\"; the last train pulls out; lights switch off bank by bank; the onlooker waves.",
-      "sound": "Clunk; departure; click, click.",
-      "verify": "Card held at least 1.5 s; no passengers or service after the switch-off."
-    },
-    {
-      "shot": "station-map",
-      "cut": 1410,
-      "transitionIn": "dissolve",
-      "transitionFrames": 8,
-      "camera": "Close real north-up map of Shibuya station (OSM, \"today's streets\"); slow push.",
-      "action": "Old-station dot slides east on \"east\" with bracket \"about 130 m east · Railway Gazette\"; corner tag \"new station from 3 January 2020\"; road label and the dot lands over Meiji-dori on \"Meiji-dori\".",
-      "sound": "Slide; thunk.",
-      "verify": "Tag held at least 1.5 s."
-    },
-    {
-      "shot": "station-now",
-      "cut": 1499,
-      "transitionIn": "dissolve",
-      "transitionFrames": 6,
-      "camera": "Present-day 3D: the new station on its viaduct over Meiji-dori; crane round the M roof.",
-      "action": "White M-profile ribs pop up one by one.",
-      "sound": "Pop per rib.",
-      "verify": "No pedestrian deck over the roof."
-    },
-    {
-      "shot": "platform-air",
-      "cut": 1526,
-      "transitionIn": "dissolve",
-      "transitionFrames": 5,
-      "camera": "Inside the new station: island platform under white ribs; the camera tilts past the onlooker at the railing down to Meiji-dori traffic far below on \"air\".",
-      "action": "A lemon-yellow 1000 series glides in; the onlooker looks down over the railing.",
-      "sound": "Door slide; air-brake hiss below.",
-      "verify": "Corner tag fades here (held 1.5 s from \"east\")."
-    },
-    {
-      "shot": "moved",
-      "cut": 1566,
-      "transitionIn": "cut",
-      "camera": "Reverse: behind the onlooker at the platform end looking west over the tracks; creep.",
-      "action": "He glances west; a dotted outline of the old station flickers in the air, tagged \"old station, 1938–2019\"; shrug.",
-      "sound": "Soft flicker; rustle on the shrug.",
-      "verify": "Outline empty: no lights, trains or passengers."
-    },
-    {
-      "shot": "valley-end",
-      "cut": 1599,
-      "transitionIn": "dissolve",
-      "transitionFrames": 5,
-      "camera": "Behind the onlooker at the east end of the new platform, looking east along the viaduct to the tunnel mouth in the Miyamasu-zaka hillside; slow push; ends 12 frames after \"didn't\".",
-      "action": "He turns east and looks up at the hill; a thin chalk line in the GSI terrain shape traces the slope (no numbers).",
-      "sound": "Music cadences into the loop.",
-      "verify": "Viaduct not drawn climbing; the loop lands on frame 0 at the same tunnel mouth."
-    }
-  ],
-  "phrases": [
-    {
-      "start": 0,
-      "end": 5,
-      "text": "Why"
-    },
-    {
-      "start": 5,
-      "end": 14,
-      "text": "is this"
-    },
-    {
-      "start": 14,
-      "end": 24,
-      "text": "subway"
-    },
-    {
-      "start": 24,
-      "end": 33,
-      "text": "train"
-    },
-    {
-      "start": 33,
-      "end": 40,
-      "text": "heading"
-    },
-    {
-      "start": 40,
-      "end": 50,
-      "text": "for the"
-    },
-    {
-      "start": 50,
-      "end": 56,
-      "text": "third"
-    },
-    {
-      "start": 56,
-      "end": 88,
-      "text": "floor?"
-    },
-    {
-      "start": 88,
-      "end": 103,
-      "text": "Shibuya,"
-    },
-    {
-      "start": 103,
-      "end": 143,
-      "text": "1938."
-    },
-    {
-      "start": 143,
-      "end": 155,
-      "text": "Since when"
-    },
-    {
-      "start": 155,
-      "end": 160,
-      "text": "do"
-    },
-    {
-      "start": 160,
-      "end": 173,
-      "text": "subways"
-    },
-    {
-      "start": 173,
-      "end": 184,
-      "text": "take the"
-    },
-    {
-      "start": 184,
-      "end": 213,
-      "text": "stairs?"
-    },
-    {
-      "start": 213,
-      "end": 228,
-      "text": "Hint:"
-    },
-    {
-      "start": 228,
-      "end": 238,
-      "text": "look at"
-    },
-    {
-      "start": 238,
-      "end": 241,
-      "text": "the"
-    },
-    {
-      "start": 241,
-      "end": 263,
-      "text": "ground."
-    },
-    {
-      "start": 263,
-      "end": 272,
-      "text": "One stop"
-    },
-    {
-      "start": 272,
-      "end": 295,
-      "text": "back,"
-    },
-    {
-      "start": 295,
-      "end": 307,
-      "text": "Omotesando"
-    },
-    {
-      "start": 307,
-      "end": 313,
-      "text": "sits"
-    },
-    {
-      "start": 313,
-      "end": 326,
-      "text": "on high"
-    },
-    {
-      "start": 326,
-      "end": 347,
-      "text": "ground."
-    },
-    {
-      "start": 347,
-      "end": 351,
-      "text": "And"
-    },
-    {
-      "start": 351,
-      "end": 373,
-      "text": "Shibuya?"
-    },
-    {
-      "start": 373,
-      "end": 380,
-      "text": "At the"
-    },
-    {
-      "start": 380,
-      "end": 388,
-      "text": "bottom"
-    },
-    {
-      "start": 388,
-      "end": 397,
-      "text": "of a"
-    },
-    {
-      "start": 397,
-      "end": 410,
-      "text": "valley,"
-    },
-    {
-      "start": 410,
-      "end": 423,
-      "text": "where two"
-    },
-    {
-      "start": 423,
-      "end": 431,
-      "text": "rivers"
-    },
-    {
-      "start": 431,
-      "end": 454,
-      "text": "meet."
-    },
-    {
-      "start": 454,
-      "end": 461,
-      "text": "Now tip"
-    },
-    {
-      "start": 461,
-      "end": 469,
-      "text": "the map"
-    },
-    {
-      "start": 469,
-      "end": 479,
-      "text": "on its"
-    },
-    {
-      "start": 479,
-      "end": 498,
-      "text": "side."
-    },
-    {
-      "start": 498,
-      "end": 501,
-      "text": "The"
-    },
-    {
-      "start": 501,
-      "end": 507,
-      "text": "ground"
-    },
-    {
-      "start": 507,
-      "end": 511,
-      "text": "at"
-    },
-    {
-      "start": 511,
-      "end": 542,
-      "text": "Omotesando:"
-    },
-    {
-      "start": 542,
-      "end": 566,
-      "text": "32.3"
-    },
-    {
-      "start": 566,
-      "end": 572,
-      "text": "metres"
-    },
-    {
-      "start": 572,
-      "end": 581,
-      "text": "above"
-    },
-    {
-      "start": 581,
-      "end": 587,
-      "text": "sea"
-    },
-    {
-      "start": 587,
-      "end": 604,
-      "text": "level."
-    },
-    {
-      "start": 604,
-      "end": 609,
-      "text": "At"
-    },
-    {
-      "start": 609,
-      "end": 635,
-      "text": "Shibuya,"
-    },
-    {
-      "start": 635,
-      "end": 670,
-      "text": "just 14.7"
-    },
-    {
-      "start": 670,
-      "end": 692,
-      "text": "metres."
-    },
-    {
-      "start": 692,
-      "end": 695,
-      "text": "Near"
-    },
-    {
-      "start": 695,
-      "end": 723,
-      "text": "Omotesando,"
-    },
-    {
-      "start": 723,
-      "end": 727,
-      "text": "the"
-    },
-    {
-      "start": 727,
-      "end": 735,
-      "text": "tunnel's"
-    },
-    {
-      "start": 735,
-      "end": 748,
-      "text": "only about"
-    },
-    {
-      "start": 748,
-      "end": 755,
-      "text": "8"
-    },
-    {
-      "start": 755,
-      "end": 763,
-      "text": "metres"
-    },
-    {
-      "start": 763,
-      "end": 785,
-      "text": "down."
-    },
-    {
-      "start": 785,
-      "end": 794,
-      "text": "Head for"
-    },
-    {
-      "start": 794,
-      "end": 812,
-      "text": "Shibuya,"
-    },
-    {
-      "start": 812,
-      "end": 821,
-      "text": "and the"
-    },
-    {
-      "start": 821,
-      "end": 827,
-      "text": "ground"
-    },
-    {
-      "start": 827,
-      "end": 838,
-      "text": "falls"
-    },
-    {
-      "start": 838,
-      "end": 848,
-      "text": "away"
-    },
-    {
-      "start": 848,
-      "end": 855,
-      "text": "beneath"
-    },
-    {
-      "start": 855,
-      "end": 862,
-      "text": "the"
-    },
-    {
-      "start": 862,
-      "end": 878,
-      "text": "track,"
-    },
-    {
-      "start": 878,
-      "end": 888,
-      "text": "until the"
-    },
-    {
-      "start": 888,
-      "end": 905,
-      "text": "train pops"
-    },
-    {
-      "start": 905,
-      "end": 913,
-      "text": "out"
-    },
-    {
-      "start": 913,
-      "end": 922,
-      "text": "into the"
-    },
-    {
-      "start": 922,
-      "end": 929,
-      "text": "open"
-    },
-    {
-      "start": 929,
-      "end": 946,
-      "text": "air."
-    },
-    {
-      "start": 946,
-      "end": 948,
-      "text": "A"
-    },
-    {
-      "start": 948,
-      "end": 962,
-      "text": "viaduct"
-    },
-    {
-      "start": 962,
-      "end": 970,
-      "text": "carries"
-    },
-    {
-      "start": 970,
-      "end": 980,
-      "text": "it over"
-    },
-    {
-      "start": 980,
-      "end": 997,
-      "text": "Meiji-dori"
-    },
-    {
-      "start": 997,
-      "end": 1004,
-      "text": "and"
-    },
-    {
-      "start": 1004,
-      "end": 1008,
-      "text": "the"
-    },
-    {
-      "start": 1008,
-      "end": 1019,
-      "text": "Yamanote"
-    },
-    {
-      "start": 1019,
-      "end": 1034,
-      "text": "Line,"
-    },
-    {
-      "start": 1034,
-      "end": 1046,
-      "text": "straight"
-    },
-    {
-      "start": 1046,
-      "end": 1052,
-      "text": "into"
-    },
-    {
-      "start": 1052,
-      "end": 1063,
-      "text": "the third"
-    },
-    {
-      "start": 1063,
-      "end": 1082,
-      "text": "floor."
-    },
-    {
-      "start": 1082,
-      "end": 1090,
-      "text": "One"
-    },
-    {
-      "start": 1090,
-      "end": 1109,
-      "text": "building,"
-    },
-    {
-      "start": 1109,
-      "end": 1117,
-      "text": "three"
-    },
-    {
-      "start": 1117,
-      "end": 1147,
-      "text": "railways:"
-    },
-    {
-      "start": 1147,
-      "end": 1154,
-      "text": "trams at"
-    },
-    {
-      "start": 1154,
-      "end": 1160,
-      "text": "street"
-    },
-    {
-      "start": 1160,
-      "end": 1178,
-      "text": "level,"
-    },
-    {
-      "start": 1178,
-      "end": 1184,
-      "text": "another"
-    },
-    {
-      "start": 1184,
-      "end": 1191,
-      "text": "line"
-    },
-    {
-      "start": 1191,
-      "end": 1198,
-      "text": "on the"
-    },
-    {
-      "start": 1198,
-      "end": 1204,
-      "text": "second"
-    },
-    {
-      "start": 1204,
-      "end": 1222,
-      "text": "floor,"
-    },
-    {
-      "start": 1222,
-      "end": 1225,
-      "text": "the"
-    },
-    {
-      "start": 1225,
-      "end": 1233,
-      "text": "subway"
-    },
-    {
-      "start": 1233,
-      "end": 1240,
-      "text": "on"
-    },
-    {
-      "start": 1240,
-      "end": 1243,
-      "text": "the"
-    },
-    {
-      "start": 1243,
-      "end": 1262,
-      "text": "third."
-    },
-    {
-      "start": 1262,
-      "end": 1270,
-      "text": "Trains"
-    },
-    {
-      "start": 1270,
-      "end": 1276,
-      "text": "pulled"
-    },
-    {
-      "start": 1276,
-      "end": 1285,
-      "text": "in up"
-    },
-    {
-      "start": 1285,
-      "end": 1296,
-      "text": "there for"
-    },
-    {
-      "start": 1296,
-      "end": 1310,
-      "text": "81"
-    },
-    {
-      "start": 1310,
-      "end": 1336,
-      "text": "years,"
-    },
-    {
-      "start": 1336,
-      "end": 1340,
-      "text": "until"
-    },
-    {
-      "start": 1340,
-      "end": 1351,
-      "text": "December"
-    },
-    {
-      "start": 1351,
-      "end": 1387,
-      "text": "2019."
-    },
-    {
-      "start": 1387,
-      "end": 1396,
-      "text": "Today's"
-    },
-    {
-      "start": 1396,
-      "end": 1408,
-      "text": "Ginza Line"
-    },
-    {
-      "start": 1408,
-      "end": 1415,
-      "text": "station"
-    },
-    {
-      "start": 1415,
-      "end": 1425,
-      "text": "sits"
-    },
-    {
-      "start": 1425,
-      "end": 1432,
-      "text": "about"
-    },
-    {
-      "start": 1432,
-      "end": 1453,
-      "text": "130"
-    },
-    {
-      "start": 1453,
-      "end": 1462,
-      "text": "metres"
-    },
-    {
-      "start": 1462,
-      "end": 1483,
-      "text": "east,"
-    },
-    {
-      "start": 1483,
-      "end": 1489,
-      "text": "right"
-    },
-    {
-      "start": 1489,
-      "end": 1496,
-      "text": "over"
-    },
-    {
-      "start": 1496,
-      "end": 1523,
-      "text": "Meiji-dori."
-    },
-    {
-      "start": 1523,
-      "end": 1531,
-      "text": "Still"
-    },
-    {
-      "start": 1531,
-      "end": 1538,
-      "text": "up in"
-    },
-    {
-      "start": 1538,
-      "end": 1557,
-      "text": "the air."
-    },
-    {
-      "start": 1557,
-      "end": 1561,
-      "text": "The"
-    },
-    {
-      "start": 1561,
-      "end": 1568,
-      "text": "station"
-    },
-    {
-      "start": 1568,
-      "end": 1593,
-      "text": "moved."
-    },
-    {
-      "start": 1593,
-      "end": 1597,
-      "text": "The"
-    },
-    {
-      "start": 1597,
-      "end": 1605,
-      "text": "valley"
-    },
-    {
-      "start": 1605,
-      "end": 1628,
-      "text": "didn't."
-    }
-  ],
-  "review": [
-    {
-      "start": 0,
-      "end": 90,
-      "continuous": true,
-      "sightlines": [
-        "car"
-      ],
-      "note": "Hook oner: the car leaves the portal and is followed across the swing."
-    },
-    {
-      "start": 503,
-      "end": 690,
-      "continuous": true,
-      "sightlines": [
-        "tapes"
-      ],
-      "note": "Both tapes on one locked scale; they end on the drawn surface."
-    },
-    {
-      "start": 787,
-      "end": 892,
-      "continuous": true,
-      "sightlines": [
-        "car"
-      ],
-      "note": "The car rolls left in the tunnel and the ground falls away."
-    },
-    {
-      "start": 0,
-      "end": 90,
-      "gesture": {
-        "id": "guide",
-        "kind": "pose"
-      },
-      "note": "Hook: one finger counts the Tamaden floors 1-2-3."
-    },
-    {
-      "start": 1037,
-      "end": 1094,
-      "gesture": {
-        "id": "guide",
-        "kind": "pose"
-      },
-      "note": "Callback count 1-2-3 on \"third floor\"."
-    },
-    {
-      "start": 1150,
-      "end": 1260,
-      "gesture": {
-        "id": "guide",
-        "kind": "point",
-        "target": "floor",
-        "active": [
-          1150,
-          1260
-        ]
-      },
-      "note": "His finger climbs floor by floor and ends pointing at 3F."
-    },
-    {
-      "start": 1599,
-      "end": 1634,
-      "continuous": true,
-      "sightlines": [
-        "portal"
-      ],
-      "note": "Payoff: the tunnel mouth in the hillside, loop to frame 0."
-    }
-  ],
-  "world": {
-    "look": "photoreal",
-    "cartoon": true,
-    "place": "Shibuya, Tokyo: the Ginza Line between its tunnel mouth on the Miyamasu-zaka hillside and the old third-floor terminus in the Tamaden Building (west exit), and the 2020 station over Meiji-dori; real maps from Omotesando to Shibuya and of the Shibuya station area",
-    "period": "December 1938 (opening of the Shibuya section) for the hook, viaduct and building scenes; 2019 for the last days of the old platform; 2020-2026 for the present station",
-    "date": "1938-12-20",
-    "time": "10:40",
-    "utcOffset": "+09:00",
-    "lat": 35.6591,
-    "lon": 139.70258,
-    "sun": {
-      "elevation": 29.3,
-      "azimuth": 164.6
-    },
-    "north": 0,
-    "scale": "metre",
-    "reference": "Terrain: GSI 1 m laser DEM tiles (dem1a_png z17) through tools/fetch_terrain.py (src/terrain-data.js), route profile along the line from the research points. Layout and shapes (learned, never traced): Tokyu 100-year history photos (portal and open cut 1938, Tamaden Building c.1937), Kajima gallery photos (steel viaduct c.1955 and 2013), Metro Archive Album (100-type livery, 1952 platform), Subway Museum leaflet (100-type dimensions), 1958 station plans via Railway Pressnet, Impress 2020 station reports (M roof, island platform). Map: OpenStreetMap (ODbL) and GSI elevation tiles. Facts: ../story/research.json and ../story/evidence.json.",
-    "reconstruction": "Reconstructed or estimated: track level along the viaduct (never printed), the open cut and retaining wall, bent spacing and girder depth, the Toyoko department store and Tamaden Building facades and floor heights (Tamaden at 4 storeys), 1938 street buildings, city tram and Tamagawa car silhouettes (colours not asserted), period Yamanote train silhouette, the old platform interior (generic, from a 1952 photo), the West Building growth insert, the 2020 station roof rib count and spacing, present-day towers (generic masses, no logos), the cross-section profile (GSI shape rescaled to the reported 32.3 m and 14.7 m, vertical x20) and the schematic track.",
-    "cartoonSky": {},
-    "environment": 1,
-    "sunIntensity": 9,
-    "exposure": 0.85,
-    "fog": {
-      "color": "#bbd4e9",
-      "density": 0.0012
-    },
-    "shadow": {
-      "cascades": 3,
-      "far": 400
-    },
-    "assets": []
+ "title": "The Subway on the Third Floor",
+ "fps": 30,
+ "durationInFrames": 1634,
+ "throughline": "Why would an underground railway arrive on the third floor of a building? Shibuya is a valley-floor town where the Uda and Shibuya rivers cut into the Musashino plateau (Nikkenren ACe). Omotesando station sits at 32.3 m above sea level and Shibuya at 14.7 m, and the tunnel near Omotesando is only about 8 m deep, so heading on toward Shibuya the track naturally comes out into the air (Norimono News). Tokyo Rapid Railway's plan had it emerge halfway down Miyamasu-zaka and cross the Toyoko and Yamanote lines on a viaduct; the Tamaden Building put the subway on its third floor (Tokyu).",
+ "continuity": "Opening image — Frame 0, held 2 s: a street-level view up a sloping Shibuya street (Miyamasu-zaka) in late-1930s light. A subway car (body colour kept neutral until period photos confirm it) comes out of a tunnel mouth in the hillside into sunlight and runs along a viaduct straight toward the third floor of a squat four-storey building. At street level below, a city tram waits inside the same building. A subway, in daylight, heading upstairs. Returning detail — The sunlight at the tunnel mouth in frame 0 first reads as a mistake (a subway in daylight). At the end it reads as the exact point where the valley falls away beneath a tunnel that stayed near the same height.",
+ "scenes": [
+  {
+   "shot": "hook-portal",
+   "cut": 0,
+   "transitionIn": "cut",
+   "camera": "Oner. Frame 0 already moving: low behind the onlooker on lower Miyamasu-zaka, looking east up the slope at the box portal; slow push. 17-35 eased push toward the car as it bursts out (\"subway train\"). 36-60 the car passes overhead on the girders (a foreground wipe) and the camera swings west with it, craning up; settles on the line running over the street, through the Toyoko store and over the tracks to the Tamaden Building by \"third floor\".",
+   "action": "Car bursts out of the portal into sunlight on frame 0; the onlooker tilts his head up and turns to follow it; counts the Tamaden floors 1-2-3 with one finger on \"third floor?\".",
+   "sound": "Rumble and rail clack from frame 0; portal boom; girder boom overhead; ticks on each counted floor.",
+   "verify": "Frame 0 moving with sound; car continuous through the swing; no 1938 anachronism in view."
   },
-  "proof": {
-    "kind": "explanation",
-    "question": "Why is this subway train heading for the third floor?",
-    "change": "The ground height along the line: high ground at Omotesando, the drop down Miyamasu-zaka, the valley floor at Shibuya, against a tunnel that stays shallow.",
-    "heldConstant": "One north-up map orientation, one side-view scale (vertical x20 with a sea-level datum) for every section shot, and the same tunnel mouth in the Miyamasu-zaka hillside in frame 0 and the last shot.",
-    "result": "Omotesando station sits at 32.3 m above sea level and Shibuya at 14.7 m (Norimono News). Near Omotesando the tunnel is only about 8 m down, so heading for Shibuya the ground falls away beneath the track and the train comes out into the air; a viaduct carries it over Meiji-dori and the Yamanote Line into the third floor of the Tamaden Building (Tokyu). Trains pulled in there for 81 years, until 27 December 2019; today's station is about 130 m east, over Meiji-dori, still in the air (Railway Gazette).",
-    "callback": "The sunlit tunnel mouth in the Miyamasu-zaka hillside and the one-finger floor count.",
-    "words": "Why is this subway train heading for the third floor? Shibuya, 1938. Since when do subways take the stairs? Hint: look at the ground. One stop back, Omotesando sits on high ground. And Shibuya? At the bottom of a valley, where two rivers meet. Now tip the map on its side. The ground at Omotesando: 32.3 metres above sea level. At Shibuya, just 14.7 metres. Near Omotesando, the tunnel's only about 8 metres down. Head for Shibuya, and the ground falls away beneath the track, until the train pops out into the open air. A viaduct carries it over Meiji-dori and the Yamanote Line, straight into the third floor. One building, three railways: trams at street level, another line on the second floor, the subway on the third. Trains pulled in up there for 81 years, until December 2019. Today's Ginza Line station sits about 130 metres east, right over Meiji-dori. Still up in the air. The station moved. The valley didn't.",
-    "sources": [
-      {
-        "id": "c01",
-        "claim": "'Shibuya, 1938.' The line reached Shibuya in December 1938 (spoken year; card 'Shibuya, Tokyo · December 1938').",
-        "publisher": "Ministry of Land, Infrastructure, Transport and Tourism (国土交通省), ≪地下鉄・空港アクセス鉄道等開業一覧≫（Ｈ25.4.1現在）",
-        "url": "https://www.mlit.go.jp/common/001000724.pdf",
-        "locator": "p.1 of 5, table, 昭和13年 rows (東京高速鉄道㈱ 銀座線 表参道・渋谷)",
-        "role": "event",
-        "status": "verified",
-        "passage": "東京高速鉄道㈱ 銀座線 表参道・渋谷 1.1 １３．１２．２０",
-        "checkedOn": "2026-12-23",
-        "limits": "S13.12.20 is 20 December 1938. Tokyu gives only 翌月 after 18 Nov 1938 (「1938年11月18日に最初の開業区間である青山六丁目（現、表参道）～虎ノ門間が開業し、翌月には渋谷まで乗り入れた。」), and Norimono gives 1938（昭和13）年12月. Only the year is spoken and the month is on the card; the day is never printed. Any shot dated December 1938 shows no Tamagawa car on the 2nd floor (c17).",
-        "shots": [
-          "hook-locator",
-          "hook-portal",
-          "viaduct-cross"
-        ]
-      },
-      {
-        "id": "c02",
-        "claim": "The subway's Shibuya station was on the third floor of the Tamaden Building (the hook question 'heading for the third floor'; 'straight into the third floor'; 'the subway on the third').",
-        "publisher": "Tokyu Corporation (東急株式会社), 東急100年史 第1章 第3節 第2項「鉄軌道事業の拡大」",
-        "url": "https://www.tokyu.co.jp/history/chapter01_3_2/",
-        "locator": "1-3-2-2 東京横浜電鉄による玉川電気鉄道の吸収合併",
-        "role": "event",
-        "status": "verified",
-        "passage": "こうして玉電ビルは3階に地下鉄、2階に玉川線の駅を設け、1階に市電を取り込んで、東横線と山手線さらには帝都電鉄（現、京王井の頭線）に連絡する「ユニオン・ステーション（総合駅）」（営業報告書より）となったのである。",
-        "checkedOn": "2026-12-23",
-        "limits": "Norimono p.3 agrees: 「その2階に玉川電気鉄道の渋谷駅、3階に東京高速鉄道の渋谷駅が入り」. The platform deck spanned the government-railway tracks between the Toyoko store and the Tamaden Building (1958 plan via Railway Pressnet, assumed similar in 1938), so the whole station is not drawn inside the 4-storey block and the track does not end at a blank wall. Putting the station inside a building was Toyoko's plan (Norimono p.2), not a result of the terrain; nothing spoken says otherwise, and no shoppers motive is stated.",
-        "shots": [
-          "building",
-          "hook-portal",
-          "third-floor"
-        ]
-      },
-      {
-        "id": "c03",
-        "claim": "Omotesando is the stop before Shibuya ('One stop back'). In 1938 it was called Aoyama Rokuchome (map label 'Omotesando (1938: Aoyama Rokuchome)').",
-        "publisher": "Norimono News (乗りものニュース), 枝久保達也「まもなく見納め「銀座線渋谷駅」の謎 東急百貨店3階発着の地下鉄 その81年の歴史」 (2019.12.27)",
-        "url": "https://trafficnews.jp/post/92325/",
-        "locator": "p.1 of 3, opening paragraph before the section 「渋谷の地形ゆえ81年間変わらなかった立体構造」",
-        "role": "event",
-        "status": "verified",
-        "passage": "ひとつ手前の表参道駅は地下なのに、渋谷駅では地上12mのホームに到着するのはなぜなのでしょうか。",
-        "checkedOn": "2026-12-23",
-        "limits": "The 1938 name comes from Tokyu 1-3-2-3: 「青山六丁目（現、表参道）」. The MLIT list gives the adjacent section 表参道・渋谷 as 1.1 km. Secondary source, but the adjacency is not in doubt.",
-        "shots": [
-          "map"
-        ]
-      },
-      {
-        "id": "c04",
-        "claim": "Omotesando sits on high ground compared with Shibuya.",
-        "publisher": "Norimono News (乗りものニュース), 枝久保達也 (2019.12.27)",
-        "url": "https://trafficnews.jp/post/92325/",
-        "locator": "p.1, section 「渋谷の地形ゆえ81年間変わらなかった立体構造」, paragraph 2",
-        "role": "mechanism",
-        "status": "verified",
-        "passage": "隣り合う表参道と渋谷の標高を比較すると、表参道駅が海抜32.3mなのに対し、渋谷駅は海抜14.7m。渋谷の方が、土地が15m以上も低いことが分かります。",
-        "checkedOn": "2026-12-23",
-        "limits": "'High ground' is relative: Norimono says Shibuya's ground is more than 15 m lower. Nikkenren ACe p.38 says the Shibuya valley was cut into the Musashino plateau (武蔵野台地), but no page read says Omotesando itself stands on a plateau, so 'plateau' was dropped. The GSI 1 m DEM shows a flat 33-34 m surface under Aoyama-dori; that is our own plausibility check and is never printed. Single secondary source (the author is a former Tokyo Metro PR officer).",
-        "shots": [
-          "map"
-        ]
-      },
-      {
-        "id": "c05",
-        "claim": "Shibuya sits at the bottom of a valley ('And Shibuya? At the bottom of a valley').",
-        "publisher": "日本建設業連合会 (Nikkenren), ACe建設業界 2015年8月号, 現場発見「渋谷駅街区土地区画整理事業に伴う渋谷駅東口基盤整備工事（第一工区）」, pp.38-43",
-        "url": "https://www.nikkenren.com/publication/ACe/ce/ace1508/pdf/ACe1508-38-43.pdf",
-        "locator": "printed p.38, lead paragraph",
-        "role": "mechanism",
-        "status": "verified",
-        "passage": "東京・渋谷は武蔵野台地を侵食して走る宇田川と渋谷川の合流地点に形成された、文字通り谷底の街だ。",
-        "checkedOn": "2026-12-23",
-        "limits": "The PDF is encrypted with copying disabled; the text was read with pdftotext and the line breaks were rejoined. Present tense and still true. The UR/Tokyu 2020 release independently calls the station area bowl-shaped (c25). Do not quote the ACe line 崖から中空に飛び出る.",
-        "shots": [
-          "map"
-        ]
-      },
-      {
-        "id": "c06",
-        "claim": "'...where two rivers meet.' Shibuya formed where the Uda and Shibuya rivers meet.",
-        "publisher": "日本建設業連合会 (Nikkenren), ACe建設業界 2015年8月号, pp.38-43",
-        "url": "https://www.nikkenren.com/publication/ACe/ce/ace1508/pdf/ACe1508-38-43.pdf",
-        "locator": "printed p.38, lead paragraph",
-        "role": "mechanism",
-        "status": "verified",
-        "passage": "東京・渋谷は武蔵野台地を侵食して走る宇田川と渋谷川の合流地点に形成された、文字通り谷底の街だ。",
-        "checkedOn": "2026-12-23",
-        "limits": "Neither river is named aloud. A caption on ACe p.39 describes a culvert carrying the Shibuya River near the station, so the map draws both rivers as dashed threads tagged 'rivers (schematic)', never as open streams on a 'today's streets' map. On-screen source tag: 'Nikkenren, ACe 2015'.",
-        "shots": [
-          "map"
-        ]
-      },
-      {
-        "id": "c07",
-        "claim": "The ground at Omotesando is 32.3 metres above sea level (on screen: 'Ground level at Omotesando station: 32.3 m above sea level · Norimono News').",
-        "publisher": "Norimono News (乗りものニュース), 枝久保達也 (2019.12.27)",
-        "url": "https://trafficnews.jp/post/92325/",
-        "locator": "p.1, section 「渋谷の地形ゆえ81年間変わらなかった立体構造」, paragraph 2",
-        "role": "mechanism",
-        "status": "verified",
-        "passage": "隣り合う表参道と渋谷の標高を比較すると、表参道駅が海抜32.3mなのに対し、渋谷駅は海抜14.7m。渋谷の方が、土地が15m以上も低いことが分かります。",
-        "checkedOn": "2026-12-23",
-        "limits": "This is the ground (site) elevation: Norimono glosses it as 土地. It is not a track or platform height. Single secondary source, so the 'Norimono News' credit stays on screen. The GSI DEM reads about 33.6 m nearby; that value is never printed. The drawn surface is anchored to 32.3 m so the tape ends on it. Never add the 8 m to it.",
-        "shots": [
-          "section-wide"
-        ]
-      },
-      {
-        "id": "c08",
-        "claim": "At Shibuya the ground is just 14.7 metres above sea level (on screen: 'Ground level at Shibuya station: 14.7 m').",
-        "publisher": "Norimono News (乗りものニュース), 枝久保達也 (2019.12.27)",
-        "url": "https://trafficnews.jp/post/92325/",
-        "locator": "p.1, section 「渋谷の地形ゆえ81年間変わらなかった立体構造」, paragraph 2",
-        "role": "mechanism",
-        "status": "verified",
-        "passage": "隣り合う表参道と渋谷の標高を比較すると、表参道駅が海抜32.3mなのに対し、渋谷駅は海抜14.7m。渋谷の方が、土地が15m以上も低いことが分かります。",
-        "checkedOn": "2026-12-23",
-        "limits": "Same single source as c07. No difference or subtraction is printed. The GSI DEM reads 14.9-15.8 m near the station; that value is never printed. The drawn surface is anchored to 14.7 m.",
-        "shots": [
-          "section-wide"
-        ]
-      },
-      {
-        "id": "c09",
-        "claim": "Near Omotesando, the tunnel is only about 8 metres down (bracket 'tunnel: about 8 m down').",
-        "publisher": "Norimono News (乗りものニュース), 枝久保達也 (2019.12.27)",
-        "url": "https://trafficnews.jp/post/92325/",
-        "locator": "p.1, section 「渋谷の地形ゆえ81年間変わらなかった立体構造」, paragraph 2",
-        "role": "mechanism",
-        "status": "verified",
-        "passage": "表参道付近のトンネルは地下8mですから、そのまま渋谷方面に向かえば、自然と空中に飛び出てしまうというわけです。",
-        "checkedOn": "2026-12-23",
-        "limits": "Norimono does not say whether the 8 m is measured to the rail or to the tunnel crown; 'about' covers that. Never turn it into a track height. The figure is sourced only for 'near Omotesando', so the line keeps that phrase.",
-        "shots": [
-          "section-run"
-        ]
-      },
-      {
-        "id": "c10",
-        "claim": "Heading for Shibuya, the ground falls away beneath the track until the train comes out into the open air ('pops out into the open air').",
-        "publisher": "Norimono News (乗りものニュース), 枝久保達也 (2019.12.27)",
-        "url": "https://trafficnews.jp/post/92325/",
-        "locator": "p.1, section 「渋谷の地形ゆえ81年間変わらなかった立体構造」, paragraph 2",
-        "role": "mechanism",
-        "status": "verified",
-        "passage": "渋谷の方が、土地が15m以上も低いことが分かります。表参道付近のトンネルは地下8mですから、そのまま渋谷方面に向かえば、自然と空中に飛び出てしまうというわけです。",
-        "checkedOn": "2026-12-23",
-        "limits": "This paraphrases Norimono's explanation, and 空中 is its own framing. The real exit is a box portal into an open cut (Tokyu photo caption 「東京高速鉄道100形電車 渋谷駅付近（1938年）」). No page says the track was level, climbed or fell, so the schematic track shows no readable gradient and no height label, and nothing on screen calls it level.",
-        "shots": [
-          "hook-portal",
-          "section-portal",
-          "section-run"
-        ]
-      },
-      {
-        "id": "c11",
-        "claim": "A viaduct carries the train over Meiji-dori.",
-        "publisher": "Norimono News (乗りものニュース), 枝久保達也 (2019.12.27)",
-        "url": "https://trafficnews.jp/post/92325/",
-        "locator": "p.1, section 「渋谷の地形ゆえ81年間変わらなかった立体構造」, paragraphs 2-3",
-        "role": "mechanism",
-        "status": "verified",
-        "passage": "地上に飛び出た線路は高さをいかし、そのまま明治通りとJRの線路を乗り越え、東急百貨店東横店西館3階に設けられたホームに到着します。この立体構造は、基本的には81年前の開業時から変わっていません。",
-        "checkedOn": "2026-12-23",
-        "limits": "This describes the line as built, 'basically' unchanged since opening. 'Meiji-dori' is today's name; the date the name came in was not found, so the 1938 shot labels the road 'today's Meiji-dori'. The viaduct is drawn as steel girders on steel bents from c.1955 and 2013 photos (Kajima), inside 'Reconstruction · 1938'.",
-        "shots": [
-          "viaduct-cross"
-        ]
-      },
-      {
-        "id": "c12",
-        "claim": "The viaduct crosses the Yamanote Line (labels 'Yamanote Line' and 'Toyoko Line').",
-        "publisher": "Tokyu Corporation (東急株式会社), 東急100年史 第1章 第3節 第2項「鉄軌道事業の拡大」",
-        "url": "https://www.tokyu.co.jp/history/chapter01_3_2/",
-        "locator": "1-3-2-2 東京横浜電鉄による玉川電気鉄道の吸収合併",
-        "role": "mechanism",
-        "status": "verified",
-        "passage": "東京高速鉄道は宮益坂の中腹から地上に出て、高架で東横線と山手線を越えて道玄坂の車庫に至る計画で、駅は東横線と国鉄の乗り換えに便利な位置を考えていた。",
-        "checkedOn": "2026-12-23",
-        "limits": "This is the mid-1930s plan. Norimono confirms the built line crosses 明治通りとJRの線路 (c11). Do not show or say that the Dogenzaka depot was built. In 1938 the Yamanote was a Ministry of Railways (省線) line, so no 'JNR' marking appears in 1938 shots. Voice fallback: if 'Yamanote' is misread in two takes, 'the train tracks' is equally supported (Norimono: JRの線路), and the labels stay.",
-        "shots": [
-          "viaduct-cross"
-        ]
-      },
-      {
-        "id": "c13",
-        "claim": "The old platform was about 12 m above the street (arrow label 'platform about 12 m above the street · Norimono News').",
-        "publisher": "Norimono News (乗りものニュース), 枝久保達也 (2019.12.27)",
-        "url": "https://trafficnews.jp/post/92325/",
-        "locator": "p.1, opening paragraph before the section 「渋谷の地形ゆえ81年間変わらなかった立体構造」",
-        "role": "event",
-        "status": "verified",
-        "passage": "ひとつ手前の表参道駅は地下なのに、渋谷駅では地上12mのホームに到着するのはなぜなのでしょうか。",
-        "checkedOn": "2026-12-23",
-        "limits": "地上12m means 12 m above ground, so 'above the street' is a fair gloss. It is not spoken. Keep it apart from the new island platform's 12 m width (RG, MLIT), which never appears on screen.",
-        "shots": [
-          "third-floor"
-        ]
-      },
-      {
-        "id": "c14",
-        "claim": "'One building, three railways': the Tamaden Building brought three lines together.",
-        "publisher": "Tokyu Corporation (東急株式会社), 東急100年史 第1章 第3節 第2項「鉄軌道事業の拡大」",
-        "url": "https://www.tokyu.co.jp/history/chapter01_3_2/",
-        "locator": "1-3-2-2 東京横浜電鉄による玉川電気鉄道の吸収合併",
-        "role": "event",
-        "status": "verified",
-        "passage": "こうして玉電ビルは3階に地下鉄、2階に玉川線の駅を設け、1階に市電を取り込んで、東横線と山手線さらには帝都電鉄（現、京王井の頭線）に連絡する「ユニオン・ステーション（総合駅）」（営業報告書より）となったのである。",
-        "checkedOn": "2026-12-23",
-        "limits": "Counting the city tram as a 'railway' is a loose but fair use of the word. The cutaway is tagged 'Reconstruction'. The building is not called a department store in 1938.",
-        "shots": [
-          "building"
-        ]
-      },
-      {
-        "id": "c15",
-        "claim": "Trams came in at street level (city tram on the ground floor).",
-        "publisher": "Tokyu Corporation (東急株式会社), 東急100年史 第1章 第3節 第2項「鉄軌道事業の拡大」",
-        "url": "https://www.tokyu.co.jp/history/chapter01_3_2/",
-        "locator": "1-3-2-2 東京横浜電鉄による玉川電気鉄道の吸収合併",
-        "role": "event",
-        "status": "verified",
-        "passage": "こうして玉電ビルは3階に地下鉄、2階に玉川線の駅を設け、1階に市電を取り込んで、…",
-        "checkedOn": "2026-12-23",
-        "limits": "No page read dates the city tram's ground-floor stop or gives its 1930s colours, so it is shown undated as a desaturated silhouette with a trolley pole.",
-        "shots": [
-          "building"
-        ]
-      },
-      {
-        "id": "c16",
-        "claim": "Another line (the Tamagawa Line) used the second floor.",
-        "publisher": "Tokyu Corporation (東急株式会社), 東急100年史 第1章 第3節 第2項「鉄軌道事業の拡大」",
-        "url": "https://www.tokyu.co.jp/history/chapter01_3_2/",
-        "locator": "1-3-2-2 東京横浜電鉄による玉川電気鉄道の吸収合併",
-        "role": "event",
-        "status": "verified",
-        "passage": "こうして玉電ビルは3階に地下鉄、2階に玉川線の駅を設け、…",
-        "checkedOn": "2026-12-23",
-        "limits": "Norimono p.3 agrees: 「その2階に玉川電気鉄道の渋谷駅、3階に東京高速鉄道の渋谷駅が入り」. The Tamagawa Line is not named aloud; it appears only as a label. Its 2nd-floor platform opened in 1939 (c17).",
-        "shots": [
-          "building"
-        ]
-      },
-      {
-        "id": "c17",
-        "claim": "Label 'Tamagawa Line · from 1939': the Tamagawa platform opened on the 2nd floor in 1939, so no Tamagawa car appears there in December 1938 shots.",
-        "publisher": "鉄道コム (tetsudo.com), 「廃止される渋谷駅「玉川改札」の由来は、かつて在った路面電車」",
-        "url": "https://www.tetsudo.com/report/277/",
-        "locator": "body text, paragraph on the Tamaden Building and the Tamagawa gate",
-        "role": "event",
-        "status": "verified",
-        "passage": "玉電ビルとして1938年に竣工し、翌1939年に玉川線のりばが2階に開設されました。",
-        "checkedOn": "2026-12-23",
-        "limits": "Secondary source. Railway Pressnet and Norimono (2022) also give 1939 (Norimono: 「1938年から翌39年にかけ、それぞれの乗り場は開業」). The narration line itself is undated, and the label carries the year.",
-        "shots": [
-          "building",
-          "hook-portal"
-        ]
-      },
-      {
-        "id": "c18",
-        "claim": "Trains pulled in at the third-floor station for 81 years.",
-        "publisher": "Norimono News (乗りものニュース), 枝久保達也 (2019.12.27)",
-        "url": "https://trafficnews.jp/post/92325/",
-        "locator": "p.1, section 「渋谷の地形ゆえ81年間変わらなかった立体構造」, paragraph 1",
-        "role": "event",
-        "status": "verified",
-        "passage": "1938（昭和13）年12月に開業し、長らく渋谷と都心の橋渡し役を担ってきた東京メトロ銀座線渋谷駅の現行ホームが、まもなく81年の歴史に幕を下ろします。",
-        "checkedOn": "2026-12-23",
-        "limits": "'Up there' means the third-floor station. Norimono says the structure was only 'basically' unchanged (基本的には), so it was not one untouched platform. December 1938 to December 2019 is 81 years. The article was written before the closure, and Norimono 92628 confirms it. There is no '81 years' card; the captions carry it.",
-        "shots": [
-          "platform-years"
-        ]
-      },
-      {
-        "id": "c19",
-        "claim": "The old station served until December 2019 (spoken). Card: '27 December 2019 · last day of service · Norimono News'.",
-        "publisher": "Norimono News (乗りものニュース), 枝久保達也 (2019.12.27)",
-        "url": "https://trafficnews.jp/post/92325/",
-        "locator": "p.1, section 「渋谷の地形ゆえ81年間変わらなかった立体構造」, paragraph 1",
-        "role": "event",
-        "status": "verified",
-        "passage": "現在のホームでの営業は12月27日（金）をもって終了。",
-        "checkedOn": "2026-12-23",
-        "limits": "Only the month is spoken; the day is on the card. The article (dated 2019.12.27) is in the future tense. Norimono 92628 (2020.01.03) confirms the shutdown began on 28 Dec: 「2019年12月28日（土）から、この年末年始をまたぐ形で、工事の最終段階として列車を運休させての第3回線路切り替え、ホーム移設が行われていました。」 Railway Gazette's 'end of service on December 28' marks the start of the shutdown, so 28 December is never shown. After 27 December 2019 the old site shows no passengers, lit platforms or trains in service.",
-        "shots": [
-          "platform-last"
-        ]
-      },
-      {
-        "id": "c20",
-        "claim": "Today's Ginza Line station sits about 130 metres east of the old one (bracket 'about 130 m east · Railway Gazette').",
-        "publisher": "Railway Gazette International (Metro Report International), 'Shibuya station shift sorted', 6 January 2020",
-        "url": "https://www.railwaygazette.com/metro/shibuya-station-shift-sorted/55471.article",
-        "locator": "body, paragraph 3",
-        "role": "event",
-        "status": "verified",
-        "passage": "The elevated metro station has been built above the bus terminal and Meiji Dori street, approximately 130 m east of the old Ginza Line terminus which was incorporated into Tokyu Railway’s Toyoko department store.",
-        "checkedOn": "2026-12-23",
-        "limits": "The MLIT i-Construction file agrees: 「これまでの停車場位置を東へ１３０ｍ移設する」. Keep 'about'. The present tense rests on 2019-2020 records plus OSM data (way 759134299, bridge=viaduct, level=3) read on 2026-12-23. Tokyo Metro's own site could not be read (HTTP 403).",
-        "shots": [
-          "station-map"
-        ]
-      },
-      {
-        "id": "c21",
-        "claim": "Today's station is right over Meiji-dori.",
-        "publisher": "Ministry of Land, Infrastructure, Transport and Tourism (国土交通省), i-Construction大賞 令和元年度 entry 「東京メトロ銀座線渋谷駅移設工事におけるBIM/CIMの実践」 (client 東京地下鉄株式会社)",
-        "url": "https://www.mlit.go.jp/tec/i-construction/pdf/2019award/22_tokyu.pdf",
-        "locator": "PDF p.6, 改良後の渋谷駅",
-        "role": "event",
-        "status": "verified",
-        "passage": "改良後の渋谷駅 ① ホーム移設（130m東側・明治通り上へ）",
-        "checkedOn": "2026-12-23",
-        "limits": "Railway Gazette ('above the bus terminal and Meiji Dori street') and Norimono 92628 (「明治通りの上空（3階）に移動します」) agree. The page number comes from the earlier recheck; the text was matched today.",
-        "shots": [
-          "station-map",
-          "station-now"
-        ]
-      },
-      {
-        "id": "c22",
-        "claim": "Card: 'new station from 3 January 2020'.",
-        "publisher": "Railway Gazette International (Metro Report International), 'Shibuya station shift sorted', 6 January 2020",
-        "url": "https://www.railwaygazette.com/metro/shibuya-station-shift-sorted/55471.article",
-        "locator": "lead paragraph",
-        "role": "event",
-        "status": "verified",
-        "passage": "Tokyo Metro’s Ginza Line services began using a new station at Shibuya on January 3, following the successful completion of a six-day blockade to realign the tracks and connect up the new platforms.",
-        "checkedOn": "2026-12-23",
-        "limits": "Norimono 92628 reported it the same day: 「東京メトロ銀座線が、2020年1月3日（金）から「新しい渋谷駅」の使用を開始しました。」 The UR/Tokyu 2021 timeline gives only the month (令和 2 年 1 月 東京メトロ銀座線ホーム移設). Shown as a small corner tag for at least 1.5 s.",
-        "shots": [
-          "platform-air",
-          "station-map"
-        ]
-      },
-      {
-        "id": "c23",
-        "claim": "'Still up in the air.' Today's station is elevated, at third-floor level over Meiji-dori.",
-        "publisher": "Norimono News (乗りものニュース), 「銀座線渋谷駅が移転開業 JR東側ヒカリエ前に ホーム広く分かりやすく 乗換どうなる？」 (2020.01.03)",
-        "url": "https://trafficnews.jp/post/92628",
-        "locator": "p.1",
-        "role": "event",
-        "status": "verified",
-        "passage": "新しい銀座線の渋谷駅はJR渋谷駅の東側、明治通りの上空（3階）に移動します。",
-        "checkedOn": "2026-12-23",
-        "limits": "Railway Gazette: 'The elevated metro station has been built above the bus terminal and Meiji Dori street'. Present-tense status comes from OSM on 2026-12-23 (way 759134299, bridge=viaduct, level=3), not from Tokyo Metro (403). No pedestrian deck over the roof is shown (its opening was not checked), and no platform-width figure is shown.",
-        "shots": [
-          "platform-air",
-          "station-now"
-        ]
-      },
-      {
-        "id": "c24",
-        "claim": "'The station moved.' Tag: 'old station, 1938–2019'.",
-        "publisher": "Ministry of Land, Infrastructure, Transport and Tourism (国土交通省), i-Construction大賞 令和元年度 entry 「東京メトロ銀座線渋谷駅移設工事におけるBIM/CIMの実践」",
-        "url": "https://www.mlit.go.jp/tec/i-construction/pdf/2019award/22_tokyu.pdf",
-        "locator": "PDF p.3 (工事内容) and p.4 (渋谷駅の現状)",
-        "role": "event",
-        "status": "verified",
-        "passage": "これまでの停車場位置を東へ１３０ｍ移設すると共に、橋脚数の減少（７基から３基）および相対式ホームから１面２線の島式ホームを築造する工事 / ▲ 駅の老朽化（昭和13年12月開業）",
-        "checkedOn": "2026-12-23",
-        "limits": "The old site is still railway space. Railway Gazette, paragraph 4: 'the site of the old station has been used to provide extra stabling space'. It therefore appears only as an empty dotted outline. The tag's end year refers to the last day of service, 27 December 2019 (c19).",
-        "shots": [
-          "moved"
-        ]
-      },
-      {
-        "id": "c25",
-        "claim": "'The valley didn't.' The ground around Shibuya station is still a valley floor (bowl-shaped).",
-        "publisher": "東急株式会社 and UR都市機構 (Urban Renaissance Agency), press release 2020年8月19日 「渋谷駅東口雨水貯留施設の整備が完了します！」",
-        "url": "https://www.ur-net.go.jp/toshisaisei/press/lrmhph000001i6l5-att/lrmhph000001i6m1.pdf",
-        "locator": "p.1, paragraph 4",
-        "role": "mechanism",
-        "status": "verified",
-        "passage": "渋谷駅周辺は、すり鉢状の地形であるため、降雨時の雨水が溜まりやすいという課題がありました。",
-        "checkedOn": "2026-12-23",
-        "limits": "A rhetorical line that is true as stated: a 2020 primary record still describes the station area as bowl-shaped, and ACe calls it 文字通り谷底の街 (c05). The chalk line in valley-end follows the GSI shape and carries no numbers.",
-        "shots": [
-          "valley-end"
-        ]
-      },
-      {
-        "id": "c26",
-        "claim": "Model: the Tamaden Building is drawn at 4 storeys in 1938, a plain light block, with the subway on the 3rd floor under a closed-in 4th-floor shell.",
-        "publisher": "Tokyu Corporation (東急株式会社), 東急100年史 第1章 第3節 第2項「鉄軌道事業の拡大」",
-        "url": "https://www.tokyu.co.jp/history/chapter01_3_2/",
-        "locator": "1-3-2-2, paragraph after the union-station sentence; photo caption 「1937年ごろの東横百貨店と4階まで建設された玉電ビル」",
-        "role": "event",
-        "status": "verified",
-        "passage": "当初7階建てで計画された玉電ビルは4階建てで留め置かれることとなったが、「総合駅」としては形を成し、東横と目黒蒲田電鉄の本社も玉電ビルに移転した。",
-        "checkedOn": "2026-12-23",
-        "limits": "Norimono p.3: 「工事は4階でストップ。」 Kajima says the first-phase contract ran 「3階まで」 (to April 1938), and smtrc.jp says 3 storeys. The model uses 4 per Tokyu, and no storey count is said aloud. Seven storeys belongs only to the Toyoko department store (Kajima: 地下1階地上7階). The facade comes from one distant c.1937 photo, so it stays plain and tagged 'Reconstruction'.",
-        "shots": [
-          "building",
-          "hook-portal",
-          "third-floor",
-          "viaduct-cross"
-        ]
-      },
-      {
-        "id": "c27",
-        "claim": "Model: the 1938 Tokyo Rapid Railway 100-type car is cream (muted yellow) above, dark green below, with a silver roof.",
-        "publisher": "メトロアーカイブアルバム (Metro Archive Album, メトロ文化財団 / 地下鉄博物館), 「東京高速鉄道の車両 100形」",
-        "url": "https://metroarchive.jp/content/chronicle/04/",
-        "locator": "chronicle 04, body text paragraph 1",
-        "role": "event",
-        "status": "verified",
-        "passage": "塗装は上半分が渋い黄色、下半分が濃緑色、屋根の色は銀色と塗り分けられていました。",
-        "checkedOn": "2026-12-23",
-        "limits": "The Metro Archive KU1-04 caption agrees: 「車体は上がクリーム色、下が緑色のツートンカラー」. The upper colour is a muted cream, never lemon yellow. The cars were repainted after 1941, so mid-era trains in platform-years stay neutral blurs. The single roof headlight, three doors a side and three front windows come from the picture research (Tokyu photo, Subway Museum leaflet) and were not rechecked in this step.",
-        "shots": [
-          "building",
-          "hook-portal",
-          "platform-years",
-          "section-portal",
-          "section-run",
-          "stairs-hint",
-          "third-floor",
-          "viaduct-cross"
-        ]
-      },
-      {
-        "id": "c28",
-        "claim": "Model: the 2019 and 2020 trains are the lemon-yellow 1000 series, in service since 2012.",
-        "publisher": "鉄道コム (tetsudo.com), 「銀座線の「黄色」はどこが由来？　実は約100年の歴史で「変わってしまった」色をたどる」",
-        "url": "https://www.tetsudo.com/column/825/",
-        "locator": "body text, section on the current cars",
-        "role": "event",
-        "status": "verified",
-        "passage": "現在銀座線で活躍しているのは、2012年にデビューした1000系。 / 現行車両の外観は「レモンイエロー」となっています。",
-        "checkedOn": "2026-12-23",
-        "limits": "Lemon yellow is used only for scenes from 2012 on, never in 1938. Roof and accent details rest on a Wikipedia pointer, because the Tokyo Metro release blocked automated access.",
-        "shots": [
-          "platform-air",
-          "platform-last",
-          "platform-years"
-        ]
-      },
-      {
-        "id": "c29",
-        "claim": "Model: the building grew into the 11-storey West Building in 1954 (platform-years insert, tag 'from 1954'), and the 2019 platform sits inside it.",
-        "publisher": "Norimono News (乗りものニュース), 枝久保達也 (2019.12.27), p.3",
-        "url": "https://trafficnews.jp/post/92325/3/",
-        "locator": "p.3, paragraph on the Tamaden Building after the war",
-        "role": "event",
-        "status": "verified",
-        "passage": "戦争を生き延びた玉電ビルは、1954（昭和29）年に戦前の計画を上回る地上11階建てのビルに増築され、「東急会館（東急百貨店東横店西館）」に改称されました。",
-        "checkedOn": "2026-12-23",
-        "limits": "Tokyu says only 'after the war' (戦後). Not spoken. The 1934 East Building closed in 2013 (Kajima) and does not appear after that.",
-        "shots": [
-          "platform-years",
-          "west-building"
-        ]
-      },
-      {
-        "id": "c30",
-        "claim": "The tunnel comes out partway down Miyamasu-zaka (portal in the mid-slope hillside; tags 'Miyamasu-zaka' and 'tunnel ends').",
-        "publisher": "Tokyu Corporation (東急株式会社), 東急100年史 第1章 第3節 第2項「鉄軌道事業の拡大」",
-        "url": "https://www.tokyu.co.jp/history/chapter01_3_2/",
-        "locator": "1-3-2-2 東京横浜電鉄による玉川電気鉄道の吸収合併",
-        "role": "mechanism",
-        "status": "verified",
-        "passage": "東京高速鉄道は宮益坂の中腹から地上に出て、高架で東横線と山手線を越えて道玄坂の車庫に至る計画で、…",
-        "checkedOn": "2026-12-23",
-        "limits": "Tokyu describes the mid-1930s plan. The built tunnel end is placed from OSM ways 888562790 and 759134300 (about 30 m south of the Miyamasu-zaka roadway, at 35.65963 N, 139.70467 E) and from the 1938 Tokyu photo of a 100-type car leaving a box portal. The train is never shown running down the street.",
-        "shots": [
-          "hook-portal",
-          "map",
-          "section-portal"
-        ]
-      }
-    ],
-    "limits": "The 1938 street, portal, open cut, viaduct, Toyoko store, Tamaden Building, cars, trams and the old platform are reconstructions learned from period photographs (none traced); tram colours are not asserted; the cross-section is a diagram (GSI shape rescaled through the reported 32.3 m and 14.7 m, vertical x20) with a schematic track and no printed track height; 32.3 m and 14.7 m are Norimono News figures for the station grounds (GSI reads about 1 m higher); the West Building growth is a compressed insert; present-day towers are generic masses; the stairs bubble is a joke, labelled Illustration; the cast are generic stick figures.",
-    "take": "input/narration.mp3 (Joel, ElevenLabs export 2026-12-23 15:00:42, sha256 f8327ac5c1913869e12ed696fbe11501f27b9d859520d29aa0ce804e916efbd6), 54.20 s, used unaltered; voice starts at frame 0.",
-    "before": 297,
-    "test": 544,
-    "after": 660,
-    "reaction": 690
+  {
+   "shot": "hook-locator",
+   "cut": 90,
+   "transitionIn": "dissolve",
+   "transitionFrames": 6,
+   "camera": "Lower and closer: the onlooker in the street under the viaduct, the car crossing overhead toward the station; creep.",
+   "action": "Card \"Shibuya, Tokyo · December 1938\" stamps in on \"Shibuya\" with the small north-up locator inset (one dot).",
+   "sound": "Girder boom; stamp thud on the card.",
+   "verify": "Card readable at least 1.5 s; inset tag present."
   },
-  "captionStyle": {
-    "font": "Montserrat 800",
-    "size": 38,
-    "fill": "#ffffff",
-    "stroke": "#000000",
-    "strokeWidth": 5.5,
-    "halo": 0,
-    "x": 270,
-    "y": 650,
-    "maxWidth": 320,
-    "shadowX": 1.5,
-    "shadowY": 1.5
+  {
+   "shot": "stairs-hint",
+   "cut": 163,
+   "transitionIn": "dissolve",
+   "transitionFrames": 5,
+   "camera": "MCU of the onlooker (head about 0.25 H); on \"Hint\" an eased pull back and tilt down to his feet on the slope (lands on \"ground.\"); then a fast crane straight up out of the street (whoosh) into the map dissolve.",
+   "action": "Scratches head; thought bubble on \"stairs\" with the little cream-and-green car hopping up steps; eyebrow; shrug. Bubble bursts on \"Hint\"; looks down on \"ground\", shoe skids on the slope.",
+   "sound": "Tok as the bubble pops in; clunk per step; pip as it bursts; scuff on the skid; whoosh on the crane.",
+   "verify": "Face clear of the caption band; nothing confirms or rules out the stairs joke."
   },
-  "editOnsets": true,
-  "vignette": false
+  {
+   "shot": "map",
+   "cut": 264,
+   "transitionIn": "dissolve",
+   "transitionFrames": 8,
+   "camera": "Real north-up map, Omotesando to Shibuya (OSM over a GSI elevation tint and hillshade): framed on the Omotesando end; eased pan down-left with the line on \"Shibuya?\"; push toward the valley on \"valley\"; on \"tip\" the map tips about its east-west axis and the camera swings to look north; the map goes edge-on (the hidden switch).",
+   "action": "Omotesando pin on \"Omotesando\" (1938 name tag); warm band brightens on \"high ground\"; the tiny onlooker turns and peers; Shibuya pin on \"Shibuya?\"; line draws, dashed under Aoyama-dori; valley glows on \"valley\"; schematic rivers on \"rivers\"; he slides down to the Shibuya pin; plants hands and pushes on \"tip\".",
+   "sound": "Thunk per pin; pencil scratch as the line draws; trickle on the rivers; slide and bump; paper creak and thump on the tip.",
+   "verify": "Labels beside their own dots; nothing in the bottom quarter; attribution tag present."
+  },
+  {
+   "shot": "section-wide",
+   "cut": 503,
+   "transitionIn": "cut",
+   "camera": "Side view looking north, Shibuya left, Omotesando right, vertical scale x20 with a sea-level datum; eased push toward the Omotesando plateau for \"32.3\", then a truck left to the Shibuya end and a widen on \"14.7\" so both tapes read together.",
+   "action": "Onlooker on the plateau drops a tape from the surface to sea level on \"32.3\"; the Shibuya dot lights and a shorter tape clacks home on \"14.7\"; he leans over the plateau edge and peers down the drop.",
+   "sound": "Tape zip and clack; second zip and clack.",
+   "verify": "Tapes end on the drawn surface; tags in the upper 70%; no printed difference or track height."
+  },
+  {
+   "shot": "section-run",
+   "cut": 695,
+   "transitionIn": "dissolve",
+   "transitionFrames": 5,
+   "camera": "Closer on the plateau near Omotesando; the ground cuts away to the tunnel on \"tunnel's\"; on \"Head\" the camera trucks left with the car at the same locked scale; the ground line drops down the slope on \"falls away\".",
+   "action": "Tunnel tube with the 1938 car (headlight on); bracket \"tunnel: about 8 m down\"; he stamps on \"down\" and the car rocks; the car rolls left; he walks, then skids down the slope on his heels; the wedge between track and ground opens.",
+   "sound": "Thud on the stamp; joint clicks as the car rolls; scrape on the skid.",
+   "verify": "Track a plain schematic line with no gradient read either way."
+  },
+  {
+   "shot": "section-portal",
+   "cut": 892,
+   "transitionIn": "cut",
+   "camera": "Hard cut closer on the portal in the section as the car comes out; small push; tilt up for the double take.",
+   "action": "Car bursts from the portal into blue sky on \"pops\"; tag \"tunnel ends\"; he glances ahead, then double-takes up.",
+   "sound": "Puff of air; rail clack.",
+   "verify": "Car continuous across the cut direction (right to left)."
+  },
+  {
+   "shot": "viaduct-cross",
+   "cut": 950,
+   "transitionIn": "dissolve",
+   "transitionFrames": 8,
+   "camera": "Painted 1938 again, from the frame-0 side but lower and closer: the car rumbles right to left along steel girders on steel bents over the street (label \"today's Meiji-dori\") and the government-railway tracks (label \"Yamanote Line\"); slow truck with it.",
+   "action": "Tram silhouette below on \"Meiji-dori\"; a neutral period train passes under on \"Yamanote\"; the onlooker ducks.",
+   "sound": "Rumble; boom overhead; tram bell; period-train whistle far off.",
+   "verify": "No JNR marking; no Tamagawa car; Toyoko store unlabelled in the background."
+  },
+  {
+   "shot": "third-floor",
+   "cut": 1037,
+   "transitionIn": "dissolve",
+   "transitionFrames": 5,
+   "camera": "Medium-wide on the Tamaden Building east face at 3rd-floor height; the car rolls onto the covered deck and stops with its front inside; slight push.",
+   "action": "Brake squeal as it stops on \"floor.\"; arrow \"platform about 12 m above the street\"; onlooker counts floors 1-2-3 on \"third floor\" and nods.",
+   "sound": "Brake squeal; ticks on the count.",
+   "verify": "Track continues west out of frame (no blank end wall)."
+  },
+  {
+   "shot": "building",
+   "cut": 1094,
+   "transitionIn": "cut",
+   "camera": "Cutaway of the 4-storey Tamaden Building, front wall slides off; slow tilt up floor by floor with each line.",
+   "action": "Arm sweep on \"three railways\"; 1F tram silhouette slides in on \"trams\"; 2F \"Tamagawa Line · from 1939\" on \"another line\"; 3F the cream-and-green car on \"subway\"; his finger climbs floor by floor.",
+   "sound": "Scrape as the wall slides; tram bell; rumble; rumble.",
+   "verify": "Floor tags 1F 2F 3F; corner tag \"Reconstruction\"."
+  },
+  {
+   "shot": "platform-years",
+   "cut": 1263,
+   "transitionIn": "dissolve",
+   "transitionFrames": 10,
+   "camera": "Old 3rd-floor station (reconstruction): two side platforms, two tracks, steel trusses; the camera drifts along the platform.",
+   "action": "Cream-and-green car arrives on \"pulled in\"; flip counter from 1938 starts rolling in the upper third; crowds blur.",
+   "sound": "Brake squeal; flip ticks.",
+   "verify": "Details generic inside \"Reconstruction\"."
+  },
+  {
+   "shot": "west-building",
+   "cut": 1301,
+   "transitionIn": "cut",
+   "camera": "Exterior insert: the 4-storey block grows into the tall pale West Building (tag \"from 1954\"); creep.",
+   "action": "Counter keeps rolling over the insert.",
+   "sound": "Flip ticks; a soft swell.",
+   "verify": "No 1938 shot shows the tall building."
+  },
+  {
+   "shot": "platform-last",
+   "cut": 1341,
+   "transitionIn": "cut",
+   "camera": "Back on the platform, now 2019: lemon-yellow 1000 series; camera holds with a creep.",
+   "action": "Counter lands with a clunk on \"December\": \"27 December 2019 · last day of service\"; the last train pulls out; lights switch off bank by bank; the onlooker waves.",
+   "sound": "Clunk; departure; click, click.",
+   "verify": "Card held at least 1.5 s; no passengers or service after the switch-off."
+  },
+  {
+   "shot": "station-map",
+   "cut": 1410,
+   "transitionIn": "dissolve",
+   "transitionFrames": 8,
+   "camera": "Close real north-up map of Shibuya station (OSM, \"today's streets\"); slow push.",
+   "action": "Old-station dot slides east on \"east\" with bracket \"about 130 m east · Railway Gazette\"; corner tag \"new station from 3 January 2020\"; road label and the dot lands over Meiji-dori on \"Meiji-dori\".",
+   "sound": "Slide; thunk.",
+   "verify": "Tag held at least 1.5 s."
+  },
+  {
+   "shot": "station-now",
+   "cut": 1499,
+   "transitionIn": "dissolve",
+   "transitionFrames": 6,
+   "camera": "Present-day 3D: the new station on its viaduct over Meiji-dori; crane round the M roof.",
+   "action": "White M-profile ribs pop up one by one.",
+   "sound": "Pop per rib.",
+   "verify": "No pedestrian deck over the roof."
+  },
+  {
+   "shot": "platform-air",
+   "cut": 1526,
+   "transitionIn": "dissolve",
+   "transitionFrames": 5,
+   "camera": "Inside the new station: island platform under white ribs; the camera tilts past the onlooker at the railing down to Meiji-dori traffic far below on \"air\".",
+   "action": "A lemon-yellow 1000 series glides in; the onlooker looks down over the railing.",
+   "sound": "Door slide; air-brake hiss below.",
+   "verify": "Corner tag fades here (held 1.5 s from \"east\")."
+  },
+  {
+   "shot": "moved",
+   "cut": 1566,
+   "transitionIn": "cut",
+   "camera": "Reverse: behind the onlooker at the platform end looking west over the tracks; creep.",
+   "action": "He glances west; a dotted outline of the old station flickers in the air, tagged \"old station, 1938–2019\"; shrug.",
+   "sound": "Soft flicker; rustle on the shrug.",
+   "verify": "Outline empty: no lights, trains or passengers."
+  },
+  {
+   "shot": "valley-end",
+   "cut": 1599,
+   "transitionIn": "dissolve",
+   "transitionFrames": 5,
+   "camera": "Behind the onlooker at the east end of the new platform, looking east along the viaduct to the tunnel mouth in the Miyamasu-zaka hillside; slow push; ends 12 frames after \"didn't\".",
+   "action": "He turns east and looks up at the hill; a thin chalk line in the GSI terrain shape traces the slope (no numbers).",
+   "sound": "Music cadences into the loop.",
+   "verify": "Viaduct not drawn climbing; the loop lands on frame 0 at the same tunnel mouth."
+  }
+ ],
+ "phrases": [
+  {
+   "start": 0,
+   "end": 5,
+   "text": "Why"
+  },
+  {
+   "start": 5,
+   "end": 14,
+   "text": "is this"
+  },
+  {
+   "start": 14,
+   "end": 24,
+   "text": "subway"
+  },
+  {
+   "start": 24,
+   "end": 33,
+   "text": "train"
+  },
+  {
+   "start": 33,
+   "end": 40,
+   "text": "heading"
+  },
+  {
+   "start": 40,
+   "end": 50,
+   "text": "for the"
+  },
+  {
+   "start": 50,
+   "end": 56,
+   "text": "third"
+  },
+  {
+   "start": 56,
+   "end": 88,
+   "text": "floor?"
+  },
+  {
+   "start": 88,
+   "end": 103,
+   "text": "Shibuya,"
+  },
+  {
+   "start": 103,
+   "end": 143,
+   "text": "1938."
+  },
+  {
+   "start": 143,
+   "end": 155,
+   "text": "Since when"
+  },
+  {
+   "start": 155,
+   "end": 160,
+   "text": "do"
+  },
+  {
+   "start": 160,
+   "end": 173,
+   "text": "subways"
+  },
+  {
+   "start": 173,
+   "end": 184,
+   "text": "take the"
+  },
+  {
+   "start": 184,
+   "end": 213,
+   "text": "stairs?"
+  },
+  {
+   "start": 213,
+   "end": 228,
+   "text": "Hint:"
+  },
+  {
+   "start": 228,
+   "end": 238,
+   "text": "look at"
+  },
+  {
+   "start": 238,
+   "end": 241,
+   "text": "the"
+  },
+  {
+   "start": 241,
+   "end": 263,
+   "text": "ground."
+  },
+  {
+   "start": 263,
+   "end": 272,
+   "text": "One stop"
+  },
+  {
+   "start": 272,
+   "end": 295,
+   "text": "back,"
+  },
+  {
+   "start": 295,
+   "end": 307,
+   "text": "Omotesando"
+  },
+  {
+   "start": 307,
+   "end": 313,
+   "text": "sits"
+  },
+  {
+   "start": 313,
+   "end": 326,
+   "text": "on high"
+  },
+  {
+   "start": 326,
+   "end": 347,
+   "text": "ground."
+  },
+  {
+   "start": 347,
+   "end": 351,
+   "text": "And"
+  },
+  {
+   "start": 351,
+   "end": 373,
+   "text": "Shibuya?"
+  },
+  {
+   "start": 373,
+   "end": 380,
+   "text": "At the"
+  },
+  {
+   "start": 380,
+   "end": 388,
+   "text": "bottom"
+  },
+  {
+   "start": 388,
+   "end": 397,
+   "text": "of a"
+  },
+  {
+   "start": 397,
+   "end": 410,
+   "text": "valley,"
+  },
+  {
+   "start": 410,
+   "end": 423,
+   "text": "where two"
+  },
+  {
+   "start": 423,
+   "end": 431,
+   "text": "rivers"
+  },
+  {
+   "start": 431,
+   "end": 454,
+   "text": "meet."
+  },
+  {
+   "start": 454,
+   "end": 461,
+   "text": "Now tip"
+  },
+  {
+   "start": 461,
+   "end": 469,
+   "text": "the map"
+  },
+  {
+   "start": 469,
+   "end": 479,
+   "text": "on its"
+  },
+  {
+   "start": 479,
+   "end": 498,
+   "text": "side."
+  },
+  {
+   "start": 498,
+   "end": 501,
+   "text": "The"
+  },
+  {
+   "start": 501,
+   "end": 507,
+   "text": "ground"
+  },
+  {
+   "start": 507,
+   "end": 511,
+   "text": "at"
+  },
+  {
+   "start": 511,
+   "end": 542,
+   "text": "Omotesando:"
+  },
+  {
+   "start": 542,
+   "end": 566,
+   "text": "32.3"
+  },
+  {
+   "start": 566,
+   "end": 572,
+   "text": "metres"
+  },
+  {
+   "start": 572,
+   "end": 581,
+   "text": "above"
+  },
+  {
+   "start": 581,
+   "end": 587,
+   "text": "sea"
+  },
+  {
+   "start": 587,
+   "end": 604,
+   "text": "level."
+  },
+  {
+   "start": 604,
+   "end": 609,
+   "text": "At"
+  },
+  {
+   "start": 609,
+   "end": 635,
+   "text": "Shibuya,"
+  },
+  {
+   "start": 635,
+   "end": 670,
+   "text": "just 14.7"
+  },
+  {
+   "start": 670,
+   "end": 692,
+   "text": "metres."
+  },
+  {
+   "start": 692,
+   "end": 695,
+   "text": "Near"
+  },
+  {
+   "start": 695,
+   "end": 723,
+   "text": "Omotesando,"
+  },
+  {
+   "start": 723,
+   "end": 727,
+   "text": "the"
+  },
+  {
+   "start": 727,
+   "end": 735,
+   "text": "tunnel's"
+  },
+  {
+   "start": 735,
+   "end": 748,
+   "text": "only about"
+  },
+  {
+   "start": 748,
+   "end": 755,
+   "text": "8"
+  },
+  {
+   "start": 755,
+   "end": 763,
+   "text": "metres"
+  },
+  {
+   "start": 763,
+   "end": 785,
+   "text": "down."
+  },
+  {
+   "start": 785,
+   "end": 794,
+   "text": "Head for"
+  },
+  {
+   "start": 794,
+   "end": 812,
+   "text": "Shibuya,"
+  },
+  {
+   "start": 812,
+   "end": 821,
+   "text": "and the"
+  },
+  {
+   "start": 821,
+   "end": 827,
+   "text": "ground"
+  },
+  {
+   "start": 827,
+   "end": 838,
+   "text": "falls"
+  },
+  {
+   "start": 838,
+   "end": 848,
+   "text": "away"
+  },
+  {
+   "start": 848,
+   "end": 855,
+   "text": "beneath"
+  },
+  {
+   "start": 855,
+   "end": 862,
+   "text": "the"
+  },
+  {
+   "start": 862,
+   "end": 878,
+   "text": "track,"
+  },
+  {
+   "start": 878,
+   "end": 888,
+   "text": "until the"
+  },
+  {
+   "start": 888,
+   "end": 905,
+   "text": "train pops"
+  },
+  {
+   "start": 905,
+   "end": 913,
+   "text": "out"
+  },
+  {
+   "start": 913,
+   "end": 922,
+   "text": "into the"
+  },
+  {
+   "start": 922,
+   "end": 929,
+   "text": "open"
+  },
+  {
+   "start": 929,
+   "end": 946,
+   "text": "air."
+  },
+  {
+   "start": 946,
+   "end": 948,
+   "text": "A"
+  },
+  {
+   "start": 948,
+   "end": 962,
+   "text": "viaduct"
+  },
+  {
+   "start": 962,
+   "end": 970,
+   "text": "carries"
+  },
+  {
+   "start": 970,
+   "end": 980,
+   "text": "it over"
+  },
+  {
+   "start": 980,
+   "end": 997,
+   "text": "Meiji-dori"
+  },
+  {
+   "start": 997,
+   "end": 1004,
+   "text": "and"
+  },
+  {
+   "start": 1004,
+   "end": 1008,
+   "text": "the"
+  },
+  {
+   "start": 1008,
+   "end": 1019,
+   "text": "Yamanote"
+  },
+  {
+   "start": 1019,
+   "end": 1034,
+   "text": "Line,"
+  },
+  {
+   "start": 1034,
+   "end": 1046,
+   "text": "straight"
+  },
+  {
+   "start": 1046,
+   "end": 1052,
+   "text": "into"
+  },
+  {
+   "start": 1052,
+   "end": 1063,
+   "text": "the third"
+  },
+  {
+   "start": 1063,
+   "end": 1082,
+   "text": "floor."
+  },
+  {
+   "start": 1082,
+   "end": 1090,
+   "text": "One"
+  },
+  {
+   "start": 1090,
+   "end": 1109,
+   "text": "building,"
+  },
+  {
+   "start": 1109,
+   "end": 1117,
+   "text": "three"
+  },
+  {
+   "start": 1117,
+   "end": 1147,
+   "text": "railways:"
+  },
+  {
+   "start": 1147,
+   "end": 1154,
+   "text": "trams at"
+  },
+  {
+   "start": 1154,
+   "end": 1160,
+   "text": "street"
+  },
+  {
+   "start": 1160,
+   "end": 1178,
+   "text": "level,"
+  },
+  {
+   "start": 1178,
+   "end": 1184,
+   "text": "another"
+  },
+  {
+   "start": 1184,
+   "end": 1191,
+   "text": "line"
+  },
+  {
+   "start": 1191,
+   "end": 1198,
+   "text": "on the"
+  },
+  {
+   "start": 1198,
+   "end": 1204,
+   "text": "second"
+  },
+  {
+   "start": 1204,
+   "end": 1222,
+   "text": "floor,"
+  },
+  {
+   "start": 1222,
+   "end": 1225,
+   "text": "the"
+  },
+  {
+   "start": 1225,
+   "end": 1233,
+   "text": "subway"
+  },
+  {
+   "start": 1233,
+   "end": 1240,
+   "text": "on"
+  },
+  {
+   "start": 1240,
+   "end": 1243,
+   "text": "the"
+  },
+  {
+   "start": 1243,
+   "end": 1262,
+   "text": "third."
+  },
+  {
+   "start": 1262,
+   "end": 1270,
+   "text": "Trains"
+  },
+  {
+   "start": 1270,
+   "end": 1276,
+   "text": "pulled"
+  },
+  {
+   "start": 1276,
+   "end": 1285,
+   "text": "in up"
+  },
+  {
+   "start": 1285,
+   "end": 1296,
+   "text": "there for"
+  },
+  {
+   "start": 1296,
+   "end": 1310,
+   "text": "81"
+  },
+  {
+   "start": 1310,
+   "end": 1336,
+   "text": "years,"
+  },
+  {
+   "start": 1336,
+   "end": 1340,
+   "text": "until"
+  },
+  {
+   "start": 1340,
+   "end": 1351,
+   "text": "December"
+  },
+  {
+   "start": 1351,
+   "end": 1387,
+   "text": "2019."
+  },
+  {
+   "start": 1387,
+   "end": 1396,
+   "text": "Today's"
+  },
+  {
+   "start": 1396,
+   "end": 1408,
+   "text": "Ginza Line"
+  },
+  {
+   "start": 1408,
+   "end": 1415,
+   "text": "station"
+  },
+  {
+   "start": 1415,
+   "end": 1425,
+   "text": "sits"
+  },
+  {
+   "start": 1425,
+   "end": 1432,
+   "text": "about"
+  },
+  {
+   "start": 1432,
+   "end": 1453,
+   "text": "130"
+  },
+  {
+   "start": 1453,
+   "end": 1462,
+   "text": "metres"
+  },
+  {
+   "start": 1462,
+   "end": 1483,
+   "text": "east,"
+  },
+  {
+   "start": 1483,
+   "end": 1489,
+   "text": "right"
+  },
+  {
+   "start": 1489,
+   "end": 1496,
+   "text": "over"
+  },
+  {
+   "start": 1496,
+   "end": 1523,
+   "text": "Meiji-dori."
+  },
+  {
+   "start": 1523,
+   "end": 1531,
+   "text": "Still"
+  },
+  {
+   "start": 1531,
+   "end": 1538,
+   "text": "up in"
+  },
+  {
+   "start": 1538,
+   "end": 1557,
+   "text": "the air."
+  },
+  {
+   "start": 1557,
+   "end": 1561,
+   "text": "The"
+  },
+  {
+   "start": 1561,
+   "end": 1568,
+   "text": "station"
+  },
+  {
+   "start": 1568,
+   "end": 1593,
+   "text": "moved."
+  },
+  {
+   "start": 1593,
+   "end": 1597,
+   "text": "The"
+  },
+  {
+   "start": 1597,
+   "end": 1605,
+   "text": "valley"
+  },
+  {
+   "start": 1605,
+   "end": 1628,
+   "text": "didn't."
+  }
+ ],
+ "review": [
+  {
+   "start": 0,
+   "end": 90,
+   "continuous": true,
+   "sightlines": [
+    "car"
+   ],
+   "note": "Hook oner: the car leaves the portal and is followed across the swing."
+  },
+  {
+   "start": 503,
+   "end": 690,
+   "continuous": true,
+   "sightlines": [
+    "tapes"
+   ],
+   "note": "Both tapes on one locked scale; they end on the drawn surface."
+  },
+  {
+   "start": 787,
+   "end": 892,
+   "continuous": true,
+   "sightlines": [
+    "car"
+   ],
+   "note": "The car rolls left in the tunnel and the ground falls away."
+  },
+  {
+   "start": 0,
+   "end": 90,
+   "gesture": {
+    "id": "guide",
+    "kind": "pose"
+   },
+   "note": "Hook: one finger counts the Tamaden floors 1-2-3."
+  },
+  {
+   "start": 1037,
+   "end": 1094,
+   "gesture": {
+    "id": "guide",
+    "kind": "pose"
+   },
+   "note": "Callback count 1-2-3 on \"third floor\"."
+  },
+  {
+   "start": 1150,
+   "end": 1260,
+   "gesture": {
+    "id": "guide",
+    "kind": "point",
+    "target": "floor",
+    "active": [
+     1150,
+     1260
+    ]
+   },
+   "note": "His finger climbs floor by floor and ends pointing at 3F."
+  },
+  {
+   "start": 1599,
+   "end": 1634,
+   "continuous": true,
+   "sightlines": [
+    "portal"
+   ],
+   "note": "Payoff: the tunnel mouth in the hillside, loop to frame 0."
+  }
+ ],
+ "world": {
+  "look": "photoreal",
+  "cartoon": true,
+  "place": "Shibuya, Tokyo: the Ginza Line between its tunnel mouth on the Miyamasu-zaka hillside and the old third-floor terminus in the Tamaden Building (west exit), and the 2020 station over Meiji-dori; real maps from Omotesando to Shibuya and of the Shibuya station area",
+  "period": "December 1938 (opening of the Shibuya section) for the hook, viaduct and building scenes; 2019 for the last days of the old platform; 2020-2026 for the present station",
+  "date": "1938-12-20",
+  "time": "10:40",
+  "utcOffset": "+09:00",
+  "lat": 35.6591,
+  "lon": 139.70258,
+  "sun": {
+   "elevation": 29.3,
+   "azimuth": 164.6
+  },
+  "north": 0,
+  "scale": "metre",
+  "reference": "Terrain: GSI 1 m laser DEM tiles (dem1a_png z17) through tools/fetch_terrain.py (src/terrain-data.js), route profile along the line from the research points. Layout and shapes (learned, never traced): Tokyu 100-year history photos (portal and open cut 1938, Tamaden Building c.1937), Kajima gallery photos (steel viaduct c.1955 and 2013), Metro Archive Album (100-type livery, 1952 platform), Subway Museum leaflet (100-type dimensions), 1958 station plans via Railway Pressnet, Impress 2020 station reports (M roof, island platform). Map: OpenStreetMap (ODbL) and GSI elevation tiles. Facts: ../story/research.json and ../story/evidence.json.",
+  "reconstruction": "Reconstructed or estimated: track level along the viaduct (never printed), the open cut and retaining wall, bent spacing and girder depth, the Toyoko department store and Tamaden Building facades and floor heights (Tamaden at 4 storeys), 1938 street buildings, city tram and Tamagawa car silhouettes (colours not asserted), period Yamanote train silhouette, the old platform interior (generic, from a 1952 photo), the West Building growth insert, the 2020 station roof rib count and spacing, present-day towers (generic masses, no logos), the cross-section profile (GSI shape rescaled to the reported 32.3 m and 14.7 m, vertical x20) and the schematic track.",
+  "cartoonSky": {},
+  "environment": 1.0,
+  "sunIntensity": 9,
+  "exposure": 0.85,
+  "fog": {
+   "color": "#bbd4e9",
+   "density": 0.0012
+  },
+  "shadow": {
+   "cascades": 3,
+   "far": 400
+  },
+  "assets": []
+ },
+ "proof": {
+  "kind": "explanation",
+  "question": "Why is this subway train heading for the third floor?",
+  "change": "The ground height along the line: high ground at Omotesando, the drop down Miyamasu-zaka, the valley floor at Shibuya, against a tunnel that stays shallow.",
+  "heldConstant": "One north-up map orientation, one side-view scale (vertical x20 with a sea-level datum) for every section shot, and the same tunnel mouth in the Miyamasu-zaka hillside in frame 0 and the last shot.",
+  "result": "Omotesando station sits at 32.3 m above sea level and Shibuya at 14.7 m (Norimono News). Near Omotesando the tunnel is only about 8 m down, so heading for Shibuya the ground falls away beneath the track and the train comes out into the air; a viaduct carries it over Meiji-dori and the Yamanote Line into the third floor of the Tamaden Building (Tokyu). Trains pulled in there for 81 years, until 27 December 2019; today's station is about 130 m east, over Meiji-dori, still in the air (Railway Gazette).",
+  "callback": "The sunlit tunnel mouth in the Miyamasu-zaka hillside and the one-finger floor count.",
+  "words": "Why is this subway train heading for the third floor? Shibuya, 1938. Since when do subways take the stairs? Hint: look at the ground. One stop back, Omotesando sits on high ground. And Shibuya? At the bottom of a valley, where two rivers meet. Now tip the map on its side. The ground at Omotesando: 32.3 metres above sea level. At Shibuya, just 14.7 metres. Near Omotesando, the tunnel's only about 8 metres down. Head for Shibuya, and the ground falls away beneath the track, until the train pops out into the open air. A viaduct carries it over Meiji-dori and the Yamanote Line, straight into the third floor. One building, three railways: trams at street level, another line on the second floor, the subway on the third. Trains pulled in up there for 81 years, until December 2019. Today's Ginza Line station sits about 130 metres east, right over Meiji-dori. Still up in the air. The station moved. The valley didn't.",
+  "sources": [
+   {
+    "id": "c01",
+    "claim": "'Shibuya, 1938.' The line reached Shibuya in December 1938 (spoken year; card 'Shibuya, Tokyo · December 1938').",
+    "publisher": "Ministry of Land, Infrastructure, Transport and Tourism (国土交通省), ≪地下鉄・空港アクセス鉄道等開業一覧≫（Ｈ25.4.1現在）",
+    "url": "https://www.mlit.go.jp/common/001000724.pdf",
+    "locator": "p.1 of 5, table, 昭和13年 rows (東京高速鉄道㈱ 銀座線 表参道・渋谷)",
+    "role": "event",
+    "status": "verified",
+    "passage": "東京高速鉄道㈱ 銀座線 表参道・渋谷 1.1 １３．１２．２０",
+    "checkedOn": "2026-12-23",
+    "limits": "S13.12.20 is 20 December 1938. Tokyu gives only 翌月 after 18 Nov 1938 (「1938年11月18日に最初の開業区間である青山六丁目（現、表参道）～虎ノ門間が開業し、翌月には渋谷まで乗り入れた。」), and Norimono gives 1938（昭和13）年12月. Only the year is spoken and the month is on the card; the day is never printed. Any shot dated December 1938 shows no Tamagawa car on the 2nd floor (c17).",
+    "shots": [
+     "hook-locator",
+     "hook-portal",
+     "viaduct-cross"
+    ]
+   },
+   {
+    "id": "c02",
+    "claim": "The subway's Shibuya station was on the third floor of the Tamaden Building (the hook question 'heading for the third floor'; 'straight into the third floor'; 'the subway on the third').",
+    "publisher": "Tokyu Corporation (東急株式会社), 東急100年史 第1章 第3節 第2項「鉄軌道事業の拡大」",
+    "url": "https://www.tokyu.co.jp/history/chapter01_3_2/",
+    "locator": "1-3-2-2 東京横浜電鉄による玉川電気鉄道の吸収合併",
+    "role": "event",
+    "status": "verified",
+    "passage": "こうして玉電ビルは3階に地下鉄、2階に玉川線の駅を設け、1階に市電を取り込んで、東横線と山手線さらには帝都電鉄（現、京王井の頭線）に連絡する「ユニオン・ステーション（総合駅）」（営業報告書より）となったのである。",
+    "checkedOn": "2026-12-23",
+    "limits": "Norimono p.3 agrees: 「その2階に玉川電気鉄道の渋谷駅、3階に東京高速鉄道の渋谷駅が入り」. The platform deck spanned the government-railway tracks between the Toyoko store and the Tamaden Building (1958 plan via Railway Pressnet, assumed similar in 1938), so the whole station is not drawn inside the 4-storey block and the track does not end at a blank wall. Putting the station inside a building was Toyoko's plan (Norimono p.2), not a result of the terrain; nothing spoken says otherwise, and no shoppers motive is stated.",
+    "shots": [
+     "building",
+     "hook-portal",
+     "third-floor"
+    ]
+   },
+   {
+    "id": "c03",
+    "claim": "Omotesando is the stop before Shibuya ('One stop back'). In 1938 it was called Aoyama Rokuchome (map label 'Omotesando (1938: Aoyama Rokuchome)').",
+    "publisher": "Norimono News (乗りものニュース), 枝久保達也「まもなく見納め「銀座線渋谷駅」の謎 東急百貨店3階発着の地下鉄 その81年の歴史」 (2019.12.27)",
+    "url": "https://trafficnews.jp/post/92325/",
+    "locator": "p.1 of 3, opening paragraph before the section 「渋谷の地形ゆえ81年間変わらなかった立体構造」",
+    "role": "event",
+    "status": "verified",
+    "passage": "ひとつ手前の表参道駅は地下なのに、渋谷駅では地上12mのホームに到着するのはなぜなのでしょうか。",
+    "checkedOn": "2026-12-23",
+    "limits": "The 1938 name comes from Tokyu 1-3-2-3: 「青山六丁目（現、表参道）」. The MLIT list gives the adjacent section 表参道・渋谷 as 1.1 km. Secondary source, but the adjacency is not in doubt.",
+    "shots": [
+     "map"
+    ]
+   },
+   {
+    "id": "c04",
+    "claim": "Omotesando sits on high ground compared with Shibuya.",
+    "publisher": "Norimono News (乗りものニュース), 枝久保達也 (2019.12.27)",
+    "url": "https://trafficnews.jp/post/92325/",
+    "locator": "p.1, section 「渋谷の地形ゆえ81年間変わらなかった立体構造」, paragraph 2",
+    "role": "mechanism",
+    "status": "verified",
+    "passage": "隣り合う表参道と渋谷の標高を比較すると、表参道駅が海抜32.3mなのに対し、渋谷駅は海抜14.7m。渋谷の方が、土地が15m以上も低いことが分かります。",
+    "checkedOn": "2026-12-23",
+    "limits": "'High ground' is relative: Norimono says Shibuya's ground is more than 15 m lower. Nikkenren ACe p.38 says the Shibuya valley was cut into the Musashino plateau (武蔵野台地), but no page read says Omotesando itself stands on a plateau, so 'plateau' was dropped. The GSI 1 m DEM shows a flat 33-34 m surface under Aoyama-dori; that is our own plausibility check and is never printed. Single secondary source (the author is a former Tokyo Metro PR officer).",
+    "shots": [
+     "map"
+    ]
+   },
+   {
+    "id": "c05",
+    "claim": "Shibuya sits at the bottom of a valley ('And Shibuya? At the bottom of a valley').",
+    "publisher": "日本建設業連合会 (Nikkenren), ACe建設業界 2015年8月号, 現場発見「渋谷駅街区土地区画整理事業に伴う渋谷駅東口基盤整備工事（第一工区）」, pp.38-43",
+    "url": "https://www.nikkenren.com/publication/ACe/ce/ace1508/pdf/ACe1508-38-43.pdf",
+    "locator": "printed p.38, lead paragraph",
+    "role": "mechanism",
+    "status": "verified",
+    "passage": "東京・渋谷は武蔵野台地を侵食して走る宇田川と渋谷川の合流地点に形成された、文字通り谷底の街だ。",
+    "checkedOn": "2026-12-23",
+    "limits": "The PDF is encrypted with copying disabled; the text was read with pdftotext and the line breaks were rejoined. Present tense and still true. The UR/Tokyu 2020 release independently calls the station area bowl-shaped (c25). Do not quote the ACe line 崖から中空に飛び出る.",
+    "shots": [
+     "map"
+    ]
+   },
+   {
+    "id": "c06",
+    "claim": "'...where two rivers meet.' Shibuya formed where the Uda and Shibuya rivers meet.",
+    "publisher": "日本建設業連合会 (Nikkenren), ACe建設業界 2015年8月号, pp.38-43",
+    "url": "https://www.nikkenren.com/publication/ACe/ce/ace1508/pdf/ACe1508-38-43.pdf",
+    "locator": "printed p.38, lead paragraph",
+    "role": "mechanism",
+    "status": "verified",
+    "passage": "東京・渋谷は武蔵野台地を侵食して走る宇田川と渋谷川の合流地点に形成された、文字通り谷底の街だ。",
+    "checkedOn": "2026-12-23",
+    "limits": "Neither river is named aloud. A caption on ACe p.39 describes a culvert carrying the Shibuya River near the station, so the map draws both rivers as dashed threads tagged 'rivers (schematic)', never as open streams on a 'today's streets' map. On-screen source tag: 'Nikkenren, ACe 2015'.",
+    "shots": [
+     "map"
+    ]
+   },
+   {
+    "id": "c07",
+    "claim": "The ground at Omotesando is 32.3 metres above sea level (on screen: 'Ground level at Omotesando station: 32.3 m above sea level · Norimono News').",
+    "publisher": "Norimono News (乗りものニュース), 枝久保達也 (2019.12.27)",
+    "url": "https://trafficnews.jp/post/92325/",
+    "locator": "p.1, section 「渋谷の地形ゆえ81年間変わらなかった立体構造」, paragraph 2",
+    "role": "mechanism",
+    "status": "verified",
+    "passage": "隣り合う表参道と渋谷の標高を比較すると、表参道駅が海抜32.3mなのに対し、渋谷駅は海抜14.7m。渋谷の方が、土地が15m以上も低いことが分かります。",
+    "checkedOn": "2026-12-23",
+    "limits": "This is the ground (site) elevation: Norimono glosses it as 土地. It is not a track or platform height. Single secondary source, so the 'Norimono News' credit stays on screen. The GSI DEM reads about 33.6 m nearby; that value is never printed. The drawn surface is anchored to 32.3 m so the tape ends on it. Never add the 8 m to it.",
+    "shots": [
+     "section-wide"
+    ]
+   },
+   {
+    "id": "c08",
+    "claim": "At Shibuya the ground is just 14.7 metres above sea level (on screen: 'Ground level at Shibuya station: 14.7 m').",
+    "publisher": "Norimono News (乗りものニュース), 枝久保達也 (2019.12.27)",
+    "url": "https://trafficnews.jp/post/92325/",
+    "locator": "p.1, section 「渋谷の地形ゆえ81年間変わらなかった立体構造」, paragraph 2",
+    "role": "mechanism",
+    "status": "verified",
+    "passage": "隣り合う表参道と渋谷の標高を比較すると、表参道駅が海抜32.3mなのに対し、渋谷駅は海抜14.7m。渋谷の方が、土地が15m以上も低いことが分かります。",
+    "checkedOn": "2026-12-23",
+    "limits": "Same single source as c07. No difference or subtraction is printed. The GSI DEM reads 14.9-15.8 m near the station; that value is never printed. The drawn surface is anchored to 14.7 m.",
+    "shots": [
+     "section-wide"
+    ]
+   },
+   {
+    "id": "c09",
+    "claim": "Near Omotesando, the tunnel is only about 8 metres down (bracket 'tunnel: about 8 m down').",
+    "publisher": "Norimono News (乗りものニュース), 枝久保達也 (2019.12.27)",
+    "url": "https://trafficnews.jp/post/92325/",
+    "locator": "p.1, section 「渋谷の地形ゆえ81年間変わらなかった立体構造」, paragraph 2",
+    "role": "mechanism",
+    "status": "verified",
+    "passage": "表参道付近のトンネルは地下8mですから、そのまま渋谷方面に向かえば、自然と空中に飛び出てしまうというわけです。",
+    "checkedOn": "2026-12-23",
+    "limits": "Norimono does not say whether the 8 m is measured to the rail or to the tunnel crown; 'about' covers that. Never turn it into a track height. The figure is sourced only for 'near Omotesando', so the line keeps that phrase.",
+    "shots": [
+     "section-run"
+    ]
+   },
+   {
+    "id": "c10",
+    "claim": "Heading for Shibuya, the ground falls away beneath the track until the train comes out into the open air ('pops out into the open air').",
+    "publisher": "Norimono News (乗りものニュース), 枝久保達也 (2019.12.27)",
+    "url": "https://trafficnews.jp/post/92325/",
+    "locator": "p.1, section 「渋谷の地形ゆえ81年間変わらなかった立体構造」, paragraph 2",
+    "role": "mechanism",
+    "status": "verified",
+    "passage": "渋谷の方が、土地が15m以上も低いことが分かります。表参道付近のトンネルは地下8mですから、そのまま渋谷方面に向かえば、自然と空中に飛び出てしまうというわけです。",
+    "checkedOn": "2026-12-23",
+    "limits": "This paraphrases Norimono's explanation, and 空中 is its own framing. The real exit is a box portal into an open cut (Tokyu photo caption 「東京高速鉄道100形電車 渋谷駅付近（1938年）」). No page says the track was level, climbed or fell, so the schematic track shows no readable gradient and no height label, and nothing on screen calls it level.",
+    "shots": [
+     "hook-portal",
+     "section-portal",
+     "section-run"
+    ]
+   },
+   {
+    "id": "c11",
+    "claim": "A viaduct carries the train over Meiji-dori.",
+    "publisher": "Norimono News (乗りものニュース), 枝久保達也 (2019.12.27)",
+    "url": "https://trafficnews.jp/post/92325/",
+    "locator": "p.1, section 「渋谷の地形ゆえ81年間変わらなかった立体構造」, paragraphs 2-3",
+    "role": "mechanism",
+    "status": "verified",
+    "passage": "地上に飛び出た線路は高さをいかし、そのまま明治通りとJRの線路を乗り越え、東急百貨店東横店西館3階に設けられたホームに到着します。この立体構造は、基本的には81年前の開業時から変わっていません。",
+    "checkedOn": "2026-12-23",
+    "limits": "This describes the line as built, 'basically' unchanged since opening. 'Meiji-dori' is today's name; the date the name came in was not found, so the 1938 shot labels the road 'today's Meiji-dori'. The viaduct is drawn as steel girders on steel bents from c.1955 and 2013 photos (Kajima), inside 'Reconstruction · 1938'.",
+    "shots": [
+     "viaduct-cross"
+    ]
+   },
+   {
+    "id": "c12",
+    "claim": "The viaduct crosses the Yamanote Line (labels 'Yamanote Line' and 'Toyoko Line').",
+    "publisher": "Tokyu Corporation (東急株式会社), 東急100年史 第1章 第3節 第2項「鉄軌道事業の拡大」",
+    "url": "https://www.tokyu.co.jp/history/chapter01_3_2/",
+    "locator": "1-3-2-2 東京横浜電鉄による玉川電気鉄道の吸収合併",
+    "role": "mechanism",
+    "status": "verified",
+    "passage": "東京高速鉄道は宮益坂の中腹から地上に出て、高架で東横線と山手線を越えて道玄坂の車庫に至る計画で、駅は東横線と国鉄の乗り換えに便利な位置を考えていた。",
+    "checkedOn": "2026-12-23",
+    "limits": "This is the mid-1930s plan. Norimono confirms the built line crosses 明治通りとJRの線路 (c11). Do not show or say that the Dogenzaka depot was built. In 1938 the Yamanote was a Ministry of Railways (省線) line, so no 'JNR' marking appears in 1938 shots. Voice fallback: if 'Yamanote' is misread in two takes, 'the train tracks' is equally supported (Norimono: JRの線路), and the labels stay.",
+    "shots": [
+     "viaduct-cross"
+    ]
+   },
+   {
+    "id": "c13",
+    "claim": "The old platform was about 12 m above the street (arrow label 'platform about 12 m above the street · Norimono News').",
+    "publisher": "Norimono News (乗りものニュース), 枝久保達也 (2019.12.27)",
+    "url": "https://trafficnews.jp/post/92325/",
+    "locator": "p.1, opening paragraph before the section 「渋谷の地形ゆえ81年間変わらなかった立体構造」",
+    "role": "event",
+    "status": "verified",
+    "passage": "ひとつ手前の表参道駅は地下なのに、渋谷駅では地上12mのホームに到着するのはなぜなのでしょうか。",
+    "checkedOn": "2026-12-23",
+    "limits": "地上12m means 12 m above ground, so 'above the street' is a fair gloss. It is not spoken. Keep it apart from the new island platform's 12 m width (RG, MLIT), which never appears on screen.",
+    "shots": [
+     "third-floor"
+    ]
+   },
+   {
+    "id": "c14",
+    "claim": "'One building, three railways': the Tamaden Building brought three lines together.",
+    "publisher": "Tokyu Corporation (東急株式会社), 東急100年史 第1章 第3節 第2項「鉄軌道事業の拡大」",
+    "url": "https://www.tokyu.co.jp/history/chapter01_3_2/",
+    "locator": "1-3-2-2 東京横浜電鉄による玉川電気鉄道の吸収合併",
+    "role": "event",
+    "status": "verified",
+    "passage": "こうして玉電ビルは3階に地下鉄、2階に玉川線の駅を設け、1階に市電を取り込んで、東横線と山手線さらには帝都電鉄（現、京王井の頭線）に連絡する「ユニオン・ステーション（総合駅）」（営業報告書より）となったのである。",
+    "checkedOn": "2026-12-23",
+    "limits": "Counting the city tram as a 'railway' is a loose but fair use of the word. The cutaway is tagged 'Reconstruction'. The building is not called a department store in 1938.",
+    "shots": [
+     "building"
+    ]
+   },
+   {
+    "id": "c15",
+    "claim": "Trams came in at street level (city tram on the ground floor).",
+    "publisher": "Tokyu Corporation (東急株式会社), 東急100年史 第1章 第3節 第2項「鉄軌道事業の拡大」",
+    "url": "https://www.tokyu.co.jp/history/chapter01_3_2/",
+    "locator": "1-3-2-2 東京横浜電鉄による玉川電気鉄道の吸収合併",
+    "role": "event",
+    "status": "verified",
+    "passage": "こうして玉電ビルは3階に地下鉄、2階に玉川線の駅を設け、1階に市電を取り込んで、…",
+    "checkedOn": "2026-12-23",
+    "limits": "No page read dates the city tram's ground-floor stop or gives its 1930s colours, so it is shown undated as a desaturated silhouette with a trolley pole.",
+    "shots": [
+     "building"
+    ]
+   },
+   {
+    "id": "c16",
+    "claim": "Another line (the Tamagawa Line) used the second floor.",
+    "publisher": "Tokyu Corporation (東急株式会社), 東急100年史 第1章 第3節 第2項「鉄軌道事業の拡大」",
+    "url": "https://www.tokyu.co.jp/history/chapter01_3_2/",
+    "locator": "1-3-2-2 東京横浜電鉄による玉川電気鉄道の吸収合併",
+    "role": "event",
+    "status": "verified",
+    "passage": "こうして玉電ビルは3階に地下鉄、2階に玉川線の駅を設け、…",
+    "checkedOn": "2026-12-23",
+    "limits": "Norimono p.3 agrees: 「その2階に玉川電気鉄道の渋谷駅、3階に東京高速鉄道の渋谷駅が入り」. The Tamagawa Line is not named aloud; it appears only as a label. Its 2nd-floor platform opened in 1939 (c17).",
+    "shots": [
+     "building"
+    ]
+   },
+   {
+    "id": "c17",
+    "claim": "Label 'Tamagawa Line · from 1939': the Tamagawa platform opened on the 2nd floor in 1939, so no Tamagawa car appears there in December 1938 shots.",
+    "publisher": "鉄道コム (tetsudo.com), 「廃止される渋谷駅「玉川改札」の由来は、かつて在った路面電車」",
+    "url": "https://www.tetsudo.com/report/277/",
+    "locator": "body text, paragraph on the Tamaden Building and the Tamagawa gate",
+    "role": "event",
+    "status": "verified",
+    "passage": "玉電ビルとして1938年に竣工し、翌1939年に玉川線のりばが2階に開設されました。",
+    "checkedOn": "2026-12-23",
+    "limits": "Secondary source. Railway Pressnet and Norimono (2022) also give 1939 (Norimono: 「1938年から翌39年にかけ、それぞれの乗り場は開業」). The narration line itself is undated, and the label carries the year.",
+    "shots": [
+     "building",
+     "hook-portal"
+    ]
+   },
+   {
+    "id": "c18",
+    "claim": "Trains pulled in at the third-floor station for 81 years.",
+    "publisher": "Norimono News (乗りものニュース), 枝久保達也 (2019.12.27)",
+    "url": "https://trafficnews.jp/post/92325/",
+    "locator": "p.1, section 「渋谷の地形ゆえ81年間変わらなかった立体構造」, paragraph 1",
+    "role": "event",
+    "status": "verified",
+    "passage": "1938（昭和13）年12月に開業し、長らく渋谷と都心の橋渡し役を担ってきた東京メトロ銀座線渋谷駅の現行ホームが、まもなく81年の歴史に幕を下ろします。",
+    "checkedOn": "2026-12-23",
+    "limits": "'Up there' means the third-floor station. Norimono says the structure was only 'basically' unchanged (基本的には), so it was not one untouched platform. December 1938 to December 2019 is 81 years. The article was written before the closure, and Norimono 92628 confirms it. There is no '81 years' card; the captions carry it.",
+    "shots": [
+     "platform-years"
+    ]
+   },
+   {
+    "id": "c19",
+    "claim": "The old station served until December 2019 (spoken). Card: '27 December 2019 · last day of service · Norimono News'.",
+    "publisher": "Norimono News (乗りものニュース), 枝久保達也 (2019.12.27)",
+    "url": "https://trafficnews.jp/post/92325/",
+    "locator": "p.1, section 「渋谷の地形ゆえ81年間変わらなかった立体構造」, paragraph 1",
+    "role": "event",
+    "status": "verified",
+    "passage": "現在のホームでの営業は12月27日（金）をもって終了。",
+    "checkedOn": "2026-12-23",
+    "limits": "Only the month is spoken; the day is on the card. The article (dated 2019.12.27) is in the future tense. Norimono 92628 (2020.01.03) confirms the shutdown began on 28 Dec: 「2019年12月28日（土）から、この年末年始をまたぐ形で、工事の最終段階として列車を運休させての第3回線路切り替え、ホーム移設が行われていました。」 Railway Gazette's 'end of service on December 28' marks the start of the shutdown, so 28 December is never shown. After 27 December 2019 the old site shows no passengers, lit platforms or trains in service.",
+    "shots": [
+     "platform-last"
+    ]
+   },
+   {
+    "id": "c20",
+    "claim": "Today's Ginza Line station sits about 130 metres east of the old one (bracket 'about 130 m east · Railway Gazette').",
+    "publisher": "Railway Gazette International (Metro Report International), 'Shibuya station shift sorted', 6 January 2020",
+    "url": "https://www.railwaygazette.com/metro/shibuya-station-shift-sorted/55471.article",
+    "locator": "body, paragraph 3",
+    "role": "event",
+    "status": "verified",
+    "passage": "The elevated metro station has been built above the bus terminal and Meiji Dori street, approximately 130 m east of the old Ginza Line terminus which was incorporated into Tokyu Railway’s Toyoko department store.",
+    "checkedOn": "2026-12-23",
+    "limits": "The MLIT i-Construction file agrees: 「これまでの停車場位置を東へ１３０ｍ移設する」. Keep 'about'. The present tense rests on 2019-2020 records plus OSM data (way 759134299, bridge=viaduct, level=3) read on 2026-12-23. Tokyo Metro's own site could not be read (HTTP 403).",
+    "shots": [
+     "station-map"
+    ]
+   },
+   {
+    "id": "c21",
+    "claim": "Today's station is right over Meiji-dori.",
+    "publisher": "Ministry of Land, Infrastructure, Transport and Tourism (国土交通省), i-Construction大賞 令和元年度 entry 「東京メトロ銀座線渋谷駅移設工事におけるBIM/CIMの実践」 (client 東京地下鉄株式会社)",
+    "url": "https://www.mlit.go.jp/tec/i-construction/pdf/2019award/22_tokyu.pdf",
+    "locator": "PDF p.6, 改良後の渋谷駅",
+    "role": "event",
+    "status": "verified",
+    "passage": "改良後の渋谷駅 ① ホーム移設（130m東側・明治通り上へ）",
+    "checkedOn": "2026-12-23",
+    "limits": "Railway Gazette ('above the bus terminal and Meiji Dori street') and Norimono 92628 (「明治通りの上空（3階）に移動します」) agree. The page number comes from the earlier recheck; the text was matched today.",
+    "shots": [
+     "station-map",
+     "station-now"
+    ]
+   },
+   {
+    "id": "c22",
+    "claim": "Card: 'new station from 3 January 2020'.",
+    "publisher": "Railway Gazette International (Metro Report International), 'Shibuya station shift sorted', 6 January 2020",
+    "url": "https://www.railwaygazette.com/metro/shibuya-station-shift-sorted/55471.article",
+    "locator": "lead paragraph",
+    "role": "event",
+    "status": "verified",
+    "passage": "Tokyo Metro’s Ginza Line services began using a new station at Shibuya on January 3, following the successful completion of a six-day blockade to realign the tracks and connect up the new platforms.",
+    "checkedOn": "2026-12-23",
+    "limits": "Norimono 92628 reported it the same day: 「東京メトロ銀座線が、2020年1月3日（金）から「新しい渋谷駅」の使用を開始しました。」 The UR/Tokyu 2021 timeline gives only the month (令和 2 年 1 月 東京メトロ銀座線ホーム移設). Shown as a small corner tag for at least 1.5 s.",
+    "shots": [
+     "platform-air",
+     "station-map"
+    ]
+   },
+   {
+    "id": "c23",
+    "claim": "'Still up in the air.' Today's station is elevated, at third-floor level over Meiji-dori.",
+    "publisher": "Norimono News (乗りものニュース), 「銀座線渋谷駅が移転開業 JR東側ヒカリエ前に ホーム広く分かりやすく 乗換どうなる？」 (2020.01.03)",
+    "url": "https://trafficnews.jp/post/92628",
+    "locator": "p.1",
+    "role": "event",
+    "status": "verified",
+    "passage": "新しい銀座線の渋谷駅はJR渋谷駅の東側、明治通りの上空（3階）に移動します。",
+    "checkedOn": "2026-12-23",
+    "limits": "Railway Gazette: 'The elevated metro station has been built above the bus terminal and Meiji Dori street'. Present-tense status comes from OSM on 2026-12-23 (way 759134299, bridge=viaduct, level=3), not from Tokyo Metro (403). No pedestrian deck over the roof is shown (its opening was not checked), and no platform-width figure is shown.",
+    "shots": [
+     "platform-air",
+     "station-now"
+    ]
+   },
+   {
+    "id": "c24",
+    "claim": "'The station moved.' Tag: 'old station, 1938–2019'.",
+    "publisher": "Ministry of Land, Infrastructure, Transport and Tourism (国土交通省), i-Construction大賞 令和元年度 entry 「東京メトロ銀座線渋谷駅移設工事におけるBIM/CIMの実践」",
+    "url": "https://www.mlit.go.jp/tec/i-construction/pdf/2019award/22_tokyu.pdf",
+    "locator": "PDF p.3 (工事内容) and p.4 (渋谷駅の現状)",
+    "role": "event",
+    "status": "verified",
+    "passage": "これまでの停車場位置を東へ１３０ｍ移設すると共に、橋脚数の減少（７基から３基）および相対式ホームから１面２線の島式ホームを築造する工事 / ▲ 駅の老朽化（昭和13年12月開業）",
+    "checkedOn": "2026-12-23",
+    "limits": "The old site is still railway space. Railway Gazette, paragraph 4: 'the site of the old station has been used to provide extra stabling space'. It therefore appears only as an empty dotted outline. The tag's end year refers to the last day of service, 27 December 2019 (c19).",
+    "shots": [
+     "moved"
+    ]
+   },
+   {
+    "id": "c25",
+    "claim": "'The valley didn't.' The ground around Shibuya station is still a valley floor (bowl-shaped).",
+    "publisher": "東急株式会社 and UR都市機構 (Urban Renaissance Agency), press release 2020年8月19日 「渋谷駅東口雨水貯留施設の整備が完了します！」",
+    "url": "https://www.ur-net.go.jp/toshisaisei/press/lrmhph000001i6l5-att/lrmhph000001i6m1.pdf",
+    "locator": "p.1, paragraph 4",
+    "role": "mechanism",
+    "status": "verified",
+    "passage": "渋谷駅周辺は、すり鉢状の地形であるため、降雨時の雨水が溜まりやすいという課題がありました。",
+    "checkedOn": "2026-12-23",
+    "limits": "A rhetorical line that is true as stated: a 2020 primary record still describes the station area as bowl-shaped, and ACe calls it 文字通り谷底の街 (c05). The chalk line in valley-end follows the GSI shape and carries no numbers.",
+    "shots": [
+     "valley-end"
+    ]
+   },
+   {
+    "id": "c26",
+    "claim": "Model: the Tamaden Building is drawn at 4 storeys in 1938, a plain light block, with the subway on the 3rd floor under a closed-in 4th-floor shell.",
+    "publisher": "Tokyu Corporation (東急株式会社), 東急100年史 第1章 第3節 第2項「鉄軌道事業の拡大」",
+    "url": "https://www.tokyu.co.jp/history/chapter01_3_2/",
+    "locator": "1-3-2-2, paragraph after the union-station sentence; photo caption 「1937年ごろの東横百貨店と4階まで建設された玉電ビル」",
+    "role": "event",
+    "status": "verified",
+    "passage": "当初7階建てで計画された玉電ビルは4階建てで留め置かれることとなったが、「総合駅」としては形を成し、東横と目黒蒲田電鉄の本社も玉電ビルに移転した。",
+    "checkedOn": "2026-12-23",
+    "limits": "Norimono p.3: 「工事は4階でストップ。」 Kajima says the first-phase contract ran 「3階まで」 (to April 1938), and smtrc.jp says 3 storeys. The model uses 4 per Tokyu, and no storey count is said aloud. Seven storeys belongs only to the Toyoko department store (Kajima: 地下1階地上7階). The facade comes from one distant c.1937 photo, so it stays plain and tagged 'Reconstruction'.",
+    "shots": [
+     "building",
+     "hook-portal",
+     "third-floor",
+     "viaduct-cross"
+    ]
+   },
+   {
+    "id": "c27",
+    "claim": "Model: the 1938 Tokyo Rapid Railway 100-type car is cream (muted yellow) above, dark green below, with a silver roof.",
+    "publisher": "メトロアーカイブアルバム (Metro Archive Album, メトロ文化財団 / 地下鉄博物館), 「東京高速鉄道の車両 100形」",
+    "url": "https://metroarchive.jp/content/chronicle/04/",
+    "locator": "chronicle 04, body text paragraph 1",
+    "role": "event",
+    "status": "verified",
+    "passage": "塗装は上半分が渋い黄色、下半分が濃緑色、屋根の色は銀色と塗り分けられていました。",
+    "checkedOn": "2026-12-23",
+    "limits": "The Metro Archive KU1-04 caption agrees: 「車体は上がクリーム色、下が緑色のツートンカラー」. The upper colour is a muted cream, never lemon yellow. The cars were repainted after 1941, so mid-era trains in platform-years stay neutral blurs. The single roof headlight, three doors a side and three front windows come from the picture research (Tokyu photo, Subway Museum leaflet) and were not rechecked in this step.",
+    "shots": [
+     "building",
+     "hook-portal",
+     "platform-years",
+     "section-portal",
+     "section-run",
+     "stairs-hint",
+     "third-floor",
+     "viaduct-cross"
+    ]
+   },
+   {
+    "id": "c28",
+    "claim": "Model: the 2019 and 2020 trains are the lemon-yellow 1000 series, in service since 2012.",
+    "publisher": "鉄道コム (tetsudo.com), 「銀座線の「黄色」はどこが由来？　実は約100年の歴史で「変わってしまった」色をたどる」",
+    "url": "https://www.tetsudo.com/column/825/",
+    "locator": "body text, section on the current cars",
+    "role": "event",
+    "status": "verified",
+    "passage": "現在銀座線で活躍しているのは、2012年にデビューした1000系。 / 現行車両の外観は「レモンイエロー」となっています。",
+    "checkedOn": "2026-12-23",
+    "limits": "Lemon yellow is used only for scenes from 2012 on, never in 1938. Roof and accent details rest on a Wikipedia pointer, because the Tokyo Metro release blocked automated access.",
+    "shots": [
+     "platform-air",
+     "platform-last",
+     "platform-years"
+    ]
+   },
+   {
+    "id": "c29",
+    "claim": "Model: the building grew into the 11-storey West Building in 1954 (platform-years insert, tag 'from 1954'), and the 2019 platform sits inside it.",
+    "publisher": "Norimono News (乗りものニュース), 枝久保達也 (2019.12.27), p.3",
+    "url": "https://trafficnews.jp/post/92325/3/",
+    "locator": "p.3, paragraph on the Tamaden Building after the war",
+    "role": "event",
+    "status": "verified",
+    "passage": "戦争を生き延びた玉電ビルは、1954（昭和29）年に戦前の計画を上回る地上11階建てのビルに増築され、「東急会館（東急百貨店東横店西館）」に改称されました。",
+    "checkedOn": "2026-12-23",
+    "limits": "Tokyu says only 'after the war' (戦後). Not spoken. The 1934 East Building closed in 2013 (Kajima) and does not appear after that.",
+    "shots": [
+     "platform-years",
+     "west-building"
+    ]
+   },
+   {
+    "id": "c30",
+    "claim": "The tunnel comes out partway down Miyamasu-zaka (portal in the mid-slope hillside; tags 'Miyamasu-zaka' and 'tunnel ends').",
+    "publisher": "Tokyu Corporation (東急株式会社), 東急100年史 第1章 第3節 第2項「鉄軌道事業の拡大」",
+    "url": "https://www.tokyu.co.jp/history/chapter01_3_2/",
+    "locator": "1-3-2-2 東京横浜電鉄による玉川電気鉄道の吸収合併",
+    "role": "mechanism",
+    "status": "verified",
+    "passage": "東京高速鉄道は宮益坂の中腹から地上に出て、高架で東横線と山手線を越えて道玄坂の車庫に至る計画で、…",
+    "checkedOn": "2026-12-23",
+    "limits": "Tokyu describes the mid-1930s plan. The built tunnel end is placed from OSM ways 888562790 and 759134300 (about 30 m south of the Miyamasu-zaka roadway, at 35.65963 N, 139.70467 E) and from the 1938 Tokyu photo of a 100-type car leaving a box portal. The train is never shown running down the street.",
+    "shots": [
+     "hook-portal",
+     "map",
+     "section-portal"
+    ]
+   }
+  ],
+  "limits": "The 1938 street, portal, open cut, viaduct, Toyoko store, Tamaden Building, cars, trams and the old platform are reconstructions learned from period photographs (none traced); tram colours are not asserted; the cross-section is a diagram (GSI shape rescaled through the reported 32.3 m and 14.7 m, vertical x20) with a schematic track and no printed track height; 32.3 m and 14.7 m are Norimono News figures for the station grounds (GSI reads about 1 m higher); the West Building growth is a compressed insert; present-day towers are generic masses; the stairs bubble is a joke, labelled Illustration; the cast are generic stick figures.",
+  "take": "input/narration.mp3 (Joel, ElevenLabs export 2026-12-23 15:00:42, sha256 f8327ac5c1913869e12ed696fbe11501f27b9d859520d29aa0ce804e916efbd6), 54.20 s, used unaltered; voice starts at frame 0.",
+  "before": 297,
+  "test": 544,
+  "after": 660,
+  "reaction": 690
+ },
+ "captionStyle": {
+  "font": "Montserrat 800",
+  "size": 38,
+  "fill": "#ffffff",
+  "stroke": "#000000",
+  "strokeWidth": 5.5,
+  "halo": 0,
+  "x": 270,
+  "y": 650,
+  "maxWidth": 320,
+  "shadowX": 1.5,
+  "shadowY": 1.5
+ },
+ "editOnsets": true,
+ "vignette": false,
+ "mix": {
+  "voice": {
+   "file": "input/narration.mp3",
+   "at": 0
+  },
+  "bed": false,
+  "seed": 1988077497,
+  "sounds": {
+   "amb-city": {
+    "file": "assets/sound/amb-city.wav",
+    "sha256": "799d98faeb0350168faea4f37dfd43b6d3c351d2b34549c72df46f28fc621c94",
+    "licence": "original (this project)",
+    "source": "tools/ambience.py city(): a present-day city hum, envelope baked in",
+    "sync": 0
+   },
+   "amb-platform": {
+    "file": "assets/sound/amb-platform.wav",
+    "sha256": "4d1774e5ca1def4c6c2ca7f61d5722500b568343266a795bc93ddcafc53e0849",
+    "licence": "original (this project)",
+    "source": "tools/ambience.py platform(): a covered station deck room tone, envelope baked in",
+    "sync": 0
+   },
+   "amb-street": {
+    "file": "assets/sound/amb-street.wav",
+    "sha256": "f8a3c8935e9f4405ad5813e25223ea5376023db24dec7cfb46c2fefbb1b52cbc",
+    "licence": "original (this project)",
+    "source": "tools/ambience.py street(): a 1938 street wash, envelope baked in",
+    "sync": 0
+   },
+   "doorslide": {
+    "file": "assets/sound/doorslide.wav",
+    "sha256": "108663e427c0a19cb21dd20d3fce4af819f3c31582410931f2ecc2d5e1cdbe55",
+    "licence": "original (this project)",
+    "source": "tools/sfx.py doorslide(): a modern train door opening",
+    "sync": 0
+   },
+   "girder": {
+    "file": "assets/sound/girder.wav",
+    "sha256": "79bab2e4d82f650462c95bcab38b6aa951f5b71a50b9f6c2db76af8c3d35e189",
+    "licence": "original (this project)",
+    "source": "tools/sfx.py girder(): a train crossing a steel plate girder overhead (hollow boom)",
+    "sync": 0.02
+   },
+   "hiss": {
+    "file": "assets/sound/hiss.wav",
+    "sha256": "ddc1a2a7568d10f4cf05db388afd39cac2c7c6dd209e995643b130d56677c87c",
+    "licence": "original (this project)",
+    "source": "tools/sfx.py hiss(): air brakes releasing",
+    "sync": 0
+   },
+   "horn": {
+    "file": "assets/sound/horn.wav",
+    "sha256": "4ff28228a07aedd8e9b091355dfe0c3f7ee7d89903aa0555250d1227f6333539",
+    "licence": "original (this project)",
+    "source": "tools/sfx.py horn(): a short, low, far train horn",
+    "sync": 0
+   },
+   "loop": {
+    "file": "assets/sound/loop.wav",
+    "sha256": "07e7f5eda32452a7a393b6762256d446ce71388ca12336da22fdea44cb178328",
+    "licence": "original (this project)",
+    "source": "tools/loop.py: Karplus-Strong pluck over a soft pad, G major, 105.753 BPM, 6 cycles of 4 bars, melody rests 1263-1405, thinning 1552-1599 baked in",
+    "sync": 0
+   },
+   "rumble": {
+    "file": "assets/sound/rumble.wav",
+    "sha256": "2d49e929c8b0e62ee60c88ffa3bec9bacdd8c7848dfa309086a418c08dea22ca",
+    "licence": "original (this project)",
+    "source": "tools/sfx.py rumble(): a far electric train passing (4.5 s)",
+    "sync": 0
+   },
+   "rumble-near": {
+    "file": "assets/sound/rumble-near.wav",
+    "sha256": "87c9686dc46cc884955b3e1abca87d72045fbd850df9f5d96181fe3903ab5cdf",
+    "licence": "original (this project)",
+    "source": "tools/sfx.py rumble_near(): a 1938 subway car close by on ballast and girders (3.2 s)",
+    "sync": 0
+   },
+   "scrape": {
+    "file": "assets/sound/scrape.wav",
+    "sha256": "109d30ce483c7f16029be312d8b0634f1e6c130835d52c1047ee560018551606",
+    "licence": "original (this project)",
+    "source": "tools/sfx.py scrape(): a heavy wall panel sliding aside",
+    "sync": 0
+   },
+   "squeal": {
+    "file": "assets/sound/squeal.wav",
+    "sha256": "ced0db00daa7a86e186244920b651fc07199653e6639e15a2cdc615a987497b3",
+    "licence": "original (this project)",
+    "source": "tools/sfx.py squeal(): a wheel brake squeal as a car stops (sync at the stop)",
+    "sync": 0.8
+   },
+   "trambell": {
+    "file": "assets/sound/trambell.wav",
+    "sha256": "3e4279c5995c4ec52124019034c6d229d9d603e2aeb56eb48751b8abba58baf8",
+    "licence": "original (this project)",
+    "source": "tools/sfx.py trambell(): a tram foot gong, two strokes",
+    "sync": 0
+   },
+   "trickle": {
+    "file": "assets/sound/trickle.wav",
+    "sha256": "781eafc29b6f117659902605c4ac39b12ab7e4b3b35d8a378f7acb3a3b47816a",
+    "licence": "original (this project)",
+    "source": "tools/sfx.py trickle(): water threading down a valley line",
+    "sync": 0
+   },
+   "zip": {
+    "file": "assets/sound/zip.wav",
+    "sha256": "1d034b33ee50d9de5971eaf5cb9071826c165c7f3c4fafa1dbe789eec658502d",
+    "licence": "original (this project)",
+    "source": "tools/sfx.py zip_tape(): a tape measure paying out",
+    "sync": 0
+   }
+  },
+  "cues": [
+   {
+    "frame": 0,
+    "sound": "amb-city",
+    "gain": -10.0
+   },
+   {
+    "frame": 0,
+    "sound": "amb-platform",
+    "gain": -11.0
+   },
+   {
+    "frame": 0,
+    "sound": "amb-street",
+    "gain": -12.0
+   },
+   {
+    "frame": 0,
+    "sound": "loop",
+    "gain": -16.0
+   },
+   {
+    "frame": 0,
+    "sound": "rumble-near",
+    "gain": -9.0
+   },
+   {
+    "frame": 1,
+    "synth": "impact",
+    "gain": -7.0,
+    "lowpass": 380
+   },
+   {
+    "frame": 30,
+    "sound": "girder",
+    "gain": -11.0
+   },
+   {
+    "frame": 54,
+    "synth": "click",
+    "gain": -8.0
+   },
+   {
+    "frame": 60,
+    "synth": "click",
+    "gain": -7.0
+   },
+   {
+    "frame": 66,
+    "synth": "click",
+    "gain": -5.0
+   },
+   {
+    "frame": 91,
+    "synth": "impact",
+    "gain": -10.0,
+    "lowpass": 700
+   },
+   {
+    "frame": 92,
+    "sound": "girder",
+    "gain": -16.0
+   },
+   {
+    "frame": 186,
+    "synth": "pop",
+    "gain": 0.0
+   },
+   {
+    "frame": 193,
+    "synth": "clack",
+    "gain": -12.5
+   },
+   {
+    "frame": 199,
+    "synth": "clack",
+    "gain": -12.5
+   },
+   {
+    "frame": 205,
+    "synth": "clack",
+    "gain": -12.5
+   },
+   {
+    "frame": 211,
+    "synth": "clack",
+    "gain": -11.5
+   },
+   {
+    "frame": 215,
+    "synth": "pop",
+    "gain": 1.0
+   },
+   {
+    "frame": 244,
+    "synth": "rub",
+    "gain": -5.0
+   },
+   {
+    "frame": 252,
+    "synth": "swish",
+    "gain": -4.0
+   },
+   {
+    "frame": 297,
+    "synth": "impact",
+    "gain": -10.0,
+    "lowpass": 700
+   },
+   {
+    "frame": 353,
+    "synth": "impact",
+    "gain": -10.0,
+    "lowpass": 700
+   },
+   {
+    "frame": 358,
+    "synth": "pencil",
+    "gain": 1.0,
+    "sync": 0
+   },
+   {
+    "frame": 425,
+    "sound": "trickle",
+    "gain": -19.0
+   },
+   {
+    "frame": 440,
+    "synth": "swish",
+    "gain": -5.0
+   },
+   {
+    "frame": 452,
+    "synth": "step",
+    "gain": -7.0
+   },
+   {
+    "frame": 458,
+    "synth": "rub",
+    "gain": -7.0
+   },
+   {
+    "frame": 496,
+    "synth": "impact",
+    "gain": -9.0,
+    "lowpass": 450
+   },
+   {
+    "frame": 544,
+    "sound": "zip",
+    "gain": -16.0
+   },
+   {
+    "frame": 562,
+    "synth": "clack",
+    "gain": -4.5
+   },
+   {
+    "frame": 639,
+    "sound": "zip",
+    "gain": -17.0
+   },
+   {
+    "frame": 652,
+    "synth": "clack",
+    "gain": -4.5
+   },
+   {
+    "frame": 766,
+    "synth": "impact",
+    "gain": -7.0,
+    "lowpass": 500
+   },
+   {
+    "frame": 790,
+    "synth": "clack",
+    "gain": -13.5
+   },
+   {
+    "frame": 803,
+    "synth": "clack",
+    "gain": -13.5
+   },
+   {
+    "frame": 816,
+    "synth": "clack",
+    "gain": -13.5
+   },
+   {
+    "frame": 829,
+    "synth": "clack",
+    "gain": -13.5
+   },
+   {
+    "frame": 842,
+    "synth": "clack",
+    "gain": -13.5
+   },
+   {
+    "frame": 850,
+    "sound": "scrape",
+    "gain": -21.0
+   },
+   {
+    "frame": 855,
+    "synth": "clack",
+    "gain": -13.5
+   },
+   {
+    "frame": 868,
+    "synth": "clack",
+    "gain": -13.5
+   },
+   {
+    "frame": 895,
+    "synth": "steam",
+    "gain": -9.0
+   },
+   {
+    "frame": 899,
+    "synth": "clack",
+    "gain": -7.5
+   },
+   {
+    "frame": 950,
+    "sound": "rumble-near",
+    "gain": -10.0
+   },
+   {
+    "frame": 966,
+    "sound": "girder",
+    "gain": -12.0
+   },
+   {
+    "frame": 983,
+    "sound": "trambell",
+    "gain": -18.0
+   },
+   {
+    "frame": 1010,
+    "sound": "horn",
+    "gain": -21.0
+   },
+   {
+    "frame": 1058,
+    "synth": "click",
+    "gain": -9.0
+   },
+   {
+    "frame": 1062,
+    "synth": "click",
+    "gain": -8.0
+   },
+   {
+    "frame": 1065,
+    "sound": "squeal",
+    "gain": -16.0
+   },
+   {
+    "frame": 1066,
+    "synth": "click",
+    "gain": -6.0
+   },
+   {
+    "frame": 1097,
+    "sound": "scrape",
+    "gain": -17.0
+   },
+   {
+    "frame": 1150,
+    "sound": "trambell",
+    "gain": -18.0
+   },
+   {
+    "frame": 1180,
+    "sound": "rumble",
+    "gain": -21.0
+   },
+   {
+    "frame": 1227,
+    "sound": "rumble-near",
+    "gain": -17.0
+   },
+   {
+    "frame": 1279,
+    "sound": "squeal",
+    "gain": -18.0
+   },
+   {
+    "frame": 1287,
+    "synth": "click",
+    "gain": -15.0
+   },
+   {
+    "frame": 1291,
+    "synth": "click",
+    "gain": -15.0
+   },
+   {
+    "frame": 1295,
+    "synth": "click",
+    "gain": -15.0
+   },
+   {
+    "frame": 1299,
+    "synth": "click",
+    "gain": -15.0
+   },
+   {
+    "frame": 1303,
+    "synth": "click",
+    "gain": -15.0
+   },
+   {
+    "frame": 1307,
+    "synth": "click",
+    "gain": -15.0
+   },
+   {
+    "frame": 1311,
+    "synth": "click",
+    "gain": -15.0
+   },
+   {
+    "frame": 1315,
+    "synth": "click",
+    "gain": -15.0
+   },
+   {
+    "frame": 1319,
+    "synth": "click",
+    "gain": -15.0
+   },
+   {
+    "frame": 1323,
+    "synth": "click",
+    "gain": -15.0
+   },
+   {
+    "frame": 1327,
+    "synth": "click",
+    "gain": -15.0
+   },
+   {
+    "frame": 1331,
+    "synth": "click",
+    "gain": -15.0
+   },
+   {
+    "frame": 1335,
+    "synth": "click",
+    "gain": -15.0
+   },
+   {
+    "frame": 1339,
+    "synth": "click",
+    "gain": -15.0
+   },
+   {
+    "frame": 1343,
+    "synth": "impact",
+    "gain": -9.0,
+    "lowpass": 600
+   },
+   {
+    "frame": 1362,
+    "sound": "rumble",
+    "gain": -19.0
+   },
+   {
+    "frame": 1386,
+    "synth": "click",
+    "gain": -5.0
+   },
+   {
+    "frame": 1394,
+    "synth": "click",
+    "gain": -5.0
+   },
+   {
+    "frame": 1402,
+    "synth": "click",
+    "gain": -5.0
+   },
+   {
+    "frame": 1465,
+    "synth": "swish",
+    "gain": -4.0
+   },
+   {
+    "frame": 1498,
+    "synth": "impact",
+    "gain": -11.0,
+    "lowpass": 700
+   },
+   {
+    "frame": 1502,
+    "synth": "pop",
+    "gain": -10.0
+   },
+   {
+    "frame": 1505,
+    "synth": "pop",
+    "gain": -10.0
+   },
+   {
+    "frame": 1508,
+    "synth": "pop",
+    "gain": -10.0
+   },
+   {
+    "frame": 1511,
+    "synth": "pop",
+    "gain": -10.0
+   },
+   {
+    "frame": 1514,
+    "synth": "pop",
+    "gain": -10.0
+   },
+   {
+    "frame": 1517,
+    "synth": "pop",
+    "gain": -10.0
+   },
+   {
+    "frame": 1520,
+    "synth": "pop",
+    "gain": -10.0
+   },
+   {
+    "frame": 1534,
+    "sound": "rumble",
+    "gain": -21.0
+   },
+   {
+    "frame": 1544,
+    "sound": "hiss",
+    "gain": -21.0
+   },
+   {
+    "frame": 1550,
+    "sound": "doorslide",
+    "gain": -20.0
+   },
+   {
+    "frame": 1572,
+    "synth": "ping",
+    "gain": -5.5
+   },
+   {
+    "frame": 1584,
+    "synth": "rub",
+    "gain": -7.0
+   }
+  ],
+  "target": -16,
+  "tolerance": 1,
+  "truePeak": -1,
+  "limit": true
+ }
 }

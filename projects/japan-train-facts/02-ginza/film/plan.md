@@ -1,4 +1,4 @@
-# Why Tokyo's oldest subway line used to end on a third floor: the Ginza Line at Shibuya
+# The Subway on the Third Floor
 
 Why would an underground railway arrive on the third floor of a building? Shibuya is a valley-floor town where the Uda and Shibuya rivers cut into the Musashino plateau (Nikkenren ACe). Omotesando station sits at 32.3 m above sea level and Shibuya at 14.7 m, and the tunnel near Omotesando is only about 8 m deep, so heading on toward Shibuya the track naturally comes out into the air (Norimono News). Tokyo Rapid Railway's plan had it emerge halfway down Miyamasu-zaka and cross the Toyoko and Yamanote lines on a viaduct; the Tamaden Building put the subway on its third floor (Tokyu).
 

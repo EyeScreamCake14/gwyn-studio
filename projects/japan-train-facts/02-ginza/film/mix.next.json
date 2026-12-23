@@ -1,0 +1,575 @@
+{
+  "voice": {
+    "file": "input/narration.mp3",
+    "at": 0
+  },
+  "bed": false,
+  "seed": 1988077497,
+  "sounds": {
+    "amb-city": {
+      "file": "assets/sound/amb-city.wav",
+      "sha256": "799d98faeb0350168faea4f37dfd43b6d3c351d2b34549c72df46f28fc621c94",
+      "licence": "original (this project)",
+      "source": "tools/ambience.py city(): a present-day city hum, envelope baked in",
+      "sync": 0
+    },
+    "amb-platform": {
+      "file": "assets/sound/amb-platform.wav",
+      "sha256": "4d1774e5ca1def4c6c2ca7f61d5722500b568343266a795bc93ddcafc53e0849",
+      "licence": "original (this project)",
+      "source": "tools/ambience.py platform(): a covered station deck room tone, envelope baked in",
+      "sync": 0
+    },
+    "amb-street": {
+      "file": "assets/sound/amb-street.wav",
+      "sha256": "f8a3c8935e9f4405ad5813e25223ea5376023db24dec7cfb46c2fefbb1b52cbc",
+      "licence": "original (this project)",
+      "source": "tools/ambience.py street(): a 1938 street wash, envelope baked in",
+      "sync": 0
+    },
+    "doorslide": {
+      "file": "assets/sound/doorslide.wav",
+      "sha256": "108663e427c0a19cb21dd20d3fce4af819f3c31582410931f2ecc2d5e1cdbe55",
+      "licence": "original (this project)",
+      "source": "tools/sfx.py doorslide(): a modern train door opening",
+      "sync": 0
+    },
+    "girder": {
+      "file": "assets/sound/girder.wav",
+      "sha256": "79bab2e4d82f650462c95bcab38b6aa951f5b71a50b9f6c2db76af8c3d35e189",
+      "licence": "original (this project)",
+      "source": "tools/sfx.py girder(): a train crossing a steel plate girder overhead (hollow boom)",
+      "sync": 0.02
+    },
+    "hiss": {
+      "file": "assets/sound/hiss.wav",
+      "sha256": "ddc1a2a7568d10f4cf05db388afd39cac2c7c6dd209e995643b130d56677c87c",
+      "licence": "original (this project)",
+      "source": "tools/sfx.py hiss(): air brakes releasing",
+      "sync": 0
+    },
+    "horn": {
+      "file": "assets/sound/horn.wav",
+      "sha256": "4ff28228a07aedd8e9b091355dfe0c3f7ee7d89903aa0555250d1227f6333539",
+      "licence": "original (this project)",
+      "source": "tools/sfx.py horn(): a short, low, far train horn",
+      "sync": 0
+    },
+    "loop": {
+      "file": "assets/sound/loop.wav",
+      "sha256": "07e7f5eda32452a7a393b6762256d446ce71388ca12336da22fdea44cb178328",
+      "licence": "original (this project)",
+      "source": "tools/loop.py: Karplus-Strong pluck over a soft pad, G major, 105.753 BPM, 6 cycles of 4 bars, melody rests 1263-1405, thinning 1552-1599 baked in",
+      "sync": 0
+    },
+    "rumble": {
+      "file": "assets/sound/rumble.wav",
+      "sha256": "2d49e929c8b0e62ee60c88ffa3bec9bacdd8c7848dfa309086a418c08dea22ca",
+      "licence": "original (this project)",
+      "source": "tools/sfx.py rumble(): a far electric train passing (4.5 s)",
+      "sync": 0
+    },
+    "rumble-near": {
+      "file": "assets/sound/rumble-near.wav",
+      "sha256": "87c9686dc46cc884955b3e1abca87d72045fbd850df9f5d96181fe3903ab5cdf",
+      "licence": "original (this project)",
+      "source": "tools/sfx.py rumble_near(): a 1938 subway car close by on ballast and girders (3.2 s)",
+      "sync": 0
+    },
+    "scrape": {
+      "file": "assets/sound/scrape.wav",
+      "sha256": "109d30ce483c7f16029be312d8b0634f1e6c130835d52c1047ee560018551606",
+      "licence": "original (this project)",
+      "source": "tools/sfx.py scrape(): a heavy wall panel sliding aside",
+      "sync": 0
+    },
+    "squeal": {
+      "file": "assets/sound/squeal.wav",
+      "sha256": "ced0db00daa7a86e186244920b651fc07199653e6639e15a2cdc615a987497b3",
+      "licence": "original (this project)",
+      "source": "tools/sfx.py squeal(): a wheel brake squeal as a car stops (sync at the stop)",
+      "sync": 0.8
+    },
+    "trambell": {
+      "file": "assets/sound/trambell.wav",
+      "sha256": "3e4279c5995c4ec52124019034c6d229d9d603e2aeb56eb48751b8abba58baf8",
+      "licence": "original (this project)",
+      "source": "tools/sfx.py trambell(): a tram foot gong, two strokes",
+      "sync": 0
+    },
+    "trickle": {
+      "file": "assets/sound/trickle.wav",
+      "sha256": "781eafc29b6f117659902605c4ac39b12ab7e4b3b35d8a378f7acb3a3b47816a",
+      "licence": "original (this project)",
+      "source": "tools/sfx.py trickle(): water threading down a valley line",
+      "sync": 0
+    },
+    "zip": {
+      "file": "assets/sound/zip.wav",
+      "sha256": "1d034b33ee50d9de5971eaf5cb9071826c165c7f3c4fafa1dbe789eec658502d",
+      "licence": "original (this project)",
+      "source": "tools/sfx.py zip_tape(): a tape measure paying out",
+      "sync": 0
+    }
+  },
+  "cues": [
+    {
+      "frame": 0,
+      "sound": "amb-city",
+      "gain": -10.0
+    },
+    {
+      "frame": 0,
+      "sound": "amb-platform",
+      "gain": -11.0
+    },
+    {
+      "frame": 0,
+      "sound": "amb-street",
+      "gain": -12.0
+    },
+    {
+      "frame": 0,
+      "sound": "loop",
+      "gain": -16.0
+    },
+    {
+      "frame": 0,
+      "sound": "rumble-near",
+      "gain": -9.0
+    },
+    {
+      "frame": 1,
+      "synth": "impact",
+      "gain": -7.0,
+      "lowpass": 380
+    },
+    {
+      "frame": 30,
+      "sound": "girder",
+      "gain": -11.0
+    },
+    {
+      "frame": 54,
+      "synth": "click",
+      "gain": -8.0
+    },
+    {
+      "frame": 60,
+      "synth": "click",
+      "gain": -7.0
+    },
+    {
+      "frame": 66,
+      "synth": "click",
+      "gain": -5.0
+    },
+    {
+      "frame": 91,
+      "synth": "impact",
+      "gain": -10.0,
+      "lowpass": 700
+    },
+    {
+      "frame": 92,
+      "sound": "girder",
+      "gain": -16.0
+    },
+    {
+      "frame": 186,
+      "synth": "pop",
+      "gain": 0.0
+    },
+    {
+      "frame": 193,
+      "synth": "clack",
+      "gain": -12.5
+    },
+    {
+      "frame": 199,
+      "synth": "clack",
+      "gain": -12.5
+    },
+    {
+      "frame": 205,
+      "synth": "clack",
+      "gain": -12.5
+    },
+    {
+      "frame": 211,
+      "synth": "clack",
+      "gain": -11.5
+    },
+    {
+      "frame": 215,
+      "synth": "pop",
+      "gain": 1.0
+    },
+    {
+      "frame": 244,
+      "synth": "rub",
+      "gain": -5.0
+    },
+    {
+      "frame": 252,
+      "synth": "swish",
+      "gain": -4.0
+    },
+    {
+      "frame": 297,
+      "synth": "impact",
+      "gain": -10.0,
+      "lowpass": 700
+    },
+    {
+      "frame": 353,
+      "synth": "impact",
+      "gain": -10.0,
+      "lowpass": 700
+    },
+    {
+      "frame": 358,
+      "synth": "pencil",
+      "gain": 1.0,
+      "sync": 0
+    },
+    {
+      "frame": 425,
+      "sound": "trickle",
+      "gain": -19.0
+    },
+    {
+      "frame": 440,
+      "synth": "swish",
+      "gain": -5.0
+    },
+    {
+      "frame": 452,
+      "synth": "step",
+      "gain": -7.0
+    },
+    {
+      "frame": 458,
+      "synth": "rub",
+      "gain": -7.0
+    },
+    {
+      "frame": 496,
+      "synth": "impact",
+      "gain": -9.0,
+      "lowpass": 450
+    },
+    {
+      "frame": 544,
+      "sound": "zip",
+      "gain": -16.0
+    },
+    {
+      "frame": 562,
+      "synth": "clack",
+      "gain": -4.5
+    },
+    {
+      "frame": 639,
+      "sound": "zip",
+      "gain": -17.0
+    },
+    {
+      "frame": 652,
+      "synth": "clack",
+      "gain": -4.5
+    },
+    {
+      "frame": 766,
+      "synth": "impact",
+      "gain": -7.0,
+      "lowpass": 500
+    },
+    {
+      "frame": 790,
+      "synth": "clack",
+      "gain": -13.5
+    },
+    {
+      "frame": 803,
+      "synth": "clack",
+      "gain": -13.5
+    },
+    {
+      "frame": 816,
+      "synth": "clack",
+      "gain": -13.5
+    },
+    {
+      "frame": 829,
+      "synth": "clack",
+      "gain": -13.5
+    },
+    {
+      "frame": 842,
+      "synth": "clack",
+      "gain": -13.5
+    },
+    {
+      "frame": 850,
+      "sound": "scrape",
+      "gain": -21.0
+    },
+    {
+      "frame": 855,
+      "synth": "clack",
+      "gain": -13.5
+    },
+    {
+      "frame": 868,
+      "synth": "clack",
+      "gain": -13.5
+    },
+    {
+      "frame": 895,
+      "synth": "steam",
+      "gain": -9.0
+    },
+    {
+      "frame": 899,
+      "synth": "clack",
+      "gain": -7.5
+    },
+    {
+      "frame": 950,
+      "sound": "rumble-near",
+      "gain": -10.0
+    },
+    {
+      "frame": 966,
+      "sound": "girder",
+      "gain": -12.0
+    },
+    {
+      "frame": 983,
+      "sound": "trambell",
+      "gain": -18.0
+    },
+    {
+      "frame": 1010,
+      "sound": "horn",
+      "gain": -21.0
+    },
+    {
+      "frame": 1058,
+      "synth": "click",
+      "gain": -9.0
+    },
+    {
+      "frame": 1062,
+      "synth": "click",
+      "gain": -8.0
+    },
+    {
+      "frame": 1065,
+      "sound": "squeal",
+      "gain": -16.0
+    },
+    {
+      "frame": 1066,
+      "synth": "click",
+      "gain": -6.0
+    },
+    {
+      "frame": 1097,
+      "sound": "scrape",
+      "gain": -17.0
+    },
+    {
+      "frame": 1150,
+      "sound": "trambell",
+      "gain": -18.0
+    },
+    {
+      "frame": 1180,
+      "sound": "rumble",
+      "gain": -21.0
+    },
+    {
+      "frame": 1227,
+      "sound": "rumble-near",
+      "gain": -17.0
+    },
+    {
+      "frame": 1279,
+      "sound": "squeal",
+      "gain": -18.0
+    },
+    {
+      "frame": 1287,
+      "synth": "click",
+      "gain": -15.0
+    },
+    {
+      "frame": 1291,
+      "synth": "click",
+      "gain": -15.0
+    },
+    {
+      "frame": 1295,
+      "synth": "click",
+      "gain": -15.0
+    },
+    {
+      "frame": 1299,
+      "synth": "click",
+      "gain": -15.0
+    },
+    {
+      "frame": 1303,
+      "synth": "click",
+      "gain": -15.0
+    },
+    {
+      "frame": 1307,
+      "synth": "click",
+      "gain": -15.0
+    },
+    {
+      "frame": 1311,
+      "synth": "click",
+      "gain": -15.0
+    },
+    {
+      "frame": 1315,
+      "synth": "click",
+      "gain": -15.0
+    },
+    {
+      "frame": 1319,
+      "synth": "click",
+      "gain": -15.0
+    },
+    {
+      "frame": 1323,
+      "synth": "click",
+      "gain": -15.0
+    },
+    {
+      "frame": 1327,
+      "synth": "click",
+      "gain": -15.0
+    },
+    {
+      "frame": 1331,
+      "synth": "click",
+      "gain": -15.0
+    },
+    {
+      "frame": 1335,
+      "synth": "click",
+      "gain": -15.0
+    },
+    {
+      "frame": 1339,
+      "synth": "click",
+      "gain": -15.0
+    },
+    {
+      "frame": 1343,
+      "synth": "impact",
+      "gain": -9.0,
+      "lowpass": 600
+    },
+    {
+      "frame": 1362,
+      "sound": "rumble",
+      "gain": -19.0
+    },
+    {
+      "frame": 1386,
+      "synth": "click",
+      "gain": -5.0
+    },
+    {
+      "frame": 1394,
+      "synth": "click",
+      "gain": -5.0
+    },
+    {
+      "frame": 1402,
+      "synth": "click",
+      "gain": -5.0
+    },
+    {
+      "frame": 1465,
+      "synth": "swish",
+      "gain": -4.0
+    },
+    {
+      "frame": 1498,
+      "synth": "impact",
+      "gain": -11.0,
+      "lowpass": 700
+    },
+    {
+      "frame": 1502,
+      "synth": "pop",
+      "gain": -10.0
+    },
+    {
+      "frame": 1505,
+      "synth": "pop",
+      "gain": -10.0
+    },
+    {
+      "frame": 1508,
+      "synth": "pop",
+      "gain": -10.0
+    },
+    {
+      "frame": 1511,
+      "synth": "pop",
+      "gain": -10.0
+    },
+    {
+      "frame": 1514,
+      "synth": "pop",
+      "gain": -10.0
+    },
+    {
+      "frame": 1517,
+      "synth": "pop",
+      "gain": -10.0
+    },
+    {
+      "frame": 1520,
+      "synth": "pop",
+      "gain": -10.0
+    },
+    {
+      "frame": 1534,
+      "sound": "rumble",
+      "gain": -21.0
+    },
+    {
+      "frame": 1544,
+      "sound": "hiss",
+      "gain": -21.0
+    },
+    {
+      "frame": 1550,
+      "sound": "doorslide",
+      "gain": -20.0
+    },
+    {
+      "frame": 1572,
+      "synth": "ping",
+      "gain": -5.5
+    },
+    {
+      "frame": 1584,
+      "synth": "rub",
+      "gain": -7.0
+    }
+  ],
+  "target": -16,
+  "tolerance": 1,
+  "truePeak": -1,
+  "limit": true
+}

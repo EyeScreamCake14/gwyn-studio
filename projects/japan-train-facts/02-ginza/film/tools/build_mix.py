@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Write the remake's mix block (mix.next.json) from the cue sheet below (plan section 6).
+"""Write story 2's mix block (mix.next.json) from the cue sheet below (plan section 6).
 
 Every gain is derived, not guessed: a transient cue names the sample peak it should reach when the voice
 sits at the -16 LUFS target ('pk', dBFS), a sustained one names its integrated loudness ('lu', LUFS); the
@@ -22,102 +22,118 @@ import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from sndlib import read_wav  # noqa: E402
 
-VOICE = {'file': 'input/narration.mp3', 'at': 69}
-SEED = 304231371  # the current title's seedOf() value, pinned so a title edit cannot change the synth noise
+VOICE = {'file': 'input/narration.mp3', 'at': 0}
+SEED = 1988077497  # seedOf('The Subway on the Third Floor'), pinned so a title edit cannot change the synth noise
 LICENCE = 'original (this project)'
 SOUND_DIR = 'assets/sound'
 MUSIC_UNDER = 18  # LU under the voice (the voice is brought to the target, -16 LUFS)
-AMB_SEA = -26.0  # LUFS of each bed's own integrated level; tuned for a 12-14 dB pause floor
-AMB_CITY = -27.0
+AMB = {'amb-street': -27.0, 'amb-platform': -28.0, 'amb-city': -27.0}  # each bed's own integrated level
 
 SOURCES = {
-    'loop': 'tools/loop.py: Karplus-Strong pluck over a soft pad, F major, 99.802 BPM, 7 cycles of 4 bars, '
-            'thinning baked in at frames 1663-1740',
-    'splash': 'tools/sfx.py splash(): a wave slapping a stone abutment',
-    'lap': 'tools/sfx.py lap(): a small water lap against stone',
-    'woodknock': 'tools/sfx.py woodknock(): a wooden hull or oar knock',
-    'hollowknock': 'tools/sfx.py hollowknock(): a pole striking a pier under the deck',
-    'plunge': 'tools/sfx.py plunge(): an oar blade entering water',
-    'wings': 'tools/sfx.py wings(): a gull taking off',
-    'rumble': 'tools/sfx.py rumble(): a far electric train passing (4.5 s, no wheel accents)',
-    'rumble-short': 'tools/sfx.py rumble_short(): a short far train pass (2.6 s with its recession, soft wheel accents)',
-    'horn': 'tools/sfx.py horn(): a short, low, far train horn (steady reed dyad)',
-    'clink': 'tools/sfx.py clink(): a pebble on dressed stone',
-    'plink': 'tools/sfx.py plink(): a drip into a puddle',
-    'amb-sea': 'tools/ambience.py sea(): a calm bay washing against stone, envelope baked in',
-    'amb-city': 'tools/ambience.py city(): a far city hum, envelope baked in',
+    'loop': 'tools/loop.py: Karplus-Strong pluck over a soft pad, G major, 105.753 BPM, 6 cycles of 4 bars, '
+            'melody rests 1263-1405, thinning 1552-1599 baked in',
+    'rumble': 'tools/sfx.py rumble(): a far electric train passing (4.5 s)',
+    'rumble-near': 'tools/sfx.py rumble_near(): a 1938 subway car close by on ballast and girders (3.2 s)',
+    'girder': 'tools/sfx.py girder(): a train crossing a steel plate girder overhead (hollow boom)',
+    'zip': 'tools/sfx.py zip_tape(): a tape measure paying out',
+    'squeal': 'tools/sfx.py squeal(): a wheel brake squeal as a car stops (sync at the stop)',
+    'trambell': 'tools/sfx.py trambell(): a tram foot gong, two strokes',
+    'doorslide': 'tools/sfx.py doorslide(): a modern train door opening',
+    'hiss': 'tools/sfx.py hiss(): air brakes releasing',
+    'trickle': 'tools/sfx.py trickle(): water threading down a valley line',
+    'scrape': 'tools/sfx.py scrape(): a heavy wall panel sliding aside',
+    'horn': 'tools/sfx.py horn(): a short, low, far train horn',
+    'clink': 'tools/sfx.py clink(): a small hard click',
+    'amb-street': 'tools/ambience.py street(): a 1938 street wash, envelope baked in',
+    'amb-platform': 'tools/ambience.py platform(): a covered station deck room tone, envelope baked in',
+    'amb-city': 'tools/ambience.py city(): a present-day city hum, envelope baked in',
 }
 
-# (frame, kind, name, (spec, level), extra, visible cause) -- plan section 6, in frame order
+# (frame, kind, name, (spec, level), extra, visible cause) -- plan section 6, word frames from the take.
+# Provisional until the shots are animated: every cue is re-checked against its visible contact frame.
 CUES = [
     (0, 'sound', 'loop', ('lu', -16 - MUSIC_UNDER), {}, 'the music loop, bar 1 at frame 0, no ducking'),
-    (0, 'sound', 'splash', ('pk', -11), {}, '1: wave slaps the abutment foot, hit on f0'),
-    (8, 'synth', 'steam', ('pk', -21), {}, '1: steam puff'),
-    (34, 'synth', 'whistle', ('pk', -19), {}, '1: whistle jet'),
-    (52, 'synth', 'swish', ('pk', -27), {}, '1: the dive passes the piles (soft)'),
-    (75, 'sound', 'lap', ('pk', -21), {}, "1: the boat's bow wave laps the stone"),
-    (146, 'synth', 'swish', ('pk', -25), {}, '1: crane rises past the piles (soft)'),
-    (219, 'synth', 'swish', ('pk', -28), {}, '1: the glide down to the onlooker peaks (soft)'),
-    (293, 'synth', 'rub', ('pk', -27), {}, '2: shrug (low)'),
-    (304, 'sound', 'woodknock', ('pk', -23), {}, "2: the boat's bow knocks the abutment behind (low)"),
-    (318, 'synth', 'pop', ('pk', -18), {}, '3: ruler bubble pops in'),
-    (342, 'synth', 'pop', ('pk', -18), {}, '4: coin bubble pops in'),
-    (372, 'synth', 'pop', ('pk', -18), {}, '5: loco bubble pops in'),
-    (398, 'synth', 'swish', ('pk', -27), {}, '5: tilt down past the chin (soft)'),
-    (409, 'synth', 'click', ('pk', -23), {}, '6: shoreline legends snap in (low)'),
-    (469, 'synth', 'impact', ('pk', -20), {'lowpass': 700}, '6: Satsuma parcel stamps in (soft, low-passed)'),
-    (512, 'synth', 'impact', ('pk', -20), {'lowpass': 700}, '6: Ministry parcel stamps in (soft, low-passed)'),
-    (570, 'sound', 'plink', ('pk', -27), {}, '7: sweat drop appears (tiny plink)'),
-    (595, 'synth', 'click', ('pk', -22), {}, '8: source card snaps at the dissolve centre (low)'),
-    (675, 'synth', 'clack', ('pk', -13), {}, '8: the inked gate slams (kept)'),
-    (797, 'synth', 'pencil', ('pk', -21), {'sync': 0}, '10: the line starts drawing (kept, starting at 797)'),
-    (817, 'synth', 'click', ('pk', -20), {}, '10: Shinagawa pin'),
-    (915, 'synth', 'swish', ('pk', -24), {}, '11: crane passes the piles'),
-    (940, 'sound', 'splash', ('pk', -14), {}, '11: a wave slaps the wall under the train'),
-    (968, 'synth', 'steam', ('pk', -24), {}, '11: steam puff (low)'),
-    (1040, 'synth', 'click', ('pk', -24), {}, '12: Okuma card snaps (low; replaces ping)'),
-    (1092, 'sound', 'woodknock', ('pk', -21), {}, '13: a beached boat rocks on the wave'),
-    (1092, 'sound', 'lap', ('pk', -23), {}, '13: the same wave laps'),
-    (1129, 'sound', 'plunge', ('pk', -17), {}, '14: the sculling oar turns at the end of a stroke (sin(0.16 F) at its extreme)'),
-    (1149, 'sound', 'woodknock', ('pk', -19), {}, '14: the oar knocks its pivot peg at the next turn'),
-    (1176, 'sound', 'lap', ('pk', -20), {}, '14: water laps as the boat emerges'),
-    (1199, 'synth', 'impact', ('pk', -15), {'lowpass': 400}, '15: the fill front starts, a "whump" (replaces strain)'),
-    (1232, 'synth', 'clack', ('pk', -22), {}, '15: a track line appears'),
-    (1236, 'synth', 'clack', ('pk', -22), {}, '15: a track line appears'),
-    (1240, 'synth', 'clack', ('pk', -22), {}, '15: a track line appears'),
-    (1282, 'synth', 'impact', ('pk', -13), {'lowpass': 500}, '15: the embankment sinks, heavy and low (replaces rub)'),
-    (1309, 'synth', 'click', ('pk', -18), {}, '16: date card (kept)'),
-    (1389, 'synth', 'pop', ('pk', -25), {}, '16: eyes pop at the uncovered stone'),
-    (1434, 'sound', 'clink', ('pk', -15), {}, '16: a pebble hits the stone'),
-    (1538, 'synth', 'swish', ('pk', -25), {}, '17: push down onto No. 7 (soft)'),
-    (1590, 'synth', 'click', ('pk', -22), {}, '18: card (low)'),
-    (1660, 'synth', 'step', ('pk', -21), {}, '18: steps back from the barrier: the first foot plants'),
-    (1664, 'synth', 'step', ('pk', -27), {}, '18: the trailing foot plants beside it (softer)'),
-    (1719, 'synth', 'click', ('pk', -24), {}, '19: scuffed pebble'),
-    (1733, 'synth', 'click', ('pk', -32), {}, '19: the pebble settles in the near-silence (tiny)'),
-    (1762, 'synth', 'rub', ('pk', -23), {}, '20: jacket rustle on the snap turn (low)'),
+    # 1 hook-portal
+    (0, 'sound', 'rumble-near', ('pk', -12), {}, '1: the car bursts out of the portal on frame 0'),
+    (1, 'synth', 'impact', ('pk', -17), {'lowpass': 380}, '1: portal boom as the car clears the mouth'),
+    (30, 'sound', 'girder', ('pk', -14), {}, '1: the car crosses the girder over the onlooker'),
+    (54, 'synth', 'click', ('pk', -24), {}, '1: count, floor 1'),
+    (60, 'synth', 'click', ('pk', -23), {}, '1: count, floor 2'),
+    (66, 'synth', 'click', ('pk', -21), {}, '1: count, floor 3'),
+    # 2 hook-locator
+    (92, 'sound', 'girder', ('pk', -19), {}, '2: girder boom, the car overhead'),
+    (91, 'synth', 'impact', ('pk', -20), {'lowpass': 700}, '2: date card stamps in on "Shibuya"'),
+    # 3 stairs-hint
+    (186, 'synth', 'pop', ('pk', -19), {}, '3: thought bubble pops in on "stairs"'),
+    (193, 'synth', 'clack', ('pk', -27), {}, '3: the little car hops a step'),
+    (199, 'synth', 'clack', ('pk', -27), {}, '3: hop'),
+    (205, 'synth', 'clack', ('pk', -27), {}, '3: hop'),
+    (211, 'synth', 'clack', ('pk', -26), {}, '3: hop, top step'),
+    (215, 'synth', 'pop', ('pk', -18), {}, '3: bubble bursts on "Hint"'),
+    (244, 'synth', 'rub', ('pk', -22), {}, '3: shoe skids on the slope on "ground"'),
+    (252, 'synth', 'swish', ('pk', -25), {}, '3: fast crane up'),
+    # 4 map
+    (297, 'synth', 'impact', ('pk', -20), {'lowpass': 700}, '4: Omotesando pin'),
+    (353, 'synth', 'impact', ('pk', -20), {'lowpass': 700}, '4: Shibuya pin'),
+    (358, 'synth', 'pencil', ('pk', -22), {'sync': 0}, '4: the line draws'),
+    (425, 'sound', 'trickle', ('pk', -22), {}, '4: rivers trickle in on "rivers"'),
+    (440, 'synth', 'swish', ('pk', -26), {}, '4: he slides down to the Shibuya pin'),
+    (452, 'synth', 'step', ('pk', -22), {}, '4: lands at the pin'),
+    (458, 'synth', 'rub', ('pk', -24), {}, '4: paper creak as he pushes on "tip"'),
+    (496, 'synth', 'impact', ('pk', -19), {'lowpass': 450}, '4: the map thumps edge-on'),
+    # 5 section-wide
+    (544, 'sound', 'zip', ('pk', -19), {}, '5: tape drops on "32.3"'),
+    (562, 'synth', 'clack', ('pk', -19), {}, '5: tape weight hits the datum'),
+    (639, 'sound', 'zip', ('pk', -20), {}, '5: second tape on "14.7"'),
+    (652, 'synth', 'clack', ('pk', -19), {}, '5: second tape home'),
+    # 6 section-run
+    (766, 'synth', 'impact', ('pk', -17), {'lowpass': 500}, '6: he stamps on "down"'),
+    (850, 'sound', 'scrape', ('pk', -24), {}, '6: heels skid down the slope'),
+    # 7 section-portal
+    (895, 'synth', 'steam', ('pk', -21), {}, '7: puff of air as the car pops out'),
+    (899, 'synth', 'clack', ('pk', -22), {}, '7: rail clack'),
+    # 8 viaduct-cross
+    (950, 'sound', 'rumble-near', ('pk', -13), {}, '8: the car rumbles along the girders'),
+    (966, 'sound', 'girder', ('pk', -15), {}, '8: girder boom overhead'),
+    (983, 'sound', 'trambell', ('pk', -21), {}, '8: tram below on "Meiji-dori"'),
+    (1010, 'sound', 'horn', ('pk', -24), {}, '8: period train passes under on "Yamanote"'),
+    # 9 third-floor
+    (1065, 'sound', 'squeal', ('pk', -19), {}, '9: brake squeal as the car stops on "floor."'),
+    (1058, 'synth', 'click', ('pk', -25), {}, '9: count 1'),
+    (1062, 'synth', 'click', ('pk', -24), {}, '9: count 2'),
+    (1066, 'synth', 'click', ('pk', -22), {}, '9: count 3'),
+    # 10 building
+    (1097, 'sound', 'scrape', ('pk', -20), {}, '10: the front wall slides off'),
+    (1150, 'sound', 'trambell', ('pk', -21), {}, '10: 1F tram slides in on "trams"'),
+    (1180, 'sound', 'rumble', ('pk', -24), {}, '10: 2F line on "another line"'),
+    (1227, 'sound', 'rumble-near', ('pk', -20), {}, '10: 3F subway car on "subway"'),
+    # 11 platform-years
+    (1279, 'sound', 'squeal', ('pk', -21), {}, '11: the car pulls in and stops'),
+    # 13 platform-last
+    (1343, 'synth', 'impact', ('pk', -19), {'lowpass': 600}, '13: counter lands with a clunk on "December"'),
+    (1362, 'sound', 'rumble', ('pk', -22), {}, '13: the last train pulls out'),
+    (1386, 'synth', 'click', ('pk', -21), {}, '13: lights off, bank 1'),
+    (1394, 'synth', 'click', ('pk', -21), {}, '13: lights off, bank 2'),
+    (1402, 'synth', 'click', ('pk', -21), {}, '13: lights off, bank 3'),
+    # 14 station-map
+    (1465, 'synth', 'swish', ('pk', -25), {}, '14: the dot slides east on "east"'),
+    (1498, 'synth', 'impact', ('pk', -21), {'lowpass': 700}, '14: the dot lands over Meiji-dori'),
+    # 16 platform-air
+    (1534, 'sound', 'rumble', ('pk', -24), {}, '16: the 1000 series glides in'),
+    (1544, 'sound', 'hiss', ('pk', -24), {}, '16: air brakes on "air"'),
+    (1550, 'sound', 'doorslide', ('pk', -23), {}, '16: doors open'),
+    # 17 moved
+    (1572, 'synth', 'ping', ('pk', -27), {}, '17: the old station outline flickers in'),
+    (1584, 'synth', 'rub', ('pk', -24), {}, '17: shrug'),
 ]
-
-# Bogie clacks from the geometry as built: wheel offsets along the train (loco 2-4-0T axles, then two axles per
-# four-wheel coach), deck joints at the No. 7 abutment faces (z = +-EMB.gap = 3.4), train z = 5 - 0.16 F in the
-# hook and 16 - 0.2 (F - 899) in the crane. Only the joint crossings inside each close view are voiced.
-WHEELS = [-1.61, 0.09, 2.224] + [8.21 + 8.2 * i + d for i in range(3) for d in (-1.6, 1.6)]
-HOOK = sorted({round((5 + o - j) / 0.16) for o in WHEELS for j in (3.4, -3.4)})
-CRANE = sorted({round(899 + (16 + o - j) / 0.2) for o in WHEELS for j in (3.4, -3.4)})
-CUES += [(f, 'synth', 'clack', ('pk', -21), {}, '1: a wheel crosses a No. 7 deck joint (computed)') for f in HOOK if 66 <= f <= 126]
-CUES += [(f, 'synth', 'clack', ('pk', -19), {}, '11: a wheel crosses a No. 7 deck joint (computed)') for f in CRANE if 940 <= f <= 989]
-# Footfalls from the walk cycle (pose.walk = 0.34 F from 1673 to 1712; a heel strikes at every k*pi of the phase).
-CUES += [(1673, 'synth', 'step', ('pk', -24), {}, '19: he steps off into the dry gap')]
-CUES += [(round(k * np.pi / 0.34), 'synth', 'step', ('pk', -21), {}, '19: footfall (computed)')
-         for k in range(182, 200) if 1673 < k * np.pi / 0.34 <= 1712]
-# Late visible events (the present-day train, horn and crane cues were dropped: nothing on screen caused them).
-CUES += [(1851, 'synth', 'pop', ('pk', -25), {}, '20: eyes pop on "and then"'),
-         (1944, 'synth', 'swish', ('pk', -28), {}, '21: the pull-back to the frame-0 camera peaks (soft)')]
-# Cartoon accent on the eye-pop ('national', defence close).
-CUES += [(734, 'synth', 'pop', ('pk', -24), {}, '9: eyes pop on "national"')]
+# Flip-counter ticks while the years roll (1938 -> 2019 between 1285 and 1340).
+CUES += [(f, 'synth', 'click', ('pk', -31), {}, '11-12: flip tick') for f in range(1287, 1340, 4)]
+# Joint clicks while the section car rolls (787-880).
+CUES += [(f, 'synth', 'clack', ('pk', -28), {}, '6: joint click as the car rolls') for f in range(790, 881, 13)]
+# Ribs pop up one by one on the new station roof (1502-1520).
+CUES += [(f, 'synth', 'pop', ('pk', -29), {}, '15: a rib pops up') for f in range(1502, 1521, 3)]
 # Ambience beds (tools/ambience.py), full length with their envelopes baked in: they set the floor in pauses.
-CUES += [(0, 'sound', 'amb-sea', ('lu', AMB_SEA), {}, '1872 bay wash, out as the map fills the bay (1199-1304)'),
-         (0, 'sound', 'amb-city', ('lu', AMB_CITY), {}, 'far city hum from the dig, out for the silent beat 1727-1740')]
+CUES += [(0, 'sound', k, ('lu', v), {}, 'ambience bed: ' + SOURCES[k].split(': ', 1)[1]) for k, v in AMB.items()]
 CUES.sort(key=lambda c: (c[0], c[2]))
 
 CHAIN = 'aresample=48000,aformat=sample_fmts=flt:channel_layouts=stereo'
@@ -157,9 +173,11 @@ def main():
     for name in used:
         path = os.path.join(SOUND_DIR, name + '.wav')
         sounds[name] = {'file': path, 'sha256': sha256(path), 'licence': LICENCE, 'source': SOURCES[name], 'sync': 0}
-    # the hit points: plink's bubble starts 2 ms in, lap's slosh peaks 65 ms in
-    sounds['lap']['sync'] = 0.065
-    sounds['plink']['sync'] = 0.002
+    # the hit points: the girder boom blooms 20 ms in, the squeal is synced to the stop
+    if 'girder' in sounds:
+        sounds['girder']['sync'] = 0.02
+    if 'squeal' in sounds:
+        sounds['squeal']['sync'] = 0.8
     peaks = synth_peaks({c[2] for c in CUES if c[1] == 'synth'})
     cues = []
     for frame, kind, name, (spec, target), extra, why in CUES:
