@@ -954,7 +954,8 @@ function presentRemake(view) {
     if (view === 'dig') {
       P = [17.2, G, 600.5]
       const towers = { pos: [24, 6, 626], at: [-6, 52, 560], fov: 56 },
-        full = { pos: [22.2, G + 1.7, 606.2], at: [16.4, G + 1.05, 599.6], fov: 48 },
+        // Aimed low enough that his feet stand clear above the caption band.
+        full = { pos: [22.2, G + 1.7, 606.2], at: [16.4, G + 0.6, 599.6], fov: 48 },
         over = { pos: [16.4, 8.6, 604.2], at: [9.4, 0.6, 597.6], fov: 48 },
         stone = { pos: [13.6, 2.6, 600.4], at: [8.4, 0.0, 596.8], fov: 46 }
       v = keyed([
