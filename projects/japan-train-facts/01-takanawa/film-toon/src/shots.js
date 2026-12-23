@@ -621,7 +621,7 @@ function bayRemake(view) {
         [0, FRAME0.pos, FRAME0.at, FRAME0.fov, 'lin'],
         [34, [FRAME0.pos[0], FRAME0.pos[1], FRAME0.pos[2] - 1.0], [FRAME0.at[0], FRAME0.at[1], FRAME0.at[2] - 1.0], creep(FRAME0.fov, 34, 0.001)],
         K_(66, close, 'lin'),
-        K_(127, close2, 'out'),
+        K_(127, close2),
         [165, wide.pos, wide.at, wide.fov, 'lin'],
         [200, wide.pos, wide.at, creep(wide.fov, 35, 0.0012)],
         K_(231, med, 'lin'),
@@ -754,10 +754,11 @@ function bayRemake(view) {
       corner('Reconstruction')
     } else if (view === 'gap') {
       // The frame-0 boat is sculled in through the No. 7; the camera follows it through the gap.
-      const sea1 = { pos: [26, 1.5, 0.8], at: [0, 2.0, 0], fov: 46 },
-        sea2 = { pos: [21, 1.5, 0.6], at: [0, 2.0, 0], fov: 46 },
-        land = { pos: [-6, 1.6, 0.3], at: [-30, 0.2, 0], fov: 50 },
-        land2 = { pos: [-7.5, 1.65, 0.3], at: [-31, 0.2, 0], fov: 50 }
+      // Aimed low so the boat rides above the caption dock on both sides of the gap.
+      const sea1 = { pos: [26, 1.5, 0.8], at: [0, 0.5, 0], fov: 46 },
+        sea2 = { pos: [21, 1.5, 0.6], at: [0, 0.5, 0], fov: 46 },
+        land = { pos: [-6, 1.6, 0.3], at: [-30, -1.2, 0], fov: 50 },
+        land2 = { pos: [-7.5, 1.65, 0.3], at: [-31, -1.2, 0], fov: 50 }
       v = keyed([K_(1109, sea1, 'lin'), K_(1153, sea2), K_(1170, land, 'lin'), [1181, land2.pos, land2.at, creep(50, 11, 0.002)]])
       const aft = sail(w, 13 - 0.45 * (F - 1109), 0.15, 0)
       corner('Reconstruction')
@@ -936,12 +937,15 @@ function presentRemake(view) {
       P = [17.2, G, 600.5]
       const towers = { pos: [24, 6, 626], at: [-6, 52, 560], fov: 56 },
         full = { pos: [22.2, G + 1.7, 606.2], at: [16.4, G + 1.05, 599.6], fov: 48 },
-        stone = { pos: [11.8, 1.7, 598.9], at: [8.5, 0.0, 596.9], fov: 46 }
+        over = { pos: [16.4, 8.6, 604.2], at: [9.4, 0.6, 597.6], fov: 48 },
+        stone = { pos: [13.6, 2.6, 600.4], at: [8.4, 0.0, 596.8], fov: 46 }
       v = keyed([
         [1304, towers.pos, towers.at, towers.fov, 'lin'],
         [1309, towers.pos, towers.at, creep(56, 5, 0.001), 'out'],
         K_(1350, full, 'lin'),
         [1408, full.pos, full.at, creep(48, 58, 0.0015)],
+        // Up and over his head, then down into the trench onto the stone (never brushing past him).
+        [1421, over.pos, over.at, over.fov],
         K_(1434, stone, 'lin'),
         [1460, stone.pos, stone.at, creep(46, 26, 0.002)],
       ])
@@ -953,7 +957,8 @@ function presentRemake(view) {
       const t = clamp((F - 1424) / 10)
       pebble.visible = F >= 1424
       pebble.position.set(lerp(10.8, 8.7, t), lerp(2.2, 0.28, t * t), lerp(597.6, 597.1, t))
-      if (F >= 1434) later.push(() => sightline(cam, 'stone', [8.6, 0.2, 597], 30, [site.hoard]))
+      if (F >= 1422) later.push(() => sightline(cam, 'stone', [8.6, 0.2, 597], 30, [site.hoard]))
+      else if (F >= 1414) later.push(() => guard('trench', v.at[0], v.at[1], v.at[2], 30))
       else if (F < 1350) later.push(() => guard('towers', v.at[0], v.at[1], v.at[2], 40))
     } else if (view === 'overhead') {
       v = keyed([
@@ -1021,13 +1026,19 @@ function presentRemake(view) {
       }
       corner('Illustration')
     } else if (view === 'loop') {
-      // The dry No. 7 from just behind the frame-0 key, creeping forward to land on it exactly at 2019.
-      const back = mixv(FRAME0.pos, mixv(FRAME0.pos, FRAME0.at, -1), 0.07)
-      v = keyed([[1873, back, FRAME0.at, FRAME0.fov, 'lin'], [2019, FRAME0.pos, FRAME0.at, FRAME0.fov]])
+      // Close on him in the dry gap for the last line, then a pull-back that lands on the frame-0 key at 2010
+      // and holds it, so the replay loops dry to wet.
       P = [8.2, FL + 0.06, 0.3]
+      const close = onFace(P, { frac: 0.15, fov: 40, yaw: 0.22, faceY: 0.4 })
+      v = keyed([
+        [1873, close.pos, close.at, close.fov, 'lin'],
+        [1905, close.pos, close.at, creep(40, 32, 0.002)],
+        [2010, FRAME0.pos, FRAME0.at, FRAME0.fov, 'lin'],
+        [2019, FRAME0.pos, FRAME0.at, FRAME0.fov],
+      ])
       pose = { ...pose, dir: 1, em: faceAt([[1873, 'calm'], [1900, 'smile']]) }
       corner('Illustration')
-      later.push(() => sightline(cam, 'gap', [9.6, 0.3, 0], 24, [site.rem, site.hoard]))
+      if (F >= 1925) later.push(() => sightline(cam, 'gap', [9.6, 0.3, 0], 24, [site.rem, site.hoard]))
     }
     camera(v.pos, v.at, v.fov)
     if (fig && P) {
