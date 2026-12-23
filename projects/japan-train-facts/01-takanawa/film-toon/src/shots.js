@@ -865,7 +865,9 @@ function cueFx(view) {
   const list = [],
     add = (o) => list.push(particles(scene, { kind: 'steam', ...o })),
     chimney = (f) => [0, K.TP.rail + 3.62, trainZ(view, f) - 2.96],
-    column = (f) => [0.12, K.TP.rail + 2.5, trainZ(view, f) + 1.95],
+    // The whistle stands above the cab roof's front edge (roof top rail + 3.21, front edge at local z 1.7), so the jet
+    // trails back OVER the roof as the train runs on; from the dome-side column under the overhang it streamed into the cab.
+    column = (f) => [0.12, K.TP.rail + 3.4, trainZ(view, f) + 1.62],
     puff = (at, seed) =>
       add({ count: 12, seed, range: [at - 4, at + 1], life: 24, from: chimney, style: { size: 0.9, vy: 2.4, g: -2.2, spread: 0.5, edge: 0.22, rim: 0.45 } }),
     splash = (range, origin, seed, k = 1, foam = 28, spray = 18) => {
@@ -1460,7 +1462,12 @@ function presentRemake(view) {
         // constant speed (the shot enters moving), then a quarter-sine ease-out over the last 30 %
         t = clamp((F - 1585) / 79),
         k = (t < 0.7 ? t : 0.7 + ((0.6 / PI) * sin(((t - 0.7) / 0.3) * (PI / 2)))) / (0.7 + 0.6 / PI)
-      v = { pos: mixv(a.pos, b.pos, k), at: mixv(a.at, b.at, k), fov: creep(50, Math.min(F, 1664) - 1585, 0.0012) }
+      // As he steps 0.35 m toward the camera (1655-1664) the lens eases 10 % wider (in tan(fov/2)), so his shoes stay
+      // clear of the bottom edge (the full step put them 3 px from it) and his hat moves down, away from the card. The
+      // camera cannot back off: the site hoarding stands just behind it.
+      const wide = 1 + 0.1 * ss5((F - 1655) / 10),
+        lens = creep(50, Math.min(F, 1664) - 1585, 0.0012)
+      v = { pos: mixv(a.pos, b.pos, k), at: mixv(a.at, b.at, k), fov: (2 * Math.atan(wide * Math.tan((lens * PI) / 360)) * 180) / PI }
       pose = { ...pose, dir: 1, em: faceAt([[1585, 'calm'], [1590, 'smile'], [1609, 'joy'], [1628, 'deadpan']]) }
       // The step back is one walked step toward the camera: the screen-left foot lifts at 1655 and plants 0.35 m
       // back at 1660, the body going back with it (weight onto the stepping foot), then the other foot lifts and
@@ -1515,9 +1522,11 @@ function presentRemake(view) {
           toe = 14.5 * fig.k,
           reach = 0.15,
           deep = 0.9,
-          spot = (lat, dep, y) => [P[0] + side.x * lat + fwd.x * dep, y, P[2] + side.z * lat + fwd.z * dep],
+          // Placed from where he stops (walk = 1), so the pebble lies still on the floor while he walks in.
+          STOP = [8.2, FL + 0.06, 0.3],
+          spot = (lat, dep, y) => [STOP[0] + side.x * lat + fwd.x * dep, y, STOP[2] + side.z * lat + fwd.z * dep],
           rest = spot(-(reach + R + toe + 19 * fig.k), deep, FL + 0.92 * R),
-          touch = spot(-(reach + 19 * fig.k), deep, P[1]),
+          touch = spot(-(reach + 19 * fig.k), deep, STOP[1]),
           roll = new T.Vector3(-0.28 * side.x + 0.85 * fwd.x, 0, -0.28 * side.z + 0.85 * fwd.z),
           go = outC((F - 1719) / 14) * roll.length()
         roll.normalize()
