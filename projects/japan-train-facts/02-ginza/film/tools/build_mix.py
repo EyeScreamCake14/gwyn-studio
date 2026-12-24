@@ -53,85 +53,112 @@ SOURCES = {
 # Provisional until the shots are animated: every cue is re-checked against its visible contact frame.
 CUES = [
     (0, 'sound', 'loop', ('lu', -16 - MUSIC_UNDER), {}, 'the music loop, bar 1 at frame 0, no ducking'),
+    # Every frame below is the frame where the cause shows in the final picture (the shot groups' measured events).
     # 1 hook-portal
-    (0, 'sound', 'rumble-near', ('pk', -12), {}, '1: the car bursts out of the portal on frame 0'),
-    (1, 'synth', 'impact', ('pk', -17), {'lowpass': 380}, '1: portal boom as the car clears the mouth'),
-    (30, 'sound', 'girder', ('pk', -14), {}, '1: the car crosses the girder over the onlooker'),
-    (54, 'synth', 'click', ('pk', -24), {}, '1: count, floor 1'),
-    (60, 'synth', 'click', ('pk', -23), {}, '1: count, floor 2'),
-    (66, 'synth', 'click', ('pk', -21), {}, '1: count, floor 3'),
+    (0, 'sound', 'rumble-near', ('pk', -12), {}, '1: the car is already coming out of the portal on frame 0'),
+    (23, 'synth', 'impact', ('pk', -18), {'lowpass': 380}, '1: portal boom as the car tail clears the mouth'),
+    (49, 'synth', 'swish', ('pk', -22), {}, '1: the car passes behind the onlooker (centre at 49)'),
+    (51, 'synth', 'click', ('pk', -24), {}, '1: count, one finger on "third"'),
+    (58, 'synth', 'click', ('pk', -23), {}, '1: count, two on "floor?"'),
+    (65, 'synth', 'click', ('pk', -21), {}, '1: count, three'),
+    (89, 'synth', 'impact', ('pk', -20), {'lowpass': 700}, '1-2: date card lands'),
     # 2 hook-locator
-    (92, 'sound', 'girder', ('pk', -19), {}, '2: girder boom, the car overhead'),
-    (91, 'synth', 'impact', ('pk', -20), {'lowpass': 700}, '2: date card stamps in on "Shibuya"'),
+    (94, 'synth', 'pop', ('pk', -27), {}, '2: locator inset pops in'),
+    (110, 'sound', 'girder', ('pk', -15), {}, '2: the next car rolls onto the long span overhead'),
     # 3 stairs-hint
-    (186, 'synth', 'pop', ('pk', -19), {}, '3: thought bubble pops in on "stairs"'),
-    (193, 'synth', 'clack', ('pk', -27), {}, '3: the little car hops a step'),
-    (199, 'synth', 'clack', ('pk', -27), {}, '3: hop'),
-    (205, 'synth', 'clack', ('pk', -27), {}, '3: hop'),
-    (211, 'synth', 'clack', ('pk', -26), {}, '3: hop, top step'),
-    (215, 'synth', 'pop', ('pk', -18), {}, '3: bubble bursts on "Hint"'),
-    (244, 'synth', 'rub', ('pk', -22), {}, '3: shoe skids on the slope on "ground"'),
-    (252, 'synth', 'swish', ('pk', -25), {}, '3: fast crane up'),
+    (185, 'synth', 'pop', ('pk', -19), {}, '3: thought bubble pops in on "stairs"'),
+    (193, 'synth', 'clack', ('pk', -27), {}, '3: the little car lands on step 1'),
+    (199, 'synth', 'clack', ('pk', -27), {}, '3: step 2'),
+    (205, 'synth', 'clack', ('pk', -27), {}, '3: step 3'),
+    (211, 'synth', 'clack', ('pk', -26), {}, '3: top step'),
+    (214, 'synth', 'pop', ('pk', -18), {}, '3: bubble bursts on "Hint"'),
+    (243, 'synth', 'rub', ('pk', -22), {}, '3: downhill shoe skids on "ground"'),
+    (251, 'synth', 'swish', ('pk', -24), {}, '3: fast crane up out of the street'),
     # 4 map
-    (297, 'synth', 'impact', ('pk', -20), {'lowpass': 700}, '4: Omotesando pin'),
-    (353, 'synth', 'impact', ('pk', -20), {'lowpass': 700}, '4: Shibuya pin'),
-    (358, 'synth', 'pencil', ('pk', -22), {'sync': 0}, '4: the line draws'),
-    (425, 'sound', 'trickle', ('pk', -22), {}, '4: rivers trickle in on "rivers"'),
-    (440, 'synth', 'swish', ('pk', -26), {}, '4: he slides down to the Shibuya pin'),
-    (452, 'synth', 'step', ('pk', -22), {}, '4: lands at the pin'),
-    (458, 'synth', 'rub', ('pk', -24), {}, '4: paper creak as he pushes on "tip"'),
-    (496, 'synth', 'impact', ('pk', -19), {'lowpass': 450}, '4: the map thumps edge-on'),
+    (296, 'synth', 'impact', ('pk', -20), {'lowpass': 700}, '4: Omotesando pin lands'),
+    (351, 'synth', 'impact', ('pk', -20), {'lowpass': 700}, '4: Shibuya pin lands'),
+    (354, 'synth', 'pencil', ('pk', -22), {}, '4: the line draws'),
+    (423, 'sound', 'trickle', ('pk', -22), {}, '4: the rivers draw on "rivers"'),
+    (438, 'synth', 'swish', ('pk', -25), {}, '4: he slides down the line'),
+    (448, 'synth', 'bounce', ('pk', -22), {}, '4: he stops dead against the Shibuya pin, which squashes'),
+    (457, 'synth', 'clap', ('pk', -25), {}, '4: both palms land on "Now"'),
+    (470, 'synth', 'strain', ('pk', -26), {}, '4: the board creaks as it tips'),
+    (498, 'synth', 'impact', ('pk', -21), {'lowpass': 450}, '4: the board settles edge-on'),
     # 5 section-wide
-    (544, 'sound', 'zip', ('pk', -19), {}, '5: tape drops on "32.3"'),
-    (562, 'synth', 'clack', ('pk', -19), {}, '5: tape weight hits the datum'),
-    (639, 'sound', 'zip', ('pk', -20), {}, '5: second tape on "14.7"'),
-    (652, 'synth', 'clack', ('pk', -19), {}, '5: second tape home'),
+    (505, 'synth', 'wind', ('pk', -28), {}, '5: the ground rises out of the datum'),
+    (530, 'synth', 'pop', ('pk', -22), {}, '5: the onlooker pops onto the plateau'),
+    (543, 'sound', 'zip', ('pk', -19), {}, '5: tape A released on "32.3"'),
+    (556, 'synth', 'clack', ('pk', -19), {}, '5: tape A bob hits the datum'),
+    (579, 'synth', 'swish', ('pk', -25), {}, '5: he dashes west'),
+    (630, 'sound', 'zip', ('pk', -20), {}, '5: tape B released'),
+    (634, 'synth', 'step', ('pk', -24), {}, '5: he stops dead at the plateau edge'),
+    (639, 'synth', 'clack', ('pk', -19), {}, '5: tape B home on "14.7"'),
+    (684, 'synth', 'pop', ('pk', -23), {}, '5: he vanishes in a puff'),
     # 6 section-run
+    (698, 'synth', 'pop', ('pk', -22), {}, '6: he pops in near Omotesando'),
+    (723, 'synth', 'pencil', ('pk', -26), {}, '6: the schematic track draws'),
+    (727, 'synth', 'swish', ('pk', -26), {}, '6: the ground cuts away to the tunnel'),
+    (748, 'synth', 'click', ('pk', -26), {}, '6: the 8 m bracket snaps on'),
     (766, 'synth', 'impact', ('pk', -17), {'lowpass': 500}, '6: he stamps on "down"'),
-    (850, 'sound', 'scrape', ('pk', -24), {}, '6: heels skid down the slope'),
+    (768, 'sound', 'clink', ('pk', -26), {}, '6: the car rocks'),
+    (787, 'sound', 'rumble', ('pk', -24), {}, '6: the car starts rolling west on "Head"'),
+    (868, 'synth', 'swish', ('pk', -25), {}, '6: he hops off the portal road deck'),
+    (878, 'synth', 'step', ('pk', -22), {}, '6: lands on the slope'),
+    (879, 'sound', 'scrape', ('pk', -24), {}, '6-7: heel skid down the slope (to 903)'),
     # 7 section-portal
-    (895, 'synth', 'steam', ('pk', -21), {}, '7: puff of air as the car pops out'),
-    (899, 'synth', 'clack', ('pk', -22), {}, '7: rail clack'),
+    (895, 'synth', 'steam', ('pk', -21), {}, '7: puff as the car pops out on "pops"'),
+    (900, 'synth', 'clack', ('pk', -22), {}, '7: rail clack in the open air'),
+    (908, 'sound', 'rumble', ('pk', -25), {}, '7: the car passes over the onlooker'),
+    (918, 'synth', 'bounce', ('pk', -24), {}, '7: double take, hop and hat lift'),
     # 8 viaduct-cross
-    (950, 'sound', 'rumble-near', ('pk', -13), {}, '8: the car rumbles along the girders'),
-    (966, 'sound', 'girder', ('pk', -15), {}, '8: girder boom overhead'),
-    (983, 'sound', 'trambell', ('pk', -21), {}, '8: tram below on "Meiji-dori"'),
-    (1010, 'sound', 'horn', ('pk', -24), {}, '8: period train passes under on "Yamanote"'),
+    (950, 'sound', 'rumble-near', ('pk', -14), {}, '8: the car approaches overhead on the girders'),
+    (965, 'sound', 'girder', ('pk', -15), {}, '8: girder boom as the car front passes over the ducking onlooker'),
+    (981, 'sound', 'trambell', ('pk', -21), {}, '8: tram turns into Meiji-dori below'),
+    (1010, 'sound', 'horn', ('pk', -24), {}, '8: period train runs out from under the JR deck on "Yamanote"'),
     # 9 third-floor
-    (1065, 'sound', 'squeal', ('pk', -19), {}, '9: brake squeal as the car stops on "floor."'),
-    (1058, 'synth', 'click', ('pk', -25), {}, '9: count 1'),
-    (1062, 'synth', 'click', ('pk', -24), {}, '9: count 2'),
-    (1066, 'synth', 'click', ('pk', -22), {}, '9: count 3'),
+    (1054, 'synth', 'click', ('pk', -25), {}, '9: count, one'),
+    (1059, 'synth', 'click', ('pk', -24), {}, '9: count, two'),
+    (1063, 'synth', 'click', ('pk', -22), {}, '9: count, three'),
+    (1064, 'sound', 'squeal', ('pk', -19), {}, '9: the car stops with its front inside on "floor."'),
     # 10 building
-    (1097, 'sound', 'scrape', ('pk', -20), {}, '10: the front wall slides off'),
-    (1150, 'sound', 'trambell', ('pk', -21), {}, '10: 1F tram slides in on "trams"'),
-    (1180, 'sound', 'rumble', ('pk', -24), {}, '10: 2F line on "another line"'),
-    (1227, 'sound', 'rumble-near', ('pk', -20), {}, '10: 3F subway car on "subway"'),
+    (1096, 'sound', 'scrape', ('pk', -20), {}, '10: the south wall slides off'),
+    (1150, 'sound', 'trambell', ('pk', -21), {}, '10: 1F tram slides out on "trams"'),
+    (1179, 'sound', 'rumble', ('pk', -24), {}, '10: Tamagawa car runs in on 2F'),
+    (1225, 'sound', 'rumble-near', ('pk', -21), {}, '10: the subway car enters 3F'),
+    (1256, 'sound', 'squeal', ('pk', -23), {}, '10: the subway car halts on 3F'),
     # 11 platform-years
-    (1279, 'sound', 'squeal', ('pk', -21), {}, '11: the car pulls in and stops'),
+    (1278, 'sound', 'squeal', ('pk', -21), {}, '11: the car halts at the old platform'),
+    # 12 west-building
+    (1308, 'synth', 'wind', ('pk', -27), {}, '12: the West Building grows'),
     # 13 platform-last
-    (1343, 'synth', 'impact', ('pk', -19), {'lowpass': 600}, '13: counter lands with a clunk on "December"'),
-    (1362, 'sound', 'rumble', ('pk', -22), {}, '13: the last train pulls out'),
-    (1386, 'synth', 'click', ('pk', -21), {}, '13: lights off, bank 1'),
-    (1394, 'synth', 'click', ('pk', -21), {}, '13: lights off, bank 2'),
-    (1402, 'synth', 'click', ('pk', -21), {}, '13: lights off, bank 3'),
+    (1341, 'sound', 'rumble', ('pk', -22), {}, '13: the 1000 series pulls out east'),
+    (1342, 'synth', 'impact', ('pk', -19), {'lowpass': 600}, '13: the counter lands on 2019'),
+    (1381, 'synth', 'click', ('pk', -21), {}, '13: lights off, far west bank'),
+    (1385, 'synth', 'click', ('pk', -21), {}, '13: bank 2 off'),
+    (1389, 'synth', 'click', ('pk', -21), {}, '13: bank 3 off'),
+    (1393, 'synth', 'impact', ('pk', -23), {'lowpass': 300}, '13: the last banks off together'),
     # 14 station-map
-    (1465, 'synth', 'swish', ('pk', -25), {}, '14: the dot slides east on "east"'),
-    (1498, 'synth', 'impact', ('pk', -21), {'lowpass': 700}, '14: the dot lands over Meiji-dori'),
+    (1433, 'synth', 'pencil', ('pk', -24), {}, '14: the 130 m bracket draws'),
+    (1463, 'synth', 'pop', ('pk', -26), {}, '14: corner tag on, the old-station dot lifts'),
+    (1466, 'synth', 'swish', ('pk', -25), {}, '14: the dot slides east'),
+    (1496, 'synth', 'impact', ('pk', -21), {'lowpass': 700}, '14: the dot lands on Meiji-dori'),
     # 16 platform-air
-    (1534, 'sound', 'rumble', ('pk', -24), {}, '16: the 1000 series glides in'),
-    (1544, 'sound', 'hiss', ('pk', -24), {}, '16: air brakes on "air"'),
-    (1550, 'sound', 'doorslide', ('pk', -23), {}, '16: doors open'),
+    (1526, 'sound', 'rumble', ('pk', -24), {}, '16: the 1000 series glides in'),
+    (1540, 'sound', 'hiss', ('pk', -24), {}, '16: air brakes as the train comes to rest'),
+    (1540, 'sound', 'doorslide', ('pk', -23), {}, '16: doors open'),
+    (1544, 'synth', 'swish', ('pk', -25), {}, '16: the camera rises past him and swings out'),
     # 17 moved
-    (1572, 'synth', 'ping', ('pk', -27), {}, '17: the old station outline flickers in'),
-    (1584, 'synth', 'rub', ('pk', -24), {}, '17: shrug'),
+    (1571, 'synth', 'ping', ('pk', -27), {}, '17: the old station outline flickers in'),
+    (1584, 'synth', 'rub', ('pk', -26), {}, '17: shrug'),
+    # 18 valley-end
+    (1605, 'synth', 'pencil', ('pk', -27), {}, '18: the chalk line climbs the hillside'),
 ]
-# Flip-counter ticks while the years roll (1938 -> 2019 between 1285 and 1340).
-CUES += [(f, 'synth', 'click', ('pk', -31), {}, '11-12: flip tick') for f in range(1287, 1340, 4)]
-# Joint clicks while the section car rolls (787-880).
-CUES += [(f, 'synth', 'clack', ('pk', -28), {}, '6: joint click as the car rolls') for f in range(790, 881, 13)]
-# Ribs pop up one by one on the new station roof (1502-1520).
-CUES += [(f, 'synth', 'pop', ('pk', -29), {}, '15: a rib pops up') for f in range(1502, 1521, 3)]
+# Flip-counter ticks while the years roll (from 1271, the counter's first flap, to the clunk at 1342).
+CUES += [(f, 'synth', 'click', ('pk', -31), {}, '11-13: flip tick') for f in range(1271, 1340, 4)]
+# Rail-joint clacks while the section car rolls (787-891).
+CUES += [(f, 'synth', 'clack', ('pk', -28), {}, '6: joint clack as the car rolls') for f in range(793, 885, 13)]
+# Ribs pop up west to east on the new station roof (1503-1521), one sound per pair.
+CUES += [(f, 'synth', 'pop', ('pk', -30), {}, '15: ribs pop up') for f in range(1503, 1522, 2)]
 # Ambience beds (tools/ambience.py), full length with their envelopes baked in: they set the floor in pauses.
 CUES += [(0, 'sound', k, ('lu', v), {}, 'ambience bed: ' + SOURCES[k].split(': ', 1)[1]) for k, v in AMB.items()]
 CUES.sort(key=lambda c: (c[0], c[2]))

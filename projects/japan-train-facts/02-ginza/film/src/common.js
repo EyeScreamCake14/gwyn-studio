@@ -57,7 +57,8 @@ export const GUIDE = { j: 1 },
 export const HANDS = {}
 export function guide(contact = 0.38) {
   const f = inked(player('guide', ADULT, true, 2048), { contact })
-  return Object.assign((x, y, z, o = {}, e) => f(x, y, z, { handPalette: HANDS, ...o }, e), f)
+  // The jacket index is part of the figure, not of a pose: every shot gets the same coat unless it says otherwise.
+  return Object.assign((x, y, z, o = {}, e) => f(x, y, z, { j: GUIDE.j, handPalette: HANDS, ...o }, e), f)
 }
 // Look and arm poses in actor units: [wristX, wristY, elbowX, elbowY].
 export const ARMS = {
