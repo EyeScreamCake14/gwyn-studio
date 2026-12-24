@@ -31,6 +31,12 @@ for k, c in enumerate(out):
     if c['text'] == 'Near' and c['end'] - c['start'] <= 4 and out[k + 1]['text'] == 'Omotesando,':
         c['end'] = out[k + 1]['start'] = c['start'] + 6
         extended.append('Near')
+# 'A viaduct' starts on 'viaduct' (948), so the dissolve at 950 (centred 953.5) is 5.5 frames after the card's onset;
+# 'air.' holds 2 more frames over the article 'A'.
+for k, c in enumerate(out):
+    if c['text'] == 'A viaduct' and out[k - 1]['text'] == 'air.' and c['start'] == 946:
+        c['start'] = out[k - 1]['end'] = 948
+        extended.append('air.')
 assert ' '.join(c['text'] for c in out) == ' '.join(c['text'] for c in ph)
 t['phrases'] = out
 json.dump(t, open(p, 'w'), indent=1, ensure_ascii=False)
