@@ -19,7 +19,7 @@ Read the clean draft as if telling one person something you just discovered. Use
 | Turn | Let an unexpected clue earn a small smile when the subject allows it. Give a delicate action space to register. | [mischievously] or [softly] |
 | Payoff | Repeat a gesture, sound or phrase from the opening under changed conditions. Let the audience notice the difference before the last line. | [warmly] or a restrained finish |
 
-Keep facts grounded. Distinguish a hypothetical comparison from a measured event before stating a precise result. Avoid invented quotations, false stakes and forced humor. For sensitive subjects, a quiet observation can carry the entire turn.
+Keep facts grounded. Distinguish a hypothetical comparison from a measured event before stating a precise result. Avoid invented quotations, false stakes and forced humor. In [Funny Clyde](funny-clyde.md) the humor comes from the verified fact and what the viewer sees, never from a gag voice or an invented quotation. The one claim-free wrong guess is the only joke not built on a fact. For sensitive subjects, a quiet observation can carry the entire turn.
 
 ## Place the cues
 

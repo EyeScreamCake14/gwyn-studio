@@ -13,6 +13,8 @@ node "$F" init pitches.json
 
 The default template uses `"focus":"japan"` and `"duration":"per-story"` with ten blank rows and an empty ranking. Use `node "$F" init pitches.json --general` when another topic is requested. Both templates leave the times open for the author. Estimate the [three beats](factual-shorts.md) from each idea’s action and natural delivery. Count simultaneous speech and motion once. Add the beats to get the total. If it falls outside 40–120 seconds, refine the scope and time it again.
 
+For [Funny Clyde](funny-clyde.md), add `--funny` after any seconds, as in `node "$F" init pitches.json --funny` or `node "$F" init fixed.json 90 --general --funny`. Flags follow the seconds in either order. FILE comes first, and the helper refuses a FILE that starts with `--`.
+
 For a specific runtime requested by the user, append the whole seconds, as in `node "$F" init fixed.json 90` or `node "$F" init fixed.json 90 --general`. A numeric board duration applies to all ten rows. Adjust their starter splits to suit the action. Previously saved boards, including those without a focus field, retain their original timing. An approved recording sets production timing later.
 
 | JSON field | How to fill it |
@@ -32,6 +34,12 @@ For a specific runtime requested by the user, append the whole seconds, as in `n
 - List the direct Japan-specific record first. Its URL becomes the title link. Include at least one other distinct page that independently supports the explanation. Use role `mechanism` for each source explaining a practice or principle. For a documented incident, set the record's role to `event` and keep separate mechanism evidence. Supply a `locator` for every source, such as a section heading, page or table number. Preserve a Japanese heading when that makes the passage easier to find.
 - Set `recommendation` on each of the three ranked ideas. State why the particular image and evidence make a compelling short. The helper reads each recommendation by original idea ID, even when the board is reordered.
 
+### Additional fields for Funny Clyde
+
+- A board with `"format":"funny"` applies the format to every pitch. A pitch's own `format`, `funny` or `standard`, overrides the board. Boards without `format` are standard.
+- Every funny pitch needs a `funny` record. `wrongGuess`, `clue`, `gesture`, `lastLine` and `loop` each need specific text. `gags` needs at least three `{at, gag, fact}` entries, each with the whole second it starts (0 up to one second before the duration), the gag (the onlooker's action, or a prop's where he is off screen) and the fact it carries. The [Funny Clyde guide](funny-clyde.md#what-each-pitch-contains) explains each field.
+- To re-design one idea, copy the board to a new file. Set that pitch's `format` to `funny` and add its record, keeping its number, kind, scope, period and sources, then rewrite the other fields and the duration as in the [re-design steps](funny-clyde.md#when-to-use-it). Keep a story standard if anyone was killed or injured in it or in the event that caused it or that it is part of (an earthquake, tsunami, storm, sinking, fire, crash or war), even when the featured train and its passengers were unharmed.
+
 Read the actual sources before presenting the choices. Check what each page supports and where the evidence stops. Trace recycled reports to their origin. A verified principle alone cannot establish that an incident happened. If the event is unsupported, remove the incident and present only a clearly identified demonstration of the supported principle, or replace the idea. Label any illustrative staging inside a documented event. Clearly signal uncertainty.
 
 ```sh
@@ -39,11 +47,11 @@ node "$F" check pitches.json
 node "$F" board pitches.json choices.md
 ```
 
-`check` validates structure, joined time ranges, IDs, titles, rankings, source fields and common placeholders. It catches some duplicate page links, including fragments and common tracking parameters. For Japan boards it also checks scope, period, two distinct pages, locators and the three recommendations. A pass cannot establish Japan relevance, link availability, editorial independence, originality, factual accuracy or audience response. Manually check these first four points. Measure audience response only from actual analytics. `board` validates again and writes a Markdown list with links, durations and evidence. Share the choices and wait for the user to select a number or title.
+`check` validates structure, joined time ranges, IDs, titles, rankings, source fields and common placeholders. It catches some duplicate page links, including fragments and common tracking parameters. For Japan boards it also checks scope, period, two distinct pages, locators and the three recommendations. For funny pitches it also checks the comic fields and reports how many pitches use the format, but a pass cannot establish that the story is free of harm, that the gags follow the template timing or differ from each other, or that each gag's fact matches a source claim; check these by hand. A `funny` record on a pitch whose format is not funny is ignored. A pass cannot establish Japan relevance, link availability, editorial independence, originality, factual accuracy or audience response. Manually check these first four points. Measure audience response only from actual analytics. `board` validates again and writes a Markdown list with links, durations and evidence. Share the choices and wait for the user to select a number or title.
 
 ## Steps 2–7 · Develop the selected idea
 
-After the user chooses, run `node "$F" select pitches.json 6 selection.json`, replacing `6` with the selected ID. The per-story draft carries the chosen `duration` and `timingReason` alongside its timing plan. Keep that explanation outside the spoken copy. If a specific premise, recording or existing episode already determines the story, go directly to that stage without inventing a board.
+After the user chooses, run `node "$F" select pitches.json 6 selection.json`, replacing `6` with the selected ID. The per-story draft carries the chosen `duration` and `timingReason` alongside its timing plan. Keep that explanation outside the spoken copy. A funny pitch also carries `format` and its `funny` record. They reach `direction.json`, but stay out of `evidence` and `timing`, and the draft adds a Funny Clyde line to `recheck`. If a specific premise, recording or existing episode already determines the story, go directly to that stage without inventing a board.
 
 For new Japan and general boards, `directionReference` identifies the [Ricks Clips study](ricksclips-measured.md). It travels to `direction.json` separately from `evidence`. Use the proposed opening, camera hold and reaction to develop the story. Place actual cuts and dissolves after hearing the recording.
 
