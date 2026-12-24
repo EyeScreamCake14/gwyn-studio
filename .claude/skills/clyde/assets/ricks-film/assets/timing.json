@@ -1,0 +1,2225 @@
+{
+  "title": "The Sign That Nearly Started a War",
+  "fps": 30,
+  "durationInFrames": 2448,
+  "throughline": "Two rivals hide from a number on a sign, each sure it counts the other's soldiers.",
+  "continuity": "Captain behind the crates at left with the toasting fork, sign and Smith at centre, Warden behind the clay jar at right with the baking tray, three ducks on the back wall.",
+  "world": {
+    "look": "ricks"
+  },
+  "vignette": {
+    "color": "#1d143a73",
+    "inner": 300,
+    "outer": 640
+  },
+  "captionStyle": {
+    "font": "Montserrat 800",
+    "size": 40,
+    "y": 677,
+    "fill": "#FFFFFF",
+    "stroke": "#1A1A1A",
+    "strokeWidth": 8,
+    "halo": 1
+  },
+  "scenes": [
+    {
+      "shot": "sign",
+      "cut": 0,
+      "transitionIn": "cut",
+      "action": "Both men pop up as heroes and grab their weapons, then dive for cover on 'hid'. A duck's shadow passes, the Smith cranks, and 003 becomes 004 on the word 'four'. Both rivals flinch, the Captain's hat hangs in the air, and they end glaring at each other.",
+      "camera": "Locked, a push to 1.05 on 'the number three' (142 to 178), then to 1.08 after the gag (223 to 250).",
+      "sound": "Voice, wing flutter, wooden clack and hat badge clink over sparse plucks.",
+      "verify": "Does the sign flip on 'four', and does the hiding read with the sound off?"
+    },
+    {
+      "shot": "act",
+      "cut": 360,
+      "transitionIn": "cut",
+      "action": "Beats 2 to 12 in one take. The Warden finds no soldiers and calls ten guards. The Captain counts twelve and calls twenty. The number climbs, lunch stops it, both armies emptying their hats restarts it, a duck lands on the sign, and the whole bridge is revealed.",
+      "camera": "One camera. Wide, swing to the Captain, push to the number, back, push, back, then one crane out over the river, a slow sink, and the way home.",
+      "sound": "Voice, score and effects from score.mjs.",
+      "verify": "Is it clear without words that guards bring crumbs and crumbs bring ducks?"
+    },
+    {
+      "shot": "later",
+      "cut": 2260,
+      "transitionIn": "cut",
+      "action": "A later day. The rivals share lunch, the third snail pops out, the Smith cranks, and 002 becomes 003. Both men dive back into the first frame.",
+      "camera": "Locked on the opening view.",
+      "sound": "Voice, snail pop, one clack, bread bounce, one last upbeat.",
+      "verify": "Does the last frame match the first, apart from snails where the ducks sat?"
+    }
+  ],
+  "phrases": [
+    {
+      "start": 0,
+      "end": 17,
+      "text": "The",
+      "y": 677
+    },
+    {
+      "start": 17,
+      "end": 28,
+      "text": "two",
+      "y": 677
+    },
+    {
+      "start": 28,
+      "end": 51,
+      "text": "bravest",
+      "y": 677
+    },
+    {
+      "start": 51,
+      "end": 63,
+      "text": "men in",
+      "y": 677
+    },
+    {
+      "start": 63,
+      "end": 77,
+      "text": "the land",
+      "y": 677
+    },
+    {
+      "start": 77,
+      "end": 94,
+      "text": "grabbed",
+      "y": 677
+    },
+    {
+      "start": 94,
+      "end": 103,
+      "text": "their",
+      "y": 677
+    },
+    {
+      "start": 103,
+      "end": 114,
+      "text": "weapons",
+      "y": 677
+    },
+    {
+      "start": 114,
+      "end": 127,
+      "text": "and",
+      "y": 677
+    },
+    {
+      "start": 127,
+      "end": 136,
+      "text": "hid",
+      "y": 677
+    },
+    {
+      "start": 136,
+      "end": 148,
+      "text": "from",
+      "y": 677
+    },
+    {
+      "start": 148,
+      "end": 165,
+      "text": "the",
+      "y": 677
+    },
+    {
+      "start": 165,
+      "end": 174,
+      "text": "number",
+      "y": 677
+    },
+    {
+      "start": 174,
+      "end": 209,
+      "text": "three.",
+      "y": 677
+    },
+    {
+      "start": 209,
+      "end": 216,
+      "text": "Then",
+      "y": 677
+    },
+    {
+      "start": 216,
+      "end": 261,
+      "text": "four!",
+      "y": 677
+    },
+    {
+      "start": 261,
+      "end": 269,
+      "text": "Each",
+      "y": 677
+    },
+    {
+      "start": 269,
+      "end": 277,
+      "text": "thought",
+      "y": 677
+    },
+    {
+      "start": 277,
+      "end": 283,
+      "text": "the",
+      "y": 677
+    },
+    {
+      "start": 283,
+      "end": 291,
+      "text": "sign",
+      "y": 677
+    },
+    {
+      "start": 291,
+      "end": 304,
+      "text": "was counting",
+      "y": 677
+    },
+    {
+      "start": 304,
+      "end": 312,
+      "text": "the",
+      "y": 677
+    },
+    {
+      "start": 312,
+      "end": 328,
+      "text": "other one's",
+      "y": 677
+    },
+    {
+      "start": 328,
+      "end": 344,
+      "text": "soldiers!",
+      "y": 677
+    },
+    {
+      "start": 362,
+      "end": 374,
+      "text": "The Warden",
+      "y": 677
+    },
+    {
+      "start": 374,
+      "end": 384,
+      "text": "looked",
+      "y": 677
+    },
+    {
+      "start": 384,
+      "end": 390,
+      "text": "for",
+      "y": 677
+    },
+    {
+      "start": 390,
+      "end": 400,
+      "text": "enemy",
+      "y": 677
+    },
+    {
+      "start": 400,
+      "end": 423,
+      "text": "soldiers.",
+      "y": 677
+    },
+    {
+      "start": 439,
+      "end": 460,
+      "text": "None!",
+      "y": 677
+    },
+    {
+      "start": 460,
+      "end": 470,
+      "text": "So he",
+      "y": 677
+    },
+    {
+      "start": 470,
+      "end": 478,
+      "text": "called",
+      "y": 677
+    },
+    {
+      "start": 478,
+      "end": 489,
+      "text": "ten",
+      "y": 677
+    },
+    {
+      "start": 489,
+      "end": 508,
+      "text": "guards,",
+      "y": 677
+    },
+    {
+      "start": 508,
+      "end": 520,
+      "text": "who brought",
+      "y": 677
+    },
+    {
+      "start": 520,
+      "end": 540,
+      "text": "snacks.",
+      "y": 677
+    },
+    {
+      "start": 552,
+      "end": 559,
+      "text": "The",
+      "y": 677
+    },
+    {
+      "start": 559,
+      "end": 566,
+      "text": "Captain",
+      "y": 677
+    },
+    {
+      "start": 566,
+      "end": 580,
+      "text": "counted",
+      "y": 677
+    },
+    {
+      "start": 580,
+      "end": 592,
+      "text": "ten",
+      "y": 677
+    },
+    {
+      "start": 592,
+      "end": 612,
+      "text": "helmets,",
+      "y": 677
+    },
+    {
+      "start": 612,
+      "end": 621,
+      "text": "but",
+      "y": 677
+    },
+    {
+      "start": 621,
+      "end": 635,
+      "text": "the sign",
+      "y": 677
+    },
+    {
+      "start": 635,
+      "end": 644,
+      "text": "said",
+      "y": 677
+    },
+    {
+      "start": 644,
+      "end": 675,
+      "text": "twelve.",
+      "y": 677
+    },
+    {
+      "start": 675,
+      "end": 685,
+      "text": "\"Two",
+      "y": 677
+    },
+    {
+      "start": 685,
+      "end": 694,
+      "text": "are",
+      "y": 677
+    },
+    {
+      "start": 694,
+      "end": 713,
+      "text": "invisible!\"",
+      "y": 677
+    },
+    {
+      "start": 730,
+      "end": 736,
+      "text": "So",
+      "y": 677
+    },
+    {
+      "start": 736,
+      "end": 748,
+      "text": "he called",
+      "y": 677
+    },
+    {
+      "start": 748,
+      "end": 763,
+      "text": "twenty",
+      "y": 677
+    },
+    {
+      "start": 763,
+      "end": 786,
+      "text": "guards.",
+      "y": 677
+    },
+    {
+      "start": 786,
+      "end": 796,
+      "text": "The",
+      "y": 677
+    },
+    {
+      "start": 796,
+      "end": 804,
+      "text": "more",
+      "y": 677
+    },
+    {
+      "start": 804,
+      "end": 813,
+      "text": "guards",
+      "y": 677
+    },
+    {
+      "start": 813,
+      "end": 820,
+      "text": "they",
+      "y": 677
+    },
+    {
+      "start": 820,
+      "end": 840,
+      "text": "called,",
+      "y": 677
+    },
+    {
+      "start": 840,
+      "end": 856,
+      "text": "the faster",
+      "y": 677
+    },
+    {
+      "start": 856,
+      "end": 863,
+      "text": "the",
+      "y": 677
+    },
+    {
+      "start": 863,
+      "end": 870,
+      "text": "number",
+      "y": 677
+    },
+    {
+      "start": 870,
+      "end": 892,
+      "text": "climbed!",
+      "y": 677
+    },
+    {
+      "start": 906,
+      "end": 915,
+      "text": "Did anyone",
+      "y": 677
+    },
+    {
+      "start": 915,
+      "end": 926,
+      "text": "ask",
+      "y": 677
+    },
+    {
+      "start": 926,
+      "end": 943,
+      "text": "the smith",
+      "y": 677
+    },
+    {
+      "start": 943,
+      "end": 952,
+      "text": "running",
+      "y": 677
+    },
+    {
+      "start": 952,
+      "end": 959,
+      "text": "the",
+      "y": 677
+    },
+    {
+      "start": 959,
+      "end": 974,
+      "text": "sign?",
+      "y": 677
+    },
+    {
+      "start": 991,
+      "end": 1001,
+      "text": "No.",
+      "y": 677
+    },
+    {
+      "start": 1016,
+      "end": 1037,
+      "text": "At noon,",
+      "y": 677
+    },
+    {
+      "start": 1037,
+      "end": 1046,
+      "text": "everyone",
+      "y": 677
+    },
+    {
+      "start": 1046,
+      "end": 1057,
+      "text": "stopped",
+      "y": 677
+    },
+    {
+      "start": 1057,
+      "end": 1066,
+      "text": "for",
+      "y": 677
+    },
+    {
+      "start": 1066,
+      "end": 1089,
+      "text": "lunch.",
+      "y": 677
+    },
+    {
+      "start": 1089,
+      "end": 1104,
+      "text": "The sign",
+      "y": 677
+    },
+    {
+      "start": 1104,
+      "end": 1111,
+      "text": "went",
+      "y": 677
+    },
+    {
+      "start": 1111,
+      "end": 1131,
+      "text": "quiet.",
+      "y": 677
+    },
+    {
+      "start": 1143,
+      "end": 1158,
+      "text": "The Captain",
+      "y": 677
+    },
+    {
+      "start": 1158,
+      "end": 1167,
+      "text": "even",
+      "y": 677
+    },
+    {
+      "start": 1167,
+      "end": 1177,
+      "text": "shared",
+      "y": 677
+    },
+    {
+      "start": 1177,
+      "end": 1184,
+      "text": "his",
+      "y": 677
+    },
+    {
+      "start": 1184,
+      "end": 1202,
+      "text": "bread.",
+      "y": 677
+    },
+    {
+      "start": 1263,
+      "end": 1271,
+      "text": "Then",
+      "y": 677
+    },
+    {
+      "start": 1271,
+      "end": 1282,
+      "text": "the",
+      "y": 677
+    },
+    {
+      "start": 1282,
+      "end": 1295,
+      "text": "sign",
+      "y": 677
+    },
+    {
+      "start": 1295,
+      "end": 1304,
+      "text": "went",
+      "y": 677
+    },
+    {
+      "start": 1304,
+      "end": 1329,
+      "text": "crazy!",
+      "y": 677
+    },
+    {
+      "start": 1347,
+      "end": 1383,
+      "text": "\"Two hundred!",
+      "y": 677
+    },
+    {
+      "start": 1383,
+      "end": 1396,
+      "text": "Charge!\"",
+      "y": 677
+    },
+    {
+      "start": 1479,
+      "end": 1489,
+      "text": "\"It",
+      "y": 677
+    },
+    {
+      "start": 1489,
+      "end": 1500,
+      "text": "counts",
+      "y": 677
+    },
+    {
+      "start": 1500,
+      "end": 1534,
+      "text": "ducks?\"",
+      "y": 677
+    },
+    {
+      "start": 1534,
+      "end": 1541,
+      "text": "\"What",
+      "y": 677
+    },
+    {
+      "start": 1541,
+      "end": 1549,
+      "text": "did you",
+      "y": 677
+    },
+    {
+      "start": 1549,
+      "end": 1556,
+      "text": "think",
+      "y": 677
+    },
+    {
+      "start": 1556,
+      "end": 1580,
+      "text": "it counted?\"",
+      "y": 677
+    },
+    {
+      "start": 1593,
+      "end": 1601,
+      "text": "More",
+      "y": 677
+    },
+    {
+      "start": 1601,
+      "end": 1614,
+      "text": "soldiers",
+      "y": 677
+    },
+    {
+      "start": 1614,
+      "end": 1624,
+      "text": "dropped",
+      "y": 677
+    },
+    {
+      "start": 1624,
+      "end": 1638,
+      "text": "more",
+      "y": 677
+    },
+    {
+      "start": 1638,
+      "end": 1666,
+      "text": "crumbs.",
+      "y": 677
+    },
+    {
+      "start": 1666,
+      "end": 1672,
+      "text": "More",
+      "y": 677
+    },
+    {
+      "start": 1672,
+      "end": 1687,
+      "text": "crumbs",
+      "y": 677
+    },
+    {
+      "start": 1687,
+      "end": 1694,
+      "text": "brought",
+      "y": 677
+    },
+    {
+      "start": 1694,
+      "end": 1704,
+      "text": "more",
+      "y": 677
+    },
+    {
+      "start": 1704,
+      "end": 1714,
+      "text": "ducks.",
+      "y": 677
+    },
+    {
+      "start": 1714,
+      "end": 1735,
+      "text": "More",
+      "y": 677
+    },
+    {
+      "start": 1735,
+      "end": 1748,
+      "text": "ducks",
+      "y": 677
+    },
+    {
+      "start": 1748,
+      "end": 1760,
+      "text": "brought",
+      "y": 677
+    },
+    {
+      "start": 1760,
+      "end": 1773,
+      "text": "more",
+      "y": 677
+    },
+    {
+      "start": 1773,
+      "end": 1796,
+      "text": "soldiers!",
+      "y": 677
+    },
+    {
+      "start": 1813,
+      "end": 1830,
+      "text": "Both sides",
+      "y": 677
+    },
+    {
+      "start": 1830,
+      "end": 1842,
+      "text": "feared",
+      "y": 677
+    },
+    {
+      "start": 1842,
+      "end": 1858,
+      "text": "an army",
+      "y": 677
+    },
+    {
+      "start": 1858,
+      "end": 1864,
+      "text": "that",
+      "y": 677
+    },
+    {
+      "start": 1864,
+      "end": 1876,
+      "text": "wasn't",
+      "y": 677
+    },
+    {
+      "start": 1876,
+      "end": 1891,
+      "text": "there,",
+      "y": 677
+    },
+    {
+      "start": 1891,
+      "end": 1900,
+      "text": "so",
+      "y": 677
+    },
+    {
+      "start": 1900,
+      "end": 1913,
+      "text": "they built",
+      "y": 677
+    },
+    {
+      "start": 1913,
+      "end": 1924,
+      "text": "two",
+      "y": 677
+    },
+    {
+      "start": 1924,
+      "end": 1935,
+      "text": "real",
+      "y": 677
+    },
+    {
+      "start": 1935,
+      "end": 1945,
+      "text": "ones",
+      "y": 677
+    },
+    {
+      "start": 1945,
+      "end": 1956,
+      "text": "and",
+      "y": 677
+    },
+    {
+      "start": 1956,
+      "end": 1967,
+      "text": "proved",
+      "y": 677
+    },
+    {
+      "start": 1967,
+      "end": 1974,
+      "text": "each",
+      "y": 677
+    },
+    {
+      "start": 1974,
+      "end": 1998,
+      "text": "other right.",
+      "y": 677
+    },
+    {
+      "start": 2019,
+      "end": 2028,
+      "text": "Scholars call",
+      "y": 677
+    },
+    {
+      "start": 2028,
+      "end": 2036,
+      "text": "that",
+      "y": 677
+    },
+    {
+      "start": 2036,
+      "end": 2068,
+      "text": "a self-fulfilling",
+      "y": 677
+    },
+    {
+      "start": 2068,
+      "end": 2090,
+      "text": "prophecy.",
+      "y": 677
+    },
+    {
+      "start": 2102,
+      "end": 2114,
+      "text": "The ducks",
+      "y": 677
+    },
+    {
+      "start": 2114,
+      "end": 2123,
+      "text": "call",
+      "y": 677
+    },
+    {
+      "start": 2123,
+      "end": 2142,
+      "text": "it lunch.",
+      "y": 677
+    },
+    {
+      "start": 2157,
+      "end": 2170,
+      "text": "The armies",
+      "y": 677
+    },
+    {
+      "start": 2170,
+      "end": 2178,
+      "text": "went",
+      "y": 677
+    },
+    {
+      "start": 2178,
+      "end": 2187,
+      "text": "home",
+      "y": 677
+    },
+    {
+      "start": 2187,
+      "end": 2218,
+      "text": "embarrassed,",
+      "y": 677
+    },
+    {
+      "start": 2218,
+      "end": 2230,
+      "text": "the ducks",
+      "y": 677
+    },
+    {
+      "start": 2230,
+      "end": 2238,
+      "text": "went",
+      "y": 677
+    },
+    {
+      "start": 2238,
+      "end": 2245,
+      "text": "home",
+      "y": 677
+    },
+    {
+      "start": 2245,
+      "end": 2269,
+      "text": "full,",
+      "y": 677
+    },
+    {
+      "start": 2269,
+      "end": 2275,
+      "text": "and",
+      "y": 677
+    },
+    {
+      "start": 2275,
+      "end": 2290,
+      "text": "the smith",
+      "y": 677
+    },
+    {
+      "start": 2290,
+      "end": 2299,
+      "text": "found",
+      "y": 677
+    },
+    {
+      "start": 2299,
+      "end": 2313,
+      "text": "something",
+      "y": 677
+    },
+    {
+      "start": 2313,
+      "end": 2322,
+      "text": "new",
+      "y": 677
+    },
+    {
+      "start": 2322,
+      "end": 2354,
+      "text": "to count.",
+      "y": 677
+    },
+    {
+      "start": 2354,
+      "end": 2368,
+      "text": "He told",
+      "y": 677
+    },
+    {
+      "start": 2368,
+      "end": 2390,
+      "text": "nobody.",
+      "y": 677
+    },
+    {
+      "start": 2407,
+      "end": 2419,
+      "text": "Guess who",
+      "y": 677
+    },
+    {
+      "start": 2419,
+      "end": 2437,
+      "text": "panicked?",
+      "y": 677
+    }
+  ],
+  "review": [],
+  "mix": {
+    "voice": "out/film-voice.wav",
+    "bed": false,
+    "seed": 84113827,
+    "sounds": {
+      "quack": {
+        "file": "out/fx/quack.wav",
+        "licence": "original (synthesized by score.mjs)",
+        "sync": 0.024
+      },
+      "slap": {
+        "file": "out/fx/slap.wav",
+        "licence": "original (synthesized by score.mjs)",
+        "sync": 0.006
+      },
+      "crunch": {
+        "file": "out/fx/crunch.wav",
+        "licence": "original (synthesized by score.mjs)",
+        "sync": 0.007
+      },
+      "munch": {
+        "file": "out/fx/munch.wav",
+        "licence": "original (synthesized by score.mjs)",
+        "sync": 0
+      },
+      "patter": {
+        "file": "out/fx/patter.wav",
+        "licence": "original (synthesized by score.mjs)",
+        "sync": 0
+      },
+      "past": {
+        "file": "out/fx/past.wav",
+        "licence": "original (synthesized by score.mjs)",
+        "sync": 0
+      },
+      "pour": {
+        "file": "out/fx/pour.wav",
+        "licence": "original (synthesized by score.mjs)",
+        "sync": 0
+      },
+      "clunk": {
+        "file": "out/fx/clunk.wav",
+        "licence": "original (synthesized by score.mjs)",
+        "sync": 0.005
+      },
+      "clunks": {
+        "file": "out/fx/clunks.wav",
+        "licence": "original (synthesized by score.mjs)",
+        "sync": 0.008
+      },
+      "wobble": {
+        "file": "out/fx/wobble.wav",
+        "licence": "original (synthesized by score.mjs)",
+        "sync": 1.033
+      },
+      "gong": {
+        "file": "out/fx/gong.wav",
+        "licence": "original (synthesized by score.mjs)",
+        "sync": 0.01
+      },
+      "bell": {
+        "file": "out/fx/bell.wav",
+        "licence": "original (synthesized by score.mjs)",
+        "sync": 0.005
+      },
+      "plop": {
+        "file": "out/fx/plop.wav",
+        "licence": "original (synthesized by score.mjs)",
+        "sync": 0.011
+      },
+      "plip": {
+        "file": "out/fx/plip.wav",
+        "licence": "original (synthesized by score.mjs)",
+        "sync": 0.009
+      },
+      "splashes": {
+        "file": "out/fx/splashes.wav",
+        "licence": "original (synthesized by score.mjs)",
+        "sync": 0
+      },
+      "swarm": {
+        "file": "out/fx/swarm.wav",
+        "licence": "original (synthesized by score.mjs)",
+        "sync": 0
+      },
+      "lift": {
+        "file": "out/fx/lift.wav",
+        "licence": "original (synthesized by score.mjs)",
+        "sync": 0
+      },
+      "whoosh": {
+        "file": "out/fx/whoosh.wav",
+        "licence": "original (synthesized by score.mjs)",
+        "sync": 0.45
+      },
+      "ripple": {
+        "file": "out/fx/ripple.wav",
+        "licence": "original (synthesized by score.mjs)",
+        "sync": 0
+      },
+      "thud": {
+        "file": "out/fx/thud.wav",
+        "licence": "original (synthesized by score.mjs)",
+        "sync": 0.005
+      },
+      "boots": {
+        "file": "out/fx/boots.wav",
+        "licence": "original (synthesized by score.mjs)",
+        "sync": 0
+      },
+      "spring": {
+        "file": "out/fx/spring.wav",
+        "licence": "original (synthesized by score.mjs)",
+        "sync": 0.01
+      },
+      "fweet": {
+        "file": "out/fx/fweet.wav",
+        "licence": "original (synthesized by score.mjs)",
+        "sync": 0.033
+      },
+      "chalk": {
+        "file": "out/fx/chalk.wav",
+        "licence": "original (synthesized by score.mjs)",
+        "sync": 0.005
+      },
+      "score": {
+        "file": "out/score.wav",
+        "licence": "original (synthesized by score.mjs)",
+        "sync": 0
+      }
+    },
+    "cues": [
+      {
+        "frame": 0,
+        "sound": "score",
+        "gain": 0
+      },
+      {
+        "frame": 133,
+        "synth": "swish",
+        "gain": -10
+      },
+      {
+        "frame": 199,
+        "synth": "swish",
+        "gain": -14
+      },
+      {
+        "frame": 220,
+        "synth": "clack",
+        "gain": -2
+      },
+      {
+        "frame": 226,
+        "synth": "ping",
+        "gain": -12
+      },
+      {
+        "frame": 388,
+        "synth": "pencil",
+        "gain": 2
+      },
+      {
+        "frame": 395,
+        "synth": "pencil",
+        "gain": 2
+      },
+      {
+        "frame": 402,
+        "synth": "pencil",
+        "gain": 2
+      },
+      {
+        "frame": 409,
+        "synth": "pencil",
+        "gain": 2
+      },
+      {
+        "frame": 463,
+        "sound": "fweet",
+        "gain": -17
+      },
+      {
+        "frame": 472,
+        "synth": "pop",
+        "gain": -4
+      },
+      {
+        "frame": 475,
+        "synth": "pop",
+        "gain": -5
+      },
+      {
+        "frame": 476,
+        "synth": "swish",
+        "gain": -6
+      },
+      {
+        "frame": 479,
+        "synth": "pop",
+        "gain": -6
+      },
+      {
+        "frame": 482,
+        "synth": "pop",
+        "gain": -4
+      },
+      {
+        "frame": 486,
+        "synth": "pop",
+        "gain": -5
+      },
+      {
+        "frame": 489,
+        "synth": "pop",
+        "gain": -6
+      },
+      {
+        "frame": 493,
+        "synth": "pop",
+        "gain": -4
+      },
+      {
+        "frame": 496,
+        "synth": "pop",
+        "gain": -5
+      },
+      {
+        "frame": 500,
+        "synth": "pop",
+        "gain": -6
+      },
+      {
+        "frame": 503,
+        "synth": "pop",
+        "gain": -4
+      },
+      {
+        "frame": 521,
+        "sound": "crunch",
+        "gain": -11
+      },
+      {
+        "frame": 526,
+        "sound": "patter",
+        "gain": -20
+      },
+      {
+        "frame": 538,
+        "synth": "clack",
+        "gain": -5
+      },
+      {
+        "frame": 542,
+        "synth": "clack",
+        "gain": -5
+      },
+      {
+        "frame": 546,
+        "synth": "clack",
+        "gain": -5
+      },
+      {
+        "frame": 550,
+        "synth": "clack",
+        "gain": -5
+      },
+      {
+        "frame": 554,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 558,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 562,
+        "synth": "clack",
+        "gain": -4
+      },
+      {
+        "frame": 566,
+        "synth": "clack",
+        "gain": -4
+      },
+      {
+        "frame": 568,
+        "sound": "chalk",
+        "gain": -18
+      },
+      {
+        "frame": 571,
+        "sound": "chalk",
+        "gain": -18
+      },
+      {
+        "frame": 574,
+        "sound": "chalk",
+        "gain": -18
+      },
+      {
+        "frame": 577,
+        "sound": "chalk",
+        "gain": -18
+      },
+      {
+        "frame": 580,
+        "sound": "chalk",
+        "gain": -18
+      },
+      {
+        "frame": 583,
+        "sound": "chalk",
+        "gain": -18
+      },
+      {
+        "frame": 586,
+        "sound": "chalk",
+        "gain": -18
+      },
+      {
+        "frame": 589,
+        "sound": "chalk",
+        "gain": -18
+      },
+      {
+        "frame": 592,
+        "sound": "chalk",
+        "gain": -18
+      },
+      {
+        "frame": 595,
+        "sound": "chalk",
+        "gain": -18
+      },
+      {
+        "frame": 643,
+        "sound": "chalk",
+        "gain": -14
+      },
+      {
+        "frame": 656,
+        "sound": "chalk",
+        "gain": -14
+      },
+      {
+        "frame": 681,
+        "synth": "ping",
+        "gain": -6
+      },
+      {
+        "frame": 748,
+        "sound": "thud",
+        "gain": -13
+      },
+      {
+        "frame": 750,
+        "synth": "pop",
+        "gain": -3
+      },
+      {
+        "frame": 754,
+        "synth": "pop",
+        "gain": -4
+      },
+      {
+        "frame": 757,
+        "synth": "pop",
+        "gain": -5
+      },
+      {
+        "frame": 761,
+        "synth": "pop",
+        "gain": -3
+      },
+      {
+        "frame": 764,
+        "synth": "pop",
+        "gain": -4
+      },
+      {
+        "frame": 768,
+        "synth": "pop",
+        "gain": -5
+      },
+      {
+        "frame": 771,
+        "synth": "pop",
+        "gain": -3
+      },
+      {
+        "frame": 775,
+        "synth": "pop",
+        "gain": -4
+      },
+      {
+        "frame": 778,
+        "synth": "pop",
+        "gain": -5
+      },
+      {
+        "frame": 782,
+        "synth": "pop",
+        "gain": -3
+      },
+      {
+        "frame": 786,
+        "sound": "crunch",
+        "gain": -9
+      },
+      {
+        "frame": 798,
+        "synth": "clack",
+        "gain": -2
+      },
+      {
+        "frame": 798,
+        "sound": "patter",
+        "gain": -22
+      },
+      {
+        "frame": 808,
+        "synth": "clack",
+        "gain": -4
+      },
+      {
+        "frame": 814,
+        "synth": "clack",
+        "gain": -4
+      },
+      {
+        "frame": 818,
+        "synth": "clack",
+        "gain": -5
+      },
+      {
+        "frame": 822,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 825,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 829,
+        "synth": "clack",
+        "gain": -5
+      },
+      {
+        "frame": 832,
+        "synth": "clack",
+        "gain": -5
+      },
+      {
+        "frame": 834,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 837,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 839,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 842,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 844,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 847,
+        "synth": "clack",
+        "gain": -5
+      },
+      {
+        "frame": 849,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 851,
+        "synth": "clack",
+        "gain": -5
+      },
+      {
+        "frame": 853,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 855,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 857,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 859,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 861,
+        "synth": "clack",
+        "gain": -5
+      },
+      {
+        "frame": 863,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 865,
+        "synth": "clack",
+        "gain": -5
+      },
+      {
+        "frame": 868,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 870,
+        "synth": "clack",
+        "gain": -5
+      },
+      {
+        "frame": 872,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 875,
+        "synth": "clack",
+        "gain": -5
+      },
+      {
+        "frame": 877,
+        "synth": "clack",
+        "gain": -5
+      },
+      {
+        "frame": 880,
+        "synth": "clack",
+        "gain": -5
+      },
+      {
+        "frame": 883,
+        "synth": "clack",
+        "gain": -7
+      },
+      {
+        "frame": 886,
+        "synth": "clack",
+        "gain": -5
+      },
+      {
+        "frame": 912,
+        "synth": "squeak",
+        "gain": 2
+      },
+      {
+        "frame": 946,
+        "synth": "squeak",
+        "gain": 2
+      },
+      {
+        "frame": 1015,
+        "sound": "bell",
+        "gain": -15
+      },
+      {
+        "frame": 1022,
+        "synth": "clack",
+        "gain": -11
+      },
+      {
+        "frame": 1025,
+        "synth": "clack",
+        "gain": -12.5
+      },
+      {
+        "frame": 1027,
+        "synth": "clack",
+        "gain": -13.5
+      },
+      {
+        "frame": 1031,
+        "synth": "clack",
+        "gain": -15.5
+      },
+      {
+        "frame": 1050,
+        "sound": "clunks",
+        "gain": -18
+      },
+      {
+        "frame": 1050,
+        "sound": "munch",
+        "gain": -22
+      },
+      {
+        "frame": 1166,
+        "synth": "swish",
+        "gain": -6
+      },
+      {
+        "frame": 1184,
+        "synth": "step",
+        "gain": -6
+      },
+      {
+        "frame": 1194,
+        "sound": "crunch",
+        "gain": -15
+      },
+      {
+        "frame": 1205,
+        "sound": "clunks",
+        "gain": -7
+      },
+      {
+        "frame": 1207,
+        "sound": "past",
+        "gain": -6
+      },
+      {
+        "frame": 1241,
+        "synth": "squeak",
+        "gain": -2
+      },
+      {
+        "frame": 1246,
+        "synth": "clack",
+        "gain": -2
+      },
+      {
+        "frame": 1262,
+        "sound": "swarm",
+        "gain": -14
+      },
+      {
+        "frame": 1268,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 1270,
+        "synth": "clack",
+        "gain": -5
+      },
+      {
+        "frame": 1272,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 1274,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 1276,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 1278,
+        "synth": "clack",
+        "gain": -5
+      },
+      {
+        "frame": 1280,
+        "synth": "clack",
+        "gain": -5
+      },
+      {
+        "frame": 1282,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 1284,
+        "synth": "clack",
+        "gain": -5
+      },
+      {
+        "frame": 1286,
+        "synth": "clack",
+        "gain": -5
+      },
+      {
+        "frame": 1288,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 1290,
+        "synth": "clack",
+        "gain": -5
+      },
+      {
+        "frame": 1292,
+        "synth": "clack",
+        "gain": -7
+      },
+      {
+        "frame": 1294,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 1296,
+        "synth": "clack",
+        "gain": -7
+      },
+      {
+        "frame": 1298,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 1300,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 1302,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 1304,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 1306,
+        "synth": "clack",
+        "gain": -5
+      },
+      {
+        "frame": 1308,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 1310,
+        "synth": "clack",
+        "gain": -5
+      },
+      {
+        "frame": 1312,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 1314,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 1316,
+        "synth": "clack",
+        "gain": -5
+      },
+      {
+        "frame": 1318,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 1320,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 1322,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 1324,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 1326,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 1328,
+        "synth": "clack",
+        "gain": -5
+      },
+      {
+        "frame": 1331,
+        "synth": "clack",
+        "gain": 8
+      },
+      {
+        "frame": 1331,
+        "sound": "thud",
+        "gain": -4
+      },
+      {
+        "frame": 1344,
+        "synth": "swish",
+        "gain": -4
+      },
+      {
+        "frame": 1372,
+        "synth": "step",
+        "gain": -2
+      },
+      {
+        "frame": 1372,
+        "synth": "bounce",
+        "gain": -8
+      },
+      {
+        "frame": 1379,
+        "synth": "ping",
+        "gain": 0
+      },
+      {
+        "frame": 1409,
+        "synth": "step",
+        "gain": -5
+      },
+      {
+        "frame": 1411,
+        "synth": "step",
+        "gain": -5
+      },
+      {
+        "frame": 1413,
+        "synth": "step",
+        "gain": -5
+      },
+      {
+        "frame": 1416,
+        "synth": "step",
+        "gain": -5
+      },
+      {
+        "frame": 1418,
+        "synth": "step",
+        "gain": -5
+      },
+      {
+        "frame": 1420,
+        "synth": "step",
+        "gain": -5
+      },
+      {
+        "frame": 1422,
+        "synth": "step",
+        "gain": -5
+      },
+      {
+        "frame": 1424,
+        "sound": "slap",
+        "gain": -5
+      },
+      {
+        "frame": 1425,
+        "synth": "swish",
+        "gain": 0
+      },
+      {
+        "frame": 1430,
+        "sound": "quack",
+        "gain": -6
+      },
+      {
+        "frame": 1446,
+        "sound": "gong",
+        "gain": -2
+      },
+      {
+        "frame": 1451,
+        "sound": "clunk",
+        "gain": -13
+      },
+      {
+        "frame": 1455,
+        "sound": "clunk",
+        "gain": -14
+      },
+      {
+        "frame": 1459,
+        "sound": "clunk",
+        "gain": -15
+      },
+      {
+        "frame": 1462,
+        "sound": "clunk",
+        "gain": -16
+      },
+      {
+        "frame": 1463,
+        "synth": "clack",
+        "gain": -1
+      },
+      {
+        "frame": 1466,
+        "sound": "clunk",
+        "gain": -17
+      },
+      {
+        "frame": 1470,
+        "sound": "clunk",
+        "gain": -18
+      },
+      {
+        "frame": 1476,
+        "sound": "slap",
+        "gain": -8
+      },
+      {
+        "frame": 1482,
+        "synth": "clack",
+        "gain": -1
+      },
+      {
+        "frame": 1482,
+        "sound": "wobble",
+        "gain": -10
+      },
+      {
+        "frame": 1508,
+        "sound": "clunk",
+        "gain": -24
+      },
+      {
+        "frame": 1522,
+        "sound": "clunk",
+        "gain": -23
+      },
+      {
+        "frame": 1536,
+        "sound": "clunk",
+        "gain": -22
+      },
+      {
+        "frame": 1558,
+        "synth": "swish",
+        "gain": -8
+      },
+      {
+        "frame": 1583,
+        "sound": "quack",
+        "gain": -12
+      },
+      {
+        "frame": 1596,
+        "sound": "boots",
+        "gain": -7
+      },
+      {
+        "frame": 1634,
+        "sound": "pour",
+        "gain": -19
+      },
+      {
+        "frame": 1680,
+        "sound": "splashes",
+        "gain": -16
+      },
+      {
+        "frame": 1692,
+        "synth": "clack",
+        "gain": -5
+      },
+      {
+        "frame": 1695,
+        "synth": "clack",
+        "gain": -5
+      },
+      {
+        "frame": 1698,
+        "synth": "clack",
+        "gain": -5
+      },
+      {
+        "frame": 1701,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 1704,
+        "synth": "clack",
+        "gain": -5
+      },
+      {
+        "frame": 1707,
+        "synth": "clack",
+        "gain": -5
+      },
+      {
+        "frame": 1710,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 1713,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 1716,
+        "synth": "clack",
+        "gain": -5
+      },
+      {
+        "frame": 1719,
+        "synth": "clack",
+        "gain": -4
+      },
+      {
+        "frame": 1776,
+        "sound": "clunks",
+        "gain": -10
+      },
+      {
+        "frame": 1788,
+        "sound": "thud",
+        "gain": -6
+      },
+      {
+        "frame": 1920,
+        "synth": "step",
+        "gain": -4
+      },
+      {
+        "frame": 1998,
+        "sound": "clunk",
+        "gain": -20
+      },
+      {
+        "frame": 1998,
+        "sound": "ripple",
+        "gain": -13
+      },
+      {
+        "frame": 2129,
+        "sound": "plop",
+        "gain": -8
+      },
+      {
+        "frame": 2143,
+        "sound": "plip",
+        "gain": -18.333333333333332
+      },
+      {
+        "frame": 2149,
+        "sound": "plip",
+        "gain": -19.333333333333332
+      },
+      {
+        "frame": 2155,
+        "sound": "plip",
+        "gain": -20.333333333333332
+      },
+      {
+        "frame": 2158,
+        "sound": "boots",
+        "gain": -11
+      },
+      {
+        "frame": 2196,
+        "sound": "lift",
+        "gain": -16
+      },
+      {
+        "frame": 2206,
+        "synth": "clack",
+        "gain": -7
+      },
+      {
+        "frame": 2208,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 2210,
+        "synth": "clack",
+        "gain": -7
+      },
+      {
+        "frame": 2212,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 2214,
+        "synth": "clack",
+        "gain": -5
+      },
+      {
+        "frame": 2216,
+        "synth": "clack",
+        "gain": -5
+      },
+      {
+        "frame": 2218,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 2220,
+        "synth": "clack",
+        "gain": -5
+      },
+      {
+        "frame": 2222,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 2224,
+        "synth": "clack",
+        "gain": -5
+      },
+      {
+        "frame": 2226,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 2228,
+        "synth": "clack",
+        "gain": -5
+      },
+      {
+        "frame": 2230,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 2232,
+        "synth": "clack",
+        "gain": -5
+      },
+      {
+        "frame": 2234,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 2236,
+        "synth": "clack",
+        "gain": -5
+      },
+      {
+        "frame": 2238,
+        "synth": "clack",
+        "gain": -5
+      },
+      {
+        "frame": 2240,
+        "synth": "clack",
+        "gain": -7
+      },
+      {
+        "frame": 2242,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 2244,
+        "synth": "clack",
+        "gain": -5
+      },
+      {
+        "frame": 2246,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 2248,
+        "synth": "clack",
+        "gain": -5
+      },
+      {
+        "frame": 2250,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 2252,
+        "synth": "clack",
+        "gain": -6
+      },
+      {
+        "frame": 2254,
+        "synth": "clack",
+        "gain": -5
+      },
+      {
+        "frame": 2260,
+        "sound": "whoosh",
+        "gain": -6
+      },
+      {
+        "frame": 2302,
+        "sound": "spring",
+        "gain": -17
+      },
+      {
+        "frame": 2329,
+        "synth": "clack",
+        "gain": -1
+      },
+      {
+        "frame": 2369,
+        "synth": "bounce",
+        "gain": -4
+      },
+      {
+        "frame": 2374,
+        "synth": "bounce",
+        "gain": -7
+      },
+      {
+        "frame": 2380,
+        "synth": "bounce",
+        "gain": -10
+      },
+      {
+        "frame": 2385,
+        "synth": "bounce",
+        "gain": -13
+      },
+      {
+        "frame": 2408,
+        "synth": "rub",
+        "gain": 2
+      },
+      {
+        "frame": 2412,
+        "synth": "rub",
+        "gain": 0
+      },
+      {
+        "frame": 2425,
+        "sound": "clunk",
+        "gain": -11
+      }
+    ]
+  }
+}

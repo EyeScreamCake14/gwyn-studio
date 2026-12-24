@@ -1,3 +1,4 @@
+import { lensPass, lensQuality } from './lens.js'
 // Step 4 · World generation. A physically based Three.js world for the inked GWYN cast.
 // Everything is a function of the frame and fixed seeds, so direct seeks match sequential renders.
 // External files load only from assets/world and must be declared in the plan's world.assets.
@@ -11,7 +12,30 @@ import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js'
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js'
 import { CSM } from 'three/addons/csm/CSM.js'
 import { CSMShader } from 'three/addons/csm/CSMShader.js'
-import { T, V, adopt, cached, canvas, rand, clamp, mix, PI, TAU, floor, sin, cos, max, min } from './world.js'
+import {
+  T,
+  V,
+  adopt,
+  cached,
+  canvas,
+  texture,
+  rand,
+  clamp,
+  mix,
+  PI,
+  TAU,
+  floor,
+  sin,
+  cos,
+  max,
+  min,
+  look,
+  useLook,
+  toon,
+  painter,
+} from './world.js'
+import { drawToon } from './toonpost.js'
+import { TOON } from './worldplan.js'
 
 let renderer = null,
   size = [540, 960],
@@ -43,10 +67,11 @@ export function bindRenderer(r, w, h, quality = 'final', opt = {}) {
 
 // Render scale for photoreal films. Each output pixel averages a 2×2 block by default, which removes the
 // shimmer of fine texture and specular detail that multisampling alone leaves. Stylized films stay at 1.
+// Toon frames are flat colour and ink, so they stay at 1 unless world.post.supersample asks for more.
 export function supersampling(film, quality = 'final') {
   const w = film?.world
-  if (quality === 'draft' || w?.look !== 'photoreal') return 1
-  return w.post?.supersample ?? 2
+  if (quality === 'draft' || !['photoreal', 'toon'].includes(w?.look)) return 1
+  return w.post?.supersample ?? (w.look === 'toon' ? 1 : 2)
 }
 
 // Resolve a project path to the served file or to the data URL that pack.mjs embedded in the viewer.
@@ -62,6 +87,7 @@ function locate(path) {
 let tracer = null
 export async function preloadWorld(film) {
   plan = film
+  useLook(film.world?.look)
   // A variable path keeps the path tracer out of the offline viewer bundle.
   const lib = './pathtrace.js'
   if (still) tracer = await import(lib)
@@ -254,7 +280,19 @@ export function realWorld(opt = {}) {
   // Aerial perspective. Match the colour to the horizon in the reference photographs.
   const fog = { density: 0.0011, color: sunSpec.elevation < 8 ? '#d9b9a0' : '#b9c8d6', ...w.fog, ...opt.fog }
   if (fog.density > 0) scene.fog = new T.FogExp2(fog.color, fog.density)
+  // Toon materials take no image-based light, so a sky-and-ground fill stands in for it in the shade.
+  const toonLook = look === 'toon'
+  if (toonLook) {
+    const fill = new T.HemisphereLight(
+      fog.color,
+      '#8a7358',
+      TOON_FILL * scene.environmentIntensity * (opt.fill ?? w.toon?.fill ?? TOON.fill),
+    )
+    fill.name = 'toon fill'
+    scene.add(fill)
+  }
   scene.userData.photoreal = {
+    toon: toonLook,
     exposure: opt.exposure ?? w.exposure ?? 1,
     toneMapping: opt.toneMapping ?? w.toneMapping ?? 'neutral',
     post,
@@ -414,12 +452,32 @@ class WorldAO extends GTAOPass {
   }
 }
 
+function disposeComposition() {
+  if (!pipe) return
+  // Undo cutout settings if the same scene or a shared material is used without a lens.
+  for (const [material, saved] of pipe.cutouts) {
+    material.depthWrite = saved.depthWrite
+    material.alphaTest = saved.alphaTest
+    material.needsUpdate = true
+  }
+  pipe.composer.passes.forEach((p) => p.dispose?.())
+  pipe.composer.dispose()
+  pipe = null
+}
+
 // Draw one frame. Stylized scenes keep the original direct render.
-export function present(scene, cam, f) {
+export function present(scene, cam, f, dof) {
   const cfg = scene.userData.photoreal
+  if (pipe?.lens && !dof) disposeComposition()
+  if (look === 'toon') return presentToon(scene, cam, f, cfg)
+  if (still)
+    scene.traverse((o) => {
+      if (o.userData.rasterEffect) throw Error(o.userData.rasterEffect + ' requires raster rendering')
+    })
   if (!cfg) {
     renderer.toneMapping = T.NoToneMapping
     renderer.shadowMap.enabled = false
+    if (dof) return compose(scene, cam, {}, dof, f)
     return renderer.render(scene, cam)
   }
   renderer.toneMapping = tones[cfg.toneMapping] ?? T.NeutralToneMapping
@@ -428,35 +486,161 @@ export function present(scene, cam, f) {
   for (const fn of cfg.ticks) fn(f)
   if (still) return pathTrace(scene, cam, cfg)
   if (cfg.csm) cascade(scene, cam, cfg)
-  if (!cfg.post) return renderer.render(scene, cam)
-  if (pipe?.scene !== scene) {
-    if (pipe) {
-      pipe.composer.passes.forEach((p) => p.dispose?.())
-      pipe.composer.dispose()
-    }
+  if (!cfg.post && !dof) return renderer.render(scene, cam)
+  return compose(scene, cam, cfg.post || {}, dof, f)
+}
+function compose(scene, cam, post, dof, frame) {
+  const quality = lensQuality(dof)
+  if (pipe?.scene !== scene || pipe.cam !== cam || pipe.quality !== quality) {
+    disposeComposition()
+    const cutouts = new Map()
     const [w, h] = size,
       // Supersampling already smooths edges, so multisampling is only used at 1×.
-      target = new T.WebGLRenderTarget(w, h, { type: T.HalfFloatType, samples: draft || ss > 1 ? 0 : 4 }),
+      target = new T.WebGLRenderTarget(w, h, {
+        type: T.HalfFloatType,
+        samples: dof || draft || ss > 1 ? 0 : 4,
+      }),
       composer = new EffectComposer(renderer, target)
     composer.setPixelRatio(1)
     composer.setSize(w, h)
     composer.addPass(new RenderPass(scene, cam))
-    if (cfg.post.ao && !draft) {
+    let lens
+    if (dof) {
+      for (const buffer of [composer.readBuffer, composer.writeBuffer])
+        buffer.depthTexture = new T.DepthTexture(w, h)
+      lens = lensPass(cam, w, h, dof)
+      composer.addPass(lens)
+    }
+    if (post.ao && !draft) {
       const ao = new WorldAO(scene, cam, w, h)
-      ao.blendIntensity = cfg.post.ao
+      ao.blendIntensity = post.ao
       ao.updateGtaoMaterial({
-        radius: cfg.post.aoRadius ?? 0.6,
+        radius: post.aoRadius ?? 0.6,
         distanceFallOff: 1,
         thickness: 1,
         samples: 12,
       })
       composer.addPass(ao)
     }
-    if (cfg.post.bloom) composer.addPass(new UnrealBloomPass(new T.Vector2(w, h), cfg.post.bloom, 0.4, 0.92))
+    if (post.bloom) composer.addPass(new UnrealBloomPass(new T.Vector2(w, h), post.bloom, 0.4, 0.92))
     composer.addPass(new OutputPass())
-    pipe = { scene, composer }
+    pipe = { scene, cam, composer, lens, quality, cutouts }
+  }
+  // Re-evaluate after every shot update and world tick, including fractional shutter samples.
+  if (pipe.lens) {
+    pipe.lens.setLens(dof, scene, frame)
+    // A shot tick may swap performer material or add a new card mid-shot.
+    const { cutouts } = pipe
+    scene.traverse((o) => {
+      if (!o.userData.inked && !o.userData.performer) return
+      for (const m of Array.isArray(o.material) ? o.material : [o.material]) {
+        if (!m || cutouts.has(m)) continue
+        cutouts.set(m, { depthWrite: m.depthWrite, alphaTest: m.alphaTest })
+        m.depthWrite = true
+        m.alphaTest = 0.5
+        m.needsUpdate = true
+      }
+    })
   }
   pipe.composer.render()
+}
+
+// ---------- Toon look ----------
+
+// Fill light in the toon shade, as a multiple of world.environment. world.toon.fill scales it.
+const TOON_FILL = 2.4
+// Toon frames render straight to the canvas: every lit material through its toon twin, then the ink lines,
+// then the cast (src/toonpost.js). Ambient occlusion, bloom and depth of field are left out.
+// The cast and the 2D ink layer are never outlined.
+function presentToon(scene, cam, f, cfg) {
+  if (still)
+    throw Error('Path traced stills are for photoreal worlds. Render toon frames with npm run render.')
+  renderer.toneMapping = cfg ? (tones[cfg.toneMapping] ?? T.NeutralToneMapping) : T.NoToneMapping
+  renderer.toneMappingExposure = cfg?.exposure ?? 1
+  renderer.shadowMap.enabled = !!cfg
+  if (cfg) for (const fn of cfg.ticks) fn(f)
+  const swapped = []
+  scene.traverse((o) => {
+    if (!o.isMesh) return
+    const m = Array.isArray(o.material) ? o.material.map(toonTwin) : toonTwin(o.material)
+    if (m === o.material) return
+    swapped.push([o, o.material])
+    o.material = m
+  })
+  try {
+    if (cfg?.csm) cascade(scene, cam, cfg)
+    renderer.setRenderTarget(null)
+    drawToon(renderer, scene, cam, plan?.world?.toon)
+  } finally {
+    for (const [o, m] of swapped) o.material = m
+  }
+}
+
+// The toon twin of a lit material: the same colour, maps, glow and blending in cel bands from the one shared
+// ramp. A shot keeps changing its own material; the twin copies it before every frame and only for the draw.
+// Normal, roughness and metal maps are dropped, so the light bands carry the form. Glass becomes see-through.
+const twins = new WeakMap(),
+  COPY = `map emissiveMap alphaMap alphaTest side vertexColors fog visible blending depthTest depthWrite
+    colorWrite toneMapped polygonOffset polygonOffsetFactor polygonOffsetUnits`.split(/\s+/)
+export function toonTwin(m) {
+  if (
+    !m ||
+    m.isMeshToonMaterial ||
+    !(m.isMeshStandardMaterial || m.isMeshLambertMaterial || m.isMeshPhongMaterial)
+  )
+    return m
+  let t = twins.get(m)
+  if (!t) {
+    t = toon(m.color.clone())
+    if (hooks.has(m)) hooks.get(m).forEach((h) => hook(t, h.key, h.fn))
+    m.addEventListener('dispose', () => t.dispose())
+    twins.set(m, t)
+  }
+  const glass = m.transmission > 0
+  t.color.copy(m.color)
+  t.emissive.copy(m.emissive)
+  t.emissiveIntensity = m.emissiveIntensity
+  for (const k of COPY) t[k] = m[k]
+  t.transparent = m.transparent || glass
+  t.opacity = glass ? min(m.opacity, 0.35) : m.opacity
+  t.userData.outlineParameters = m.userData.outlineParameters
+  const sig = [
+    t.map?.id,
+    t.emissiveMap?.id,
+    t.alphaMap?.id,
+    t.vertexColors,
+    t.transparent,
+    t.alphaTest > 0,
+    t.side,
+    t.fog,
+  ].join()
+  if (t.userData.sig !== sig) {
+    t.userData.sig = sig
+    t.needsUpdate = true
+  }
+  return t
+}
+
+// Toon surfaces are painted, not measured: a seeded brush texture in the preset's palette, lifted to the
+// brighter, cleaner colour of a painted set. opt.seed changes the strokes, never the palette.
+export function painted(kind = 'soil', opt = {}) {
+  const p = { ...presets[kind], ...opt }
+  if (!p.colors) throw Error('Unknown surface ' + kind)
+  return cached('toon:' + JSON.stringify([kind, opt]), () => {
+    const hsl = {},
+      colors = p.colors.map((c) => {
+        const k = new T.Color(c)
+        k.getHSL(hsl, T.SRGBColorSpace)
+        return (
+          '#' +
+          k.setHSL(hsl.h, min(1, hsl.s + 0.12), min(0.85, hsl.l + 0.14), T.SRGBColorSpace).getHexString()
+        )
+      }),
+      n = p.size ?? 512,
+      map = texture(n, n, painter(colors, p.seed ?? 1, p.stretch ?? 1))
+    map.anisotropy = min(8, renderer?.capabilities.getMaxAnisotropy() ?? 1)
+    return { map, metalness: 0 }
+  })
 }
 
 // The first paint of a still starts the trace (window.stillJob). Once it resolves, film.js paints the frame
@@ -475,7 +659,12 @@ function cascade(scene, cam, cfg) {
   scene.traverse((o) => {
     if (!o.isMesh) return
     for (const m of [o.material].flat())
-      if (m?.isMeshStandardMaterial || m?.isMeshLambertMaterial || m?.isMeshPhongMaterial)
+      if (
+        m?.isMeshStandardMaterial ||
+        m?.isMeshLambertMaterial ||
+        m?.isMeshPhongMaterial ||
+        (cfg.toon && m?.isMeshToonMaterial)
+      )
         if (!cfg.lit.has(m)) {
           cfg.lit.add(m)
           csm.setupMaterial(m)
@@ -661,7 +850,7 @@ export function surface(source, opt = {}) {
       metalnessMap: arm,
       metalness: arm ? 1 : 0,
     }
-  } else maps = procedural(source, opt.procedural)
+  } else maps = look === 'toon' ? painted(source, opt.procedural) : procedural(source, opt.procedural)
   const m = new T.MeshStandardMaterial({ roughness: 1, ...opt.material })
   for (const [k, v] of Object.entries(maps)) {
     if (!v?.isTexture) {

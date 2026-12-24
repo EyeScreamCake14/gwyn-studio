@@ -37,10 +37,12 @@ const toonPlan = (toon) => ({
 })
 
 test('toon is an opt-in look with the photoreal record, its own settings and a plan line', () => {
-  assert.deepEqual(LOOKS, ['photoreal', 'stylized', 'toon'])
+  assert.deepEqual(LOOKS, ['photoreal', 'stylized', 'toon', 'ricks'])
   assert.equal(checkWorld(demo).look, 'photoreal')
   assert.equal(checkWorld(toonPlan()).look, 'toon')
   assert.equal(checkWorld(toonPlan({ outline: 0, ink: '#112233', fill: 1.5 })).toon.fill, 1.5)
+  assert.equal(checkWorld({ world: { look: 'ricks' } }).look, 'ricks')
+  assert.deepEqual(worldSummary({ look: 'ricks' }), ['## World', 'Look · Ricks'])
   assert.equal(checkWorld({ world: { look: 'stylized' } }).look, 'stylized')
   const lines = worldSummary(checkWorld(toonPlan()))
   assert.equal(lines[1], 'Look · toon · ' + demo.world.place + ' · ' + demo.world.period)

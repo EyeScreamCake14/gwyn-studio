@@ -9,7 +9,9 @@
     "viewer": "node pack.mjs",
     "check": "node check.mjs && node --test *.test.mjs",
     "demo": "node demo.mjs",
-    "encode": "node encode.mjs"
+    "encode": "node encode.mjs",
+    "captions": "node captions.mjs",
+    "mix": "node mix.mjs"
   },
   "dependencies": {
     "puppeteer-core": "^24.24.1",

@@ -94,11 +94,18 @@ function checkFunny(funny, duration, where) {
   }
 }
 
-export function newBoard(duration = perStory, focus = 'japan', format = 'standard') {
+// type is the story type from Step 1: standard (Photorealistic), funny (Funny Clyde) or ricks (Ricks).
+// Ricks is saved as look and Funny Clyde as format, so boards from before 3.7.0 read as Photorealistic.
+export function newBoard(duration = perStory, focus = 'japan', type = 'standard') {
   const adaptive = duration === perStory
   if (!adaptive) durationCheck(duration)
   checkFocus(focus)
-  checkFormat(format, 'Board')
+  requireThat(
+    type === 'standard' || type === 'funny' || type === 'ricks',
+    'Board format must be standard or funny, or the story type ricks',
+  )
+  const look = type === 'ricks' ? 'ricks' : undefined
+  const format = look ? 'standard' : type
   const japan = focus === 'japan'
   const funny = format === 'funny'
   const ideas = Array.from({ length: 10 }, (_, i) => {
@@ -123,7 +130,8 @@ export function newBoard(duration = perStory, focus = 'japan', format = 'standar
       title: '',
       kind: 'explanation',
       ...(adaptive ? { duration: null, timingReason: '' } : {}),
-      ...(japan ? { japan: { scope: '', period: '' }, recommendation: '' } : {}),
+      ...(japan ? { japan: { scope: '', period: '' } } : {}),
+      ...(japan || look ? { recommendation: '' } : {}),
       opening: '',
       mystery: '',
       beats: labels.map((_, j) => ({ start: cuts[j], end: cuts[j + 1], action: '' })),
@@ -145,15 +153,16 @@ export function newBoard(duration = perStory, focus = 'japan', format = 'standar
       sources: japan ? [source(), source()] : [source()],
     }
   })
-  return { focus, ...(funny ? { format } : {}), duration, top: [], ideas }
+  return { ...(look ? { look } : {}), focus, ...(funny ? { format } : {}), duration, top: [], ideas }
 }
 
 export function checkBoard(board) {
   // Saved boards from before 3.6.1 have no focus field.
-  const { duration: shared, top, ideas, focus = 'general' } = board ?? {}
+  const { duration: shared, top, ideas, focus = 'general', look } = board ?? {}
   const adaptive = shared === perStory
   if (!adaptive) durationCheck(shared)
   checkFocus(focus)
+  requireThat(look === undefined || look === 'ricks', 'Board look must be ricks, or left out for photorealistic')
   checkFormat(board.format === undefined ? 'standard' : board.format, 'Board')
   const japan = focus === 'japan'
   requireThat(Array.isArray(ideas) && ideas.length === 10, 'Supply exactly 10 ideas')
@@ -209,6 +218,7 @@ export function checkBoard(board) {
     requireThat(last === duration, where + 'payoff must end at ' + duration + ' seconds')
     const format = formatOf(board, idea)
     checkFormat(format, 'Idea ' + id)
+    requireThat(!look || format === 'standard', 'Idea ' + id + ' is on a Ricks board, which is already comic. Leave out Funny Clyde')
     if (format === 'funny') checkFunny(idea.funny, duration, where)
     requireThat(Array.isArray(sources) && sources.length > 0, where + 'needs supporting sources')
     if (japan)
@@ -245,7 +255,7 @@ export function checkBoard(board) {
     Array.isArray(top) && top.length === 3 && new Set(top).size === 3 && top.every((id) => ids.has(id)),
     'Rank three different idea IDs in top, strongest first',
   )
-  if (japan) {
+  if (japan || look) {
     for (const id of top)
       text(ideas.find((row) => row.id === id).recommendation, 'Idea ' + id + ' recommendation')
   }
@@ -263,13 +273,14 @@ const md = (s) =>
     .replaceAll('>', '&gt;')
 
 export function renderBoard(input) {
-  const { duration, top, ideas, focus } = checkBoard(input)
+  const { duration, top, ideas, focus, look } = checkBoard(input)
   const japan = focus === 'japan'
+  const ricks = look === 'ricks'
   const adaptive = duration === perStory
   const runtime = (row) => (adaptive ? ' · ' + stamp(row.duration) : '')
   const funny = (row) => formatOf(input, row) === 'funny'
   const lines = [
-    (japan ? '# CLYDE · Ten facts about Japan' : '# CLYDE · Ten factual stories') +
+    (ricks ? '# CLYDE · Ten Ricks stories' : japan ? '# CLYDE · Ten facts about Japan' : '# CLYDE · Ten factual stories') +
       (input.format === 'funny' ? ' · Funny Clyde' : ''),
     '',
     adaptive
@@ -293,7 +304,7 @@ export function renderBoard(input) {
         id +
         ')' +
         runtime(row) +
-        (japan ? ' — ' + md(recommendation) : ''),
+        (japan || ricks ? ' — ' + md(recommendation) : ''),
     )
   }
   for (const row of [...ideas].sort((a, b) => a.id - b.id)) {
@@ -303,7 +314,10 @@ export function renderBoard(input) {
       '',
       '## ' + row.id + '. [' + md(row.title) + '](<' + new URL(row.sources[0].url).href + '>)' + runtime(row),
       '',
-      '*' + types[row.kind] + (funny(row) ? ' · Funny Clyde' : '') + '*',
+      '*' +
+        (ricks && row.kind === 'explanation' ? 'Comic fable around a true idea' : types[row.kind]) +
+        (funny(row) ? ' · Funny Clyde' : '') +
+        '*',
       '',
       ...(adaptive ? ['**Why this length**  ' + md(row.timingReason), ''] : []),
       ...(japan ? ['**Scope**  ' + md(row.japan.scope) + ' · ' + md(row.japan.period), ''] : []),
@@ -363,7 +377,7 @@ export function renderBoard(input) {
 }
 
 export function selectIdea(input, id) {
-  const { duration: shared, ideas } = checkBoard(input)
+  const { duration: shared, ideas, look } = checkBoard(input)
   const row = ideas.find((item) => item.id === id)
   requireThat(row, 'Choose a listed integer ID 1–10')
   const duration = shared === perStory ? row.duration : shared
@@ -392,6 +406,7 @@ export function selectIdea(input, id) {
     status:
       'Provisional. Recheck the evidence, write the narration and retime every cue to the approved take.',
     id,
+    ...(look ? { look } : {}),
     ...(shared === perStory ? { duration, timingReason: row.timingReason } : {}),
     ...(input.focus === 'japan' ? { focus: 'japan', japan: { ...row.japan } } : {}),
     // The comic plan travels in direction.json for the script, outside the proof and the timing.
@@ -438,7 +453,7 @@ export function selectIdea(input, id) {
         : []),
     ],
     performance: {
-      narrator: 'Joel',
+      narrator: look === 'ricks' ? 'One exaggerated storyteller who also plays the characters' : 'Joel',
       perspective: 'third person',
       characterVoices: [],
       beats: beatNames.map((shot, j) => ({ shot, direction: delivery[j], line: '' })),
@@ -470,11 +485,12 @@ export function selectIdea(input, id) {
 
 export function runFacts([op, file, ...args], log = console.log) {
   const usage =
-    'Use facts.mjs init FILE [SECONDS] [--general] [--funny] | check FILE | board FILE OUTPUT.md | select FILE ID OUTPUT.json'
-  // Each init flag may follow the seconds once, in either order.
+    'Use facts.mjs init FILE [SECONDS] [--general] [--funny] | init FILE [SECONDS] --ricks | check FILE | board FILE OUTPUT.md | select FILE ID OUTPUT.json'
+  // Each init flag may follow the seconds once, in any order. --ricks stands alone: a Ricks board is general and not Funny Clyde.
   const flags = new Set()
-  while (op === 'init' && ['--general', '--funny'].includes(args.at(-1)) && !flags.has(args.at(-1)))
+  while (op === 'init' && ['--general', '--funny', '--ricks'].includes(args.at(-1)) && !flags.has(args.at(-1)))
     flags.add(args.pop())
+  requireThat(!flags.has('--ricks') || flags.size === 1, usage)
   requireThat(
     file &&
       !file.startsWith('--') &&
@@ -496,8 +512,8 @@ export function runFacts([op, file, ...args], log = console.log) {
       file,
       newBoard(
         args.length ? Number(args[0]) : undefined,
-        flags.has('--general') ? 'general' : 'japan',
-        flags.has('--funny') ? 'funny' : 'standard',
+        flags.has('--general') || flags.has('--ricks') ? 'general' : 'japan',
+        flags.has('--ricks') ? 'ricks' : flags.has('--funny') ? 'funny' : 'standard',
       ),
     )
   const board = JSON.parse(readFileSync(file, 'utf8'))

@@ -1,12 +1,30 @@
 # CLYDE release history
 
-## 3.7.0 · 24 December 2026 · Funny Clyde, a comic story format for Step 1
+## 3.8.0 · 24 December 2026 · Three story types: Photorealistic, Ricks and Funny Clyde
+
+Two lines grew from 3.6.3 at the same time and both reached a "3.7.0". The line on `main` added the Ricks story type, with its own 3.6.4 and 3.7.0. The working line added the shadow and cast fixes of 3.6.4 to 3.6.7 and the Funny Clyde format in its own 3.7.0. The user asked for Funny Clyde to sit beside Ricks, so 3.8.0 joins the two and makes Funny Clyde the third story type. Both lines' entries follow, each marked with its line.
+
+Step 1 now asks which of three story types to create, **Photorealistic**, **Ricks** or **Funny Clyde**, and waits for the answer. Funny Clyde researches, times and sources its ideas as Photorealistic does, starts its board with `facts.mjs init pitches.json --funny` and designs each pitch in the [Funny Clyde format](references/funny-clyde.md). Its films build their world as Photorealistic films do. A story where anyone was killed or injured stays a standard pitch on a Funny Clyde board and is made as a Photorealistic film. SKILL.md, `agents/openai.yaml`, `factual-shorts.md`, `facts-cli.md`, `funny-clyde.md`, `ricks.md`, `three.md` and `world.md` now name three story types.
+
+One board helper serves all three. The third argument of `newBoard` names the story type: `standard`, `funny` or `ricks`. A Ricks board is saved with `"look":"ricks"` and a Funny Clyde board with `"format":"funny"`, so boards from before either line still read as Photorealistic. `init` accepts `--general`, `--funny` and `--ricks`, each once, after any seconds. `--ricks` stands alone, because a Ricks board is general and already comic. `check` refuses a Funny Clyde pitch on a Ricks board.
+
+Both 3.6.4 entries fixed the same mismatch between the Node and Python hand-evidence fingerprints. This release keeps the working line's `hand_review.py`, which hashes the same files in the same order as `main`'s, and keeps both lines' tests.
+
+A new test file, `types.test.mjs`, has four tests: each story type's init flag and the refused flag combinations, the story type in `newBoard`'s third argument, Funny Clyde refused on a Ricks board or pitch, and each selection carrying only its own type. They fail on both earlier 3.7.0 helpers. The Ricks line's Step 1 test now expects three story types.
+
+Checks run on the merged release:
+- The skill suite: 98 of 98.
+- The saved board `projects/japan-train-facts/pitches.json` gives byte-identical `check`, `board` and `select` output for all ten IDs from this release and from both earlier 3.7.0 helpers, and `select 2` still matches the saved story 2 `selection.json`.
+- Fresh projects pass their checks: portrait (208 of 208), Ricks sample (218 of 218), Ricks worked example (222 of 222) and classic `init-examples` (27 of 27).
+- Story 2 as a Funny Clyde pitch checks, selects and opens a photoreal project whose `direction.json` carries the comic plan. `init --ricks --funny` stops with the usage message.
+
+## 3.7.0 (Funny Clyde line) · 24 December 2026 · Funny Clyde, a comic story format for Step 1
 
 Step 1 had one way to design a story. The user asked for a second format, Funny Clyde, built from what worked in story 2, "The Subway on the Third Floor". That film is funny and still factual: it opens on a true question that sounds absurd, makes one wrong guess that claims nothing ("Since when do subways take the stairs?"), and has one onlooker act out most facts on their words; where he is off screen a prop gag carries the fact (map glow and rivers, flip counter, sliding dot). It ends on a literally true pun that echoes an earlier line, then a deadpan button that restates the cause, and the cut loops back to frame 0. About 88% of its 54.47 s carries a fact, and its one claim-free joke lasts 2.33 s. Its pitch on the standard board had the premise and a stick figure counting floors, but not the wrong guess, the gags, the pun or the button.
 
 The new [Funny Clyde guide](references/funny-clyde.md) sets out the format, measured from story 2. It covers when to use it, how to re-design an existing idea while keeping its number, kind, scope, period and sources, and a beat template with story 2's seconds and runtime shares. It lists the gags with the facts they carry, targets for a new design, the fact rules for jokes, where the onlooker may stand and the comic fields of a pitch. It also covers ranking, the hand-off to the script and tagged narration, and notes for later steps. Its sombre rule: keep a story standard if anyone was killed or injured in it or in the event that caused it or that it is part of (an earthquake, tsunami, storm, sinking, fire, crash or war), even when the featured train and its passengers were unharmed. SKILL.md Step 1, `facts-cli.md`, `factual-shorts.md`, `tagged-narration.md` and `japan-facts.md` link to it.
 
-The board helper's support is opt-in. `facts.mjs init FILE [SECONDS] [--general] [--funny]` writes a board with `"format":"funny"` and a blank `funny` record on every pitch. Flags follow the seconds, once each, in either order. `init` refuses a FILE that starts with `--`, so a flag given without a file name no longer writes a board to a file named after the flag, as 3.6.7 did with `init --general`. A pitch's own `format` overrides the board's. For every pitch whose format is funny, `check` requires `funny.wrongGuess`, `clue`, `gesture`, `lastLine` and `loop` as specific text. It also requires at least three `funny.gags`, each with a whole-second `at` inside the runtime, a `gag` and the `fact` it carries. Any other format value is refused. `check` reports how many pitches use the format, and `board` shows the comic fields under each funny pitch with a "Funny Clyde" label. `select` copies `format` and a deep copy of `funny` into the selection, and so into `direction.json`. They stay out of `evidence`, `performance` and `timing`. The selection also adds a Funny Clyde line to `recheck`.
+The board helper's support is opt-in. `facts.mjs init FILE [SECONDS] [--general] [--funny]` writes a board with `"format":"funny"` and a blank `funny` record on every pitch. Flags follow the seconds, once each, in either order. Every command (`init`, `check`, `board` and `select`) now refuses a FILE that starts with `--`, so a flag given without a file name no longer writes a board to a file named after the flag, as 3.6.7 did with `init --general`. A pitch's own `format` overrides the board's. For every pitch whose format is funny, `check` requires `funny.wrongGuess`, `clue`, `gesture`, `lastLine` and `loop` as specific text. It also requires at least three `funny.gags`, each with a whole-second `at` inside the runtime, a `gag` and the `fact` it carries. Any other format value is refused. `check` reports how many pitches use the format, and `board` shows the comic fields under each funny pitch with a "Funny Clyde" label. `select` copies `format` and a deep copy of `funny` into the selection, and so into `direction.json`. They stay out of `evidence`, `performance` and `timing`. The selection also adds a Funny Clyde line to `recheck`.
 
 A new test file, `funny.test.mjs`, has eight tests. They cover the template and init flags, a flag given in place of FILE, the required comic fields, board and pitch formats, invalid format values, the rendered board, the selection through `three.mjs init`, and a select whose comic record has nested extra keys. All eight failed on 3.6.7, which ignored the third `newBoard` argument and the `format` and `funny` keys, refused `init FILE --funny`, and wrote `init --funny` to a file named `--funny`. All eight pass on 3.7.0. The funny pitch in the fixture is story 2 re-expressed in the format, with its four public source pages (`scripts/funny-clyde.fixture.json`). The other nine rows are invented.
 
@@ -20,6 +38,14 @@ Checks run on the staged release:
 - Five rounds of independent review checked the guide against story 2's word frames, shot code, captions, mix and delivered frames, ran a dry re-design of another board idea from the guide alone, and fixed what they confirmed.
 
 Boards, selections and projects without `format` behave exactly as before. A funny board checked with an older helper passes without its comic fields being checked, so use 3.7.0 or later for Funny Clyde. The format does not choose a look. Story 2's cartoon look remains project code.
+
+## 3.7.0 (Ricks line, on main) · 24 December 2026 · Two story types
+
+Step 1 now asks which story type to create, **Photorealistic** or **Ricks**, and waits for the answer. Photorealistic is the original Clyde, unchanged. Ricks is new. It tells comic storybook fables on a painted 3D bridge with a recurring cast, crowds, ducks and a set of reusable jokes, acting moves and camera moves. See [the Ricks guide](references/ricks.md).
+
+Figure proportions, lens and lighting were studied from a video by the Ricks Clips channel. The set, cast, costumes, props, colours, stories and code are this project's own. Ricks is this project's name for the style and is not affiliated with the channel.
+
+`facts.mjs init FILE --ricks` starts a board of ten Ricks stories, and the selection opens the matching starter. `three.mjs init DIR --ricks` creates a three-second sample. `three.mjs init DIR --ricks-film` creates the complete worked example without its voice recording. The base starter gained the `ricks` world look and one hook that lets a Ricks scene draw itself. Photorealistic sample frames are identical before and after the change.
 
 ## 3.6.7 · 24 December 2026 · Steady cascaded shadows for slow zoom holds
 
@@ -73,7 +99,7 @@ Checks run on the staged release:
 
 Films without cascaded shadows render exactly as before. Projects made from earlier releases can copy the `cascade()` function from the new `src/photoreal.js`.
 
-## 3.6.4 · 22 December 2026 · Hand evidence in films with a Step 4 world
+## 3.6.4 (working line) · 22 December 2026 · Hand evidence in films with a Step 4 world
 
 `verify.py` could not verify any film whose project has a Step 4 world. `hand-pass.mjs` signs the plan, the renderer, the shot code and every file under `assets/world`. `hand_review.py` signed the same files except the world, so the two signatures never matched when `assets/world` held files. Every verification then stopped with "Failed or stale hand evidence. Run full preflight again", even straight after a full preflight. Running the preflight again could not fix it. Found while verifying the Takanawa film, whose world holds 23 licensed assets.
 
@@ -86,6 +112,10 @@ Checks run on the staged release:
 - A classic `init-examples` project: 27 of 27.
 
 No rendering, timing, caption, mix or encoding code changed. Projects made from 3.6.3 can copy the new `hand_review.py` into place.
+
+## 3.6.4 (line on main) · 22 December 2026 · Photoreal projects pass verification
+
+`verify.py` rejected every project with an `assets/world` folder as having stale hand evidence, even straight after a complete preflight. The Node hand pass fingerprints the world assets and the Python verifier did not, so the two fingerprints never matched. `hand_review.py` now hashes the same files in the same order. `signature.test.mjs` compares both fingerprints with and without nested world assets. The same fix is in GWYN 3.4.
 
 ## 3.6.3 · 21 December 2026 · Story length in Step 1
 
@@ -153,7 +183,6 @@ All new production controls are opt-in. Existing projects keep their own rendere
 ### Checks
 
 The skill suite grew from 61 to 63 tests, the classic starter stayed at 25 and the Three.js suite grew from 121 to 135. All 223 passed, including originality. In separate disposable copies, each of 15 feature mutations triggered a test failure.
-
 
 At 360 × 640 final quality, 373 JPEGs were byte-identical to 3.4. The four 90-frame fixtures cover photoreal, stylized, toon and combined legacy options. The other 13 frames exercise the factual caption branch using the fallback proof fixture. All five plans, subtitle files and AAC files matched. A 90-frame demo encode passed decoded checks with zero flags.
 
