@@ -1,5 +1,13 @@
 # CLYDE release history
 
+## 3.7.0 · 24 December 2026 · Two story types
+
+Step 1 now asks which story type to create, **Photorealistic** or **Ricks**, and waits for the answer. Photorealistic is the original Clyde, unchanged. Ricks is new. It tells comic storybook fables on a painted 3D bridge with a recurring cast, crowds, ducks and a set of reusable jokes, acting moves and camera moves. See [the Ricks guide](references/ricks.md).
+
+Figure proportions, lens and lighting were studied from a video by the Ricks Clips channel. The set, cast, costumes, props, colours, stories and code are this project's own. Ricks is this project's name for the style and is not affiliated with the channel.
+
+`facts.mjs init FILE --ricks` starts a board of ten Ricks stories, and the selection opens the matching starter. `three.mjs init DIR --ricks` creates a three-second sample. `three.mjs init DIR --ricks-film` creates the complete worked example without its voice recording. The base starter gained the `ricks` world look and one hook that lets a Ricks scene draw itself. Photorealistic sample frames are identical before and after the change.
+
 ## 3.6.4 · 22 December 2026 · Photoreal projects pass verification
 
 `verify.py` rejected every project with an `assets/world` folder as having stale hand evidence, even straight after a complete preflight. The Node hand pass fingerprints the world assets and the Python verifier did not, so the two fingerprints never matched. `hand_review.py` now hashes the same files in the same order. `signature.test.mjs` compares both fingerprints with and without nested world assets. The same fix is in GWYN 3.4.

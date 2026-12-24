@@ -6,7 +6,9 @@ Before modeling, read [real maps and models](real-world.md). Put sourced maps, c
 
 ## The look to carry forward
 
-New films are photoreal. Build the world in [Step 4](world.md) before shot design: a real sky and sun, physically based surfaces, scanned models, real shadows and aerial haze, with the inked cast grounded by `inked()`. Use the [Ricks Clips study](ricksclips-measured.md) for staging and readability. Hold the camera while a viewer compares two details. Let the next move reveal the result. A low view along a strong edge, a textured foreground, cooler atmospheric distance, a clear contact shadow and a bright costume accent keep the image legible on a phone. Light on metal, a moving silhouette in the distance or a changing shadow should explain something about the action. Use close details, scale reveals and two-person reactions. Keep the first frame active. End on a readable consequence and reaction.
+Photorealistic films build the world in [Step 4](world.md) before shot design: a real sky and sun, physically based surfaces, scanned models, real shadows and aerial haze, with the inked cast grounded by `inked()`. Use the [Ricks Clips study](ricksclips-measured.md) for staging and readability. Hold the camera while a viewer compares two details. Let the next move reveal the result. A low view along a strong edge, a textured foreground, cooler atmospheric distance, a clear contact shadow and a bright costume accent keep the image legible on a phone. Light on metal, a moving silhouette in the distance or a changing shadow should explain something about the action. Use close details, scale reveals and two-person reactions. Keep the first frame active. End on a readable consequence and reaction.
+
+[Ricks films](ricks.md) keep their own look, cast and camera rules. The tools below work for both types.
 
 The stylized look (painted sky, Lambert materials, halos and blob shadows from `world()`) remains available when the user asks for it, and existing episodes keep it. A painted cel look with ink lines is available on request with `world.look: "toon"` (see [the toon look](world.md#toon-look)). Photoreal stays the default.
 

@@ -1,5 +1,5 @@
 // Step 4 · World generation record. Pure checks shared by check.mjs, the tests and the skill helper.
-export const LOOKS = ['photoreal', 'stylized', 'toon'],
+export const LOOKS = ['photoreal', 'stylized', 'toon', 'ricks'],
   KINDS = {
     hdri: ['environment'],
     surface: ['color'],
@@ -33,7 +33,7 @@ export function checkWorld(plan) {
     text = (x) => typeof x === 'string' && x.trim().length > 0,
     num = (x, a, b) => typeof x === 'number' && Number.isFinite(x) && x >= a && x <= b
   ok(w && typeof w === 'object' && !Array.isArray(w), 'expected an object')
-  ok(LOOKS.includes(w.look), 'look must be photoreal, stylized or toon')
+  ok(LOOKS.includes(w.look), 'look must be photoreal, stylized, toon or ricks')
   // Toon settings are checked before the stylized return, so no other look can carry them.
   if (w.toon !== undefined) {
     const k = w.toon
@@ -44,7 +44,7 @@ export function checkWorld(plan) {
     if (k.ink !== undefined) ok(/^#[0-9a-f]{6}$/i.test(k.ink), 'toon.ink is a colour like #20192a')
     if (k.fill !== undefined) ok(num(k.fill, 0, 4), 'toon.fill scales the shade light (0–4)')
   }
-  if (w.look === 'stylized') return w
+  if (['stylized', 'ricks'].includes(w.look)) return w // both bring their own set
   // A toon world is the same record drawn in cel bands with ink lines, so it needs the same facts.
   for (const k of ['place', 'period', 'reference', 'reconstruction']) ok(text(w[k]), 'describe ' + k)
   ok(w.scale === 'metre', w.look + ' worlds are built in metres. Set scale to "metre"')
@@ -123,6 +123,7 @@ export function checkWorld(plan) {
 export function worldSummary(w) {
   if (!w) return []
   if (w.look === 'stylized') return ['## World', 'Look · stylized (classic CLYDE sets)']
+  if (w.look === 'ricks') return ['## World', 'Look · Ricks']
   return [
     '## World',
     'Look · ' + w.look + ' · ' + w.place + ' · ' + w.period,

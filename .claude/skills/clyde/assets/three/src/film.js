@@ -59,6 +59,7 @@ function build(id) {
   if (!Object.hasOwn(shots, id)) throw Error('Missing shot ' + id)
   return film.review?.some((r) => r.actors) ||
     film.world?.rail ||
+    film.world?.look === 'ricks' ||
     film.cast?.some?.((m) => m.type === 'toon3d')
     ? shots[id](film)
     : shots[id]()

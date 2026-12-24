@@ -1,0 +1,55 @@
+{
+  "title": "One More",
+  "demo": true,
+  "fps": 30,
+  "durationInFrames": 90,
+  "throughline": "The Smith adds one to a sign, and two armed men drop out of sight.",
+  "continuity": "Captain behind the crates at left, Smith and sign at centre, Warden behind the clay jar at right.",
+  "world": {
+    "look": "ricks"
+  },
+  "vignette": {
+    "color": "#1d143a73",
+    "inner": 300,
+    "outer": 640
+  },
+  "captionStyle": {
+    "font": "Montserrat 800",
+    "size": 40,
+    "y": 677,
+    "fill": "#FFFFFF",
+    "stroke": "#1A1A1A",
+    "strokeWidth": 8,
+    "halo": 1
+  },
+  "scenes": [
+    {
+      "shot": "sample",
+      "cut": 0,
+      "transitionIn": "cut",
+      "action": "007 becomes 008 at frame 32. Both men drop behind their cover, the hat hangs in the air, and their eyes creep back up.",
+      "camera": "Locked, then one slow push to 1.08.",
+      "sound": "One click at frame 32.",
+      "verify": "Watch for the hat staying up while the head drops."
+    }
+  ],
+  "phrases": [
+    {
+      "text": "SEVEN",
+      "start": 4,
+      "end": 26
+    },
+    {
+      "text": "EIGHT!",
+      "start": 32,
+      "end": 52
+    }
+  ],
+  "review": [
+    {
+      "start": 24,
+      "end": 60,
+      "reason": "The flap, both drops and the hanging hat"
+    }
+  ]
+}

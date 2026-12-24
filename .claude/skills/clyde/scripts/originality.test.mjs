@@ -67,9 +67,9 @@ test("SKILL.md and every reference keep the measured film's subject words out", 
 
 test('A16 scan release files, tools, code and bundled assets',()=>{
   const files=['CHANGELOG.md','agents/openai.yaml','assets/three/README.md','assets/three/CINEMATOGRAPHY.md']
-  for(const dir of ['scripts','assets/three','assets/three/src','assets/three/assets']){
+  for(const dir of ['scripts','assets/three','assets/three/src','assets/three/assets','assets/ricks','assets/ricks/src','assets/ricks/src/style','assets/ricks/assets','assets/ricks-film','assets/ricks-film/src','assets/ricks-film/assets']){
     for(const f of readdirSync(join(root,dir),{withFileTypes:true})){
-      if(f.isFile()&&(/\.(m?js|md|html|woff2|txt)$/.test(f.name)||f.name==='LICENSE'))files.push(dir+'/'+f.name)
+      if(f.isFile()&&(/\.(m?js|json|md|html|woff2|txt)$/.test(f.name)||f.name==='LICENSE'))files.push(dir+'/'+f.name)
     }
   }
   for(const f of files)assert.deepEqual(hits(read(join(root,f))),[],f)

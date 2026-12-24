@@ -467,6 +467,8 @@ function disposeComposition() {
 
 // Draw one frame. Stylized scenes keep the original direct render.
 export function present(scene, cam, f, dof) {
+  // A Ricks set brings its own renderer passes (src/style/toonOutlineShader.js).
+  if (scene.userData.present) return scene.userData.present(renderer, scene, cam, f)
   const cfg = scene.userData.photoreal
   if (pipe?.lens && !dof) disposeComposition()
   if (look === 'toon') return presentToon(scene, cam, f, cfg)
