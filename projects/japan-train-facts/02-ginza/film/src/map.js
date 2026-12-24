@@ -461,8 +461,34 @@ function earthBlock(parent, E, spec, slabBottom) {
 // far edge reads as land going on to the horizon, never a board edge over an empty floor. The mirrored tint is laid
 // on paler than the board's (the teal valleys under a blue haze read as lakes at full strength), and the haze, a
 // touch paler than the sky's horizon, starts a little inside the board (margin) to soften where the streets end;
-// set its strength with map.haze(k) (0 while top-down).
-const APRON = 30000
+// set its strength with map.haze(k) (0 while top-down). A layer with feather (metres) starts at its board strength
+// (alpha 1) on the board's edge and eases to its own opacity over that distance, so the paler tint and hillshade
+// carry on from the board's without a step along the edge.
+const APRON = 30000,
+  EDGE_FADE = 450, // metres inside the board's far edges over which the lines fade out as it tips (wideMap)
+  SKY_SOFT = 0.05 // the wide map's dome: elevation sine below which the horizon ramp is softened (skyDome soft)
+// Edge feathers: scale a material's alpha by a GLSL expression of sd, the signed distance (metres) of the fragment
+// past the nearest of the board's north, west and east edges (negative inside the board, positive beyond; the south
+// edge is the earth block's cut face and is left alone). sd comes from the mesh's own x, z: every layer, ribbon and
+// apron plane sits untransformed in map metres. uniforms: shared { value } objects the expression reads (floats).
+function feather(m, E, key, glsl, uniforms = {}) {
+  m.onBeforeCompile = (sh) => {
+    Object.assign(sh.uniforms, uniforms, { edgeBox: { value: new T.Vector4(E.x0, E.x1, E.z0, E.z1) } })
+    sh.vertexShader = 'varying vec2 vEdgeXZ;\n' + sh.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\n  vEdgeXZ = position.xz;')
+    sh.fragmentShader =
+      'uniform vec4 edgeBox; varying vec2 vEdgeXZ;\n' +
+      Object.keys(uniforms)
+        .map((u) => 'uniform float ' + u + ';\n')
+        .join('') +
+      sh.fragmentShader.replace(
+        '#include <alphamap_fragment>',
+        '#include <alphamap_fragment>\n  { float sd = max(max(edgeBox.x - vEdgeXZ.x, vEdgeXZ.x - edgeBox.y), edgeBox.z - vEdgeXZ.y);\n    diffuseColor.a *= ' + glsl + '; }',
+      )
+  }
+  m.customProgramCacheKey = () => 'map-feather:' + key
+  m.needsUpdate = true
+  return m
+}
 function apron(parent, E, layers, { margin = 500, reach = 7000, horizon = '#b4c1e6' } = {}) {
   const g = new T.Group()
   g.name = 'map apron'
@@ -473,7 +499,7 @@ function apron(parent, E, layers, { margin = 500, reach = 7000, horizon = '#b4c1
       [-APRON, E.x0, E.z0, E.z1], // west
       [E.x1, APRON, E.z0, E.z1], // east
     ]
-  for (const { tex, y, order, color, opaque, opacity = 1 } of layers) {
+  for (const { tex, y, order, color, opaque, opacity = 1, feather: fw } of layers) {
     let t = null
     if (tex) {
       t = tex.clone()
@@ -481,6 +507,7 @@ function apron(parent, E, layers, { margin = 500, reach = 7000, horizon = '#b4c1
       t.needsUpdate = true
     }
     const m = new T.MeshBasicMaterial({ map: t, color: color ?? 0xffffff, transparent: !opaque, opacity, depthWrite: !!opaque, toneMapped: false, fog: false })
+    if (fw) feather(m, E, 'apron:' + opacity + ':' + fw, `mix(${(1 / opacity).toFixed(5)}, 1.0, smoothstep(0.0, ${fw.toFixed(1)}, sd))`)
     for (const [x0, x1, z0, z1] of rects) {
       const geo = new T.PlaneGeometry(x1 - x0, z1 - z0)
       geo.rotateX(-PI / 2)
@@ -669,14 +696,16 @@ export const activeMap = () => current
 // Below the horizon the film's painted dome fades to a dusky mauve ground, which showed as a muddy void around a
 // tipped or oblique board; the map's sky swaps it for a warm sand floor (the colour of the section's top soil), so
 // at the edge-on moment the board sits on a sky-over-sand horizon like the cross-section that follows.
+// sky: options for the painted dome (the wide map passes soft, see skyDome: its tipped board's far land ends short
+// of the horizon, and the dome's crisp horizon line showed above it).
 export const SAND = '#e9d2a6'
-function mapScene(E, backdrop = 'sky') {
+function mapScene(E, backdrop = 'sky', sky = {}) {
   const set = realWorld({ near: 10, far: 40000, fov: 50, post: false, shadow: { area: 10, cascades: 1 }, fog: { density: 0 } })
   set.scene.fog = null
   const old = set.scene.getObjectByName('sky')
   if (old) set.scene.remove(old)
   if (backdrop !== 'paper') {
-    const dome = skyDome({ ground: SAND })
+    const dome = skyDome({ ground: SAND, ...sky })
     dome.scale.setScalar(4000)
     set.scene.add(dome)
   } else {
@@ -809,7 +838,7 @@ export function wideMap(opt = {}) {
   const G = MD.wide,
     E = { x0: G.x0, x1: G.x1, z0: G.z0, z1: G.z1 },
     h = cached('map:wide:h', () => heights(G)),
-    base = mapScene(E, opt.backdrop),
+    base = mapScene(E, opt.backdrop, { soft: SKY_SOFT }),
     C = base.content,
     L = {}
   L.paper = layerPlane(C, E, null, -0.5, 0, { transparent: false, color: COL.paper })
@@ -906,8 +935,8 @@ export function wideMap(opt = {}) {
         earth: earthBlock(C, E, opt.earth, 9.8),
         apron: apron(C, E, [
           { color: COL.paper, y: -0.5, order: 0, opaque: true },
-          { tex: L.tint.material.map, y: 0, order: 1, opacity: 0.6 },
-          { tex: L.hillshade.material.map, y: 0.5, order: 2, opacity: 0.85 },
+          { tex: L.tint.material.map, y: 0, order: 1, opacity: 0.6, feather: 1000 },
+          { tex: L.hillshade.material.map, y: 0.5, order: 2, opacity: 0.85, feather: 1000 },
         ]),
       }
     : null
@@ -965,6 +994,14 @@ export function wideMap(opt = {}) {
   }
   line.progress(1).width(w)
   rivers.progress(1).width(w)
+  // With the ground beyond the board (opt.earth): as the board tips, the roads, tracks, rivers, the Ginza Line and
+  // the glows thin out to nothing over the last EDGE_FADE metres inside the north, west and east edges (the land
+  // beyond carries only the lie of the land), so no line stops dead on the board's edge. Strength edges(k): 0 while
+  // top-down, where the framings come within 300 m of the west and east edges and every line must read.
+  const edgeK = { value: 0 }
+  if (ground)
+    for (const name of ['low', 'high', 'roads', 'rail', 'rivers', 'line'])
+      L[name].traverse((o) => o.material && feather(o.material, E, 'fade', `mix(1.0, smoothstep(0.0, ${EDGE_FADE.toFixed(1)}, -sd), edgeK)`, { edgeK }))
   const map = handles('wide', E, base, L, {
     line,
     rivers,
@@ -973,6 +1010,11 @@ export function wideMap(opt = {}) {
     // The haze over the land beyond the board (0 while top-down; the shot raises it as the board tips).
     haze(k) {
       ground?.apron.haze(k)
+      return map
+    },
+    // The fade of the lines at the board's far edges (0 = drawn to the edge).
+    edges(k) {
+      edgeK.value = clamp(k)
       return map
     },
   })

@@ -418,6 +418,10 @@ export function cartoonize(scene) {
 // Painted sky: a clean vertical gradient from a periwinkle zenith to a pale horizon, measured from the reference
 // (open sky about RGB 126,140,197 high up and 165,175,215 near the horizon). Drawn without tone mapping so the
 // colours land as painted; the same dome lights the scene, which gives cool, coloured shade.
+// opt.soft (off by default; the map's sky passes it): the pow(h, power) ramp has an infinite slope at the horizon,
+// which draws a crisp line along it wherever the ground below meets the sky without cover (a tipped map's far land
+// ending short of the horizon). Below elevation sine h = soft the ramp is replaced by the quadratic that starts at
+// the horizon colour with a finite slope and meets the pow curve with the same value and slope at h = soft.
 export function skyDome(opt = {}) {
   const zenith = new T.Color(opt.zenith ?? '#5872c6'),
     horizon = new T.Color(opt.horizon ?? '#abbce7'),
@@ -430,6 +434,13 @@ export function skyDome(opt = {}) {
       [95, 21, 22, 1.3, 0.6],
     ]).slice(0, 6)
   while (wisps.length < 6) wisps.push([0, -90, 1, 1, 0])
+  const soft = opt.soft
+      ? `
+      uniform float soft;
+      float skyRamp(float h){ h = clamp(h,0.0,1.0); if (h >= soft) return pow(h, power);
+        float t = h / soft; return pow(soft, power) * ((2.0 - power) * t - (1.0 - power) * t * t); }`
+      : '',
+    ramp = opt.soft ? 'skyRamp(h)' : 'pow(clamp(h,0.0,1.0), power)'
   const m = new T.ShaderMaterial({
     side: T.BackSide,
     depthWrite: false,
@@ -439,15 +450,16 @@ export function skyDome(opt = {}) {
       horizon: { value: horizon },
       ground: { value: ground },
       power: { value: opt.power ?? 0.35 },
+      ...(opt.soft ? { soft: { value: opt.soft } } : {}),
       wisp: { value: wisps.map(([a, e, l, w, o]) => new T.Vector4((a * PI) / 180, (e * PI) / 180, (l * PI) / 180 / 2, o)) },
       wispW: { value: wisps.map(([, , , w]) => (w * PI) / 180 / 2) },
     },
     vertexShader: `varying vec3 vDir; void main(){ vDir = normalize(position); vec4 p = modelViewMatrix * vec4(position,1.0); gl_Position = projectionMatrix * p; gl_Position.z = gl_Position.w; }`,
     fragmentShader: `uniform vec3 zenith; uniform vec3 horizon; uniform vec3 ground; uniform float power;
-      uniform vec4 wisp[6]; uniform float wispW[6]; varying vec3 vDir;
+      uniform vec4 wisp[6]; uniform float wispW[6]; varying vec3 vDir;${soft}
       void main(){
         vec3 d = normalize(vDir); float h = d.y;
-        vec3 c = h > 0.0 ? mix(horizon, zenith, pow(clamp(h,0.0,1.0), power)) : mix(horizon, ground, clamp(-h*4.0,0.0,1.0));
+        vec3 c = h > 0.0 ? mix(horizon, zenith, ${ramp}) : mix(horizon, ground, clamp(-h*4.0,0.0,1.0));
         float az = atan(d.x, -d.z); float el = asin(clamp(h,-1.0,1.0));
         for (int i = 0; i < 6; i++) {
           float da = az - wisp[i].x; da = atan(sin(da), cos(da));

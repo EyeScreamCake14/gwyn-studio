@@ -151,6 +151,10 @@ function mapShot() {
     m.rivers.width(1)
     // The land beyond the board hazes in as the camera leaves top-down (before its far edge can enter the frame).
     m.haze(s(0.04, 0.18, ks))
+    // The lines fade out near the board's far edges once the swing is under way (from 469; full by 474, before the
+    // north edge enters the top of the frame on 476), so the top-down framings, which run within 300 m of the west
+    // and east edges, keep every line to the edge.
+    m.edges(s(0.14, 0.32, ks))
     // The line draws from 'Shibuya?' to 'bottom': dashed in the tunnel under Aoyama-dori, solid from the portal.
     const lk = s(0, 1, clamp((F - (fShibuya + 1)) / (fBottom - 4 - fShibuya)))
     m.line.progress(lk).width(lerp(1, 0.8, ease(PUSH0, PUSH1 - PUSH0)))

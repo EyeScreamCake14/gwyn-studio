@@ -1999,14 +1999,29 @@ export function newStation(parent, opt = {}) {
       bays.push(bg)
     }
   }
-  // hanging signs from the valley beam (two faces, each reading the right way round) and two orange totems
-  const signM = cached(K('gsignM'), () => new T.MeshStandardMaterial({ map: gSign(), roughness: 0.5, emissiveMap: gSign(), emissive: '#ffffff', emissiveIntensity: 0.25 }))
+  // hanging signs from the valley beam (two faces, each reading the right way round) and two orange totems. Each face
+  // stands 2.2 cm proud of the 8 cm board (box faces at +/-0.04) and is drawn with a depth offset, so on a long lens
+  // tens of metres away (the depth step there is a few mm) the board's own face never wins through it.
+  const signM = cached(
+    K('gsignM'),
+    () =>
+      new T.MeshStandardMaterial({
+        map: gSign(),
+        roughness: 0.5,
+        emissiveMap: gSign(),
+        emissive: '#ffffff',
+        emissiveIntensity: 0.25,
+        polygonOffset: true,
+        polygonOffsetFactor: -1,
+        polygonOffsetUnits: -4,
+      }),
+  )
   const signs = []
   for (const x of [-42, -14, 14, 42]) {
     const sg = group(g, x, 4.35, 0)
     for (const e of [-1, 1]) {
       cyl(sg, paint('#9aa0a5', 0.5, 0.4), 0, 0.85, e * 1.2, 0.02, 1.4, 'y', 6)
-      const p = plate2(sg, signM, e * 0.045, 0, 0, 3.0, 0.56)
+      const p = plate2(sg, signM, e * 0.062, 0, 0, 3.0, 0.56)
       p.rotation.y = (e * PI) / 2
     }
     box(sg, paint('#2b3035', 0.5), 0, 0, 0, 0.08, 0.58, 3.04)

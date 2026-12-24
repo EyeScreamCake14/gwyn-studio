@@ -3,7 +3,7 @@
 // Every timed event is tied to a word onset through wf(word, shot); nothing here prints a computed number.
 import { sightline } from './continuity.js'
 import { T, F, PI, scene, cam, camera, screen, clamp, s, sin, cos, fx, I } from './world.js'
-import { realWorld } from './photoreal.js'
+import { realWorld, steadyShadows } from './photoreal.js'
 import { lerp, COL, wf, pchip, on, ease, snap, corner, card, guide, keyed, mixv, ss5, outC, trapz, HEAD, stance, plant, faceAt, proj, tagAt, tag2, arrow2, flipCounter } from './common.js'
 import { build1938, linePoint, placeOnTrack, tramPath, jrTrack, groundAt, S } from './ginza.js'
 import * as K from './stock.js'
@@ -354,14 +354,32 @@ function brakeRun(f, tStop, v, tB) {
 function buildingShot() {
   const shot = 'building'
   const { set, tam } = set1938({ cutaway: 0, lights: 0 })
+  // The sun's cascades fitted to the shot's widest view (fov 68 at the opening) instead of each frame's: the
+  // opening hold's slow zoom resized the shadow texels every frame and the shadow edge on the near block's
+  // lower window flickered.
+  steadyShadows(scene, 68)
   const U = tam.userData
-  const tram = K.tram(tam)
+  // (the trolley pole trails at 11 degrees, its tip just under the 1F ceiling: at the stock 30 degrees it rose to
+  // 5.8 m, through the 2F floor, and once the tram parks west of the stock stop its end stood up out of that floor
+  // in the 3F view)
+  const tram = K.tram(tam, { poleAngle: 11 })
   const tg = K.tamagawa(tam)
   const car = K.car100(tam, { light: 1 })
   // The 2F terminal fittings (tracks, buffers, island platform, canopy) date from 1939: hidden until their tag.
   const f2 = U.floors.f2,
     keep2 = [f2.floor, f2.wall, K.paint('#f3eee3', 0.85)],
     fit2 = f2.group.children.filter((o) => !(o.isMesh && keep2.includes(o.material)) && !o.isLight)
+  // 1F: the bay's layout is not recorded. The tram runs on past the stock buffer (x -14) and parks with its front
+  // 7.5 m further west, so in the 3F view its west end shows over the sloping end of his roof's parapet between
+  // the tree and him, and in the 2F view its windows show over the parapet left of his raised hand (at the stock
+  // stop it stood behind him, a strip of windows). The buffer moves with it and the rails run on to it.
+  const t1 = U.tram1F,
+    park = t1.stop - 7.5,
+    f1 = U.floors.f1.group
+  for (const o of f1.children)
+    if (o.isGroup && Math.abs(o.position.x - t1.stop) < 0.01 && Math.abs(o.position.z - t1.z) < 0.01) o.position.x = park
+  K.track(f1, park - 0.4, t1.stop - 0.4, t1.z, t1.y, { embed: true })
+  const t1z = t1.z + 1.1
   const fig = guide()
   const feet = planted(fig)
   const wThree = W('three', shot),
@@ -418,11 +436,12 @@ function buildingShot() {
     // The south wall slides off west with a scrape during "building,".
     U.setCutaway(ss5((F - 1096) / 15))
     for (const k of ['f1', 'f2', 'f3', 'f4']) U.floors[k].light(0.85 * ease(1098, 12))
-    // 1F tram: its front comes in through the east bay on "trams" (outside, the east wall hides it), then brakes
-    // gently to the buffer (front at x -14) after "floor".
-    const xT = U.tram1F.stop + 5.7 + brakeRun(F, wTrams + 48, 0.45, 30)
+    // 1F tram: its front comes in through the east bay on "trams" (outside, the east wall hides it), runs through
+    // the 1F view at 0.45 m a frame, then brakes gently over 30 frames to the moved buffer (front at park), a
+    // stand about 1215 behind the parapet.
+    const xT = park + 5.7 + brakeRun(F, wTrams + 48 + (t1.stop - park) / 0.45, 0.45, 30)
     tram.visible = xT < 8
-    sit(tram, xT, U.tram1F.y, U.tram1F.z, -1)
+    sit(tram, xT, t1.y, t1.z, -1)
     // 2F Tamagawa car (south track): in from the west on "another line", to the buffer by "floor".
     const t2 = U.tracks2F[1]
     // (front just inside the left edge on "another", braking to the buffer by "floor,")
@@ -448,11 +467,16 @@ function buildingShot() {
         y = lim(q.y, 150, 580)
       if (k === 'f1') {
         // in the low 1F view it stands on the 1F floor edge just below the tram's front, clear of the tram and of
-        // his hand; it joins the column as the camera climbs back for 2F
+        // his hand; as the camera climbs back for 2F it moves onto the parked tram's windows, 1.2 m from its west
+        // end (left of his raised hand, below the slab's edge; the tram rolls in under it by 1206), and as the
+        // camera pans east for 3F it slides 4 m along the tram, onto the windows just past the parapet's corner,
+        // so the tram's end stays in view between the tree and the corner (never on the tree, below overlay y 584)
         const b = proj(...TL(-11, 0.1, 11.6)),
-          j = ss5((F - 1164) / 30)
-        x = lerp(lim(b.x, 60, 480), x, j)
-        y = lerp(lim(b.y - 12, 150, 570), y, j)
+          j = ss5((F - 1164) / 30),
+          d = lerp(1.2, 5.2, ss5((F - 1220) / 20)),
+          a = proj(...TL(park + d, 2.2, t1z))
+        x = lerp(lim(b.x, 60, 480), a.x, j)
+        y = lerp(lim(b.y - 12, 150, 570), Math.min(a.y + 3, 584), j)
       }
       tag2(txt, x, y, { size: 20, alpha: a })
     }

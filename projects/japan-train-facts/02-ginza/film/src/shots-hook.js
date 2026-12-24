@@ -1,13 +1,14 @@
 // The Subway on the Third Floor · group 'hook' (frames 0-263): hook-portal, hook-locator, stairs-hint.
 // December 1938 set (src/ginza.js build1938) with the stock Tamaden Building, a 100-type car and a city tram
 // (src/stock.js). Camera and blocking maths for the portal oner live in src/hook-cam.js (checked in node).
-import { T, F, PI, scene, cam, camera, screen } from './world.js'
+import { T, F, PI, scene, cam, camera, screen, posedHands } from './world.js'
 import { realWorld } from './photoreal.js'
 import { sightline } from './continuity.js'
 import { RIG } from './ink.js'
 import * as G from './ginza.js'
 import * as S from './stock.js'
-import { wf, guide, faceAt, plant, onFace, mixv, ss5, trapz, ARMS, stairsBubble, corner } from './common.js'
+import { wf, guide, faceAt, plant, onFace, mixv, ss5, trapz, ARMS, HANDS, stairsBubble, corner } from './common.js'
+import { solvePoint, drawHand } from './hand2d.js'
 import { stampCard, locatorInset } from './hook-inset.js'
 import * as C from './hook-cam.js'
 
@@ -43,6 +44,49 @@ function countAtFor(fig, P, dir, gx, gy) {
   return [((gx - px) / unit) * dir, (gy - py) / unit + RIG.hip - RIG.armShift]
 }
 const yawOf = (v) => Math.atan2(v.at[2] - v.pos[2], v.at[0] - v.pos[0])
+// A thin light keyline round the counting hand (ball and fingers), drawn into the figure's card after it, with the
+// arm and hand inked again on top so only the rim shows. On a phone the ink hand alone vanishes on the dark fence
+// posts and ballast behind it in 57-62, so the second finger on 'floor?' had no visible cause (review R2-C7). The
+// arm cannot reach the pale wall or the sky instead: at full stretch the fingertip rises only about 24 rig units
+// above this target, and only beside the hat crown. width is in actor units; dir is the figure's facing.
+const KEYLINE = '#fbf4e2'
+function keyline(fig, P, dir, countAt, n, width) {
+  return (q) => {
+    const g = posedHands.at(-1)
+    if (!g?.hand || !(width > 0)) return
+    const p = solvePoint({
+      shoulder: RIG.shoulders[1].slice(),
+      target: [countAt[0], countAt[1] + RIG.armShift],
+      scale: 0.55,
+      lift: 1,
+      mirror: false,
+      open: 1,
+    })
+    if (Math.hypot(p.wrist[0] - g.hand.wrist[0], p.wrist[1] - g.hand.wrist[1]) > 1e-6) return
+    p.count = n
+    // The card's arm frame from the guard: its projected shoulder and wrist, back in card units at the feet.
+    const [px, py] = screen(...P),
+      r = new T.Vector3(1, 0, 0).applyQuaternion(cam.quaternion).multiplyScalar(fig.k),
+      unit = screen(P[0] + r.x, P[1] + r.y, P[2] + r.z)[0] - px
+    const [S, W] = [0, 2].map((i) => [(g.hand.points[i][0] - px) / unit, (g.hand.points[i][1] - py) / unit])
+    const [s0, w0] = [g.hand.shoulder, g.hand.wrist]
+    const rot = Math.atan2(W[1] - S[1], dir * (W[0] - S[0])) - Math.atan2(w0[1] - s0[1], w0[0] - s0[0]),
+      c = Math.cos(rot),
+      s = Math.sin(rot)
+    q.save()
+    q.transform(dir * c, s, -dir * s, c, S[0] - dir * (s0[0] * c - s0[1] * s), S[1] - (s0[0] * s + s0[1] * c))
+    const bare = { ...p, shoulder: null, elbow: null }
+    for (let i = 0; i < 16; i++) {
+      const a = (i / 16) * 2 * PI
+      q.save()
+      q.translate(width * Math.cos(a), width * Math.sin(a))
+      drawHand(q, bare, { ink: KEYLINE, hand: KEYLINE })
+      q.restore()
+    }
+    drawHand(q, p, HANDS)
+    q.restore()
+  }
+}
 
 // ---------- hook-portal (0-89) ----------
 // Oner. Frame 0: the car's nose is already out of the box portal and the camera already creeping, low over the
@@ -120,7 +164,9 @@ function hookPortal() {
         to = [134, RIG.head - 62 - RIG.armShift]
       pose = { ...pose, pose: 'count', count: n, countHand: 'right', countAt: mixv(from, to, k), look: 0.9, down: -0.2 }
     }
-    fig(P[0], P[1], P[2], pose)
+    // The keyline grows as the hand rises out of the point into the count (full on 'third').
+    const rim = n ? keyline(fig, P, DIR, pose.countAt, n, 2 * ss5(ramp(F, rise, ticks[0]))) : undefined
+    fig(P[0], P[1], P[2], pose, rim)
     // The place-and-date card starts its stamp here so it lands on 'Shibuya' and carries through the dissolve.
     stampCard(CARD, wf('Shibuya,', SHOT.locator) - 1, 1, CARD_Y)
     return [carG, sightline(cam, 'face', face, 12, w.blockers)]

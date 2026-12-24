@@ -242,8 +242,29 @@ function skidDust() {
 // matches the map's cut face (cutBand, map.js earthBlock), so the cut changes nothing but the line's style.
 function cutMatch(sec) {
   // [height on the card, colour]; the card sits at z -2000, 1.24x farther than the board from the 503 camera, so
-  // these heights are the map frame's row offsets from the horizon times 2.58 units per output pixel.
-  const STOPS = [[1700, '#93a1e7'], [1392, '#94a6e7'], [619, '#a0b4ee'], [103, '#b1c2f5'], [26, '#b7caf7'], [0, '#bdccfa'], [-26, '#c3d6fb'], [-155, '#cfd9f5'], [-412, '#e6dde4'], [-928, '#ffe9be'], [-1200, '#ffe9be']],
+  // these heights are the map frame's row offsets from the horizon times 2.58 units per output pixel. The stops
+  // from 413 down follow the map dome's softened horizon ramp (map.js SKY_SOFT), the paler last 70 rows of sky
+  // (blue tops out at 255 in the last 15 rows, about 2 levels under the map's horizon blue).
+  const STOPS = [
+      [1700, '#93a1e7'],
+      [1392, '#94a6e7'],
+      [619, '#a0b4ee'],
+      [413, '#a8b9f1'],
+      [258, '#aebff4'],
+      [155, '#b5c3f7'],
+      [103, '#b9c8f8'],
+      [72, '#bdccfa'],
+      [46, '#c1d0fd'],
+      [26, '#c5d3ff'],
+      [13, '#c5d5ff'],
+      [5, '#c8d8ff'],
+      [0, '#c8d8ff'],
+      [-26, '#c3d6fb'],
+      [-155, '#cfd9f5'],
+      [-412, '#e6dde4'],
+      [-928, '#ffe9be'],
+      [-1200, '#ffe9be'],
+    ],
     top = 1700,
     bot = -1200
   const c = canvas(4, 1024),
