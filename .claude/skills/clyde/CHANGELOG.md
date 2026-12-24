@@ -6,16 +6,16 @@ Two lines grew from 3.6.3 at the same time and both reached a "3.7.0". The line 
 
 Step 1 now asks which of three story types to create, **Photorealistic**, **Ricks** or **Funny Clyde**, and waits for the answer. Funny Clyde researches, times and sources its ideas as Photorealistic does, starts its board with `facts.mjs init pitches.json --funny` and designs each pitch in the [Funny Clyde format](references/funny-clyde.md). Its films build their world as Photorealistic films do. A story where anyone was killed or injured stays a standard pitch on a Funny Clyde board and is made as a Photorealistic film. SKILL.md, `agents/openai.yaml`, `factual-shorts.md`, `facts-cli.md`, `funny-clyde.md`, `ricks.md`, `three.md` and `world.md` now name three story types.
 
-One board helper serves all three. The third argument of `newBoard` names the story type: `standard`, `funny` or `ricks`. A Ricks board is saved with `"look":"ricks"` and a Funny Clyde board with `"format":"funny"`, so boards from before either line still read as Photorealistic. `init` accepts `--general`, `--funny` and `--ricks`, each once, after any seconds. `--ricks` stands alone, because a Ricks board is general and already comic. `check` refuses a Funny Clyde pitch on a Ricks board.
+One board helper serves all three. The third argument of `newBoard` names the story type: `standard`, `funny` or `ricks`. A Ricks board is saved with `"look":"ricks"` and a Funny Clyde board with `"format":"funny"`, so boards from before either line still read as Photorealistic. `init` accepts `--general`, `--funny` and `--ricks`, each once, after any seconds. `--ricks` stands alone, because a Ricks board is general and already comic. `check` refuses Funny Clyde on a Ricks board, whether it is set on the board or on a pitch, and `three.mjs init` refuses to open a Funny Clyde selection with `--ricks` or `--ricks-film`, because Funny Clyde is made as a Photorealistic film.
 
 Both 3.6.4 entries fixed the same mismatch between the Node and Python hand-evidence fingerprints. This release keeps the working line's `hand_review.py`, which hashes the same files in the same order as `main`'s, and keeps both lines' tests.
 
-A new test file, `types.test.mjs`, has four tests: each story type's init flag and the refused flag combinations, the story type in `newBoard`'s third argument, Funny Clyde refused on a Ricks board or pitch, and each selection carrying only its own type. They fail on both earlier 3.7.0 helpers. The Ricks line's Step 1 test now expects three story types.
+A new test file, `types.test.mjs`, has five tests: each story type's init flag and the refused flag combinations, the story type in `newBoard`'s third argument, Funny Clyde refused on a Ricks board or pitch, each selection carrying only its own type, and a Funny Clyde selection refused by the Ricks starters. They fail on both earlier 3.7.0 helpers. The Ricks line's Step 1 test now expects three story types.
 
 Checks run on the merged release:
-- The skill suite: 98 of 98.
+- The skill suite: 99 of 99.
 - The saved board `projects/japan-train-facts/pitches.json` gives byte-identical `check`, `board` and `select` output for all ten IDs from this release and from both earlier 3.7.0 helpers, and `select 2` still matches the saved story 2 `selection.json`.
-- Fresh projects pass their checks: portrait (208 of 208), Ricks sample (218 of 218), Ricks worked example (222 of 222) and classic `init-examples` (27 of 27).
+- Fresh projects pass their checks: portrait (208 of 208), Ricks sample (218 of 219, one skipped by design because the sample has a single shot), Ricks worked example (222 of 222) and classic `init-examples` (27 of 27).
 - Story 2 as a Funny Clyde pitch checks, selects and opens a photoreal project whose `direction.json` carries the comic plan. `init --ricks --funny` stops with the usage message.
 
 ## 3.7.0 (Funny Clyde line) · 24 December 2026 · Funny Clyde, a comic story format for Step 1
@@ -37,7 +37,7 @@ Checks run on the staged release:
 - After installing, the installed copy passes the skill suite (88 of 88). A fresh portrait project passes `npm run check` (206 of 206), and a fresh classic `init-examples` project passes its check (27 of 27). The saved board with idea 2 re-designed checks, renders and selects from the installed helper, and `three.mjs init --factual` on that selection writes `format` and all eight gags to `direction.json` and neither to `assets/timing.json`. `init --funny` without a file name stops with the usage message.
 - Five rounds of independent review checked the guide against story 2's word frames, shot code, captions, mix and delivered frames, ran a dry re-design of another board idea from the guide alone, and fixed what they confirmed.
 
-Boards, selections and projects without `format` behave exactly as before. A funny board checked with an older helper passes without its comic fields being checked, so use 3.7.0 or later for Funny Clyde. The format does not choose a look. Story 2's cartoon look remains project code.
+Boards, selections and projects without `format` behave exactly as before. A funny board checked with an older helper, or with the Ricks line's 3.7.0, passes without its comic fields being checked, so use this 3.7.0 or 3.8.0 and later for Funny Clyde. The format does not choose a look. Story 2's cartoon look remains project code.
 
 ## 3.7.0 (Ricks line, on main) · 24 December 2026 · Two story types
 

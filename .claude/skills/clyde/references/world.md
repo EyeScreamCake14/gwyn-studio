@@ -12,7 +12,7 @@ Fill the `world` object in assets/timing.json. The factual initializer creates a
 
 | Field | Decision |
 |---|---|
-| look | `photoreal` for a Photorealistic film. `ricks` for a [Ricks film](ricks.md), which brings its own world and needs nothing else here. `stylized` when the user asks for the classic look, or `toon` when the user asks for a painted cel look. A stylized record needs nothing else. A toon record needs everything a photoreal one does, because it is the same world drawn differently. |
+| look | `photoreal` for a Photorealistic or Funny Clyde film. `ricks` for a [Ricks film](ricks.md), which brings its own world and needs nothing else here. `stylized` when the user asks for the classic look, or `toon` when the user asks for a painted cel look. A stylized record needs nothing else. A toon record needs everything a photoreal one does, because it is the same world drawn differently. |
 | toon | Only with look `toon`, all optional: `{outline, ink, fill}`. `outline` is the ink line width in pixels at 720 wide, 0–8, default 2; 0 turns the lines off. It scales with the output, so it is 1 px at 360 wide and 3 px at 1080. `ink` is the line colour as `#rrggbb`, default `#20192a`, the cast's own ink. `fill` scales the light in the shade, 0–4, default 1. |
 | place, period | The real location and era, or the invented setting. |
 | date, time, lat, lon | For a documented event, the local date and clock time and the site in degrees. Optional for fiction. |

@@ -2,9 +2,11 @@
 // ("look":"ricks") and Funny Clyde ("format":"funny"). Ricks is already comic, so it never takes Funny Clyde.
 import test from 'node:test'
 import assert from 'node:assert/strict'
+import { execFileSync } from 'node:child_process'
 import { existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
+import { fileURLToPath } from 'node:url'
 import { checkBoard, newBoard, renderBoard, runFacts, selectIdea } from './facts.mjs'
 
 const story2 = JSON.parse(readFileSync(new URL('./funny-clyde.fixture.json', import.meta.url), 'utf8'))
@@ -30,6 +32,19 @@ function ricks() {
     row.sources = [{ publisher: 'Museum', url: 'https://museum.org/' + row.id, claim: 'Wind moves doors', role: 'mechanism' }]
   }
   b.top = [3, 1, 2]
+  return b
+}
+// A filled Japan board whose idea 2 is story 2 as a Funny Clyde pitch; the other nine are standard.
+function funnyJapan() {
+  const b = newBoard(undefined, 'japan')
+  b.ideas[1] = structuredClone(story2)
+  for (const row of b.ideas.filter((x) => x.id !== 2)) {
+    Object.assign(row, structuredClone(story2), { id: row.id, format: undefined, funny: undefined })
+    row.title = row.title + ' ' + row.id
+    row.sources = story2.sources.map((s, k) => ({ ...s, url: s.url + (s.url.includes('?') ? '&' : '?') + 'v=' + row.id + k }))
+  }
+  b.top = [2, 1, 3]
+  for (const row of b.ideas) if (b.top.includes(row.id)) row.recommendation = row.recommendation || 'Clear stakes'
   return b
 }
 const funnyRecord = (duration) => ({
@@ -91,6 +106,10 @@ test('A Ricks board refuses Funny Clyde on the board or on any pitch', () => {
   const onBoard = { ...ricks(), format: 'funny' }
   onBoard.ideas.forEach((row) => (row.funny = funnyRecord(60)))
   assert.throws(() => checkBoard(onBoard), /is on a Ricks board, which is already comic/)
+  const everyPitchStandard = { ...ricks(), format: 'funny' }
+  everyPitchStandard.ideas.forEach((row) => (row.format = 'standard'))
+  assert.throws(() => checkBoard(everyPitchStandard), /is on a Ricks board, which is already comic/)
+  assert.throws(() => renderBoard(everyPitchStandard), /Ricks board/)
   const onPitch = ricks()
   Object.assign(onPitch.ideas[4], { format: 'funny', funny: funnyRecord(60) })
   assert.throws(() => checkBoard(onPitch), /Idea 5 is on a Ricks board/)
@@ -109,15 +128,7 @@ test('Each selection carries only its own type and opens the matching starter', 
   assert.equal('funny' in pick, false)
   assert.match(pick.performance.narrator, /storyteller/)
   // Story 2 as a Funny Clyde pitch on a Japan board, selected without the Ricks look.
-  const b = newBoard(undefined, 'japan')
-  b.ideas[1] = structuredClone(story2)
-  for (const row of b.ideas.filter((x) => x.id !== 2)) {
-    Object.assign(row, structuredClone(story2), { id: row.id, format: undefined, funny: undefined })
-    row.title = row.title + ' ' + row.id
-    row.sources = story2.sources.map((s, k) => ({ ...s, url: s.url + (s.url.includes('?') ? '&' : '?') + 'v=' + row.id + k }))
-  }
-  b.top = [2, 1, 3]
-  for (const row of b.ideas) if (b.top.includes(row.id)) row.recommendation = row.recommendation || 'Clear stakes'
+  const b = funnyJapan()
   const dir = folder(t)
   writeFileSync(join(dir, 'b.json'), JSON.stringify(b))
   const funny = selectIdea(JSON.parse(readFileSync(join(dir, 'b.json'), 'utf8')), 2)
@@ -126,4 +137,26 @@ test('Each selection carries only its own type and opens the matching starter', 
   assert.equal(funny.performance.narrator, 'Joel')
   assert.match(renderBoard(b), /^# CLYDE · Ten facts about Japan\n/)
   assert.match(renderBoard(b), /· Funny Clyde\*/)
+})
+
+test('A Funny Clyde selection opens only a Photorealistic project, never a Ricks starter', (t) => {
+  const dir = folder(t), pick = join(dir, 'funny.json')
+  writeFileSync(pick, JSON.stringify(selectIdea(funnyJapan(), 2)))
+  const three = fileURLToPath(new URL('./three.mjs', import.meta.url))
+  const init = (...args) => execFileSync(process.execPath, [three, 'init', ...args], { stdio: 'pipe' })
+  for (const type of ['--ricks', '--ricks-film']) {
+    const film = join(dir, 'no' + type)
+    assert.throws(() => init(film, type, '--factual', pick))
+    assert.equal(existsSync(film), false, type)
+  }
+  assert.throws(
+    () => init(join(dir, 'x'), '--ricks', '--factual', pick),
+    (e) => /A Funny Clyde selection opens a Photorealistic project\. Leave out --ricks/.test(String(e.stderr)),
+  )
+  init(join(dir, 'ok'), '--factual', pick)
+  const direction = JSON.parse(readFileSync(join(dir, 'ok', 'direction.json'), 'utf8'))
+  const plan = JSON.parse(readFileSync(join(dir, 'ok', 'assets', 'timing.json'), 'utf8'))
+  assert.equal(direction.format, 'funny')
+  assert.equal(plan.world.look, 'photoreal')
+  assert.ok(!existsSync(join(dir, 'ok', 'src', 'style', 'bridge.js')))
 })

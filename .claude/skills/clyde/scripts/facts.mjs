@@ -164,6 +164,7 @@ export function checkBoard(board) {
   checkFocus(focus)
   requireThat(look === undefined || look === 'ricks', 'Board look must be ricks, or left out for photorealistic')
   checkFormat(board.format === undefined ? 'standard' : board.format, 'Board')
+  requireThat(!look || board.format === undefined || board.format === 'standard', 'Funny Clyde format is on a Ricks board, which is already comic. Leave it out')
   const japan = focus === 'japan'
   requireThat(Array.isArray(ideas) && ideas.length === 10, 'Supply exactly 10 ideas')
   const ids = new Set(),

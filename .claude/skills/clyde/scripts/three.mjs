@@ -11,6 +11,9 @@ const root=resolve(target)
 const d=draft?JSON.parse(readFileSync(draft,'utf8')):null
 if (draft && (!d?.timing || !d?.evidence?.length || !['event','explanation'].includes(d.kind)))
   throw Error('Expected facts.mjs select output')
+// A Funny Clyde story is made as a Photorealistic film, never on the Ricks bridge.
+if (type && d?.format === 'funny')
+  throw Error('A Funny Clyde selection opens a Photorealistic project. Leave out '+type)
 // Story type. A selected Ricks story brings its own choice. Each layer adds to the one before it.
 const ricks=!!type||d?.look==='ricks'
 const layers=['three',...(ricks?['ricks']:[]),...(type==='--ricks-film'?['ricks-film']:[])]

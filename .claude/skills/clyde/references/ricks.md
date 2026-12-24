@@ -1,6 +1,6 @@
 # Ricks
 
-**Ricks** is one of the three story types offered in [Step 1](../SKILL.md#step-1--choose-the-story-type-then-the-story). It is a comic storybook fable: a painted 3D bridge, a small inked cast who misread something ordinary, crowds that make it worse, and ducks. The other type is **Photorealistic**.
+**Ricks** is one of the three story types offered in [Step 1](../SKILL.md#step-1--choose-the-story-type-then-the-story). It is a comic storybook fable: a painted 3D bridge, a small inked cast who misread something ordinary, crowds that make it worse, and ducks. The other two are **Photorealistic** and **[Funny Clyde](funny-clyde.md)**, which tell real, sourced facts in a photoreal world, Funny Clyde for laughs.
 
 Three names sound alike. Keep them apart:
 

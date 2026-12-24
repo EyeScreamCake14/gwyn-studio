@@ -1,6 +1,6 @@
 # A CLYDE factual Short, from a clue to an explanation
 
-This guide is for **Photorealistic** and **Funny Clyde** films. Funny Clyde also follows the [Funny Clyde format](funny-clyde.md) from Step 1 through the tagged narration. For Ricks, use [the Ricks guide](ricks.md).
+This guide is for **Photorealistic** and **Funny Clyde** films. Funny Clyde also follows the [Funny Clyde format](funny-clyde.md) from Step 1 through the tagged narration, then its [notes for later steps](funny-clyde.md#notes-for-later-steps) and the onlooker rules in [keep it factual](funny-clyde.md#keep-it-factual) in Steps 4–8. For Ricks, use [the Ricks guide](ricks.md).
 
 For each new vertical story, recommend a runtime of **40–120 whole seconds** based on what the viewer needs to see and hear. A different requested length, selected format, existing edit or locked take takes precedence. Use the [Ricks Clips study](ricksclips-measured.md) as the primary guide for framing, movement, speech-led edits, caption rhythm and sound. All scripts, scenes, models, camera paths, characters and sounds should be original or cleared for use.
 
