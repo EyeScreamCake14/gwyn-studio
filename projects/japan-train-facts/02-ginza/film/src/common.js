@@ -23,9 +23,18 @@ export const ease = (a, d = 8) => s(0, 1, on(a, d))
 // Small corner tag, top-left, clear of the caption dock and the Shorts UI. Keyed by its text, so the same tag
 // on both sides of a dissolve stays put while the other overlays fade (src/film.js).
 export function corner(text, alpha = 1) {
-  const tag = () => {
+  const tag = (c) => {
     I.fade(alpha)
-    I.label(text, 96, 118, text.length * 8.6 + 26, 15, '#ffffff', 5, COL.ink)
+    // A long tag ('New station from 3 January 2020') centred on x 96 ran off the left edge: keep its left end 8 px
+    // inside the frame. Tags up to about 25 characters measure narrower than 176 px and stay at x 96 exactly.
+    let x = 96
+    if (c?.measureText) {
+      c.save()
+      c.font = '900 15px "Nunito Sans"'
+      x = Math.max(96, Math.min(c.measureText(text).width, text.length * 8.6 + 26) / 2 + 8)
+      c.restore()
+    }
+    I.label(text, x, 118, text.length * 8.6 + 26, 15, '#ffffff', 5, COL.ink)
     I.end()
   }
   tag.key = 'corner ' + text
