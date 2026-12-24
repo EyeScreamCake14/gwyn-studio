@@ -1,0 +1,1144 @@
+{
+  "tool": "mix.mjs",
+  "version": 1,
+  "fps": 30,
+  "frames": 1634,
+  "rate": 48000,
+  "samples": 2614400,
+  "seed": 1988077497,
+  "voice": {
+    "file": "input/narration.mp3",
+    "at": 0,
+    "gain": 0,
+    "sha256": "f8327ac5c1913869e12ed696fbe11501f27b9d859520d29aa0ce804e916efbd6",
+    "loudness": -23.9,
+    "applied": 7.9
+  },
+  "cues": [
+    {
+      "frame": 0,
+      "source": "sound:amb-city assets/sound/amb-city.wav",
+      "sha256": "799d98faeb0350168faea4f37dfd43b6d3c351d2b34549c72df46f28fc621c94",
+      "licence": "original (this project)",
+      "sync": 0,
+      "gain": -10,
+      "startSample": 0
+    },
+    {
+      "frame": 0,
+      "source": "sound:amb-platform assets/sound/amb-platform.wav",
+      "sha256": "4d1774e5ca1def4c6c2ca7f61d5722500b568343266a795bc93ddcafc53e0849",
+      "licence": "original (this project)",
+      "sync": 0,
+      "gain": -11,
+      "startSample": 0
+    },
+    {
+      "frame": 0,
+      "source": "sound:amb-street assets/sound/amb-street.wav",
+      "sha256": "f8a3c8935e9f4405ad5813e25223ea5376023db24dec7cfb46c2fefbb1b52cbc",
+      "licence": "original (this project)",
+      "sync": 0,
+      "gain": -12,
+      "startSample": 0
+    },
+    {
+      "frame": 0,
+      "source": "sound:loop assets/sound/loop.wav",
+      "sha256": "07e7f5eda32452a7a393b6762256d446ce71388ca12336da22fdea44cb178328",
+      "licence": "original (this project)",
+      "sync": 0,
+      "gain": -16,
+      "startSample": 0
+    },
+    {
+      "frame": 0,
+      "source": "sound:rumble-near assets/sound/rumble-near.wav",
+      "sha256": "87c9686dc46cc884955b3e1abca87d72045fbd850df9f5d96181fe3903ab5cdf",
+      "licence": "original (this project)",
+      "sync": 0,
+      "gain": -9,
+      "startSample": 0
+    },
+    {
+      "frame": 23,
+      "source": "synth:impact",
+      "sha256": "6ff15e9c89e1d630fd3e60352424263dd5e9572d7cd2436dd771e4e6c4efcce8",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -8,
+      "lowpass": 380,
+      "startSample": 36800
+    },
+    {
+      "frame": 49,
+      "source": "synth:swish",
+      "sha256": "182ce7a744853b99f60e260bf0c2f94d6cc12b2ea46e35781c5be197a1cd8868",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0.12,
+      "gain": -1,
+      "startSample": 72640
+    },
+    {
+      "frame": 51,
+      "source": "synth:click",
+      "sha256": "fdd3e326100ce28747957a8378aab2e350da5f93f1b1367da3b7aeae3e7a5a63",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -8,
+      "startSample": 81600
+    },
+    {
+      "frame": 58,
+      "source": "synth:click",
+      "sha256": "fdd3e326100ce28747957a8378aab2e350da5f93f1b1367da3b7aeae3e7a5a63",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -7,
+      "startSample": 92800
+    },
+    {
+      "frame": 65,
+      "source": "synth:click",
+      "sha256": "fdd3e326100ce28747957a8378aab2e350da5f93f1b1367da3b7aeae3e7a5a63",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -5,
+      "startSample": 104000
+    },
+    {
+      "frame": 89,
+      "source": "synth:impact",
+      "sha256": "8894100eac735bb32c037b346f32f3a018fa6d95cc8d6491794cdf011feb9e9e",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -10,
+      "lowpass": 700,
+      "startSample": 142400
+    },
+    {
+      "frame": 94,
+      "source": "synth:pop",
+      "sha256": "84d162a045949e6e3f935c019c975719158c8a6af444027e7b9b45faa002dada",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -8,
+      "startSample": 150400
+    },
+    {
+      "frame": 110,
+      "source": "sound:girder assets/sound/girder.wav",
+      "sha256": "79bab2e4d82f650462c95bcab38b6aa951f5b71a50b9f6c2db76af8c3d35e189",
+      "licence": "original (this project)",
+      "sync": 0.02,
+      "gain": -12,
+      "startSample": 175040
+    },
+    {
+      "frame": 185,
+      "source": "synth:pop",
+      "sha256": "84d162a045949e6e3f935c019c975719158c8a6af444027e7b9b45faa002dada",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": 0,
+      "startSample": 296000
+    },
+    {
+      "frame": 193,
+      "source": "synth:clack",
+      "sha256": "007e1ab803c05bbebdc00bcb3e2d64e52db1d6d098fe9aee3b00d53a99805363",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -12.5,
+      "startSample": 308800
+    },
+    {
+      "frame": 199,
+      "source": "synth:clack",
+      "sha256": "89ee2aa12869f199942c7d9560d455dbd0e4445110b6dbe2502b261527bc20f4",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -12.5,
+      "startSample": 318400
+    },
+    {
+      "frame": 205,
+      "source": "synth:clack",
+      "sha256": "d23658e9e3b8f454251d066811fbb0445e49666a678343f9587b00c86b4f9329",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -12.5,
+      "startSample": 328000
+    },
+    {
+      "frame": 211,
+      "source": "synth:clack",
+      "sha256": "fc4e86f946862ec1ca2dcecfce6e971efb069c592844784a87ed14e7b76eda1a",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -11.5,
+      "startSample": 337600
+    },
+    {
+      "frame": 214,
+      "source": "synth:pop",
+      "sha256": "84d162a045949e6e3f935c019c975719158c8a6af444027e7b9b45faa002dada",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": 1,
+      "startSample": 342400
+    },
+    {
+      "frame": 243,
+      "source": "synth:rub",
+      "sha256": "720bdf03e9f00fadf6bf31f57c0bc9f47001c812ec1882cd7bd6a9043bd5ec55",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0.145,
+      "gain": -5,
+      "startSample": 381840
+    },
+    {
+      "frame": 251,
+      "source": "synth:swish",
+      "sha256": "0221b97dc1eb1e0abb866cd3d4b7e31a8a99857753c2f2f1a8ce65a9276f1246",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0.12,
+      "gain": -3,
+      "startSample": 395840
+    },
+    {
+      "frame": 296,
+      "source": "synth:impact",
+      "sha256": "9aec3dce3a19360b9ece8d33e5853aa494294b09f3988499ec08328904954c6c",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -10,
+      "lowpass": 700,
+      "startSample": 473600
+    },
+    {
+      "frame": 351,
+      "source": "synth:impact",
+      "sha256": "83341b2d4ae1bd90080c2ecbf8eec92192f3e74af75782227f4d8243f820295d",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -10,
+      "lowpass": 700,
+      "startSample": 561600
+    },
+    {
+      "frame": 354,
+      "source": "synth:pencil",
+      "sha256": "fdae5a1731983a58ca46dc0088da0c006ee482b0a29a7918aa02dec02f475c93",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0.11,
+      "gain": 1,
+      "startSample": 561120
+    },
+    {
+      "frame": 423,
+      "source": "sound:trickle assets/sound/trickle.wav",
+      "sha256": "781eafc29b6f117659902605c4ac39b12ab7e4b3b35d8a378f7acb3a3b47816a",
+      "licence": "original (this project)",
+      "sync": 0,
+      "gain": -19,
+      "startSample": 676800
+    },
+    {
+      "frame": 438,
+      "source": "synth:swish",
+      "sha256": "ce4c2de47b34f3edb4129dfd0c729cab45335269286a8167a49326ba7eb40e07",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0.12,
+      "gain": -4,
+      "startSample": 695040
+    },
+    {
+      "frame": 448,
+      "source": "synth:bounce",
+      "sha256": "899adc122027ba1c1827c2eb44953997b9df1139c8eee616adc410123574568f",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -6,
+      "startSample": 716800
+    },
+    {
+      "frame": 457,
+      "source": "synth:clap",
+      "sha256": "a15d4b5ed8a164a2c0f370ed071febcf23cba9ee7b82867dee544cd14c16a769",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -7.5,
+      "startSample": 731200
+    },
+    {
+      "frame": 470,
+      "source": "synth:strain",
+      "sha256": "16cdcf787c55369f057b7834f70fdfa2131a2e42d8fb629d98ab8b380beb52d7",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0.42,
+      "gain": -7.5,
+      "startSample": 731840
+    },
+    {
+      "frame": 498,
+      "source": "synth:impact",
+      "sha256": "898672a1155142ea6c03e519cadd5e1ea9a90065087ed0fc0c15ad896eea2496",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -11,
+      "lowpass": 450,
+      "startSample": 796800
+    },
+    {
+      "frame": 505,
+      "source": "synth:wind",
+      "sha256": "42d18ed3086583f71f3c5a668d5293384f03fd6195dcfff64b8696158b492799",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0.6,
+      "gain": -8,
+      "startSample": 779200
+    },
+    {
+      "frame": 530,
+      "source": "synth:pop",
+      "sha256": "84d162a045949e6e3f935c019c975719158c8a6af444027e7b9b45faa002dada",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -3,
+      "startSample": 848000
+    },
+    {
+      "frame": 543,
+      "source": "sound:zip assets/sound/zip.wav",
+      "sha256": "1d034b33ee50d9de5971eaf5cb9071826c165c7f3c4fafa1dbe789eec658502d",
+      "licence": "original (this project)",
+      "sync": 0,
+      "gain": -16,
+      "startSample": 868800
+    },
+    {
+      "frame": 556,
+      "source": "synth:clack",
+      "sha256": "cc27a0f716d0d15fd19479794d50390cab8b667b1af29028cb3b4ada96e52517",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -4.5,
+      "startSample": 889600
+    },
+    {
+      "frame": 579,
+      "source": "synth:swish",
+      "sha256": "48b27689e52ca8f122bd6192ae8f233e23a4f2dff428990ea656767e01db242f",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0.12,
+      "gain": -4,
+      "startSample": 920640
+    },
+    {
+      "frame": 630,
+      "source": "sound:zip assets/sound/zip.wav",
+      "sha256": "1d034b33ee50d9de5971eaf5cb9071826c165c7f3c4fafa1dbe789eec658502d",
+      "licence": "original (this project)",
+      "sync": 0,
+      "gain": -17,
+      "startSample": 1008000
+    },
+    {
+      "frame": 634,
+      "source": "synth:step",
+      "sha256": "69c73a2e1d978a6e1e45b23a7a85940e6156d047711d7f626fd149c714c1b2af",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -9,
+      "startSample": 1014400
+    },
+    {
+      "frame": 639,
+      "source": "synth:clack",
+      "sha256": "c2da35937b48bcec939f1fd89d7440ba6212fbe007ac3b6254c98a8829182e5f",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -4.5,
+      "startSample": 1022400
+    },
+    {
+      "frame": 684,
+      "source": "synth:pop",
+      "sha256": "84d162a045949e6e3f935c019c975719158c8a6af444027e7b9b45faa002dada",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -4,
+      "startSample": 1094400
+    },
+    {
+      "frame": 698,
+      "source": "synth:pop",
+      "sha256": "84d162a045949e6e3f935c019c975719158c8a6af444027e7b9b45faa002dada",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -3,
+      "startSample": 1116800
+    },
+    {
+      "frame": 723,
+      "source": "synth:pencil",
+      "sha256": "24e19f912d21ee29442eef53fe48835c025831afac60429bc43f090b0cf7a523",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0.11,
+      "gain": -3,
+      "startSample": 1151520
+    },
+    {
+      "frame": 727,
+      "source": "synth:swish",
+      "sha256": "b0e34f213444491206a849b6d8a53780de4b7055cf80d5aa60a07bb3b321e67c",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0.12,
+      "gain": -5,
+      "startSample": 1157440
+    },
+    {
+      "frame": 748,
+      "source": "synth:click",
+      "sha256": "fdd3e326100ce28747957a8378aab2e350da5f93f1b1367da3b7aeae3e7a5a63",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -10,
+      "startSample": 1196800
+    },
+    {
+      "frame": 766,
+      "source": "synth:impact",
+      "sha256": "1f86a14ea845456fd041b13f21276e512df6a662bef020a6212cdd732b68b364",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -7,
+      "lowpass": 500,
+      "startSample": 1225600
+    },
+    {
+      "frame": 768,
+      "source": "sound:clink assets/sound/clink.wav",
+      "sha256": "061228235cdc30f93ecadfc50a774bf0cb787a690e0cb9b798996e14d9f64928",
+      "licence": "original (this project)",
+      "sync": 0,
+      "gain": -23,
+      "startSample": 1228800
+    },
+    {
+      "frame": 787,
+      "source": "sound:rumble assets/sound/rumble.wav",
+      "sha256": "2d49e929c8b0e62ee60c88ffa3bec9bacdd8c7848dfa309086a418c08dea22ca",
+      "licence": "original (this project)",
+      "sync": 0,
+      "gain": -21,
+      "startSample": 1259200
+    },
+    {
+      "frame": 793,
+      "source": "synth:clack",
+      "sha256": "bf9ba6409bb9824585d2c44c58f51e32618fcaf91a78a68b1d00d575b02966dd",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -13.5,
+      "startSample": 1268800
+    },
+    {
+      "frame": 806,
+      "source": "synth:clack",
+      "sha256": "6f48f3f2a81870d4f6a26dc4a6d29f89357932f7cd2b2ad9ea8cdb6a74e9d89a",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -13.5,
+      "startSample": 1289600
+    },
+    {
+      "frame": 819,
+      "source": "synth:clack",
+      "sha256": "46d6e796c4ca015eaf9549b86076e3f5bd809211e7bb1e8ed74c7f275b1b549f",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -13.5,
+      "startSample": 1310400
+    },
+    {
+      "frame": 832,
+      "source": "synth:clack",
+      "sha256": "2ef7b20480aa3a3c5ce27f76739e9e7d1979e492374d96e9ebb77923abf20fd7",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -13.5,
+      "startSample": 1331200
+    },
+    {
+      "frame": 845,
+      "source": "synth:clack",
+      "sha256": "b7f51765e7960c7560c664bd1179082397192233eac6c27f2dbff0a3f9a82163",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -13.5,
+      "startSample": 1352000
+    },
+    {
+      "frame": 858,
+      "source": "synth:clack",
+      "sha256": "2a0272f6c9ed741c3e3cf40f11c19060d826a3033f0d8bb7d60716c99b39bc92",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -13.5,
+      "startSample": 1372800
+    },
+    {
+      "frame": 868,
+      "source": "synth:swish",
+      "sha256": "9ee91228cce4be27cfce6f2f9f9d73a82c648f3e3cbe856976544d683e6e04c5",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0.12,
+      "gain": -4,
+      "startSample": 1383040
+    },
+    {
+      "frame": 871,
+      "source": "synth:clack",
+      "sha256": "f37e1dc4f0960050645f54d9da4e1f453297dac85dfb00ff4b7d6bb81eae2ff6",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -13.5,
+      "startSample": 1393600
+    },
+    {
+      "frame": 878,
+      "source": "synth:step",
+      "sha256": "87c03075b5d646447b856094120b8c4bc796f702bae0e19162a28a3d8fe3b20c",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -7,
+      "startSample": 1404800
+    },
+    {
+      "frame": 879,
+      "source": "sound:scrape assets/sound/scrape.wav",
+      "sha256": "109d30ce483c7f16029be312d8b0634f1e6c130835d52c1047ee560018551606",
+      "licence": "original (this project)",
+      "sync": 0,
+      "gain": -21,
+      "startSample": 1406400
+    },
+    {
+      "frame": 884,
+      "source": "synth:clack",
+      "sha256": "988b526b53b563c3e74dc9fbe8a3cb21d1e65e1fcdfce2ab529a7bda8a1e2f9b",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -13.5,
+      "startSample": 1414400
+    },
+    {
+      "frame": 895,
+      "source": "synth:steam",
+      "sha256": "b4a71abac464dfa030fa2768c9e90a1fe041e2d9089383d51ac818db03515e7a",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -9,
+      "startSample": 1432000
+    },
+    {
+      "frame": 900,
+      "source": "synth:clack",
+      "sha256": "0d02c5bfa9f2650c5e8f9994d83cd8365597dd46267b5b6d67daeabf8d3ad2f9",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -7.5,
+      "startSample": 1440000
+    },
+    {
+      "frame": 908,
+      "source": "sound:rumble assets/sound/rumble.wav",
+      "sha256": "2d49e929c8b0e62ee60c88ffa3bec9bacdd8c7848dfa309086a418c08dea22ca",
+      "licence": "original (this project)",
+      "sync": 0,
+      "gain": -22,
+      "startSample": 1452800
+    },
+    {
+      "frame": 918,
+      "source": "synth:bounce",
+      "sha256": "899adc122027ba1c1827c2eb44953997b9df1139c8eee616adc410123574568f",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -8,
+      "startSample": 1468800
+    },
+    {
+      "frame": 950,
+      "source": "sound:rumble-near assets/sound/rumble-near.wav",
+      "sha256": "87c9686dc46cc884955b3e1abca87d72045fbd850df9f5d96181fe3903ab5cdf",
+      "licence": "original (this project)",
+      "sync": 0,
+      "gain": -11,
+      "startSample": 1520000
+    },
+    {
+      "frame": 965,
+      "source": "sound:girder assets/sound/girder.wav",
+      "sha256": "79bab2e4d82f650462c95bcab38b6aa951f5b71a50b9f6c2db76af8c3d35e189",
+      "licence": "original (this project)",
+      "sync": 0.02,
+      "gain": -12,
+      "startSample": 1543040
+    },
+    {
+      "frame": 981,
+      "source": "sound:trambell assets/sound/trambell.wav",
+      "sha256": "3e4279c5995c4ec52124019034c6d229d9d603e2aeb56eb48751b8abba58baf8",
+      "licence": "original (this project)",
+      "sync": 0,
+      "gain": -18,
+      "startSample": 1569600
+    },
+    {
+      "frame": 1010,
+      "source": "sound:horn assets/sound/horn.wav",
+      "sha256": "4ff28228a07aedd8e9b091355dfe0c3f7ee7d89903aa0555250d1227f6333539",
+      "licence": "original (this project)",
+      "sync": 0,
+      "gain": -21,
+      "startSample": 1616000
+    },
+    {
+      "frame": 1054,
+      "source": "synth:click",
+      "sha256": "fdd3e326100ce28747957a8378aab2e350da5f93f1b1367da3b7aeae3e7a5a63",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -9,
+      "startSample": 1686400
+    },
+    {
+      "frame": 1059,
+      "source": "synth:click",
+      "sha256": "fdd3e326100ce28747957a8378aab2e350da5f93f1b1367da3b7aeae3e7a5a63",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -8,
+      "startSample": 1694400
+    },
+    {
+      "frame": 1063,
+      "source": "synth:click",
+      "sha256": "fdd3e326100ce28747957a8378aab2e350da5f93f1b1367da3b7aeae3e7a5a63",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -6,
+      "startSample": 1700800
+    },
+    {
+      "frame": 1064,
+      "source": "sound:squeal assets/sound/squeal.wav",
+      "sha256": "ced0db00daa7a86e186244920b651fc07199653e6639e15a2cdc615a987497b3",
+      "licence": "original (this project)",
+      "sync": 0.8,
+      "gain": -16,
+      "startSample": 1664000
+    },
+    {
+      "frame": 1096,
+      "source": "sound:scrape assets/sound/scrape.wav",
+      "sha256": "109d30ce483c7f16029be312d8b0634f1e6c130835d52c1047ee560018551606",
+      "licence": "original (this project)",
+      "sync": 0,
+      "gain": -17,
+      "startSample": 1753600
+    },
+    {
+      "frame": 1150,
+      "source": "sound:trambell assets/sound/trambell.wav",
+      "sha256": "3e4279c5995c4ec52124019034c6d229d9d603e2aeb56eb48751b8abba58baf8",
+      "licence": "original (this project)",
+      "sync": 0,
+      "gain": -18,
+      "startSample": 1840000
+    },
+    {
+      "frame": 1179,
+      "source": "sound:rumble assets/sound/rumble.wav",
+      "sha256": "2d49e929c8b0e62ee60c88ffa3bec9bacdd8c7848dfa309086a418c08dea22ca",
+      "licence": "original (this project)",
+      "sync": 0,
+      "gain": -21,
+      "startSample": 1886400
+    },
+    {
+      "frame": 1225,
+      "source": "sound:rumble-near assets/sound/rumble-near.wav",
+      "sha256": "87c9686dc46cc884955b3e1abca87d72045fbd850df9f5d96181fe3903ab5cdf",
+      "licence": "original (this project)",
+      "sync": 0,
+      "gain": -18,
+      "startSample": 1960000
+    },
+    {
+      "frame": 1256,
+      "source": "sound:squeal assets/sound/squeal.wav",
+      "sha256": "ced0db00daa7a86e186244920b651fc07199653e6639e15a2cdc615a987497b3",
+      "licence": "original (this project)",
+      "sync": 0.8,
+      "gain": -20,
+      "startSample": 1971200
+    },
+    {
+      "frame": 1271,
+      "source": "synth:click",
+      "sha256": "fdd3e326100ce28747957a8378aab2e350da5f93f1b1367da3b7aeae3e7a5a63",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -15,
+      "startSample": 2033600
+    },
+    {
+      "frame": 1275,
+      "source": "synth:click",
+      "sha256": "fdd3e326100ce28747957a8378aab2e350da5f93f1b1367da3b7aeae3e7a5a63",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -15,
+      "startSample": 2040000
+    },
+    {
+      "frame": 1278,
+      "source": "sound:squeal assets/sound/squeal.wav",
+      "sha256": "ced0db00daa7a86e186244920b651fc07199653e6639e15a2cdc615a987497b3",
+      "licence": "original (this project)",
+      "sync": 0.8,
+      "gain": -18,
+      "startSample": 2006400
+    },
+    {
+      "frame": 1279,
+      "source": "synth:click",
+      "sha256": "fdd3e326100ce28747957a8378aab2e350da5f93f1b1367da3b7aeae3e7a5a63",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -15,
+      "startSample": 2046400
+    },
+    {
+      "frame": 1283,
+      "source": "synth:click",
+      "sha256": "fdd3e326100ce28747957a8378aab2e350da5f93f1b1367da3b7aeae3e7a5a63",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -15,
+      "startSample": 2052800
+    },
+    {
+      "frame": 1287,
+      "source": "synth:click",
+      "sha256": "fdd3e326100ce28747957a8378aab2e350da5f93f1b1367da3b7aeae3e7a5a63",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -15,
+      "startSample": 2059200
+    },
+    {
+      "frame": 1291,
+      "source": "synth:click",
+      "sha256": "fdd3e326100ce28747957a8378aab2e350da5f93f1b1367da3b7aeae3e7a5a63",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -15,
+      "startSample": 2065600
+    },
+    {
+      "frame": 1295,
+      "source": "synth:click",
+      "sha256": "fdd3e326100ce28747957a8378aab2e350da5f93f1b1367da3b7aeae3e7a5a63",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -15,
+      "startSample": 2072000
+    },
+    {
+      "frame": 1299,
+      "source": "synth:click",
+      "sha256": "fdd3e326100ce28747957a8378aab2e350da5f93f1b1367da3b7aeae3e7a5a63",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -15,
+      "startSample": 2078400
+    },
+    {
+      "frame": 1303,
+      "source": "synth:click",
+      "sha256": "fdd3e326100ce28747957a8378aab2e350da5f93f1b1367da3b7aeae3e7a5a63",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -15,
+      "startSample": 2084800
+    },
+    {
+      "frame": 1307,
+      "source": "synth:click",
+      "sha256": "fdd3e326100ce28747957a8378aab2e350da5f93f1b1367da3b7aeae3e7a5a63",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -15,
+      "startSample": 2091200
+    },
+    {
+      "frame": 1308,
+      "source": "synth:wind",
+      "sha256": "d7985950492900a0bae342119860b9a8b9709dced908d954c172fc1355289df0",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0.6,
+      "gain": -7,
+      "startSample": 2064000
+    },
+    {
+      "frame": 1311,
+      "source": "synth:click",
+      "sha256": "fdd3e326100ce28747957a8378aab2e350da5f93f1b1367da3b7aeae3e7a5a63",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -15,
+      "startSample": 2097600
+    },
+    {
+      "frame": 1315,
+      "source": "synth:click",
+      "sha256": "fdd3e326100ce28747957a8378aab2e350da5f93f1b1367da3b7aeae3e7a5a63",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -15,
+      "startSample": 2104000
+    },
+    {
+      "frame": 1319,
+      "source": "synth:click",
+      "sha256": "fdd3e326100ce28747957a8378aab2e350da5f93f1b1367da3b7aeae3e7a5a63",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -15,
+      "startSample": 2110400
+    },
+    {
+      "frame": 1323,
+      "source": "synth:click",
+      "sha256": "fdd3e326100ce28747957a8378aab2e350da5f93f1b1367da3b7aeae3e7a5a63",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -15,
+      "startSample": 2116800
+    },
+    {
+      "frame": 1327,
+      "source": "synth:click",
+      "sha256": "fdd3e326100ce28747957a8378aab2e350da5f93f1b1367da3b7aeae3e7a5a63",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -15,
+      "startSample": 2123200
+    },
+    {
+      "frame": 1331,
+      "source": "synth:click",
+      "sha256": "fdd3e326100ce28747957a8378aab2e350da5f93f1b1367da3b7aeae3e7a5a63",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -15,
+      "startSample": 2129600
+    },
+    {
+      "frame": 1335,
+      "source": "synth:click",
+      "sha256": "fdd3e326100ce28747957a8378aab2e350da5f93f1b1367da3b7aeae3e7a5a63",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -15,
+      "startSample": 2136000
+    },
+    {
+      "frame": 1339,
+      "source": "synth:click",
+      "sha256": "fdd3e326100ce28747957a8378aab2e350da5f93f1b1367da3b7aeae3e7a5a63",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -15,
+      "startSample": 2142400
+    },
+    {
+      "frame": 1341,
+      "source": "sound:rumble assets/sound/rumble.wav",
+      "sha256": "2d49e929c8b0e62ee60c88ffa3bec9bacdd8c7848dfa309086a418c08dea22ca",
+      "licence": "original (this project)",
+      "sync": 0,
+      "gain": -19,
+      "startSample": 2145600
+    },
+    {
+      "frame": 1342,
+      "source": "synth:impact",
+      "sha256": "82410ff48d50dc9b373f27e13f90f11c8e93d9750d10006a85910f3386d32f77",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -9,
+      "lowpass": 600,
+      "startSample": 2147200
+    },
+    {
+      "frame": 1381,
+      "source": "synth:click",
+      "sha256": "fdd3e326100ce28747957a8378aab2e350da5f93f1b1367da3b7aeae3e7a5a63",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -5,
+      "startSample": 2209600
+    },
+    {
+      "frame": 1385,
+      "source": "synth:click",
+      "sha256": "fdd3e326100ce28747957a8378aab2e350da5f93f1b1367da3b7aeae3e7a5a63",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -5,
+      "startSample": 2216000
+    },
+    {
+      "frame": 1389,
+      "source": "synth:click",
+      "sha256": "fdd3e326100ce28747957a8378aab2e350da5f93f1b1367da3b7aeae3e7a5a63",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -5,
+      "startSample": 2222400
+    },
+    {
+      "frame": 1393,
+      "source": "synth:impact",
+      "sha256": "035569b7ca1a9672d4a73ad9f4d2d4efae86a5d64e8a9b9732edc068c022fa07",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -13,
+      "lowpass": 300,
+      "startSample": 2228800
+    },
+    {
+      "frame": 1433,
+      "source": "synth:pencil",
+      "sha256": "ce995971be57f3ffbf25c9b9f614686e585fd09f33e17ffd4e235da95bf1e11e",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0.11,
+      "gain": -1,
+      "startSample": 2287520
+    },
+    {
+      "frame": 1463,
+      "source": "synth:pop",
+      "sha256": "84d162a045949e6e3f935c019c975719158c8a6af444027e7b9b45faa002dada",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -7,
+      "startSample": 2340800
+    },
+    {
+      "frame": 1466,
+      "source": "synth:swish",
+      "sha256": "c01799dce0500204a8fe11c9e2b7cd7c2049b5fcdc4e792b2f9bbf10a475e518",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0.12,
+      "gain": -4,
+      "startSample": 2339840
+    },
+    {
+      "frame": 1496,
+      "source": "synth:impact",
+      "sha256": "fecb7f4c99f9d4032078cbfe3864521ff7a22ee92bace698f6c4fb833180e2f1",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -11,
+      "lowpass": 700,
+      "startSample": 2393600
+    },
+    {
+      "frame": 1503,
+      "source": "synth:pop",
+      "sha256": "84d162a045949e6e3f935c019c975719158c8a6af444027e7b9b45faa002dada",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -11,
+      "startSample": 2404800
+    },
+    {
+      "frame": 1505,
+      "source": "synth:pop",
+      "sha256": "84d162a045949e6e3f935c019c975719158c8a6af444027e7b9b45faa002dada",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -11,
+      "startSample": 2408000
+    },
+    {
+      "frame": 1507,
+      "source": "synth:pop",
+      "sha256": "84d162a045949e6e3f935c019c975719158c8a6af444027e7b9b45faa002dada",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -11,
+      "startSample": 2411200
+    },
+    {
+      "frame": 1509,
+      "source": "synth:pop",
+      "sha256": "84d162a045949e6e3f935c019c975719158c8a6af444027e7b9b45faa002dada",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -11,
+      "startSample": 2414400
+    },
+    {
+      "frame": 1511,
+      "source": "synth:pop",
+      "sha256": "84d162a045949e6e3f935c019c975719158c8a6af444027e7b9b45faa002dada",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -11,
+      "startSample": 2417600
+    },
+    {
+      "frame": 1513,
+      "source": "synth:pop",
+      "sha256": "84d162a045949e6e3f935c019c975719158c8a6af444027e7b9b45faa002dada",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -11,
+      "startSample": 2420800
+    },
+    {
+      "frame": 1515,
+      "source": "synth:pop",
+      "sha256": "84d162a045949e6e3f935c019c975719158c8a6af444027e7b9b45faa002dada",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -11,
+      "startSample": 2424000
+    },
+    {
+      "frame": 1517,
+      "source": "synth:pop",
+      "sha256": "84d162a045949e6e3f935c019c975719158c8a6af444027e7b9b45faa002dada",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -11,
+      "startSample": 2427200
+    },
+    {
+      "frame": 1519,
+      "source": "synth:pop",
+      "sha256": "84d162a045949e6e3f935c019c975719158c8a6af444027e7b9b45faa002dada",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -11,
+      "startSample": 2430400
+    },
+    {
+      "frame": 1521,
+      "source": "synth:pop",
+      "sha256": "84d162a045949e6e3f935c019c975719158c8a6af444027e7b9b45faa002dada",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -11,
+      "startSample": 2433600
+    },
+    {
+      "frame": 1526,
+      "source": "sound:rumble assets/sound/rumble.wav",
+      "sha256": "2d49e929c8b0e62ee60c88ffa3bec9bacdd8c7848dfa309086a418c08dea22ca",
+      "licence": "original (this project)",
+      "sync": 0,
+      "gain": -21,
+      "startSample": 2441600
+    },
+    {
+      "frame": 1540,
+      "source": "sound:doorslide assets/sound/doorslide.wav",
+      "sha256": "108663e427c0a19cb21dd20d3fce4af819f3c31582410931f2ecc2d5e1cdbe55",
+      "licence": "original (this project)",
+      "sync": 0,
+      "gain": -20,
+      "startSample": 2464000
+    },
+    {
+      "frame": 1540,
+      "source": "sound:hiss assets/sound/hiss.wav",
+      "sha256": "ddc1a2a7568d10f4cf05db388afd39cac2c7c6dd209e995643b130d56677c87c",
+      "licence": "original (this project)",
+      "sync": 0,
+      "gain": -21,
+      "startSample": 2464000
+    },
+    {
+      "frame": 1544,
+      "source": "synth:swish",
+      "sha256": "4a01bf18ceeb52ec2d357aa92a3a0114866ecfe3e0604f612901185dc7c3ba75",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0.12,
+      "gain": -4,
+      "startSample": 2464640
+    },
+    {
+      "frame": 1571,
+      "source": "synth:ping",
+      "sha256": "79714a7accbd13c5feebcfdffad46afb3f1f6468594e39f397c924dc3c22ea9b",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0,
+      "gain": -5.5,
+      "startSample": 2513600
+    },
+    {
+      "frame": 1584,
+      "source": "synth:rub",
+      "sha256": "f31c85b4d2adede7760d0377cad471b7c24c2f52c17262cb1d99e69ecb02295c",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0.145,
+      "gain": -9,
+      "startSample": 2527440
+    },
+    {
+      "frame": 1605,
+      "source": "synth:pencil",
+      "sha256": "b2c9ebafc96ff4f74715850433d8f05133ff3821b7b990778e9268b4b39b0ac7",
+      "licence": "original (synthesized by mix.mjs)",
+      "sync": 0.11,
+      "gain": -4,
+      "startSample": 2562720
+    }
+  ],
+  "normalize": {
+    "enabled": true,
+    "gain": 0.4,
+    "limitedByPeak": false,
+    "limiter": {
+      "ceiling": -1.5,
+      "attackMs": 1.5,
+      "releaseMs": 80,
+      "oversample": 4
+    }
+  },
+  "loudness": {
+    "integrated": -16,
+    "lra": 4,
+    "truePeak": -1.4,
+    "target": -16,
+    "tolerance": 1,
+    "ceiling": -1
+  },
+  "output": {
+    "file": "assets/mix-pre.m4a",
+    "sha256": "f55e99867cf84e18f25b1c33b5546fe8adb3f07d2d1a6d8cdb5c5dd849760dab",
+    "duration": 54.466,
+    "codec": "aac",
+    "channels": 2
+  },
+  "warnings": []
+}
