@@ -57,7 +57,7 @@ CUES = [
     # 1 hook-portal
     (0, 'sound', 'rumble-near', ('pk', -12), {}, '1: the car is already coming out of the portal on frame 0'),
     (23, 'synth', 'impact', ('pk', -18), {'lowpass': 380}, '1: portal boom as the car tail clears the mouth'),
-    (49, 'synth', 'swish', ('pk', -22), {}, '1: the car passes behind the onlooker (centre at 49)'),
+    (45, 'synth', 'swish', ('pk', -22), {}, '1: the swing past the car peaks (44-52)'),
     (51, 'synth', 'click', ('pk', -24), {}, '1: count, one finger on "third"'),
     (58, 'synth', 'click', ('pk', -23), {}, '1: count, two on "floor?"'),
     (65, 'synth', 'click', ('pk', -21), {}, '1: count, three'),
@@ -78,11 +78,12 @@ CUES = [
     (296, 'synth', 'impact', ('pk', -20), {'lowpass': 700}, '4: Omotesando pin lands'),
     (351, 'synth', 'impact', ('pk', -20), {'lowpass': 700}, '4: Shibuya pin lands'),
     (354, 'synth', 'pencil', ('pk', -22), {}, '4: the line draws'),
-    (423, 'sound', 'trickle', ('pk', -22), {}, '4: the rivers draw on "rivers"'),
+    (424, 'sound', 'trickle', ('pk', -22), {}, '4: the rivers draw in at the frame edges on "rivers"'),
     (438, 'synth', 'swish', ('pk', -25), {}, '4: he slides down the line'),
     (448, 'synth', 'bounce', ('pk', -22), {}, '4: he stops dead against the Shibuya pin, which squashes'),
     (457, 'synth', 'clap', ('pk', -25), {}, '4: both palms land on "Now"'),
     (470, 'synth', 'strain', ('pk', -26), {}, '4: the board creaks as it tips'),
+    (481, 'synth', 'pop', ('pk', -23), {}, '4: thrown back by the tipping board, he vanishes in a puff on "side."'),
     (498, 'synth', 'impact', ('pk', -21), {'lowpass': 450}, '4: the board settles edge-on'),
     # 5 section-wide
     (505, 'synth', 'wind', ('pk', -28), {}, '5: the ground rises out of the datum'),
@@ -123,13 +124,13 @@ CUES = [
     # 10 building
     (1096, 'sound', 'scrape', ('pk', -20), {}, '10: the south wall slides off'),
     (1150, 'sound', 'trambell', ('pk', -21), {}, '10: 1F tram slides out on "trams"'),
-    (1179, 'sound', 'rumble', ('pk', -24), {}, '10: Tamagawa car runs in on 2F'),
+    (1186, 'sound', 'rumble', ('pk', -24), {}, '10: Tamagawa car enters frame on 2F'),
     (1225, 'sound', 'rumble-near', ('pk', -21), {}, '10: the subway car enters 3F'),
     (1256, 'sound', 'squeal', ('pk', -23), {}, '10: the subway car halts on 3F'),
     # 11 platform-years
     (1278, 'sound', 'squeal', ('pk', -21), {}, '11: the car halts at the old platform'),
     # 12 west-building
-    (1308, 'synth', 'wind', ('pk', -27), {}, '12: the West Building grows'),
+    (1302, 'synth', 'wind', ('pk', -27), {}, '12: the West Building starts to grow'),
     # 13 platform-last
     (1341, 'sound', 'rumble', ('pk', -22), {}, '13: the 1000 series pulls out east'),
     (1342, 'synth', 'impact', ('pk', -19), {'lowpass': 600}, '13: the counter lands on 2019'),
@@ -143,15 +144,15 @@ CUES = [
     (1466, 'synth', 'swish', ('pk', -25), {}, '14: the dot slides east'),
     (1496, 'synth', 'impact', ('pk', -21), {'lowpass': 700}, '14: the dot lands on Meiji-dori'),
     # 16 platform-air
-    (1526, 'sound', 'rumble', ('pk', -24), {}, '16: the 1000 series glides in'),
+    (1528, 'sound', 'rumble', ('pk', -24), {}, '16: the 1000 series tail glides in at the left'),
     (1540, 'sound', 'hiss', ('pk', -24), {}, '16: air brakes as the train comes to rest'),
     (1540, 'sound', 'doorslide', ('pk', -23), {}, '16: doors open'),
-    (1544, 'synth', 'swish', ('pk', -25), {}, '16: the camera rises past him and swings out'),
+    (1542, 'synth', 'swish', ('pk', -25), {}, '16: the camera turns and cranes up over the end railing'),
     # 17 moved
-    (1571, 'synth', 'ping', ('pk', -27), {}, '17: the old station outline flickers in'),
+    (1567, 'synth', 'ping', ('pk', -27), {}, '17: the old station outline flickers in at the cut'),
     (1584, 'synth', 'rub', ('pk', -26), {}, '17: shrug'),
     # 18 valley-end
-    (1605, 'synth', 'pencil', ('pk', -27), {}, '18: the chalk line climbs the hillside'),
+    (1606, 'synth', 'pencil', ('pk', -27), {}, '18: the chalk line climbs the hillside (first dot 1606)'),
 ]
 # Flip-counter ticks while the years roll (from 1271, the counter's first flap, to the clunk at 1342).
 CUES += [(f, 'synth', 'click', ('pk', -31), {}, '11-13: flip tick') for f in range(1271, 1340, 4)]

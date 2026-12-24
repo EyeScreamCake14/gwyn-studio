@@ -36,24 +36,6 @@ function aimFor(pos, target, fov, y) {
     off = Math.atan(((480 - y) / 480) * Math.tan((fov * D) / 2))
   return [target[0], pos[1] + h * Math.tan(up - off), target[2]]
 }
-const norm = (v) => {
-  const l = Math.hypot(...v)
-  return v.map((c) => c / l)
-}
-// Spherical blend of two unit directions.
-function slerp(a, b, k) {
-  const om = Math.acos(clamp(a[0] * b[0] + a[1] * b[1] + a[2] * b[2], -1, 1))
-  if (om < 1e-5) return a
-  return a.map((v, i) => (Math.sin((1 - k) * om) * v + Math.sin(k * om) * b[i]) / Math.sin(om))
-}
-function yawPitch(a, b, k) {
-  const ya = Math.atan2(a[2], a[0]),
-    yb = Math.atan2(b[2], b[0]),
-    dy = Math.atan2(Math.sin(yb - ya), Math.cos(yb - ya)),
-    y = ya + dy * k,
-    p = Math.asin(a[1]) + (Math.asin(b[1]) - Math.asin(a[1])) * k
-  return [Math.cos(p) * Math.cos(y), Math.sin(p), Math.cos(p) * Math.sin(y)]
-}
 const bez3 = (a, b, c, d, t) => a.map((v, i) => (1 - t) ** 3 * v + 3 * t * (1 - t) ** 2 * b[i] + 3 * t * t * (1 - t) * c[i] + t ** 3 * d[i])
 const bez = (a, m, b, t) => a.map((v, i) => (1 - t) ** 2 * v + 2 * t * (1 - t) * m[i] + t * t * b[i])
 
@@ -83,15 +65,16 @@ function stationNow() {
 }
 
 // ---------- platform-air (1526-1565, dissolve 5 in) ----------
-// Inside the new station. The shot opens looking up at the white ribs overhead (inside the incoming dissolve, so the
-// exterior roof carries into the interior ribs) and tilts down onto the onlooker at the east-end railing by 'up',
-// 10 m behind him, while the tail of the lemon-yellow 1000 series glides in on track 2 on the left and stops (1540);
-// the doors slide open on "the". On "air" he looks down over the railing and the camera cranes up past him (he
-// leaves the frame on the right, above the caption band), out over the end railing and the open east end, and round
-// the north-east corner into the air outside the north side, the view swinging left from east to west-south-west at
-// a shallow pitch. It lands on the station's north flank (left), Meiji-dori far below coming out from under it and
-// running to its junction with Miyamasu-zaka, and Miyamasu-zaka's traffic (right). The set's traffic is one static
-// mesh: here it is hidden and the streets get moving cars and buses.
+// Inside the new station. The shot opens on its level framing of the onlooker at the east-end railing, 10 m behind
+// him down the platform (the incoming dissolve alone carries the exterior roof into the interior: no tilt inside it),
+// creeping forward while the tail of the lemon-yellow 1000 series glides in on track 2 on the left and stops (1540);
+// the doors slide open on "the". On "air" he leans over the rail toward the drop (left, north-east), hand on the
+// rail, eyes down, and the camera cranes up past his shoulder (he leaves the frame on the right, above the caption
+// band) to 6 m over the end of the platform, tilting down over the north-east corner: the viaduct's railing and
+// the curving track deck below, then the drop to the ground and Miyamasu-zaka's traffic far below (it runs down to
+// Meiji-dori at the station's north-west corner). A small move (about 30 degrees of view, never faster than about
+// 2.6 degrees a frame) landed on 1557, then a slow creep to the hard cut. The set's traffic is one static mesh: here
+// it is hidden and the streets get moving cars and buses.
 function platformAir() {
   const w = nowSet(),
     st = w.stn,
@@ -109,6 +92,11 @@ function platformAir() {
       w.extra,
       'miyamasu',
       [
+        // four more on the stretch the end view looks down on (local x 100-160, north-east of the station end)
+        [-1.6, 204, 10, 'car', '#c03333'],
+        [-1.6, 228, 9.5, 'car', '#4066b3'],
+        [1.6, 236, -10, 'car', '#f2cc40'],
+        [1.6, 258, -10.5, 'car', '#33383f'],
         [-1.6, 251, 9.5, 'bus', '#f4f5f6'],
         [-1.6, 289, 10, 'car', '#4066b3'],
         [-1.6, 306, 10.5, 'car', '#d9d9e0'],
@@ -148,42 +136,42 @@ function platformAir() {
       1526,
     ),
   ]
-  // Camera (station local, then to world): A, the opening tilt from the ribs down to him at the railing (inside the
-  // dissolve, landed by 'up'), creeping forward 8 m behind him with the train gliding in on the left; then B, from
-  // 'air', a crane up past his shoulder, out over the end railing and the open east end of the roof, and round the
-  // north-east corner to the air outside the north side, the view swinging left (via north) from east to west-
-  // south-west: it lands on the station's north flank and Meiji-dori, far below, coming out from under the station
-  // and running off to its junction with Miyamasu-zaka, with traffic. The swing keeps a shallow pitch (never steeper
-  // than about 24 degrees down), so no frame of it is blank ground.
+  // Camera (station local, then to world): the level framing on him from the first frame, creeping forward behind
+  // him with the train gliding in on the left. From 'the' (1541) the view turns left (yaw 0 to -24, where 0 = east
+  // and -90 = north) while the camera runs on low past his left side, so he leaves the right edge with his face
+  // still near y 440 (by 1547); only then does it crane up, to 6.1 m over the end railing, the pitch easing from the
+  // aim on him to -18 (landed on 1557). Then a creep to the cut. The end view keeps the camera at z -4.7, so the
+  // north glass screen (ends at x 67) and the last rib (x 63) stay out of its left edge.
   const D2 = Math.PI / 180,
+    fMove = fThe,
+    fLand = 1557,
     PK = [
       [1526, [47.5, 2.1, -5.0]],
-      [1544, [49.5, 2.15, -5.0]], // the crane starts on 'air'
-      [1548, [52.4, 3.1, -5.3]],
-      [1551, [56.3, 4.4, -6.0]],
-      [1555, [63.2, 6.5, -7.0]],
-      [1559, [67.6, 9.4, -10.5]],
-      [1564, [69.75, 11.75, -14.6]],
-      [1567, [70.0, 12.0, -15.0]], // past the cut: the move is nearly at rest (0.2 m, 2 degrees a frame) on 1565
+      [fMove, [49.6, 2.15, -5.0]], // the move starts on 'the', as the doors open
+      [1547, [52.0, 2.7, -4.95]], // he is out of the frame: the crane up starts
+      [fLand, [60.0, 6.1, -4.7]],
+      [1567, [60.5, 6.3, -4.7]],
     ],
     // creep velocity in and out (m a frame) so the path's speed is continuous at both ends
     v0 = PK[1][1].map((v, i) => (v - PK[0][1][i]) / (PK[1][0] - PK[0][0])),
-    v1 = PK[7][1].map((v, i) => (v - PK[6][1][i]) / (PK[7][0] - PK[6][0])),
+    v1 = PK[4][1].map((v, i) => (v - PK[3][1][i]) / (PK[4][0] - PK[3][0])),
     pathAt = (f) => [0, 1, 2].map((i) => pchip(PK.map(([n, p]) => [n, p[i]]), f, v0[i], v1[i])),
-    // The view after the tilt: yaw (0 = east, -90 = north) and pitch in degrees. The yaw only turns back toward the
-    // roof once the camera is clear of its north-east corner (3 m or more), so the roof never fills the frame.
-    // the swing is spread as evenly as the 17 frames allow (about 15 degrees a frame at the most), with the lens
-    // widened by up to 9 degrees while it is fastest, so the street does not strobe past
-    YK = [[1544, 0], [1548, -5], [1551, -21], [1555, -74], [1559, -131], [1563, -169], [1566, -175.5], [1567, -175.8]],
-    QK = [[1544, -6.8], [1548, -9], [1551, -19], [1553, -24], [1555, -21], [1559, -16], [1564, -15.5], [1567, -15.6]],
+    // The view from 'the': yaw (a cruise ease, 1540-1557) and pitch (from the aim on him, blended over 10 frames into
+    // a smootherstep to -18 by 1557), then a creep of 0.15 and 0.1 degrees a frame. Peak about 2.6 degrees a frame
+    // (about 0.09 of the frame width).
+    END = [-24, -18],
+    viewAt = (f, pitchHim, pitch0) => {
+      const c = Math.max(0, f - fLand),
+        yaw = END[0] * cruise((f - fMove + 1) / (fLand - fMove + 1), 0.4) - 0.15 * c,
+        pv = lerp(pitch0, END[1], ss5((f - fMove) / (fLand - fMove))) - 0.1 * c
+      return [yaw, lerp(pitchHim, pv, ss5((f - fMove) / 10))]
+    },
     onGround = (x, z, h) => {
       const q = l(x, 0, z)
       return [q[0], G.terrainAt(q[0], q[2]) + h, q[2]]
     },
-    streetG = onGround(-5, -30, 1.2), // Meiji-dori between the station and its junction with Miyamasu-zaka
-    rib = l(58.8, 9.0, -5.4),
+    streetG = onGround(120, -31.9, 1.2), // Miyamasu-zaka north-east of the station end, mid-frame in the end view
     himL = [59.3, 1.455, -3.75],
-    ribsL = [53, 8.6, -4.5], // the ribs right overhead, where the opening looks up
     stop = fThe - 1 // the train comes to rest and the doors start to open one frame ahead of 'the'
   // The view on him: straight down the platform (yaw 0), so he stands right of centre with the train's tail on the
   // left, pitched so his face lands at virtual y 430 (hands about 500, feet about 590: clear of the caption band).
@@ -193,41 +181,40 @@ function platformAir() {
   }
   const dirOf = (yaw, pitch) => [Math.cos(pitch * D2) * Math.cos(yaw * D2), Math.sin(pitch * D2), Math.cos(pitch * D2) * Math.sin(yaw * D2)]
   const feet = feetFrom(fig, P, { pos: l(...PK[1][1]), at: l(...PK[1][1].map((v, i) => v + 10 * toHim(PK[1][1], 50)[i])), fov: 50 }, -1)
+  const pitchOf = (d) => Math.asin(d[1]) / D2,
+    pitch0 = pitchOf(toHim(pathAt(fMove), 50))
   return () => {
     const pL = pathAt(F),
-      fovA = 50,
-      tilt = ss5((F - 1526) / 7),
-      // the opening view (inside the dissolve): up at the white ribs overhead; it tilts down onto him by 'up'
-      up = norm(ribsL.map((v, i) => v - pL[i])),
-      dA = slerp(up, toHim(pL, fovA), tilt),
-      // after the tilt: from the aim on him into the yaw and pitch keys (blended over 1544-1548 so the hand-off is smooth)
-      dB = dirOf(pchip(YK, F, 0, -0.25), pchip(QK, F, 0, -0.07)),
-      hand = ss5((F - fAir) / 4),
-      dir = F < fAir ? dA : yawPitch(toHim(pL, fovA), dB, hand),
-      fov = F < fAir ? lerp(54, fovA, tilt) : lerp(fovA, 56, ss5((F - fAir - 4) / 14)) + 9 * Math.sin(Math.PI * clamp((F - fAir - 6) / 13)) ** 2
+      fov = 50,
+      him = toHim(pL, fov),
+      v = viewAt(F, pitchOf(him), pitch0),
+      dir = F < fMove ? him : dirOf(v[0], v[1])
     const pos = l(...pL),
-      at = l(...pL.map((v, i) => v + 10 * dir[i]))
+      at = l(...pL.map((c, i) => c + 10 * dir[i]))
     camera(pos, at, fov)
-    // The glide: the tail of the last car comes in past the platform end (beside him) as the tilt lands, and eases
-    // to rest at stop (constant braking: about 2 m in the last 8 frames, in view from 1532).
+    // The glide: the tail of the last car comes in past the platform end (beside him) from the first frame, and
+    // eases to rest at stop (constant braking: about 2 m in the last 8 frames).
     const tail = TAIL + 0.03 * Math.max(0, stop - F) ** 2
     trainAt(st, w.train, tail - TRAIN_LEN, -7.4)
     w.train.userData.setDoors(ss5((F - fThe + 1) / 6))
     for (const c of cars) c.update(F)
     corner(TAG, 1 - ss5((F - 1531) / 8))
-    // He looks down over the railing two frames ahead of 'air', so the look reads for six frames (1542-1547) before
-    // the crane, starting on 'air', carries him out of the right edge.
-    const down = F >= fAir - 2
+    // On "air" (landed a frame ahead) he leans over the rail toward the drop on his left (north-east, where the
+    // camera turns), the near hand out on the rail top, head tipped, eyes down and left. bend and tilt are degrees;
+    // the card is mirrored (dir -1), so a positive bend leans him to screen left and 'right' is the screen-left arm.
+    const lean = ss5((F - (fAir - 4)) / 3)
     pose(fig, P, feet, {
-      dir: down ? 1 : -1,
+      dir: -1,
       em: faceAt([[1526, 'calm'], [fUp, 'smile'], [fAir - 2, 'eyepop']]),
-      down: down ? 0.9 : 0,
-      look: down ? 0.35 : 0.5,
-      bend: down ? 0.14 : 0,
+      look: lerp(0.5, 1, lean),
+      down: lerp(0, 1, lean),
+      bend: 13 * lean,
+      tilt: 10 * lean,
+      ...(lean > 0 ? { right: [lerp(43, 80, lean), lerp(-12, -76, lean), lerp(51, 57, lean), lerp(-46, -64, lean)] } : {}),
     })
-    // Guards follow the subject through the move: the ribs, the train's tail, his face, the parapet corner the camera
-    // sweeps over, then the street; each only while it is on screen above the caption band. His face is the subject
-    // up to 'air' + 2; after that the crane leaves him out of the right edge on purpose.
+    // Guards follow the subject through the move: the train's tail, his face, then the street; each only while it
+    // is on screen above the caption band. His face is the subject up to 'air' + 2; after that the crane leaves him
+    // out of the right edge on purpose.
     const seen = (p) => {
         const q = proj(...p)
         return q.z < 1 && q.x > 20 && q.x < 520 && q.y > 110 && q.y < 590
@@ -235,11 +222,11 @@ function platformAir() {
       out = [],
       face = [P[0], P[1] + HEAD.face, P[2]],
       tailP = l(Math.min(tail, 61) - 1.2, 1.2, -6.2)
-    if (F < 1535 && seen(rib)) out.push(guard('ribs', ...rib, 30))
     if (F >= 1527 && F < fAir + 2 && seen(tailP)) out.push(sightline(cam, 'train', tailP, 24, w.blockers))
     if (F <= fAir + 2 && seen(face)) out.push(sightline(cam, 'figure', face, 26, w.blockers))
-    if (seen(streetG)) out.push(sightline(cam, 'traffic', streetG, 40, w.blockers))
-    // Mid-swoop (between his face leaving and the street arriving) the subject is the view itself: the frame centre.
+    // the street is the subject once the crane has carried the view out over the end (from 1550)
+    if (F >= 1550 && seen(streetG)) out.push(sightline(cam, 'traffic', streetG, 40, w.blockers))
+    // Mid-crane (between his face leaving and the street arriving) the subject is the view itself: the frame centre.
     if (!out.length) out.push(guard('view', ...pos.map((v, i) => v + 3 * (at[i] - v)), 30))
     return out
   }
@@ -249,9 +236,9 @@ function platformAir() {
 // The reverse: from the air just beyond the east end, 14 m from the onlooker at the railing (between two of its
 // posts, so none runs through him), on a long lens looking west down the whole island under the ribs. The card
 // faces the camera, so 'behind him' is played as the reverse angle with his eyes turned into the picture. A slow
-// creep in. On "moved" his eyes go up and left, to where the empty
-// dashed outline of the old station (the stock oldPlatform's footprint, 100 m by 18.5 m with its eave and ridge, on
-// the old alignment at OLD_S, in the air at platform height) flickers into place beyond the far end, tagged; he shrugs.
+// creep in. From the cut (on "station", into "moved") the empty dashed outline of the old station (the stock
+// oldPlatform's footprint, 100 m by 18.5 m with its eave and ridge, on the old alignment at OLD_S, in the air at
+// platform height) flickers into place beyond the far end, tagged, and his eyes go up and left to it; he shrugs.
 const OLD = (() => {
   const s0 = G.LINE_LEN - 25 - 50, // the stock oldPlatform: centre 25 m east of LINE_B, x0 -50 to x1 50
     s1 = G.LINE_LEN - 25 + 50,
@@ -273,6 +260,7 @@ function moved() {
     l = (x, y, z) => L(st, x, y, z),
     P = l(...RAILING),
     fMoved = wf('moved', 'moved'),
+    fIn = 1566, // the cut
     shrug = fMoved + 14,
     // Camera and aim moved south with him (+0.65 m) so he keeps his place in the frame.
     p0 = l(73, 2.3, -3.95),
@@ -285,37 +273,42 @@ function moved() {
     // A creep that eases out to rest on 1598, the frame the dissolve to valley-end holds.
     const t = 1 - (1 - clamp((F - 1566) / 32)) ** 2
     camera(mixv(p0, p1, t), at, creep(19, 32 * t, 0.0012))
-    // Before "moved" he is still looking down to the right, toward the train; on "moved" his eyes go up and to the
-    // left, where the outline of the old station appears (dir -1 mirrors the card, so look moves the eyes left);
-    // for the shrug he turns back to the camera, deadpan, then smug.
-    const glance = F >= fMoved,
+    // On the cut he is still looking down to the right, toward the train; as the outline of the old station flickers
+    // in (first clearly on fIn + 1) his eyes go up and to the left, to it (dir -1 mirrors the card, so look moves
+    // the eyes left); for the shrug he turns back to the camera, deadpan, then smug.
+    const glance = F >= fIn + 1,
       shrugK = F >= shrug && F < shrug + 12,
       after = F >= shrug
     pose(fig, P, feet, {
       dir: glance ? -1 : 1,
-      em: faceAt([[1566, 'calm'], [fMoved, 'puzzled'], [shrug, 'deadpan'], [shrug + 8, 'smug']]),
+      em: faceAt([[fIn, 'calm'], [fIn + 1, 'puzzled'], [shrug, 'deadpan'], [shrug + 8, 'smug']]),
       look: after ? 0.12 : glance ? 0.9 : 0.35,
       down: after ? 0 : glance ? -0.5 : 0.35,
       tilt: shrugK ? 0.06 : 0,
       ...(shrugK ? ARMS.shrug : {}),
     })
-    // The outline: two gable ends joined at the corners, flickering in from fMoved + 1 and steady from fMoved + 9.
-    const a = sm(fMoved + 1, fMoved + 9),
+    // The outline: two gable ends joined at the corners, flickering in from the cut (alpha 0.12, 0.74 with the
+    // flicker on 1566-1567) and steady from 1568; the tag is full from fIn + 2 and holds to the dissolve (1598), about
+    // 1 s. The tag sits below the near ridge, right of it, over the red steel frame: clear of the two dark hanging
+    // boards above (output y 145-230) and of the platform's G signs.
+    const a = sm(fIn - 1, fIn + 2),
       near = OLD.near.map((p) => proj(...p)),
       far = OLD.far.map((p) => proj(...p))
     ghost(far, a)
     for (let i = 0; i < 5; i++) ghost([near[i], far[i]], a)
     ghost(near, a)
-    tagAt('old station, 1938–2019', OLD.ridge, { alpha: ss5((F - fMoved - 3) / 3), dy: -8 })
+    tagAt('old station, 1938–2019', OLD.ridge, { alpha: ss5((F - fIn) / 2), dx: 150, dy: 64 })
     return [sightline(cam, 'figure', [P[0], P[1] + HEAD.face, P[2]], 26, w.blockers), guard('outline', ...OLD.mid, 30)]
   }
 }
 
 // ---------- valley-end (1599-1633, dissolve 5 in) ----------
 // At the east end of the island, behind the onlooker (on the right), looking east along the level viaduct to the
-// tunnel mouth in the Miyamasu-zaka hillside; a slow push at eye height. On "didn't" he turns to the hill and looks
-// up at it, just after a thin chalk line has started tracing the real ground (GSI terrain, terrainAt)
-// north of the line, rising from the valley to the hill over the portal. The viaduct stays level: the chalk is the
+// tunnel mouth in the Miyamasu-zaka hillside; a slow push at eye height. The card always faces the lens, so he plays
+// the look with the card turned to the hill (screen left): from "valley" his eyes are up and left on the hillside,
+// head tipped toward it; on "didn't" he smiles and lifts the near arm toward the slope as a chalk line (about 6 px)
+// traces the real ground (GSI terrain, terrainAt) north of the line, from the valley floor showing beyond the
+// viaduct's north railing up the hillside to the crest over the portal. The viaduct stays level: the chalk is the
 // ground, not the track. Frame 1633 is the loop frame: the mouth centre lands at virtual (270, 400), ~100 px wide.
 export const MOUTH = [G.LINE_A[0], G.RAIL_Y - 0.9 + 2.7, G.LINE_A[1]]
 function valleyEnd() {
@@ -333,10 +326,11 @@ function valleyEnd() {
   trainAt(st, w.train, TAIL - TRAIN_LEN, -7.4)
   w.train.userData.setDoors(1)
   // The ground profile north of the line (11 m off it, clear of the deck), sampled on the GSI terrain every 4 m
-  // from the left edge of the frame (s 88, inside the frame on every frame of the push) up the hillside beside
-  // the portal and on along the level top of the hill (s -40), so the line shows the slope and the crest above it.
+  // from s 56, the first ground that shows above the viaduct's north railing (nearer samples, s 60-88, fall on the
+  // deck and railings in front of it, so the line would start in mid-air), up the hillside beside the portal and on
+  // along the level top of the hill (s -40), so the line shows the slope and the crest above it.
   const prof = []
-  for (let s = 88; s >= -40; s -= 4) {
+  for (let s = 56; s >= -40; s -= 4) {
     const [x, z] = G.linePoint(s, 11)
     prof.push([x, G.terrainAt(x, z) + 0.15, z])
   }
@@ -346,21 +340,25 @@ function valleyEnd() {
       pos = mixv(pA, pB, k),
       fov = lerp(fovA, fovB, k)
     camera(pos, aimFor(pos, MOUTH, fov, 400), fov)
-    // The shot itself lands on "valley" (the cut is wf('valley')); a flip inside the dissolve would not read, so he
-    // turns to the hill and looks up at it in one move on "didn't", after the chalk has started up the slope.
-    const up = F >= fDidnt
+    // The shot lands on "valley" (the cut is wf('valley')) with him already on the hill: card turned to it (dir -1
+    // mirrors the card, so look moves the eyes left), eyes up, head tipped toward it. On "didn't" (the chalk has
+    // started up the slope two frames before) he smiles, leans back a little and lifts the near arm toward the slope
+    // ('right' is the screen-left arm when mirrored). bend and tilt are degrees.
+    const up = F >= fDidnt,
+      lift = ss5((F - fDidnt + 1) / 4)
     pose(fig, P, feet, {
-      dir: up ? -1 : 1,
+      dir: -1,
       em: faceAt([[1599, 'calm'], [fDidnt, 'smile']]),
-      look: up ? 1 : 0.25,
-      down: up ? -1 : 0.1,
-      tilt: up ? -0.12 : 0,
-      bend: up ? -0.05 : 0,
+      look: 1.5,
+      down: up ? -1.4 : -1.2,
+      tilt: lerp(6, 9, lift),
+      bend: -4 * lift,
+      ...(lift > 0 ? { right: [lerp(43, 92, lift), lerp(-12, -118, lift), lerp(51, 70, lift), lerp(-46, -84, lift)] } : {}),
     })
     // Chalk: drawn up the slope from 2 frames before "didn't" over 14 frames, held to the end. Every sample stays in
-    // the frame and above the caption band through the whole push (checked at 1605 and 1633), so no point drops out.
+    // the frame and above the caption band through the whole push, so no point drops out.
     const pts = prof.map((p) => proj(...p)).filter((q) => q.z < 1 && q.y < 592 && q.x > 4 && q.x < 536)
-    chalk(pts, ss5((F - fDidnt + 2) / 14), 1, '#fffdf2', 4)
+    chalk(pts, ss5((F - fDidnt + 2) / 14), 1, '#fffdf2', 4.5)
     return [
       sightline(cam, 'portal', MOUTH, 30, w.blockers),
       sightline(cam, 'figure', [P[0], P[1] + HEAD.face, P[2]], 26, w.blockers),

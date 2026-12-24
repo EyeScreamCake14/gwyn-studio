@@ -1,7 +1,7 @@
 // The Subway on the Third Floor · shots for group 'map': the wide real map (Omotesando to Shibuya) that tips on
 // its side into the cross-section, and the close station map where the old terminus slides 130 m east.
 // Every timed event is tied to a word onset (wf), leading it by 0-2 frames.
-import { T, F, PI, clamp, s, fx, I, camera, cam } from './world.js'
+import { T, F, PI, clamp, s, fx, I, camera, cam, screen } from './world.js'
 import { wideMap, stationMap, P, tag, dot, leader, pin, bracket, furniture, attribution, faceAlpha, COL as MAPCOL } from './map.js'
 import { wf, ease, corner, guide, ARMS, faceAt, lerp, mixv, ss5, outC, trapz, snap, guard, stance, plant } from './common.js'
 
@@ -36,8 +36,13 @@ function inside(q, m = 40) {
   if (!q || q.z > 1) return 0
   return clamp(Math.min(q.x - 10, 530 - q.x, q.y - 120, 610 - q.y) / m)
 }
+// The hard cut to the cross-section at 503: the map lands edge-on in the view EARTH.view at EARTH.mPerPx (camera
+// level, the board's edge on the frame's centre row), and section-wide opens level on the datum framing
+// EARTH.sectionWidth board units centred on x EARTH.sectionX (shots-section.js, CK[0]). The map's earth block
+// (map.js earthBlock) paints its cut face to land on the section's soil pixel for pixel at that cut.
+const EARTH = { view: [300, -150], mPerPx: 2.4, sectionX: 120, sectionWidth: 1500, depth: 1400 }
 function mapShot() {
-  const m = wideMap({ backdrop: 'sky' })
+  const m = wideMap({ backdrop: 'sky', earth: EARTH })
   const fig = guide()
   fig.o.scale.multiplyScalar(BIG)
   fig.k *= BIG
@@ -66,7 +71,11 @@ function mapShot() {
     fRivers = W('rivers'),
     fMeet = W('meet'),
     fTip = W('tip'),
-    LANDED = 499 // the board is edge-on from here to the cut (502), level camera, edge line on y 480
+    LANDED = 499, // the board is edge-on from here to the cut (502), level camera, edge line on y 480
+    // He heaves on 'tip' and keeps pushing through the strain (470) as the board starts over; from RIDE0 he rides
+    // it, thrown back and clutching his hat, and on 'side.' he leaves in a puff (first visible on PUFF: the pop cue).
+    RIDE0 = W('on', 1) + 1, // 473 (the second 'on', in 'on its side'), after the strain (470)
+    PUFF = W('side') // 481
   const OM = P.omotesando,
     SH = P.shibuya,
     HOME = [OM[0] + 62, OM[1] + 18]
@@ -79,7 +88,7 @@ function mapShot() {
     // Shibuya pin and its label sit higher, clear of the caption band (the frame's south edge stays inside the board).
     C2 = [306, -160, L(2.3)],
     C3 = [30, -32, L(1.05)], // the valley (the tested [30, -60] moved 28 m south, for the same reason)
-    C4 = [300, -150, L(2.4)] // the tip: the route across the frame, Shibuya left, Omotesando right
+    C4 = [EARTH.view[0], EARTH.view[1], L(EARTH.mPerPx)] // the tip: the route across the frame, Shibuya left, Omotesando right
   const PAN0 = fGround + 4, // he turns to peer on 'ground.' (328); 5 frames on, the camera follows his look down-left
     PAN1 = fShibuya + 1,
     // The plan's push toward the valley on 'valley': it starts on the word (lead 2) as the valley glow comes up and
@@ -95,6 +104,19 @@ function mapShot() {
     [PUSH1, C3, 'lin'],
     [fTip, [C3[0] - 3, C3[1] + 2, L(0.99)], null],
   ]
+  // The rivers: the trickle (423) to the confluence (433, a frame before 'meet.'). Each thread's reach outside the
+  // valley framing (C3, reached on 423 and then a slow creep) is laid unseen at the start: RIV_IN holds the fraction
+  // of each thread's length at which it first enters that frame.
+  const RIV0 = fRivers - 2,
+    RIV_MEET = fMeet - 1,
+    mpx3 = Math.exp(C3[2]),
+    inC3 = ([x, z]) => Math.abs(x - C3[0]) <= 360 * mpx3 && Math.abs(z - C3[1]) <= 640 * mpx3,
+    RIV_IN = ['shibuya', 'uda'].map((name) => {
+      const t = m.rivers.threads[name].userData
+      let k = 0
+      while (k < 1 && !inC3(t.point(k))) k += 0.001
+      return [name, Math.max(0, k - 0.002)]
+    })
   return () => {
     // ----- camera -----
     const base = track(camKeys)
@@ -119,16 +141,23 @@ function mapShot() {
     // ----- layers -----
     m.opacity('high', 0.92 * ease(fHigh - 2, 8))
     m.opacity('low', ease(fValley - 2, 7))
-    const riv = clamp((F - (fRivers - 2)) / 16)
-    m.opacity('rivers', riv > 0 ? 1 : 0)
-    m.rivers.progress(riv).width(1)
+    // The rivers draw on 'rivers': each thread's reach above the frame edge is laid at once (unseen) on the trickle
+    // (423), so the visible threads start drawing in at the edges on 424 and meet at the confluence on 433, a frame
+    // before 'meet.' (434); the single river below the confluence then runs on to 437.
+    const riv = clamp((F - RIV0) / (RIV_MEET - RIV0))
+    m.opacity('rivers', F >= RIV0 ? 1 : 0)
+    for (const [name, e] of RIV_IN) m.rivers.threads[name].userData.grow(e + (1 - e) * riv)
+    m.rivers.threads.below.userData.grow(clamp((F - RIV_MEET) / 4))
+    m.rivers.width(1)
+    // The land beyond the board hazes in as the camera leaves top-down (before its far edge can enter the frame).
+    m.haze(s(0.04, 0.18, ks))
     // The line draws from 'Shibuya?' to 'bottom': dashed in the tunnel under Aoyama-dori, solid from the portal.
     const lk = s(0, 1, clamp((F - (fShibuya + 1)) / (fBottom - 4 - fShibuya)))
     m.line.progress(lk).width(lerp(1, 0.8, ease(PUSH0, PUSH1 - PUSH0)))
     // ----- overlays -----
     attribution(read, { y: 134, size: 12 })
     tag2("today's streets", 270, 156, read)
-    furniture(1, { x: 112, y: 150 })
+    furniture(1, { x: 112, y: 150, metres: 100 })
     const pinOm = (F - (fOmote - 6)) / 5,
       BUMP = fTip - 10,
       // the pin squashes again when he slides into it (1..1.7 is the pin's squash and settle)
@@ -155,7 +184,7 @@ function mapShot() {
     tag('Aoyama-dori', P.aoyamaDori, { ...road, along: [P.miyamasuUe, P.omotesando], side: -17, alpha: readL * roadsOff * ease(fShibuya - 2, 4) * inside(m.at(P.aoyamaDori)) })
     tag('Miyamasu-zaka', P.miyamasuZaka, { ...road, along: [P.miyamasuShita, P.miyamasuUe], side: -15, alpha: readL * roadsOff * ease(fBottom - 6, 6) * inside(m.at(P.miyamasuZaka)) })
     // The rivers: schematic dashed threads (they run largely in culverts today), tagged beside the Shibuya River.
-    if (riv > 0) {
+    if (F >= RIV0) {
       const RT = [-26, -368],
         a = readL * ease(fRivers - 4, 4) // full on 'rivers' (425) and held 1.5 s, to 471
       tag('rivers (schematic)', RT, { dx: 14, dy: -8, size: 15, align: 'left', fill: '#d8ecff', alpha: a })
@@ -163,12 +192,20 @@ function mapShot() {
     }
     // ----- the onlooker -----
     const out = []
-    const P0 = actOnlooker(F, { fig, m, HOME, kStop, fOmote, fHigh, fGround, fShibuya, fMeet, fTip, ks })
+    const P0 = actOnlooker(F, { fig, m, HOME, kStop, fOmote, fHigh, fGround, fShibuya, fMeet, fTip, RIDE0, PUFF })
     const alpha = P0.alpha
     sprite.material.opacity = alpha
     contact.material.opacity = contactBase * alpha
+    // His exit on 'side.': a puff over his body (centred on his chest), anchored where he
+    // stood; he is gone from its second frame.
+    if (F >= PUFF && F < PUFF + 12) {
+      const up = new T.Vector3(0, 1, 0).applyQuaternion(camQ()),
+        b = m.world(P0.at, FEET_Y).addScaledVector(up, FIG_H * 0.65),
+        [px, py] = screen(b.x, b.y, b.z)
+      puff(px, py, (F - PUFF + 1) / 12, 1.6, 2)
+    }
     // His face is guarded whenever he is meant to be seen: at Omotesando until the push to the valley carries him
-    // off the right edge, and from his slide into the valley frame until he fades on the tip.
+    // off the right edge, and from his slide into the valley frame until the puff takes him on 'side.'.
     if (P0.at && alpha > 0.5) {
       // Face: the card faces the camera, so the face sits FIG_H above the soles along the camera's up.
       const up = new T.Vector3(0, 1, 0).applyQuaternion(camQ()),
@@ -196,6 +233,31 @@ function mapShot() {
   }
 }
 const camQ = () => cam.quaternion
+const mixArm = (a, b, k) => a.map((v, i) => v + (b[i] - v) * k)
+// A small cartoon puff (white balls with an ink rim) bursting from a virtual-frame point, k 0..1: the same puff he
+// leaves by in the cross-section (shots-section.js puff2).
+function puff(x, y, k, size = 1, seed = 0) {
+  if (k <= 0 || k >= 1) return
+  fx.push((c) => {
+    c.save()
+    const n = 8,
+      e = outC(k)
+    c.globalAlpha *= 1 - clamp((k - 0.45) / 0.55)
+    c.fillStyle = '#ffffff'
+    c.strokeStyle = MAPCOL.ink
+    c.lineWidth = 2.2
+    for (let i = 0; i < n; i++) {
+      const a = (i / n) * 2 * PI + seed * 0.7 + 0.3,
+        d = size * (5 + 24 * e) * (0.8 + 0.1 * ((i * 7 + seed * 3) % 5)),
+        r = size * (7 + 6 * Math.sin(PI * Math.min(1, k * 1.4))) * (0.75 + 0.083 * ((i * 3) % 4))
+      c.beginPath()
+      c.arc(x + Math.cos(a) * d, y + Math.sin(a) * d * 0.7, r, 0, 2 * PI)
+      c.fill()
+      c.stroke()
+    }
+    c.restore()
+  })
+}
 const xyz = (m, p, lift) => {
   const w = m.world(p, lift)
   return [w.x, w.y, w.z]
@@ -228,7 +290,7 @@ function pushArms(B, reach) {
 }
 // The onlooker on the board: where he stands, his pose for this frame, and his opacity. Poses change on words.
 function actOnlooker(f, o) {
-  const { fig, m, HOME, kStop, fOmote, fHigh, fGround, fShibuya, fMeet, fTip, ks } = o
+  const { fig, m, HOME, kStop, fOmote, fHigh, fGround, fShibuya, fMeet, fTip, RIDE0, PUFF } = o
   const FEET_Y = 6
   // Slide: off frame he is carried along the line from Omotesando; he comes into the valley frame at about k 0.5
   // (436) and slides down Miyamasu-zaka on his heels, faster and faster, until the Shibuya pin stops him (BUMP).
@@ -275,21 +337,29 @@ function actOnlooker(f, o) {
       const reach = ss5((f - turnAt) / (palms - turnAt)),
         step = ss5((f - turnAt) / 4),
         heave = f >= fTip ? 5 * ss5((f - fTip) / 4) + 1.6 * Math.sin((f - fTip) * 0.95) * clamp((f - fTip) / 5) : 0,
-        B = 8 + 28 * reach + heave
+        B = 8 + 28 * reach + heave,
+        push = pushArms(B, reach),
+        // He rides the board over: from RIDE0 the ground going over throws him back off his push (feet still where
+        // they were planted), the near hand clamps his hat on and the far arm flails for balance, until the puff.
+        rk = ss5((f - RIDE0) / 5),
+        wob = Math.sin((f - RIDE0) * 0.9),
+        rideR = [14, -140, 54, -101],
+        rideL = [-92, -92 + 14 * wob, -64, -66 + 6 * wob]
       pose = {
         j: 1,
         dir: 1,
-        em: faceAt([[turnAt, 'determined'], [fTip + 14, 'worry']]),
-        ...pushArms(B, reach),
-        bend: B,
+        em: faceAt([[turnAt, 'determined'], [RIDE0 + 1, 'eyepop'], [RIDE0 + 5, 'yell']]),
+        right: mixArm(push.right, rideR, rk),
+        left: mixArm(push.left, rideL, rk),
+        bend: lerp(B, -22 + 3 * wob, rk),
         look: 1,
-        down: 0.25,
+        down: lerp(0.25, -0.2, rk),
         feet: [[-34 * step, -10 * Math.sin(PI * step)], [0, 0]],
         sweat: f >= fTip + 2 ? clamp((f - fTip - 2) / 14) : 0,
       }
     }
-    // He fades out as the board goes over (pitch 60 to 40 degrees), well before edge-on.
-    alpha = 1 - s(0.24, 0.52, ks)
+    // Full strength until the puff covers him (PUFF, on 'side.'); gone from the puff's second frame.
+    alpha = f <= PUFF ? 1 : 0
   }
   if (alpha > 0.001) {
     const w = m.world(at, FEET_Y)

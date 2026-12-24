@@ -235,10 +235,11 @@ function skidDust() {
   }
 }
 
-// The hard cut in from the edge-on map at 503. The map's last frame is its painted sky over a sand floor with no
-// clouds; the section's own sky is paler near the datum and grey-lavender below it. Two cards just behind the board
-// repaint the map's frame (sky above the datum, the sand floor below it, colours sampled from the map's frame 502),
-// hidden by the soil as it grows, then fade out while the section's clouds fade in, so the cut changes only the board.
+// The hard cut in from the edge-on map at 503. The map's last frame is its painted sky with no clouds over its
+// earth block's cut face; the section's own sky is paler near the datum. A card just behind the board repaints the
+// map's sky (colours sampled from the map's frame 502, trimmed by skyMat.color so they render at the map's levels),
+// then fades out while the section's clouds fade in. Below the datum the section's own soil is already in place and
+// matches the map's cut face (cutBand, map.js earthBlock), so the cut changes nothing but the line's style.
 function cutMatch(sec) {
   // [height on the card, colour]; the card sits at z -2000, 1.24x farther than the board from the 503 camera, so
   // these heights are the map frame's row offsets from the horizon times 2.58 units per output pixel.
@@ -255,20 +256,48 @@ function cutMatch(sec) {
   tex.colorSpace = T.SRGBColorSpace
   const opts = { transparent: true, depthWrite: false, fog: false, toneMapped: false },
     skyMat = new T.MeshBasicMaterial({ map: tex, ...opts }),
-    sandMat = new T.MeshBasicMaterial({ color: '#ffe9be', ...opts }),
-    card = new T.Mesh(new T.PlaneGeometry(40000, top - bot), skyMat),
-    floor = new T.Mesh(new T.PlaneGeometry(40000, 30000), sandMat)
+    card = new T.Mesh(new T.PlaneGeometry(40000, top - bot), skyMat)
+  // The card rendered about 6, 5 and 2 levels brighter than the map's sky (134,154,213 against 129,149,211 on row
+  // 300): a linear gain of about (0.956, 0.968, 0.988)^2.2 per channel brings it onto the map's levels.
+  skyMat.color.setRGB(0.906, 0.931, 0.974)
   card.position.set(120, (top + bot) / 2, -2000)
-  floor.position.set(120, bot - 15000 + 1, -2000)
-  card.renderOrder = floor.renderOrder = -3
-  sec.objects.root.add(card, floor)
+  card.renderOrder = -3
+  sec.objects.root.add(card)
   const clouds = []
   sec.objects.root.traverse((o) => o.isMesh && o.renderOrder === -5 && o.position.z === -2200 && clouds.push(o))
   return (f) => {
     const k = 1 - ss5((f - 506) / 24)
-    skyMat.opacity = sandMat.opacity = k
-    card.visible = floor.visible = k > 0
+    skyMat.opacity = k
+    card.visible = k > 0
     for (const o of clouds) o.material.opacity = 1 - k
+  }
+}
+
+// The line on the cut. At 502 the edge-on map is a solid tan band (the map's board, rows 640.7-648 output) on the
+// horizon, with its earth block's strata below; the section opens on the same picture: the soil block under the datum
+// is already in place (enterLower 1) and the datum starts as the same tan band (the map board's 0.8-9.8 m under the
+// paper, times 1.698 section units per map metre at the cut: see EARTH in shots-map.js). Over 506-514 the band thins
+// up onto the datum and fades while the dashed ink datum fades in, as the ground rises.
+const BAND = { top: -1.36, bottom: -16.64, color: '#f7d89e', fade: [506, 514] } // renders as the map's band, about 222,191,135
+function cutBand(sec) {
+  const g = new T.PlaneGeometry(5400, 1)
+  g.translate(0, -0.5, 0) // top edge on y = 0, one unit tall: placed with position.y (top) and scale.y (height)
+  const mat = new T.MeshBasicMaterial({ color: BAND.color, transparent: true, depthWrite: false, fog: false, toneMapped: false }),
+    band = new T.Mesh(g, mat)
+  band.position.z = 3 // in front of the strata (0.4) and the grain (1.4), just behind the datum line (4)
+  band.renderOrder = 2
+  band.userData.noAO = true
+  sec.objects.root.add(band)
+  // Returns the datum's opacity for frame f.
+  return (f) => {
+    const e = ss5((f - BAND.fade[0]) / (BAND.fade[1] - BAND.fade[0])),
+      top = BAND.top * (1 - e),
+      bottom = lerp(BAND.bottom, -2.6, e)
+    band.position.y = top
+    band.scale.y = Math.max(0.01, top - bottom)
+    mat.opacity = 1 - e
+    band.visible = e < 1
+    return e
   }
 }
 
@@ -280,7 +309,8 @@ export const shots = {
   // vanishes in a puff (he pops in again near Omotesando in section-run).
   'section-wide': () => {
     const sec = sectionWorld()
-    const matchCut = cutMatch(sec)
+    const matchCut = cutMatch(sec),
+      cutLine = cutBand(sec)
     const fig = boardGuide()
     const shot = 'section-wide'
     const W = {
@@ -342,9 +372,12 @@ export const shots = {
       // clacks home on '14.7'; it is released once the truck has brought its case well inside the frame.
       const tA = clamp((F - (W.n32 - 1)) / 13) ** 2,
         tB = clamp((F - (W.n14 - 9)) / 9) ** 2
+      // The soil under the datum is in place from the cut (the map's earth block shows the same strata at 502); the
+      // ground above the datum rises out of it on 'The ground at Omotesando'.
       sec.set({
         enter: ez(503, 524),
-        enterLower: ez(504, 522),
+        enterLower: 1,
+        datum: cutLine(F),
         track: 0,
         tapeA: F >= W.omote - 2 ? Math.max(1e-4, tA) : 0,
         tapeB: tB,

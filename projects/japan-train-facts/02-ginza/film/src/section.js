@@ -538,6 +538,51 @@ function props(parent, rand) {
   return g
 }
 
+// Strata boundaries (board units), gently undulating so no boundary reads as a ruled line beside the sea-level
+// datum. clay, gravel and loam are cut by the surface; deep2 and deep3 lie in the static block under the datum.
+// Exported for the wide map's earth-block face (map.js), which repeats the block under the datum at the 502/503 cut.
+const wave = (base, a, l, ph) => (x) => base + a * sin(x / l + ph) + a * 0.45 * sin(x / (l * 0.37) + ph * 2.3)
+export const STRATA = {
+  clay: wave(190, 14, 230, 0.7),
+  gravel: wave(424, 9, 300, 2.1),
+  loam: wave(566, 7, 260, 4.2),
+  deep2: wave(-330, 22, 260, 1.3),
+  deep3: wave(-820, 30, 330, 3.1),
+}
+// The face's painted grain (512 px tile, laid on in world UVs at GRAIN_UV per board unit, repeated).
+export const GRAIN_UV = 1 / 420
+export function sectionGrain() {
+  return cached('section:grain', () => {
+    const c = canvas(512),
+      q = c.getContext('2d'),
+      r = seeded(77)
+    for (let i = 0; i < 70; i++) {
+      const x = r() * 512,
+        y = r() * 512,
+        rad = 30 + r() * 70,
+        light = r() < 0.5
+      for (const ox of [-512, 0, 512])
+        for (const oy of [-512, 0, 512]) {
+          const g = q.createRadialGradient(x + ox, y + oy, 0, x + ox, y + oy, rad)
+          g.addColorStop(0, light ? 'rgba(255,240,210,0.055)' : 'rgba(60,30,15,0.05)')
+          g.addColorStop(1, 'rgba(0,0,0,0)')
+          q.fillStyle = g
+          q.fillRect(x + ox - rad, y + oy - rad, rad * 2, rad * 2)
+        }
+    }
+    for (let i = 0; i < 900; i++) {
+      q.fillStyle = r() < 0.5 ? 'rgba(70,40,20,0.16)' : 'rgba(255,235,200,0.18)'
+      q.beginPath()
+      q.arc(r() * 512, r() * 512, 0.8 + r() * 2.2, 0, 2 * PI)
+      q.fill()
+    }
+    const t = new T.CanvasTexture(c)
+    t.colorSpace = T.SRGBColorSpace
+    t.wrapS = t.wrapT = T.RepeatWrapping
+    return t
+  })
+}
+
 // ---------- the world ----------
 // sectionWorld(opt) builds the board once and returns handles. Call sec.set(state) every frame with the whole
 // state (omitted fields take their defaults, so seeking gives the same frame).
@@ -622,16 +667,8 @@ export function sectionWorld(opt = {}) {
   const lowGeo = new T.BoxGeometry(X1 - X0, -BOTTOM, DEPTH)
   lowGeo.translate(0, BOTTOM / 2, -DEPTH / 2)
   mesh(lower, lowGeo, flat(COLS.deep1))
-  // Horizontal strata, cut by the surface: the valley is cut down through them.
-  // Strata boundaries undulate gently, so no boundary reads as a ruled line beside the sea-level datum.
-  const wave = (base, a, l, ph) => (x) => base + a * sin(x / l + ph) + a * 0.45 * sin(x / (l * 0.37) + ph * 2.3)
-  const B = {
-    clay: wave(190, 14, 230, 0.7),
-    gravel: wave(424, 9, 300, 2.1),
-    loam: wave(566, 7, 260, 4.2),
-    deep2: wave(-330, 22, 260, 1.3),
-    deep3: wave(-820, 30, 330, 3.1),
-  }
+  // Horizontal strata, cut by the surface: the valley is cut down through them (boundaries: STRATA, module scope).
+  const B = STRATA
   // A horizontal-ish stratum from y0(x) up to y1(x), cut by the surface.
   function band(parent, y0, y1, color, z) {
     const segs = []
@@ -717,37 +754,9 @@ export function sectionWorld(opt = {}) {
   mesh(lower, stripGeo(X0, X1, B.deep2, B.deep3, 0.4), flat(COLS.deep2))
   mesh(lower, stripGeo(X0, X1, B.deep3, () => BOTTOM + 10, 0.4), flat(COLS.deep3))
   // Painted grain over the whole face: soft light and dark blotches and specks (hidden inside the cut-away).
-  const grainTex = cached('section:grain', () => {
-    const c = canvas(512),
-      q = c.getContext('2d'),
-      r = seeded(77)
-    for (let i = 0; i < 70; i++) {
-      const x = r() * 512,
-        y = r() * 512,
-        rad = 30 + r() * 70,
-        light = r() < 0.5
-      for (const ox of [-512, 0, 512])
-        for (const oy of [-512, 0, 512]) {
-          const g = q.createRadialGradient(x + ox, y + oy, 0, x + ox, y + oy, rad)
-          g.addColorStop(0, light ? 'rgba(255,240,210,0.055)' : 'rgba(60,30,15,0.05)')
-          g.addColorStop(1, 'rgba(0,0,0,0)')
-          q.fillStyle = g
-          q.fillRect(x + ox - rad, y + oy - rad, rad * 2, rad * 2)
-        }
-    }
-    for (let i = 0; i < 900; i++) {
-      q.fillStyle = r() < 0.5 ? 'rgba(70,40,20,0.16)' : 'rgba(255,235,200,0.18)'
-      q.beginPath()
-      q.arc(r() * 512, r() * 512, 0.8 + r() * 2.2, 0, 2 * PI)
-      q.fill()
-    }
-    const t = new T.CanvasTexture(c)
-    t.colorSpace = T.SRGBColorSpace
-    t.wrapS = t.wrapT = T.RepeatWrapping
-    return t
-  })
+  const grainTex = sectionGrain()
   const grainMat = new T.MeshBasicMaterial({ map: grainTex, transparent: true, depthWrite: false, toneMapped: false })
-  const worldUV = (g, k = 1 / 420) => {
+  const worldUV = (g, k = GRAIN_UV) => {
     const p = g.attributes.position,
       uv = []
     for (let i = 0; i < p.count; i++) uv.push(p.getX(i) * k, p.getY(i) * k)

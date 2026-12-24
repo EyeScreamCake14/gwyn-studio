@@ -47,8 +47,8 @@ const faceGuard = (P, blockers, r = 26) => sightline(cam, 'figure', [P[0], P[1] 
 // A world-anchored tag (ink label) kept inside the safe frame: x within the edges, y between 128 and 600.
 function label(text, p, { dy = -28, dx = 0, size = 17, alpha = 1, fill = '#ffffff' } = {}) {
   const q = proj(...p)
-  // The tag leaves with its anchor: it fades over the last 40 px before the anchor reaches a frame edge.
-  alpha *= q.z > 1 ? 0 : lim(Math.min(q.x, 540 - q.x) / 40, 0, 1) * lim(Math.min(q.y - 60, 900 - q.y) / 40, 0, 1)
+  // The tag leaves with its anchor: it fades over the last 10 px before the anchor reaches a frame edge.
+  alpha *= q.z > 1 ? 0 : lim(Math.min(q.x, 540 - q.x) / 10, 0, 1) * lim(Math.min(q.y - 60, 900 - q.y) / 40, 0, 1)
   if (alpha <= 0) return null
   const w = Math.min(330, text.length * size * 0.56 + 22),
     x = lim(q.x + dx, 24 + w / 2, 516 - w / 2),
@@ -62,23 +62,32 @@ function label(text, p, { dy = -28, dx = 0, size = 17, alpha = 1, fill = '#fffff
 }
 
 // ---------------------------------------------------------------- viaduct-cross
-// Low on Meiji-dori under the steel spans: the car rumbles over right to left and the onlooker ducks. The camera
-// pans left with the car, then dollies back south along the street and rises, so the street, its tram and the
-// spans read together; it leads the car past the Toyoko store (the car enters its arch) and lands on the
-// Yamanote tracks, where a period train runs out from under the station deck. One continuous move: every
-// coordinate is a monotone cubic through the keys, so speed and turn rate never jump.
+// Two set-ups, with a hard cut on "and" as the car goes into the Toyoko store's arch (no swing past the store).
+// 1. Low on Meiji-dori's west pavement south of the steel spans, far enough back that the car's body stays clear of
+//    the top of the frame: the car rumbles over right to left and the onlooker ducks; the camera then pans left with
+//    it and eases back along the pavement, under the tram wires and north of the next trolley pole, with the street
+//    and its tram in frame, until the car's front is inside the store's arch.
+// 2. From the south-east at deck-roof height over the roofs south of the store: the covered deck carries the car
+//    (right to left and away, the same run third-floor picks up) over the Yamanote tracks, and a period train runs out
+//    from under the deck on "Yamanote"; a slow pan left with the car brings in the Tamaden's east face.
+// Every coordinate is a monotone cubic through its set-up's keys, so speed and turn rate never jump inside a set-up.
 // Camera keys: [frame, position, bearing (degrees west of north), pitch (degrees), fov].
 const VC_KEYS = [
-  [950, [-5.45, 17.87, 13.8], -5, 8, 60],
-  [968, [-5.3, 18.1, 14.6], 0, 8, 59],
-  [977, [-3.4, 19.8, 21.5], 8, 0, 57],
-  [988, [1.5, 26.5, 35], 18, -11, 54],
-  [996, [5.2, 33.5, 44], 32, -15, 52],
-  [1003, [2, 37.5, 51.5], 51, -13.5, 50],
-  [1009, [-5.5, 39.5, 59.5], 65.5, -11, 47.5],
-  [1019, [-15, 40.3, 66.5], 70.5, -9.3, 41],
-  [1036, [-20, 40.7, 70], 72, -8.8, 36.5],
+  [950, [-4.9, 18.1, 19.0], -5, 6.5, 62],
+  [968, [-4.7, 18.15, 19.8], 0, 6.5, 62],
+  // (low until he has left frame right, then up to see the car over the corner houses; the span wire is 4 m south)
+  [982, [-4.3, 18.9, 22.0], 13, 5, 62.5],
+  [1000, [-3.6, 22.4, 26.0], 27, 2, 63],
 ]
+// (set-up 2, keyed on "and")
+const VC_KEYS2 = [
+  [1000, [-58, 37, 78], 46, -12.5, 36],
+  [1036, [-59.5, 37, 77.5], 54, -12.3, 35],
+]
+// The car's run along the covered deck into the Tamaden's 3rd floor, shared by viaduct-cross (set-up 2) and
+// third-floor so it is one run across the dissolve: 0.55 m per frame, even braking over the last 20 frames to a stand
+// on "floor." with its front 3 m inside the east face (car centre 5 m east of it, set chainage 332.6).
+const deckRun = (f) => 337.6 + 3 - 8 - brakeRun(f, W('floor', 'third-floor') - 1, 0.55, 20)
 // A camera path through bearing keys: each coordinate, the bearing, pitch and fov on its own monotone cubic.
 function bearingPath(keys) {
   const pc = (sel) => (f) => pchip(keys.map((k) => [k[0], sel(k)]), f, 0, 0)
@@ -133,8 +142,8 @@ function tramTurn() {
 }
 function viaductCross() {
   const shot = 'viaduct-cross'
-  realWorld()
-  const set = build1938(scene)
+  // The stock Tamaden, as in third-floor, so set-up 2 and the dissolve show the same building.
+  const { set } = set1938({ lights: 0.7 })
   const car = K.car100(scene, { light: 1 })
   const tram = K.tram(scene)
   const jgr = K.periodTrain(scene, 4)
@@ -142,62 +151,86 @@ function viaductCross() {
   const feet = planted(fig)
   const wCar = W('carries', shot),
     wMeiji = W('Meiji-dori', shot),
+    wAnd = W('and', shot),
     wYam = W('Yamanote', shot)
-  const gx = -4,
-    gz = 8,
+  // He stands on the west pavement about 6 m in front of the camera, 12 m south of the spans.
+  const gx = -3.0,
+    gz = 12.9,
     P = [gx, groundAt(gx, gz), gz]
-  // The keys were set on this take ("carries" 965); shift them with the word if the take changes.
+  // The keys were set on this take ("carries" 965, "and" 1000); shift them with the words if the take changes.
   const path = bearingPath(VC_KEYS.map(([f, ...r]) => [f + (wCar - 965), ...r]))
+  const path2 = bearingPath(VC_KEYS2.map(([f, ...r]) => [f + (wAnd - 1000), ...r]))
   // Tram: eastbound on the station-north street, it turns south into Meiji-dori from behind the corner houses on
   // "Meiji-dori" and runs down under the spans toward the camera (east track, keeping left).
   const tramLine = tramTurn()
   const dT = tramLine.mid
+  // The street label sits on the road just under the spans' north edge, west lane, where it stays in frame through
+  // the pan and under the tram turning in behind it.
+  const lp = [-9, groundAt(-9, -6) + 0.2, -6]
   return (u, d, sc, f) => {
     const guards = []
-    // Car: about 18 m/s; its front booms over the onlooker on "carries" and enters the store's arch near "and".
-    const sC = 196 + 0.6 * (F - wCar)
-    placeOnTrack(car, sC, 0, 1)
-    car.visible = sC < 236
+    // the cut: set-up 2 from "and"
+    const two = F >= wAnd
+    if (!two) {
+      // Car: about 18 m/s; it is over the street, booming over the onlooker, on "carries", and its front is in the
+      // store's arch a little before the cut.
+      placeOnTrack(car, 200 + 0.6 * (F - wCar), 0, 1)
+    } else placeOnTrack(car, deckRun(F), 0, 1)
+    car.visible = true
+    tram.visible = !two
     const tr = along(tramLine.pts, dT + 0.28 * (F - wMeiji + 2))
     tram.position.set(...tr.p)
     tram.rotation.set(0, tr.yaw, 0)
-    // Period train: southbound on the Yamanote, its front running out from under the deck on "Yamanote".
-    const zF = 37 + 0.33 * (F - wYam)
+    // Period train: southbound on the Yamanote, its front clearing the deck's south fascia (z 38) on "Yamanote".
+    const zF = 29.9 + 0.33 * (F - wYam)
     jgr.position.set(...jrTrack(zF - 25.5, 0))
     jgr.rotation.set(0, -PI / 2, 0)
-    const v = path(F)
+    const v = two ? path2(F) : path(F)
     camera(v.pos, v.at, v.fov)
-    // Onlooker: looks up right at the oncoming car, ducks as it booms over on "carries", then turns after it.
-    const duck = ease(wCar - 2, 4) * (1 - ease(wCar + 12, 7))
-    const dir = F < wCar + 9 ? 1 : -1
-    const pose = {
-      dir,
-      em: faceAt([[wCar - 2, 'shock'], [wCar + 14, 'joy']], 'calm'),
-      bend: 22 * duck,
-      tilt: -10 * duck,
-      ...(duck > 0.3 ? DUCK : {}),
+    if (!two) {
+      // Onlooker: looks up right at the oncoming car, ducks as it booms over on "carries", then turns after it.
+      const duck = ease(wCar - 2, 4) * (1 - ease(wCar + 12, 7))
+      const dir = F < wCar + 9 ? 1 : -1
+      const pose = {
+        dir,
+        em: faceAt([[wCar - 2, 'shock'], [wCar + 14, 'joy']], 'calm'),
+        bend: 22 * duck,
+        tilt: -10 * duck,
+        ...(duck > 0.3 ? DUCK : {}),
+      }
+      pose.feet = feet(P, dir)
+      fig(P[0], P[1], P[2], pose)
+      const face = proj(P[0], P[1] + HEAD.face, P[2])
+      // until he leaves frame right as the camera pans after the car
+      if (face.z < 1 && face.x < 490) guards.push(faceGuard(P, [set.viaduct], 22))
+      const cp = car.position.toArray()
+      cp[1] += 1.8
+      const cq = proj(...cp)
+      // (it passes behind the corner houses' roofs for a few frames on its way to the arch; the street and its tram
+      // carry those frames)
+      const cg = cq.x > 50 && cq.x < 490 && cq.y > 40 && sightline(cam, 'car', cp, 30, [set.town])
+      if (cg && !cg.occludedBy) guards.push(cg)
+      // "today's Meiji-dori" from the end of the dissolve to the cut, on the street under the spans (just below the
+      // road line, so the tram turning in behind it stays clear).
+      label("today's Meiji-dori", lp, { alpha: ease(wCar - 8, 3), dy: -8, size: 28 })
+      // the tram, while it turns in
+      const tq = tram.localToWorld(new T.Vector3(0, 2.2, 0)).toArray(),
+        tp = proj(...tq)
+      if (F >= wMeiji - 2 && tp.z < 1 && tp.y < 590 && tp.x > 34 && tp.x < 494) guards.push(sightline(cam, 'tram', tq, 22, [set.viaduct, set.town]))
+    } else {
+      // The car's upper body over the parapet, between the platform roof's columns.
+      const cp = car.localToWorld(new T.Vector3(0, 3.0, 0)).toArray(),
+        cq = proj(...cp)
+      if (cq.x > 40 && cq.x < 500) guards.push(sightline(cam, 'car', cp, 26, [set.store, set.town]))
+      // "Yamanote Line" over the tracks just south of the deck, above the train's roof, from the cut through the
+      // dissolve into third-floor.
+      const jq = jrTrack(40, 0)
+      label('Yamanote Line', [jq[0], 25.2, jq[2]], { alpha: ease(wAnd, 3), dy: -18, size: 28 })
+      // the train's roof once its front is out from under the deck
+      const rq = jrTrack(zF + 6, 0)
+      rq[1] = 23.6
+      if (F >= wYam + 2 && proj(...rq).x > 40) guards.push(sightline(cam, 'jr', rq, 22, [set.town]))
     }
-    pose.feet = feet(P, dir)
-    fig(P[0], P[1], P[2], pose)
-    const face = proj(P[0], P[1] + HEAD.face, P[2])
-    // until he walks out of frame right (by the edge his face is a few pixels tall and past the captions)
-    if (face.z < 1 && face.x < 490) guards.push(faceGuard(P, [set.viaduct], 22))
-    const cp = car.position.toArray()
-    cp[1] += 1.8
-    const cq = proj(...cp)
-    if (car.visible && cq.x > 50 && cq.x < 490) guards.push(sightline(cam, 'car', cp, 30, [set.town]))
-    // Labels: on the street under the spans, then on the Yamanote tracks south of the deck.
-    // (in on "over", so it reads before the swing west carries the street out of frame)
-    label("today's Meiji-dori", [-6, groundAt(-6, -20) + 0.2, -20], { alpha: ease(wMeiji - 7, 4) * (1 - ease(wYam - 14, 6)), dy: -22 })
-    label('Yamanote Line', jrTrack(40, 0), { alpha: ease(wYam - 1, 4), dy: -44, dx: 50 })
-    const jq = jrTrack(40, 0),
-      jp = proj(...jq)
-    if (F >= wYam - 3 && jp.x > 40 && jp.x < 500) guards.push(sightline(cam, 'jr', jq, 24, [set.store, set.town]))
-    // the tram, while it is on screen
-    const tq = tram.localToWorld(new T.Vector3(0, 2.2, 0)).toArray(),
-      tp = proj(...tq)
-    if (F >= wMeiji - 2 && F <= wMeiji + 5 && tp.z < 1 && tp.y < 590 && tp.x > 30 && tp.x < 510) guards.push(sightline(cam, 'tram', tq, 22, [set.viaduct, set.town]))
-    // mid-pan past the store: the aim point is the subject
     if (!guards.length) guards.push(guardAt('pan', v.at, 40))
     return guards
   }
@@ -240,27 +273,21 @@ function thirdFloor() {
     wThird = W('third', shot),
     wFloor = W('floor', shot),
     wOne = W('One', shot)
-  // Seen from the east along the deck's south edge, just outside the parapet a little above platform height: the
-  // Tamaden's east face ahead with its wide 3rd-floor opening under the 4th-floor shell (the rails run on west into
-  // the dark hall), the covered deck on the right, the street 12 m below at the face's south corner (where the
-  // arrow stands). He stands on the south platform between two roof columns; the car rolls past behind him
-  // (right to left, away) and stops in the opening.
-  const P = TL(35.4, K.PLATFORM_Y - STREET, 7.7)
-  // Car: 0.55 m per frame on the deck, even braking over the last 20 frames to a stand on "floor."; front 3 m
-  // inside the face (car centre 5 m east of it, set chainage 332.6).
-  const sStop = 337.6 + 3 - 8,
-    tStop = wFloor - 1,
-    v0 = 0.55,
-    tB = 20
-  const sAt = (f) => sStop - brakeRun(f, tStop, v0, tB)
+  // Seen from the east along the deck's south edge, just outside the parapet under the roof's eave, a little above
+  // platform height: the Tamaden's east face ahead with its wide 3rd-floor opening under the 4th-floor shell (the
+  // rails run on west into the dark hall), the covered deck on the right, the street 12 m below at the face's south
+  // corner (where the arrow stands). He stands near the camera end of the south platform, by the parapet, close
+  // enough that his 1-2-3 count reads; the car runs on ahead of him (right to left, away) and stops in the opening.
+  const P = TL(40.6, K.PLATFORM_Y - STREET, 8.0)
   return (u, d, sc, f) => {
     const guards = []
-    placeOnTrack(car, sAt(F), 0, 1)
-    // a slight push along the parapet line
+    // the same run as viaduct-cross's second set-up
+    placeOnTrack(car, deckRun(F), 0, 1)
+    // a slight push along the parapet line, panning a touch left so he drifts toward frame right for the cut to building
     const v = keyed(
       [
-        [1037, TL(46, 14.0, 13.4), TL(-4, 4.3, -2), 58, 'lin'],
-        [1093, TL(44.6, 13.95, 13.2), TL(-4, 4.4, -2), 55.5],
+        [1037, TL(47.6, 14.2, 9.9), TL(-4, 3.8, 0), 61, 'lin'],
+        [1093, TL(47.0, 14.15, 9.85), TL(-4, 3.9, 2.5), 59],
       ],
       F,
     )
@@ -292,7 +319,7 @@ function thirdFloor() {
       a1 = proj(...TL(0.3, K.PLATFORM_Y - STREET, 11.4))
     arrow2(a0, a1, ease(wInto - 8, 8), 1, true)
     const tA = ease(wInto - 5, 4),
-      tx = lim(Math.max(a0.x, a1.x) + 118, 150, 400),
+      tx = lim(Math.max(a0.x, a1.x) + 100, 150, 400),
       ty = lim((a0.y + a1.y) / 2, 200, 540)
     tag2('platform about 12 m', tx, ty - 11, { alpha: tA, size: 17 })
     tag2('above the street', tx, ty + 11, { alpha: tA, size: 17 })
@@ -345,8 +372,9 @@ function buildingShot() {
     wThirdP = W('third', shot)
   // The onlooker near the north edge of the flat roof of a two-storey block across the yard, at the right; the
   // camera floats at his eye level just off the roof's west side, 10 m behind him, so the cut-open building fills
-  // the frame: the 1F tram over the roof edge, the 2F Tamagawa terminal on the left, 3F with its car above. It
-  // tilts up a floor with each line, sinking a little so he holds his place, and pushes in slightly.
+  // the frame: the 2F Tamagawa terminal on the left, 3F with its car above. For 1F it drops west past the end of
+  // his roof (from up there his parapet and the 2F slab leave only a strip of the tram), then climbs back for 2F
+  // and 3F; he holds his place.
   const gx = -16.5,
     gz = 32,
     gy = roofAt(set, gx, gz),
@@ -354,9 +382,12 @@ function buildingShot() {
   const KEYS = [
     // [frame, camera (Tamaden local; y above his roof), aim (Tamaden local), fov, ease]
     [1094, [-21.0, 3.0, 41.0], [-14.0, 5.5, 12], 68, 'lin'],
-    [1148, [-20.97, 2.99, 40.97], [-14.0, 5.6, 12], 67.6],
-    [1176, [-20.93, 2.98, 40.95], [-14.0, 5.7, 12], 67.3],
-    // 2F: an arc east over the roof while panning west onto the Tamagawa terminal (he holds his place)
+    [1118, [-20.987, 2.996, 40.987], [-14.0, 5.544, 12], 67.82],
+    // 1F: down and west over the yard (8 m up, clear of the roofs below) until the line of sight passes west of
+    // his roof's parapet and under the 2F slab: the whole tram bay reads, he stands at the right on his roof
+    [1146, [-32.5, 1.8, 42.0], [0.6, 4.4, 8], 64.4, 'lin'],
+    [1164, [-32.25, 1.82, 41.88], [0.43, 4.44, 8], 64.05],
+    // 2F: back east over the yard while panning west onto the Tamagawa terminal (he holds his place)
     [1194, [-17.0, 2.85, 41.5], [-21.5, 6.6, 12], 66.6],
     [1220, [-16.9, 2.83, 41.45], [-21.4, 6.7, 12], 66.3],
     // 3F: back west, panning east onto the subway car
@@ -379,13 +410,17 @@ function buildingShot() {
   return (u, d, sc, f) => {
     const guards = []
     const v = keyed(KEYS, F)
+    // the climb back to 2F arcs a metre higher in the middle, so his face and the tram stay clear of the end of
+    // his roof's parapet as the camera crosses it
+    const arc = (F - 1164) / 30
+    if (arc > 0 && arc < 1) v.pos = [v.pos[0], v.pos[1] + Math.sin(PI * ss5(arc)), v.pos[2]]
     camera(v.pos, v.at, v.fov)
     // The south wall slides off west with a scrape during "building,".
     U.setCutaway(ss5((F - 1096) / 15))
     for (const k of ['f1', 'f2', 'f3', 'f4']) U.floors[k].light(0.85 * ease(1098, 12))
-    // 1F tram: in through the east bay (hidden behind the red-roofed house across the yard), its front sliding out
-    // from behind that roof on "trams", braking to the buffer (front at x -14) by "line".
-    const xT = U.tram1F.stop + 5.7 + brakeRun(F, wTrams + 37, 0.5, 28)
+    // 1F tram: its front comes in through the east bay on "trams" (outside, the east wall hides it), then brakes
+    // gently to the buffer (front at x -14) after "floor".
+    const xT = U.tram1F.stop + 5.7 + brakeRun(F, wTrams + 48, 0.45, 30)
     tram.visible = xT < 8
     sit(tram, xT, U.tram1F.y, U.tram1F.z, -1)
     // 2F Tamagawa car (south track): in from the west on "another line", to the buffer by "floor".
@@ -397,9 +432,11 @@ function buildingShot() {
     sit(tg, xG, t2.y, t2.z, 1)
     // 3F subway car (south track): in from the east opening on "the subway", stopping on "third."
     const t3 = U.tracks3F[1]
-    // (it runs in along the deck from the east, out of frame until its front clears the face at about "the")
-    // front through the opening on "the" / "subway", a stand a little after "third."
-    const xC = -8.5 + brakeRun(F, wThirdP + 10, 0.8, 22)
+    // (it runs in along the deck from the east, out of frame until its nose crosses the right edge on "subway",
+    // then brakes evenly over 31 frames to a stand a little after "third." (the squeal); hidden while the wide
+    // 1F view could catch it out on the deck)
+    const xC = -8.5 + brakeRun(F, wThirdP + 10, 0.5, 31)
+    car.visible = F >= wSubway - 12
     sit(car, xC, t3.y, t3.z, -1)
     corner('Reconstruction')
     // Floor tags, each with its line.
@@ -407,7 +444,17 @@ function buildingShot() {
       if (a <= 0) return
       // a column of floor labels at the left edge, each at its floor's height on the cut face
       const q = proj(...TL(-27, (U.floors[k].y + U.floors[k].top) / 2, 12.2))
-      tag2(txt, 38, lim(q.y, 150, 580), { size: 20, alpha: a })
+      let x = 38,
+        y = lim(q.y, 150, 580)
+      if (k === 'f1') {
+        // in the low 1F view it stands on the 1F floor edge just below the tram's front, clear of the tram and of
+        // his hand; it joins the column as the camera climbs back for 2F
+        const b = proj(...TL(-11, 0.1, 11.6)),
+          j = ss5((F - 1164) / 30)
+        x = lerp(lim(b.x, 60, 480), x, j)
+        y = lerp(lim(b.y - 12, 150, 570), y, j)
+      }
+      tag2(txt, x, y, { size: 20, alpha: a })
     }
     tagF('1F', 'f1', ease(wTrams - 1, 6))
     tagF('2F', 'f2', ease(wAnother - 2, 4))
@@ -421,7 +468,8 @@ function buildingShot() {
     const dir = -1
     const pose = { dir, em: faceAt([[wThree - 2, 'joy'], [wSubway - 1, 'smug']], 'calm') }
     if (F >= 1150 && F < 1260) {
-      const T1 = TL(-10, 2.0, U.tram1F.z),
+      // 1F: the tram itself, a little behind its front (it rolls in through the bay as he points)
+      const T1 = TL(lim(xT - 5.7 + 2.5, -10, -1.5), 2.0, U.tram1F.z),
         T2 = TL(t2.stop - 1.0, t2.y + 1.8, t2.z),
         T3 = TL(-14, t3.y + 1.8, t3.z)
       const k2 = ss5((F - (wAnother - 1)) / 10),
@@ -450,12 +498,13 @@ function buildingShot() {
 
 // ---------------------------------------------------------------- the years counter
 // One flip counter over platform-years, west-building and platform-last: one value per global frame, so it never
-// jumps at a cut. It starts at 1938, passes 1954 as the West Building grows, and lands on 2019 on "December".
+// jumps at a cut. It starts at 1938, reaches 1954 as the West Building finishes growing, and lands on 2019 on
+// "December".
 function yearsAt(f) {
   const k = [
     [W('Trains', 'platform-years') + 6, 1938],
     [W('in', 'platform-years') + 2, 1941],
-    [W('years', 'west-building') - 4, 1954],
+    [W('years', 'west-building') - 1, 1954],
     [W('years', 'west-building') + 13, 1988],
     [W('until', 'west-building') - 2, 2014],
     [W('December', 'platform-last') - 1, 2019],
@@ -484,6 +533,57 @@ function platform(opt) {
   K.placeOnLine(plat, K.OLD_S, K.PLATFORM_Y)
   return plat
 }
+// Passers-by blurred by the passing years: plain grey and dun figures (no hats, nothing teal or brown, so none of
+// them reads as the onlooker) striding along the near platform edge in front of the standing car, each in one gap
+// between its doors, a few at a time, after the dissolve and gone before the cut. Platform-local paths:
+// [first frame, x from, x to, z, colour]; each lasts GHOST_LIFE frames.
+const GHOST_LIFE = 8
+const GHOSTS = [
+  [1274, 3.5, 2.1, 3.8, '#5f646c'],
+  [1277, -0.7, 0.4, 3.75, '#7a7064'],
+  [1280, 2.1, 3.5, 3.85, '#56606d'],
+  [1283, 0.4, -0.7, 3.8, '#857c70'],
+  [1286, 3.5, 2.1, 3.75, '#6b7178'],
+  [1289, -0.7, 0.4, 3.85, '#6e665b'],
+  [1291, 2.1, 3.5, 3.8, '#7b8088'],
+]
+// One soft figure at a projected foot point and head top (virtual px), drawn as a short motion trail.
+function passerBy(trail, col) {
+  fx.push((c) => {
+    c.save()
+    c.filter = 'blur(1.2px)'
+    c.fillStyle = col
+    c.strokeStyle = col
+    c.lineCap = 'round'
+    for (const [ft, hd, a] of trail) {
+      const h = ft.y - hd.y,
+        at = (k) => [ft.x + (hd.x - ft.x) * k, ft.y - h * k]
+      c.globalAlpha = a
+      const [hx, hy] = at(0.93),
+        [sx, sy] = at(0.8),
+        [kx, ky] = at(0.36)
+      c.beginPath()
+      c.arc(hx, hy, h * 0.065, 0, 2 * PI)
+      c.fill()
+      // coat: shoulders to the knee, a little wider at the hem
+      c.beginPath()
+      c.moveTo(sx - h * 0.11, sy)
+      c.lineTo(sx + h * 0.11, sy)
+      c.lineTo(kx + h * 0.13, ky)
+      c.lineTo(kx - h * 0.13, ky)
+      c.closePath()
+      c.fill()
+      c.lineWidth = h * 0.045
+      for (const e of [-0.05, 0.05]) {
+        c.beginPath()
+        c.moveTo(kx + h * e, ky)
+        c.lineTo(ft.x + h * e * 1.4, ft.y)
+        c.stroke()
+      }
+    }
+    c.restore()
+  })
+}
 function platformYears() {
   const shot = 'platform-years'
   const plat = platform({ lights: 1, clock: [10, 40] })
@@ -501,6 +601,18 @@ function platformYears() {
     sit(car, x, tr.y, tr.z, -1)
     corner('Reconstruction')
     yearsCounter()
+    for (const [f0, xa, xb, z, col] of GHOSTS) {
+      const t = (F - f0) / GHOST_LIFE
+      if (t <= 0 || t >= 1) continue
+      // a quick fade at each end; the trail reaches back along the path a fifth of its length
+      const a = 0.6 * Math.min(1, (t * GHOST_LIFE) / 2, ((1 - t) * GHOST_LIFE) / 2),
+        trail = []
+      for (let i = 4; i >= 0; i--) {
+        const x = xa + (xb - xa) * Math.max(0, t - i * 0.05)
+        trail.push([proj(...PLp(x, 0, z)), proj(...PLp(x, 1.68, z)), a * (1 - i / 5)])
+      }
+      passerBy(trail, col)
+    }
     const fr = car.localToWorld(new T.Vector3(2, 2.0, 0)).toArray()
     return proj(...fr).x < 500 ? [sightline(cam, 'car', fr, 30, [])] : [guardAt('station', PLp(-10, 2.0, -6))]
   }
@@ -516,6 +628,18 @@ function platformLast() {
   const wDec = W('December', shot),
     wToday = W("Today's", shot)
   const P = PLp(5.2, 0, 5.7)
+  // Every tube fitting and its pool of light on its own switch, by where it hangs (the banks' fill lights and the
+  // paving glow still follow the banks): the far bank hangs out of frame left, so the first click takes the
+  // farthest fittings in view with it.
+  const fittings = []
+  // (the tubes and pools hang straight off the platform group; the train is a group of its own)
+  plat.children.forEach((o) => {
+    if (!o.isMesh || o === tn) return
+    const m = o.material
+    if (m.isMeshBasicMaterial && m.blending === T.AdditiveBlending) fittings.push({ x: o.position.x, set: (on) => (m.opacity = on ? 0.45 : 0) })
+    else if (m.isMeshStandardMaterial && m.emissiveIntensity > 1.5)
+      fittings.push({ x: o.position.x, set: (on) => (m.emissiveIntensity = on ? 2.0 : 0, m.color.set(on ? '#ffffff' : '#c9cbc6')) })
+  })
   // the last train is already pulling out east on the far track: its tail slides right toward us and away
   const tailX0 = -8.5,
     v0 = 0.3,
@@ -529,9 +653,19 @@ function platformLast() {
     tn.position.set(tail + tn.userData.length / 2, tr.y, tr.z)
     tn.visible = tail < 40
     // the lights go off bank by bank once the train has gone, one click every four frames, from the far (west) end
-    // toward us; the two banks over and behind the camera go together on the last click, so every click shows
-    const tOff = wToday - 8
-    U.setLights([0, 1, 2, 3, 4].map((i) => (F < tOff + 4 * Math.min(i, 3) ? 1 : 0)))
+    // toward us: the far fittings in view (and the far bank's fill) on the first click, the next pair on the
+    // second, the ones over the camera on the third, the two banks behind it on the last; the fills of the second
+    // and third banks step down with the click before theirs, so no click takes most of the light at once
+    const tOff = wToday - 8,
+      by = (a) => F < tOff + a
+    U.setLights([
+      by(0) ? 1 : 0,
+      by(0) ? 1 : by(4) ? 0.4 : 0,
+      by(4) ? 1 : by(8) ? 0.5 : 0,
+      by(12) ? 1 : 0,
+      by(12) ? 1 : 0,
+    ])
+    for (const l of fittings) l.set(by(l.x <= -20 ? 0 : l.x <= -10 ? 4 : l.x <= 10 ? 8 : 12))
     corner('Reconstruction')
     yearsCounter()
     card('27 December 2019 \u00b7 last day of service', null, ease(wDec - 1, 3) * (1 - ease(1401, 6)), 286)
@@ -549,7 +683,8 @@ function platformLast() {
 }
 // ---------------------------------------------------------------- west-building
 // Exterior insert over the roofs from the south-east: the 4-storey block dissolves into the refaced base of the
-// West Building and grows storey by storey to its full height; tag "from 1954". The counter rolls on.
+// West Building and grows storey by storey to its full height over the first 11 frames, while the counter creeps
+// up to 1954; tag "from 1954" as it tops out. Then the counter races on over the finished building.
 function westBuildingShot() {
   const shot = 'west-building'
   const { set, tam } = set1938({ lights: 0 })
@@ -566,13 +701,14 @@ function westBuildingShot() {
   const wYears = W('years', shot)
   return (u, d, sc, f) => {
     const k = (F - 1301) / 39
-    // a slow creep in from the south-east; the aim rises with the building as it grows
-    const g = ss5((F - (wYears - 4)) / 22),
+    // it grows from the cut to the counter's 1954 (a frame before "years"); a slow creep in from the south-east,
+    // the aim rising with the building as it grows
+    const g = ss5((F - 1301) / (wYears - 1 - 1301)),
       h = wb.userData.height(g)
     const pos = TL(44 - 3 * k, 21 + 0.12 * h, 74 - 2.5 * k),
       at = TL(-28, 1 + 0.66 * h, 0)
     camera(pos, at, 46 + 0.3 * (h - 19.6))
-    const fo = ease(1302, 8)
+    const fo = ease(1301, 5)
     for (const [m, o0, t0] of fades) {
       const tr = fo > 0 || t0
       if (m.transparent !== tr) (m.transparent = tr), (m.needsUpdate = true)
@@ -585,8 +721,8 @@ function westBuildingShot() {
     yearsCounter()
     // the tag rides the roof as it climbs, kept clear of the counter above it
     const q = proj(...TL(-30, h + 1.5, 0))
-    // (in as the counter reaches 1954 and the new building starts to rise, not over the old Tamaden)
-    tag2('from 1954', lim(q.x, 90, 450), lim(q.y - 26, 268, 560), { size: 18, alpha: ease(1304, 4) })
+    // (in over the last frames of the growth, full as it tops out with the counter on 1954: a second on screen)
+    tag2('from 1954', lim(q.x, 90, 450), lim(q.y - 26, 268, 560), { size: 18, alpha: ease(wYears - 4, 3) })
     return [sightline(cam, 'building', TL(-30, h * 0.8, 12), 30, [set.town])]
   }
 }

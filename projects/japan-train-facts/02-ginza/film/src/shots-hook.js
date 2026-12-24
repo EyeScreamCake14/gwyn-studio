@@ -7,13 +7,16 @@ import { sightline } from './continuity.js'
 import { RIG } from './ink.js'
 import * as G from './ginza.js'
 import * as S from './stock.js'
-import { wf, guide, faceAt, plant, onFace, mixv, ss5, trapz, ARMS, stairsBubble } from './common.js'
+import { wf, guide, faceAt, plant, onFace, mixv, ss5, trapz, ARMS, stairsBubble, corner } from './common.js'
 import { stampCard, locatorInset } from './hook-inset.js'
 import * as C from './hook-cam.js'
 
 const SHOT = { portal: 'hook-portal', locator: 'hook-locator', stairs: 'stairs-hint' }
 const { L } = C
 const CARD = 'Shibuya, Tokyo · December 1938'
+// The card rides at overlay y 120, in the clear sky above the car crossing the viaduct in hook-locator (at y 170 its
+// text lay across the car's window band, review R-HE-06). The same y in both shots so it carries through the dissolve.
+const CARD_Y = 120
 const clamp01 = (k) => Math.min(1, Math.max(0, k))
 const ramp = (f, a, b) => clamp01((f - a) / (b - a))
 // The December 1938 set with the stock Tamaden Building in place of the set's stand-ins, a city tram waiting in its
@@ -111,13 +114,15 @@ function hookPortal() {
     else {
       // The pointing hand rises into the count beside his head over six frames (same arm, no jump).
       const k = ss5(ramp(F, rise, ticks[0]))
+      // The count hand goes up and out toward the store (screen left, where its tower is in frame from about 58),
+      // so the second and third fingers count against the floors (review C7).
       const from = countAtFor(fig, P, DIR, carG.x, carG.y),
-        to = [84, RIG.head - 30 - RIG.armShift]
+        to = [134, RIG.head - 62 - RIG.armShift]
       pose = { ...pose, pose: 'count', count: n, countHand: 'right', countAt: mixv(from, to, k), look: 0.9, down: -0.2 }
     }
     fig(P[0], P[1], P[2], pose)
     // The place-and-date card starts its stamp here so it lands on 'Shibuya' and carries through the dissolve.
-    stampCard(CARD, wf('Shibuya,', SHOT.locator) - 1)
+    stampCard(CARD, wf('Shibuya,', SHOT.locator) - 1, 1, CARD_Y)
     return [carG, sightline(cam, 'face', face, 12, w.blockers)]
   }
 }
@@ -165,8 +170,10 @@ function hookLocator() {
     // The card (stamped in the portal shot, landing on 'Shibuya') and the inset popping in beside it; both hold
     // through '1938.' and fade after it.
     const out = 1 - ramp(F, y1938 + 41, y1938 + 47)
-    stampCard(CARD, shibuya - 1, out)
-    locatorInset(24, 214, 150, ramp(F, shibuya + 4, shibuya + 10), out)
+    stampCard(CARD, shibuya - 1, out, CARD_Y)
+    // The inset sits left of him over the viaduct underside and the street (overlay x 20-170, y 380-530), clear of the
+    // car crossing overhead, of his face and of the caption band (review R-HE-06).
+    locatorInset(20, 380, 150, ramp(F, shibuya + 4, shibuya + 10), out)
     const guards = [sightline(cam, 'face', face, 12, w.blockers)]
     // The car overhead is tracked while it is in frame and clear of the truss (the face is the subject).
     for (let ds = 6; ds >= -6; ds -= 1.5) {
@@ -214,7 +221,8 @@ function stairsHint() {
   const hops = [stairs + 7, stairs + 13, stairs + 19, stairs + 25]
   // The camera faces north across the street from the south: up-slope (east) is screen right, down-slope left.
   const yaw = Math.atan2(ROAD.N[1], ROAD.N[0])
-  const mcu = onFace(P, { frac: 0.25, fov: 36, yaw, faceY: 0.47, dx: -0.1 })
+  // faceY 0.448 (was 0.47) frames him about 21 overlay px higher, so the shrug hands clear the caption band (C10).
+  const mcu = onFace(P, { frac: 0.25, fov: 36, yaw, faceY: 0.448, dx: -0.1 })
   // The pull back arcs 34 degrees toward the down-slope (west) side, so the street recedes uphill on the right.
   const wide = onFace(P, { frac: 0.085, fov: 42, yaw: yaw + 0.6, faceY: 0.36, lift: 1.2 })
   const wideAt = [wide.at[0], P[1] + 0.55, wide.at[2]]
@@ -222,6 +230,8 @@ function stairsHint() {
   const base = C.solesFor(P, yaw + PI, fig.k, DIR)
   const down = ROAD.R // down-slope, west
   const skid = [groundW - 1, groundW + 4]
+  // The shrug with the wrists a little higher than ARMS.shrug, so the hands stay above the caption band (y 600).
+  const SHRUG = { left: [-76, -74, -60, -45], right: [76, -74, 60, -45] }
   return () => {
     // 163-214 MCU with a slow creep in; 214-244 eased pull back and tilt down to his feet; 244-252 creep on the
     // wide; 252-263 fast crane straight up, tilting down to look at the street from above (north up).
@@ -262,14 +272,15 @@ function stairsHint() {
         [groundW - 1, 'shock'],
         [groundW + 8, 'sheepish'],
       ]),
-      look: F < hint ? 0.5 : 0.1,
-      down: F >= look - 1 ? 0.9 : F >= stairs ? -0.6 : -0.2,
+      // On 'ground.' he looks down at his skidding downhill shoe (screen left), not at the camera (review C10).
+      look: F < hint ? 0.5 : F >= groundW - 1 ? 0.1 - 0.65 * ramp(F, groundW - 1, groundW + 2) : 0.1,
+      down: F >= groundW - 1 ? 0.9 + 1.2 * ramp(F, groundW - 1, groundW + 2) : F >= look - 1 ? 0.9 : F >= stairs ? -0.6 : -0.2,
       tilt: F >= look - 1 ? 0.08 : F >= hops[1] - 1 && F < hint ? -0.1 : 0,
     }
     if (scratch) {
       const s = Math.sin((F - 163) * 0.9) * 5
       pose = { ...pose, right: [44 + s, -166, 74, -112] }
-    } else if (shrug) pose = { ...pose, ...ARMS.shrug }
+    } else if (shrug) pose = { ...pose, ...SHRUG }
     else if (F >= groundW - 1 && F < groundW + 9) pose = { ...pose, left: [-70, -80, -58, -48], right: [72, -78, 58, -46] }
     fig(P[0], P[1], P[2], pose)
     // The thought bubble: pops in on 'stairs?', the car hops up a step on each beat, bursts on 'Hint:'.
@@ -284,6 +295,8 @@ function stairsHint() {
       const sc = (0.7 + 0.3 * popIn) * (1 + 0.45 * burst)
       stairsBubble(hx + 132, hy - 150, sc, 1 - burst, hop)
     }
+    // The bubble is a joke: tagged Illustration for exactly its life, from the pop to the burst (review R-HE-05).
+    if (F >= stairs - 1 && F < hint + 1) corner('Illustration', 1 - ramp(F, hint - 1, hint + 1))
     const guards = []
     const [, fy] = screen(...face)
     if (fy < 590 && fy > 105) guards.push(sightline(cam, 'face', face, 12, w.blockers))

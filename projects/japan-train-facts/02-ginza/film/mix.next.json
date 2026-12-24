@@ -152,7 +152,7 @@
       "lowpass": 380
     },
     {
-      "frame": 49,
+      "frame": 45,
       "synth": "swish",
       "gain": -1.0
     },
@@ -245,7 +245,7 @@
       "gain": 1.0
     },
     {
-      "frame": 423,
+      "frame": 424,
       "sound": "trickle",
       "gain": -19.0
     },
@@ -270,6 +270,11 @@
       "gain": -7.5
     },
     {
+      "frame": 481,
+      "synth": "pop",
+      "gain": -4.0
+    },
+    {
       "frame": 498,
       "synth": "impact",
       "gain": -11.0,
@@ -286,7 +291,7 @@
       "gain": -3.0
     },
     {
-      "frame": 543,
+      "frame": 545,
       "sound": "zip",
       "gain": -16.0
     },
@@ -301,7 +306,7 @@
       "gain": -4.0
     },
     {
-      "frame": 630,
+      "frame": 632,
       "sound": "zip",
       "gain": -17.0
     },
@@ -482,7 +487,7 @@
       "gain": -18.0
     },
     {
-      "frame": 1179,
+      "frame": 1186,
       "sound": "rumble",
       "gain": -21.0
     },
@@ -542,6 +547,11 @@
       "gain": -15.0
     },
     {
+      "frame": 1302,
+      "synth": "wind",
+      "gain": -7.0
+    },
+    {
       "frame": 1303,
       "synth": "click",
       "gain": -15.0
@@ -550,11 +560,6 @@
       "frame": 1307,
       "synth": "click",
       "gain": -15.0
-    },
-    {
-      "frame": 1308,
-      "synth": "wind",
-      "gain": -7.0
     },
     {
       "frame": 1311,
@@ -700,7 +705,7 @@
       "gain": -11.0
     },
     {
-      "frame": 1526,
+      "frame": 1528,
       "sound": "rumble",
       "gain": -21.0
     },
@@ -715,12 +720,12 @@
       "gain": -21.0
     },
     {
-      "frame": 1544,
+      "frame": 1542,
       "synth": "swish",
       "gain": -4.0
     },
     {
-      "frame": 1571,
+      "frame": 1567,
       "synth": "ping",
       "gain": -5.5
     },
@@ -730,7 +735,7 @@
       "gain": -9.0
     },
     {
-      "frame": 1605,
+      "frame": 1606,
       "synth": "pencil",
       "gain": -4.0
     }

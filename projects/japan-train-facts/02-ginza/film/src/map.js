@@ -11,6 +11,7 @@
 import { T, F, fx, screen, PI, clamp, cached, V, cam } from './world.js'
 import { realWorld } from './photoreal.js'
 import { skyDome } from './cartoon.js'
+import { STRATA, GRAIN_UV, sectionGrain } from './section.js'
 import MD from './map-data.js'
 
 // ---------- shared set frame ----------
@@ -378,6 +379,154 @@ function slab(parent, E, thick) {
   o.userData.noAO = true
   parent.add(o)
   return o
+}
+// ---------- the ground under and around the wide map (opt.earth) ----------
+// The map is the top face of a block of earth: under the board (the tan slab) the block's south face is cut as the
+// soil strata, so as the camera swings down to look north the strata rise into the lower frame instead of an empty
+// floor, and at the edge-on end the face fills everything below the horizon. The face repeats the cross-section's
+// soil under the datum exactly as the section-wide camera sees it at the hard cut (503): spec.view and spec.mPerPx
+// are the map's landing view (camera level, fov 50), spec.sectionX and spec.sectionWidth the section's opening
+// framing (centre x and width in board units, datum on the frame's centre row). A face point at map (x, y) lands on
+// the same output pixel as section point X = sectionX + (x - view x)·R, Y = y·R, so the strata boundaries (STRATA),
+// their grain (sectionGrain, at the same world UVs) and the rendered colours match across the cut.
+// Colours: painted flat, set so the map renders the section's soil under the datum as rendered at 503 (medians of
+// the deep1, deep2 and deep3 bands, about 232,157,81 / 185,118,74 / 139,89,56; the map's frame comes out about 3 %
+// darker than painted, so each is lifted by that).
+export const EARTH_COLS = { deep1: '#eda051', deep2: '#bd784a', deep3: '#8e5a38' }
+const whiteMap = () =>
+  cached('map:white', () => {
+    const c = document.createElement('canvas')
+    c.width = c.height = 4
+    const q = c.getContext('2d')
+    q.fillStyle = '#fff'
+    q.fillRect(0, 0, 4, 4)
+    const t = new T.CanvasTexture(c)
+    t.colorSpace = T.SRGBColorSpace
+    return t
+  })
+// A colour drawn exactly as painted (the white map keeps the cartoon pass from lifting a flat colour).
+const painted = (color) => new T.MeshBasicMaterial({ color, map: whiteMap(), toneMapped: false, fog: false })
+function earthBlock(parent, E, spec, slabBottom) {
+  const tan = Math.tan((50 * PI) / 360),
+    d = (spec.mPerPx * 1280) / (2 * tan),
+    camZ = spec.view[1] + d,
+    sFace = (spec.mPerPx * (camZ - E.z1)) / d, // metres per output px on the face at the landing view
+    R = spec.sectionWidth / 720 / sFace, // section units per map metre on the face
+    X = (x) => spec.sectionX + (x - spec.view[0]) * R,
+    depth = spec.depth ?? 1400,
+    zf = E.z1 + 0.3, // just in front of the slab's south face
+    g = new T.Group()
+  g.name = 'map earth block'
+  // The body (only its south face is ever seen; the rest closes the block).
+  const body = new T.Mesh(new T.BoxGeometry(E.x1 - E.x0, depth - slabBottom, E.z1 - E.z0), painted(EARTH_COLS.deep3))
+  body.position.set((E.x0 + E.x1) / 2, -(depth + slabBottom) / 2, (E.z0 + E.z1) / 2)
+  g.add(body)
+  // A band of the face between two boundaries (map metres, negative down), every 4 m across.
+  const band = (top, bottom, color) => {
+    const pos = [],
+      idx = [],
+      n = Math.ceil((E.x1 - E.x0) / 4)
+    for (let i = 0; i <= n; i++) {
+      const x = E.x0 + ((E.x1 - E.x0) * i) / n
+      pos.push(x, top(x), zf, x, bottom(x), zf)
+      if (i) idx.push(2 * i - 2, 2 * i - 1, 2 * i, 2 * i - 1, 2 * i + 1, 2 * i)
+    }
+    const geo = new T.BufferGeometry()
+    geo.setAttribute('position', new T.Float32BufferAttribute(pos, 3))
+    geo.setIndex(idx)
+    g.add(new T.Mesh(geo, painted(color)))
+  }
+  const b2 = (x) => STRATA.deep2(X(x)) / R,
+    b3 = (x) => STRATA.deep3(X(x)) / R
+  band(() => -slabBottom, b2, EARTH_COLS.deep1)
+  band(b2, b3, EARTH_COLS.deep2)
+  band(b3, () => -depth, EARTH_COLS.deep3)
+  // The section's painted grain at the same world UVs (UV = section units · GRAIN_UV), at 0.6 opacity: the section's
+  // pipeline renders its grain at about 0.6 of the map's contrast (blotch layer std 2.3 against 3.8 at the cut).
+  const grain = new T.PlaneGeometry(E.x1 - E.x0, depth - slabBottom)
+  grain.translate((E.x0 + E.x1) / 2, -(depth + slabBottom) / 2, zf + 0.3)
+  const p = grain.attributes.position,
+    uv = grain.attributes.uv
+  for (let i = 0; i < p.count; i++) uv.setXY(i, X(p.getX(i)) * GRAIN_UV, p.getY(i) * R * GRAIN_UV)
+  const gm = new T.Mesh(grain, new T.MeshBasicMaterial({ map: sectionGrain(), transparent: true, opacity: 0.6, depthWrite: false, toneMapped: false, fog: false }))
+  gm.renderOrder = 0.5
+  g.add(gm)
+  for (const o of g.children) o.userData.noAO = true
+  parent.add(g)
+  return g
+}
+// The land beyond the board's north, west and east edges (the south edge is the cut face): the board's own paper,
+// tint and hillshade mirrored across each edge (no roads, rails or labels: only the lie of the land), out to 30 km,
+// under a haze that thickens with distance from the board to the sky's horizon colour, so while the board tips its
+// far edge reads as land going on to the horizon, never a board edge over an empty floor. The mirrored tint is laid
+// on paler than the board's (the teal valleys under a blue haze read as lakes at full strength), and the haze, a
+// touch paler than the sky's horizon, starts a little inside the board (margin) to soften where the streets end;
+// set its strength with map.haze(k) (0 while top-down).
+const APRON = 30000
+function apron(parent, E, layers, { margin = 500, reach = 7000, horizon = '#b4c1e6' } = {}) {
+  const g = new T.Group()
+  g.name = 'map apron'
+  const W = E.x1 - E.x0,
+    H = E.z1 - E.z0,
+    rects = [
+      [-APRON, APRON, -APRON, E.z0], // north
+      [-APRON, E.x0, E.z0, E.z1], // west
+      [E.x1, APRON, E.z0, E.z1], // east
+    ]
+  for (const { tex, y, order, color, opaque, opacity = 1 } of layers) {
+    let t = null
+    if (tex) {
+      t = tex.clone()
+      t.wrapS = t.wrapT = T.MirroredRepeatWrapping
+      t.needsUpdate = true
+    }
+    const m = new T.MeshBasicMaterial({ map: t, color: color ?? 0xffffff, transparent: !opaque, opacity, depthWrite: !!opaque, toneMapped: false, fog: false })
+    for (const [x0, x1, z0, z1] of rects) {
+      const geo = new T.PlaneGeometry(x1 - x0, z1 - z0)
+      geo.rotateX(-PI / 2)
+      geo.translate((x0 + x1) / 2, y, (z0 + z1) / 2)
+      const p = geo.attributes.position,
+        uv = geo.attributes.uv
+      for (let i = 0; i < p.count; i++) uv.setXY(i, (p.getX(i) - E.x0) / W, (E.z1 - p.getZ(i)) / H)
+      const o = new T.Mesh(geo, m)
+      o.renderOrder = order
+      o.userData.noAO = true
+      g.add(o)
+    }
+  }
+  // The haze: alpha by the signed distance past the nearest of the north, west and east edges.
+  const hazeMat = new T.ShaderMaterial({
+    transparent: true,
+    depthWrite: false,
+    toneMapped: false,
+    uniforms: { colour: { value: new T.Color(horizon) }, k: { value: 0 }, box: { value: new T.Vector4(E.x0, E.x1, E.z0, E.z1) }, ramp: { value: new T.Vector2(margin, reach) } },
+    vertexShader: 'varying vec2 vXZ; void main(){ vXZ = position.xz; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
+    fragmentShader: [
+      'uniform vec3 colour; uniform float k; uniform vec4 box; uniform vec2 ramp; varying vec2 vXZ;',
+      'void main(){',
+      '  float sd = max(max(box.x - vXZ.x, vXZ.x - box.y), box.z - vXZ.y);',
+      '  float a = 0.3 * smoothstep(-ramp.x, 0.0, sd) + 0.7 * smoothstep(0.0, ramp.y, sd);',
+      '  gl_FragColor = vec4(colour, k * a);',
+      '  #include <colorspace_fragment>',
+      '}',
+    ].join('\n'),
+  })
+  const hz = new T.PlaneGeometry(2 * APRON, APRON + E.z1)
+  hz.rotateX(-PI / 2)
+  hz.translate(0, 3.6, (E.z1 - APRON) / 2)
+  const haze = new T.Mesh(hz, hazeMat)
+  haze.renderOrder = 8.8
+  haze.userData.noAO = true
+  haze.visible = false
+  g.add(haze)
+  parent.add(g)
+  return {
+    group: g,
+    haze(k) {
+      hazeMat.uniforms.k.value = clamp(k)
+      haze.visible = k > 0.001
+    },
+  }
 }
 const dist2 = (a, b) => Math.hypot(b[0] - a[0], b[1] - a[1])
 // Densify a polyline so ribbons grow and bend smoothly.
@@ -750,6 +899,18 @@ export function wideMap(opt = {}) {
     2.5,
     6,
   )
+  // The ground under and around the board (opt.earth: the cut-face match spec, see earthBlock): the earth block
+  // under the slab (whose bottom is 9.8 m under the paper) and the hazed land beyond the other three edges.
+  const ground = opt.earth
+    ? {
+        earth: earthBlock(C, E, opt.earth, 9.8),
+        apron: apron(C, E, [
+          { color: COL.paper, y: -0.5, order: 0, opaque: true },
+          { tex: L.tint.material.map, y: 0, order: 1, opacity: 0.6 },
+          { tex: L.hillshade.material.map, y: 0.5, order: 2, opacity: 0.85 },
+        ]),
+      }
+    : null
   // Rivers, schematic: two dashed threads down the valley floors that meet north of the station, then one.
   const w = opt.lineWidth ?? 1
   L.rivers = new T.Group()
@@ -804,7 +965,17 @@ export function wideMap(opt = {}) {
   }
   line.progress(1).width(w)
   rivers.progress(1).width(w)
-  const map = handles('wide', E, base, L, { line, rivers, heights: h, grid: G })
+  const map = handles('wide', E, base, L, {
+    line,
+    rivers,
+    heights: h,
+    grid: G,
+    // The haze over the land beyond the board (0 while top-down; the shot raises it as the board tips).
+    haze(k) {
+      ground?.apron.haze(k)
+      return map
+    },
+  })
   // Defaults: the base tint, shade, roads and rail on; glows and rivers off until a shot fades them in.
   map.opacity('low', 0).opacity('high', 0).opacity('rivers', 0)
   return map
@@ -1122,8 +1293,10 @@ export function bracket(a, b, label, { off = -22, size = 15, fill = '#ffe2a8', a
   })
 }
 // North arrow and scale bar, top right (clear of the corner tag at top left, the caption band and the Shorts UI).
-// The arrow follows the map's north on screen; both fade as the map tips.
-export function furniture(alpha = 1, { x = 488, y = 104, map = current } = {}) {
+// The arrow follows the map's north on screen; both fade as the map tips. opt.metres fixes the bar's distance for
+// the whole shot (its length follows the zoom), so the printed number never snaps between round values mid-move;
+// without it the bar takes the first round value at least 60 px long.
+export function furniture(alpha = 1, { x = 488, y = 104, map = current, metres } = {}) {
   if (!map) return
   // Fades as the map tips, and as the camera leaves square-on (a scale bar on a foreshortened map would lie).
   alpha *= clamp(1 - Math.abs(map.tipAngle) / 0.3) * faceAlpha(map, 0.955, 0.993)
@@ -1132,7 +1305,7 @@ export function furniture(alpha = 1, { x = 488, y = 104, map = current } = {}) {
     nq = map.at([(map.centreView ?? map.centre)[0], (map.centreView ?? map.centre)[1] - 100]),
     ang = Math.atan2(nq.x - c0.x, -(nq.y - c0.y)),
     mpx = map.scale(map.centreView ?? map.centre) * (720 / 540), // metres per virtual px
-    nice = [50, 100, 200, 250, 500, 1000].find((m) => m / mpx >= 60) ?? 1000,
+    nice = metres ?? [50, 100, 200, 250, 500, 1000].find((m) => m / mpx >= 60) ?? 1000,
     px = nice / mpx
   fx.push((c) => {
     c.save()

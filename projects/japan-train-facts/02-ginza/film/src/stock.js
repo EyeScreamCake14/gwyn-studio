@@ -1250,7 +1250,9 @@ export function tamaden(parent, opt = {}) {
       box(f.group, paint('#aaa395', 0.9), -22.5, (F[2] + plat) / 2, s * 6.25, 43, plat - F[2], 6)
       box(f.group, f.floor, -22.5, plat + 0.01, s * 6.35, 43, 0.02, 5.8)
       box(f.group, paint('#f2efe6', 0.6), -22.5, plat + 0.02, s * 3.4, 43, 0.02, 0.28)
-      for (let x = -40; x <= -5; x += 5) box(f.group, paint('#4a5058', 0.6, 0.3), x, (plat + F[3] - 0.4) / 2, s * 10.3, 0.32, F[3] - 0.4 - plat, 0.32)
+      // the steel columns stand on the slab behind the platform's back edge (they used to start at platform
+      // height and float, so from below their soft shadows showed on the platform's side as loose dark stubs)
+      for (let x = -40; x <= -5; x += 5) box(f.group, paint('#4a5058', 0.6, 0.3), x, (F[2] + F[3] - 0.4) / 2, s * 10.3, 0.32, F[3] - 0.4 - F[2], 0.32)
       for (let x = -40; x <= -4; x += 6) {
         const l = glow('#ffe1a6', '#fff7e4')
         cyl(f.group, paint('#3d4147', 0.6), x, F[3] - 0.58, s * 6.25, 0.02, 0.36, 'y', 6)

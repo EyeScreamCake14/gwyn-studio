@@ -117,12 +117,17 @@ export function watchYaw(f) {
   return car + (far - car) * ss((f - RIG.lean0) / (RIG.lean1 - RIG.lean0))
 }
 const K = (keys, f) => pchip(keys, f)
-const D_K = [[17, 14], [36, 5.6], [46, 4.5], [56, 5.0], [70, 6.6], [89, 7.0]]
+// D is a little shorter through the swing (was 5.6, 4.5, 5.0 at 36, 46, 56) so the onlooker and his count hand stay
+// the same size on screen under the wider lens of FOV_K.
+const D_K = [[17, 14], [36, 5.45], [46, 4.05], [56, 4.4], [70, 6.6], [89, 7.0]]
 const UP_K = [[17, 1.6], [36, 0.6], [46, 0.45], [56, 0.6], [70, 1.1], [89, 1.2]]
 const SIDE_K = [[17, 0.8], [36, 0.2], [52, 0], [70, -0.55], [89, -0.65]]
 const FX_K = [[17, 400], [36, 330], [52, 300], [70, 352], [89, 372]]
 const FY_K = [[17, 470], [36, 500], [52, 505], [70, 535], [89, 540]]
-const FOV_K = [[17, 73.3], [36, 52], [52, 48], [70, 46], [89, 44.5]]
+// The lens holds a little wider (about 53-54 degrees) through the fast part of the swing and pushes in to 46 as it
+// settles, so the towered store is already in frame on 'floor?' (frame 59) and the background moves fewer pixels
+// a frame than it did at 48 degrees.
+const FOV_K = [[17, 73.3], [36, 54], [56, 53.5], [62, 50.5], [70, 46], [89, 44.5]]
 function rigCam(f, corr = 0) {
   const face = faceP(),
     yaw = watchYaw(f) + corr,
@@ -147,9 +152,13 @@ function portalCamRaw(f, corr) {
 }
 // Swing smoothing. The blend from the portal aim into the pivot rig used to stall the pan at frame 40 (4.0, then
 // 2.7, then 6.8 degrees a frame by 50) before the car-following swing picked up. The rig's yaw gets a per-frame
-// correction, solved once, so the camera's own heading follows one smooth single-peaked speed curve from frame 30
+// correction, solved once, so the camera's own heading follows one smooth single-peaked speed curve from frame a
 // to 74 with the same start speed, the same total turn and the same settle.
-export const SWING = { a: 30, b: 74, keys: [[40, 0.7], [49, 1], [58, 0.8], [66, 0.36]] }
+// Review C7: the turn now starts building from frame 26 and holds near its peak from 44 to 52 instead of peaking at
+// 49 and coasting, so more of it is done before 'floor?': the store's tower is in frame from about 58 (it used to
+// enter at 63, after the count). The peak heading speed stays at or below the old 6.0 degrees a frame (5.9), and
+// the background moves at most about 100 px a frame (was 114).
+export const SWING = { a: 26, b: 74, keys: [[36, 0.82], [44, 1], [52, 0.98], [58, 0.6], [65, 0.18]] }
 let CORR = null
 const corrAt = (f) => {
   if (!CORR || f <= SWING.a || f >= SWING.b) return 0
