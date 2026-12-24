@@ -1,0 +1,1837 @@
+{
+ "episode": "The Subway on the Third Floor",
+ "revision": 1,
+ "previous": null,
+ "feedback": "No defect reports from the user. The user chose story 2 (\"Start story 2\"), approved the script as written and supplied the take; the film is built from that exact take, in the cartoon look of the story 1 remake.",
+ "outputs": [
+  {
+   "movie": "../../film.mp4",
+   "report": "../film/report.json",
+   "digest": "5547b69cd4a77d7cf4ebcb5d7ba988ef26dcd38aa6f1204d950dfeb68e74758d",
+   "reportDigest": "cb8513b8413f6069284393125c6fe92bd577315971fa64a59c7ebd4d2d2a4016",
+   "frames": 1634,
+   "fps": 30,
+   "format": "portrait",
+   "audio": "SHA256=e017316d9095800e09540bbfd8100fa73db7b49899fdb02d8c0a77a4bee52e39",
+   "flags": [
+    {
+     "frame": 92,
+     "warning": "possible abrupt motion"
+    },
+    {
+     "frame": 93,
+     "warning": "possible abrupt motion"
+    },
+    {
+     "frame": 165,
+     "warning": "possible abrupt motion"
+    },
+    {
+     "frame": 166,
+     "warning": "possible abrupt motion"
+    },
+    {
+     "frame": 1000,
+     "warning": "possible abrupt motion"
+    },
+    {
+     "frame": 1039,
+     "warning": "possible abrupt motion"
+    },
+    {
+     "frame": 1040,
+     "warning": "possible abrupt motion"
+    },
+    {
+     "frame": 1385,
+     "warning": "possible abrupt motion"
+    },
+    {
+     "frame": 1389,
+     "warning": "possible abrupt motion"
+    },
+    {
+     "frame": 1528,
+     "warning": "possible abrupt motion"
+    },
+    {
+     "frame": 1529,
+     "warning": "possible abrupt motion"
+    },
+    {
+     "frame": 1601,
+     "warning": "possible abrupt motion"
+    },
+    {
+     "frame": 1602,
+     "warning": "possible abrupt motion"
+    }
+   ]
+  },
+  {
+   "movie": "../../mobile.mp4",
+   "report": "../mobile/report.json",
+   "digest": "cf6b8826f7a1ff5333852e7fde3145ee5feadeeb05a6aaef28af39848a02575c",
+   "reportDigest": "790ee8fff7f6f7e99e665f29891c63cc39790544ff096c43b27b6869d9bf4ce3",
+   "frames": 1634,
+   "fps": 30,
+   "format": "portrait",
+   "audio": "SHA256=e017316d9095800e09540bbfd8100fa73db7b49899fdb02d8c0a77a4bee52e39",
+   "flags": [
+    {
+     "frame": 92,
+     "warning": "possible abrupt motion"
+    },
+    {
+     "frame": 93,
+     "warning": "possible abrupt motion"
+    },
+    {
+     "frame": 94,
+     "warning": "possible abrupt motion"
+    },
+    {
+     "frame": 165,
+     "warning": "possible abrupt motion"
+    },
+    {
+     "frame": 166,
+     "warning": "possible abrupt motion"
+    },
+    {
+     "frame": 1000,
+     "warning": "possible abrupt motion"
+    },
+    {
+     "frame": 1039,
+     "warning": "possible abrupt motion"
+    },
+    {
+     "frame": 1040,
+     "warning": "possible abrupt motion"
+    },
+    {
+     "frame": 1385,
+     "warning": "possible abrupt motion"
+    },
+    {
+     "frame": 1389,
+     "warning": "possible abrupt motion"
+    },
+    {
+     "frame": 1528,
+     "warning": "possible abrupt motion"
+    },
+    {
+     "frame": 1529,
+     "warning": "possible abrupt motion"
+    },
+    {
+     "frame": 1600,
+     "warning": "possible abrupt motion"
+    },
+    {
+     "frame": 1601,
+     "warning": "possible abrupt motion"
+    },
+    {
+     "frame": 1602,
+     "warning": "possible abrupt motion"
+    }
+   ]
+  }
+ ],
+ "decisions": [
+  [
+   {
+    "status": "intentional",
+    "evidence": "hook-portal to hook-locator, the 6-frame dissolve at 90, frame 92. Mean change to the previous frame 17.75 and to the next 18.11 levels (decoded film.mp4 at 180x320; frames 89-95: 2.1 4.6 13.4 17.7 18.1 15.4 10.4). The middle of the transition: change rises and falls smoothly; the final critic classified it the same way."
+   },
+   {
+    "status": "intentional",
+    "evidence": "hook-portal to hook-locator, the 6-frame dissolve at 90, frame 93. Mean change to the previous frame 18.11 and to the next 15.42 levels (decoded film.mp4 at 180x320; frames 90-96: 4.6 13.4 17.7 18.1 15.4 10.4 4.0). The middle of the transition: change rises and falls smoothly; the final critic classified it the same way."
+   },
+   {
+    "status": "intentional",
+    "evidence": "hook-locator to stairs-hint, the dissolve at 163, frame 165. Mean change to the previous frame 19.24 and to the next 17.24 levels (decoded film.mp4 at 180x320; frames 162-168: 1.2 4.7 15.0 19.2 17.2 9.1 2.0). The middle of the transition: change rises and falls smoothly; the final critic classified it the same way."
+   },
+   {
+    "status": "intentional",
+    "evidence": "hook-locator to stairs-hint, the dissolve at 163, frame 166. Mean change to the previous frame 17.24 and to the next 9.08 levels (decoded film.mp4 at 180x320; frames 163-169: 4.7 15.0 19.2 17.2 9.1 2.0 1.6). The middle of the transition: change rises and falls smoothly; the final critic classified it the same way."
+   },
+   {
+    "status": "intentional",
+    "evidence": "viaduct-cross, the planned hard set-up cut at 1000 inside the shot (store front to the viaduct from Meiji-dori), frame 1000. Mean change to the previous frame 63.83 and to the next 1.74 levels (decoded film.mp4 at 180x320; frames 997-1003: 21.0 17.4 14.3 63.8 1.7 3.3 4.6). A step change on its cue, then still (next 1.74); the final critic classified it the same way."
+   },
+   {
+    "status": "intentional",
+    "evidence": "viaduct-cross to third-floor, the dissolve at 1037, frame 1039. Mean change to the previous frame 22.33 and to the next 20.87 levels (decoded film.mp4 at 180x320; frames 1036-1042: 2.0 6.2 18.2 22.3 20.9 11.0 2.7). The middle of the transition: change rises and falls smoothly; the final critic classified it the same way."
+   },
+   {
+    "status": "intentional",
+    "evidence": "viaduct-cross to third-floor, the dissolve at 1037, frame 1040. Mean change to the previous frame 20.87 and to the next 11.01 levels (decoded film.mp4 at 180x320; frames 1037-1043: 6.2 18.2 22.3 20.9 11.0 2.7 2.7). The middle of the transition: change rises and falls smoothly; the final critic classified it the same way."
+   },
+   {
+    "status": "intentional",
+    "evidence": "platform-last, the 2019 platform lights switching off bank by bank on the click cues at 1381, 1385 and 1389, frame 1385. Mean change to the previous frame 31.00 and to the next 0.81 levels (decoded film.mp4 at 180x320; frames 1382-1388: 1.0 1.1 1.1 31.0 0.8 1.9 0.9). A step change on its cue, then still (next 0.81); the final critic classified it the same way."
+   },
+   {
+    "status": "intentional",
+    "evidence": "platform-last, the 2019 platform lights switching off bank by bank on the click cues at 1381, 1385 and 1389, frame 1389. Mean change to the previous frame 51.04 and to the next 0.55 levels (decoded film.mp4 at 180x320; frames 1386-1392: 0.8 1.9 0.9 51.0 0.5 0.6 0.6). A step change on its cue, then still (next 0.55); the final critic classified it the same way."
+   },
+   {
+    "status": "intentional",
+    "evidence": "station-now to platform-air, the dissolve at 1526, frame 1528. Mean change to the previous frame 20.89 and to the next 20.63 levels (decoded film.mp4 at 180x320; frames 1525-1531: 0.6 5.1 16.3 20.9 20.6 11.7 5.2). The middle of the transition: change rises and falls smoothly; the final critic classified it the same way."
+   },
+   {
+    "status": "intentional",
+    "evidence": "station-now to platform-air, the dissolve at 1526, frame 1529. Mean change to the previous frame 20.63 and to the next 11.72 levels (decoded film.mp4 at 180x320; frames 1526-1532: 5.1 16.3 20.9 20.6 11.7 5.2 4.0). The middle of the transition: change rises and falls smoothly; the final critic classified it the same way."
+   },
+   {
+    "status": "intentional",
+    "evidence": "moved to valley-end, the dissolve at 1599, frame 1601. Mean change to the previous frame 18.56 and to the next 17.20 levels (decoded film.mp4 at 180x320; frames 1598-1604: 0.3 5.0 15.4 18.6 17.2 8.6 1.3). The middle of the transition: change rises and falls smoothly; the final critic classified it the same way."
+   },
+   {
+    "status": "intentional",
+    "evidence": "moved to valley-end, the dissolve at 1599, frame 1602. Mean change to the previous frame 17.20 and to the next 8.60 levels (decoded film.mp4 at 180x320; frames 1599-1605: 5.0 15.4 18.6 17.2 8.6 1.3 2.1). The middle of the transition: change rises and falls smoothly; the final critic classified it the same way."
+   }
+  ],
+  [
+   {
+    "status": "intentional",
+    "evidence": "hook-portal to hook-locator, the 6-frame dissolve at 90, frame 92. Mean change to the previous frame 17.29 and to the next 17.19 levels (decoded mobile.mp4 at 180x320; frames 89-95: 2.6 3.9 14.6 17.3 17.2 15.9 9.3). The middle of the transition: change rises and falls smoothly; the final critic classified it the same way."
+   },
+   {
+    "status": "intentional",
+    "evidence": "hook-portal to hook-locator, the 6-frame dissolve at 90, frame 93. Mean change to the previous frame 17.19 and to the next 15.88 levels (decoded mobile.mp4 at 180x320; frames 90-96: 3.9 14.6 17.3 17.2 15.9 9.3 4.4). The middle of the transition: change rises and falls smoothly; the final critic classified it the same way."
+   },
+   {
+    "status": "intentional",
+    "evidence": "hook-portal to hook-locator, the 6-frame dissolve at 90, frame 94. Mean change to the previous frame 15.88 and to the next 9.34 levels (decoded mobile.mp4 at 180x320; frames 91-97: 14.6 17.3 17.2 15.9 9.3 4.4 2.6). The middle of the transition: change rises and falls smoothly; the final critic classified it the same way."
+   },
+   {
+    "status": "intentional",
+    "evidence": "hook-locator to stairs-hint, the dissolve at 163, frame 165. Mean change to the previous frame 19.40 and to the next 17.27 levels (decoded mobile.mp4 at 180x320; frames 162-168: 1.1 4.4 15.3 19.4 17.3 9.0 1.8). The middle of the transition: change rises and falls smoothly; the final critic classified it the same way."
+   },
+   {
+    "status": "intentional",
+    "evidence": "hook-locator to stairs-hint, the dissolve at 163, frame 166. Mean change to the previous frame 17.27 and to the next 9.02 levels (decoded mobile.mp4 at 180x320; frames 163-169: 4.4 15.3 19.4 17.3 9.0 1.8 1.5). The middle of the transition: change rises and falls smoothly; the final critic classified it the same way."
+   },
+   {
+    "status": "intentional",
+    "evidence": "viaduct-cross, the planned hard set-up cut at 1000 inside the shot (store front to the viaduct from Meiji-dori), frame 1000. Mean change to the previous frame 63.79 and to the next 2.02 levels (decoded mobile.mp4 at 180x320; frames 997-1003: 20.8 17.1 14.0 63.8 2.0 2.8 4.4). A step change on its cue, then still (next 2.02); the final critic classified it the same way."
+   },
+   {
+    "status": "intentional",
+    "evidence": "viaduct-cross to third-floor, the dissolve at 1037, frame 1039. Mean change to the previous frame 21.81 and to the next 20.99 levels (decoded mobile.mp4 at 180x320; frames 1036-1042: 2.0 6.1 18.8 21.8 21.0 10.9 2.7). The middle of the transition: change rises and falls smoothly; the final critic classified it the same way."
+   },
+   {
+    "status": "intentional",
+    "evidence": "viaduct-cross to third-floor, the dissolve at 1037, frame 1040. Mean change to the previous frame 20.99 and to the next 10.92 levels (decoded mobile.mp4 at 180x320; frames 1037-1043: 6.1 18.8 21.8 21.0 10.9 2.7 2.7). The middle of the transition: change rises and falls smoothly; the final critic classified it the same way."
+   },
+   {
+    "status": "intentional",
+    "evidence": "platform-last, the 2019 platform lights switching off bank by bank on the click cues at 1381, 1385 and 1389, frame 1385. Mean change to the previous frame 31.19 and to the next 0.72 levels (decoded mobile.mp4 at 180x320; frames 1382-1388: 1.0 1.1 1.1 31.2 0.7 1.9 0.9). A step change on its cue, then still (next 0.72); the final critic classified it the same way."
+   },
+   {
+    "status": "intentional",
+    "evidence": "platform-last, the 2019 platform lights switching off bank by bank on the click cues at 1381, 1385 and 1389, frame 1389. Mean change to the previous frame 51.08 and to the next 0.47 levels (decoded mobile.mp4 at 180x320; frames 1386-1392: 0.7 1.9 0.9 51.1 0.5 0.6 0.6). A step change on its cue, then still (next 0.47); the final critic classified it the same way."
+   },
+   {
+    "status": "intentional",
+    "evidence": "station-now to platform-air, the dissolve at 1526, frame 1528. Mean change to the previous frame 20.02 and to the next 20.52 levels (decoded mobile.mp4 at 180x320; frames 1525-1531: 1.2 5.3 16.8 20.0 20.5 11.6 5.0). The middle of the transition: change rises and falls smoothly; the final critic classified it the same way."
+   },
+   {
+    "status": "intentional",
+    "evidence": "station-now to platform-air, the dissolve at 1526, frame 1529. Mean change to the previous frame 20.52 and to the next 11.55 levels (decoded mobile.mp4 at 180x320; frames 1526-1532: 5.3 16.8 20.0 20.5 11.6 5.0 3.9). The middle of the transition: change rises and falls smoothly; the final critic classified it the same way."
+   },
+   {
+    "status": "intentional",
+    "evidence": "moved to valley-end, the dissolve at 1599, frame 1600. Mean change to the previous frame 16.31 and to the next 18.10 levels (decoded mobile.mp4 at 180x320; frames 1597-1603: 0.9 0.3 4.7 16.3 18.1 17.3 8.5). The middle of the transition: change rises and falls smoothly; the final critic classified it the same way."
+   },
+   {
+    "status": "intentional",
+    "evidence": "moved to valley-end, the dissolve at 1599, frame 1601. Mean change to the previous frame 18.10 and to the next 17.26 levels (decoded mobile.mp4 at 180x320; frames 1598-1604: 0.3 4.7 16.3 18.1 17.3 8.5 1.2). The middle of the transition: change rises and falls smoothly; the final critic classified it the same way."
+   },
+   {
+    "status": "intentional",
+    "evidence": "moved to valley-end, the dissolve at 1599, frame 1602. Mean change to the previous frame 17.26 and to the next 8.48 levels (decoded mobile.mp4 at 180x320; frames 1599-1605: 4.7 16.3 18.1 17.3 8.5 1.2 2.1). The middle of the transition: change rises and falls smoothly; the final critic classified it the same way."
+   }
+  ]
+ ],
+ "strengths": "The film answers its opening question with real geography: a north-up OpenStreetMap map over the GSI elevation survey lights the valley and both rivers on cue, then tips onto its edge and becomes a cross-section built from the real ground profile (20x vertical, tapes ending at 32.3 m and 14.7 m). The map and section are one continuous move across the 502/503 cut. The 1938 set (box tunnel mouth, steel viaduct over Meiji-dori, the four-storey Tamaden Building with its front wall sliding away to show three floors) and the present-day station close every horizon. The last shot lands on the same tunnel mouth as frame 0, so the Short replays cleanly. It keeps the story 1 remake's cartoon look, captions start on their words (0-3 frames early), and every sound cue has a visible cause. The exact take is used unaltered (0 ms offset).",
+ "efficiency": "Wall clock 20:30:06 from story selection to the end of Step 8. It includes the script, fact check and voice handoff, the wait for the user's recording, two interrupted workflows (a stalled shot workflow resumed for three groups, and a stop during fix round 1), the Clyde 3.6.7 release, five shot-group builders, two review rounds, three fix rounds and the final acceptance check. Renders ran at about 0.3-0.4 frames a second per process on 4 CPUs, staggered 8-10 s apart, so each fix round's partial re-renders cost 10-40 minutes. Any src change invalidates the hand evidence, so the three gesture shots (0-89, 1037-1093, 1094-1262) were re-rendered after the last source change. Token use was not measured.",
+ "baselines": [
+  {
+   "file": "../../../../01-takanawa/film-toon/review/learning/r2.json",
+   "hash": "65aade389955efcc4a029d6943d992b009e506c3d1b1d116e25ef0c0104a3b1d"
+  },
+  {
+   "file": "../../../../../../episodes/yellow-bumps/review/learning/r1.json",
+   "hash": "a157c5446951e8861f4455c5c79ccd8d55dd73ea83281e4aeb4a1e3183c0e41e"
+  },
+  {
+   "file": "../../../../../../episodes/kfc-christmas-japan/review/learning/r1.json",
+   "hash": "0c4610319c5d69225c209901ced518d319a3003cb1862512abe7fe907a19a5a9"
+  }
+ ],
+ "comparisons": [
+  {
+   "baseline": 1,
+   "area": "Problems the user had to report",
+   "before": "None; the user asked for a creative change (the cartoon remake) and every defect was found in the pipeline.",
+   "now": "None: every defect was found by the world and shot critics, the checks, the review rounds or the final acceptance check.",
+   "result": "maintained",
+   "reason": "Detection stayed in the pipeline.",
+   "from": "checks",
+   "to": "checks"
+  },
+  {
+   "baseline": 1,
+   "area": "Regressions introduced by fixes",
+   "before": "Fix rounds introduced C49 and C50, caught by the next review round.",
+   "now": "Fix round 2 introduced G84-G86 (crane lurch, glass pane, tag beside his hand), caught by that round's own verifiers and fixed in round 3.",
+   "result": "maintained",
+   "reason": "Fixes still cause regressions; a verifier per fix round caught them inside the round.",
+   "from": "C49",
+   "to": "G84"
+  },
+  {
+   "baseline": 1,
+   "area": "Checks on the delivered encodes",
+   "before": "verify.py on both copies, decoded hand sheets and a recheck of the last fix.",
+   "now": "A final acceptance check on the decoded encodes found frames rendered before a caption change (G87); fixed and re-verified on both copies before delivery.",
+   "result": "improved",
+   "reason": "Caught a stale-frame defect that every plan-level check passed.",
+   "from": "checks",
+   "to": "G87"
+  },
+  {
+   "baseline": 2,
+   "area": "World edges",
+   "before": "The edge of the world showed in several shots (Y8), found in review.",
+   "now": "The world was closed from Step 4; the one open view, a lot behind a close-up (G4), was caught by the shot critic before the review rounds, and the final critic saw no void or board edge.",
+   "result": "improved",
+   "reason": "Closed from the start, and the one gap was caught earlier.",
+   "from": "Y8",
+   "to": "G4"
+  },
+  {
+   "baseline": 2,
+   "area": "Frame-to-frame flicker",
+   "before": "The platform floor alternated between two textures (Y29), found by verify flags and review.",
+   "now": "Board z-fighting (G73) and a cascade shadow shimmer (G79) were found by A-B-A scans in review round 2; the final scan found none.",
+   "result": "maintained",
+   "reason": "Flicker still appears in builds and is still caught before delivery; G79 became a Clyde release.",
+   "from": "Y29",
+   "to": "G73"
+  },
+  {
+   "baseline": 3,
+   "area": "Problems the user had to report",
+   "before": "The user had to ask for a reread of the skill because production deviated from it (A1).",
+   "now": "None.",
+   "result": "improved",
+   "reason": "The skill was followed from the start; no user correction was needed.",
+   "from": "A1",
+   "to": "checks"
+  },
+  {
+   "baseline": 3,
+   "area": "Review depth",
+   "before": "Cut and caption sheets and frame-by-frame checks of risky windows.",
+   "now": "World and shot critics, two adversarial review rounds, three verified fix rounds and a final acceptance check with its own verifier.",
+   "result": "improved",
+   "reason": "More independent passes found the defects before delivery.",
+   "from": "checks",
+   "to": "checks"
+  }
+ ],
+ "usage": {
+  "time": {
+   "value": 73806,
+   "scope": "Production through Step 8, from story selection: the script and fact check, the wait for the recording, two interrupted workflows (both resumed) and the Clyde 3.6.7 release",
+   "method": "Elapsed wall clock (HH:MM:SS)",
+   "source": "review/learning/clock.json: 2026-12-23T13:32:54.903Z to 2026-12-24T10:03:01.268Z"
+  },
+  "tokens": null
+ },
+ "bugReview": {
+  "scope": "Confirmed production defects in the film, its source and its tooling",
+  "ids": [
+   "G1",
+   "G2",
+   "G3",
+   "G4",
+   "G5",
+   "G6",
+   "G7",
+   "G8",
+   "G9",
+   "G10",
+   "G11",
+   "G12",
+   "G13",
+   "G14",
+   "G15",
+   "G16",
+   "G17",
+   "G18",
+   "G19",
+   "G20",
+   "G21",
+   "G22",
+   "G23",
+   "G24",
+   "G25",
+   "G26",
+   "G27",
+   "G28",
+   "G29",
+   "G30",
+   "G31",
+   "G32",
+   "G33",
+   "G34",
+   "G35",
+   "G36",
+   "G37",
+   "G38",
+   "G39",
+   "G40",
+   "G41",
+   "G42",
+   "G43",
+   "G44",
+   "G45",
+   "G47",
+   "G48",
+   "G49",
+   "G50",
+   "G51",
+   "G52",
+   "G53",
+   "G54",
+   "G55",
+   "G56",
+   "G57",
+   "G58",
+   "G59",
+   "G60",
+   "G61",
+   "G62",
+   "G63",
+   "G64",
+   "G65",
+   "G66",
+   "G67",
+   "G68",
+   "G69",
+   "G70",
+   "G71",
+   "G72",
+   "G73",
+   "G74",
+   "G75",
+   "G76",
+   "G77",
+   "G78",
+   "G79",
+   "G80",
+   "G81",
+   "G82",
+   "G84",
+   "G85",
+   "G86",
+   "G87",
+   "G89"
+  ],
+  "basis": "Reviewed every finding from the Step 4 world critics, the five shot-group critics, npm run check and preflight, review round 1 (shot-group reviewers, a film-wide critic and verifiers), review round 2 (8 agents), fix rounds 2 and 3 with their own verifiers, the final acceptance check on the decoded encodes (fix confirmation, a whole-film critic and a verifier), verify.py on both copies, the decoded hand evidence and my render-start survey. G46 (browser launches failing when started together) has a suspected cause and is not counted. G83 (two 4-frame \"The\" cards kept) and G88 (the keyline on the counting hand) are intentional. O1 and O2 were my own command and process mistakes, not film defects. G74 is counted and still open. Refuted by verifiers: the round 2 critic's \"The\" card finding (R2-CAP), R2-C3 (the store corner at the right edge after the 1000 cut), the haze diagnosis of the sky line and the proposed mipmap fix for the signs."
+ },
+ "issues": [
+  {
+   "id": "G1",
+   "where": "station-map, 1410-1498",
+   "observation": "The \"about 130 m east\" bracket spanned 112 m: the old-station dot was placed short of its surveyed position.",
+   "origin": "observed",
+   "cause": "The dot was placed from an approximate station centre, not from the measured spacing used for the bracket.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "Moved the old-station dot so the bracket spans 130 m.",
+   "verification": "World critic re-measured the bracket at 130 m; the station-map frames show the dot on the old station.",
+   "prevention": "Measure every printed distance against the drawn geometry.",
+   "source": "world build critic (scratchpad ginza-build/result.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G2",
+   "where": "present-day viaduct west of the station (station-now, platform-air)",
+   "observation": "The present-day viaduct west of the station had no supports and floated.",
+   "origin": "observed",
+   "cause": "The present-day viaduct builder only emitted piers inside the station span.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "Added piers along the present-day viaduct west of the station.",
+   "verification": "World plates re-rendered with the piers in place.",
+   "prevention": "Check every elevated structure from below in the world plates.",
+   "source": "world build critic (scratchpad ginza-build/result.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G3",
+   "where": "present-day railway tracks (station-now)",
+   "observation": "A Toyoko Line platform that no longer exists stood in the present-day set.",
+   "origin": "observed",
+   "cause": "The present-day track layout reused a 1938-era platform element.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "Removed the platform from the present-day set.",
+   "verification": "World plates re-rendered without it.",
+   "prevention": "Check present-day and period sets separately for anachronisms in both directions.",
+   "source": "world build critic (scratchpad ginza-build/result.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G4",
+   "where": "stairs-hint, 163-263",
+   "observation": "The MCU looked across a 35 m empty beige lot behind his face, and the crane ended looking down on it: an open end of the world.",
+   "origin": "observed",
+   "cause": "The set leaves a no-build lot south of the street (ginza-city.js mask), and the camera looked south across it.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "Restaged him on the north pavement looking north, with timber frontages 2.3 m behind him; skid foot and arc mirrored.",
+   "verification": "Re-rendered 163-263; contact sheets show frontages and roofs; the crane passes the contact wire with no near-plane flash (251-256 frame by frame).",
+   "prevention": "Check the back of every close-up for open lots before staging.",
+   "source": "the shot workflow's group critic, re-rendered and confirmed in its report (scratchpad ginza-shots/final-hook.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G5",
+   "where": "hook-portal, 40-50",
+   "observation": "The portal swing stalled and re-accelerated (4.0, 2.7, then 6.8 deg a frame): a visible double pump.",
+   "origin": "observed",
+   "cause": "The blend from the opening camera to the follow rig slowed the pan mid-blend.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "Added a solved per-frame rig-yaw correction so heading speed rises monotonically to 6.0 deg a frame at 49-50.",
+   "verification": "Per-frame heading deltas recomputed before and after; frames 30-74 re-rendered.",
+   "prevention": "Compute per-frame camera speed for every blended move.",
+   "source": "the shot workflow's group critic, re-rendered and confirmed in its report (scratchpad ginza-shots/final-hook.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G6",
+   "where": "hook-locator, 96-163",
+   "observation": "The locator car braked at about 4.4 m/s2 and was frozen half across the frame through the 163 dissolve.",
+   "origin": "observed",
+   "cause": "The car path was keyed to a stop inside the shot instead of leaving frame.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "It now brakes at about 1.4 m/s2 and clears frame left by 156.",
+   "verification": "Re-rendered 104-162.",
+   "prevention": "Check vehicle acceleration against real values and the frames under each dissolve.",
+   "source": "the shot workflow's group critic, re-rendered and confirmed in its report (scratchpad ginza-shots/final-hook.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G7",
+   "where": "hook-locator inset, 94-162",
+   "observation": "The locator dot sat on the Toyoko store block, and a source comment wrongly put the 1938 terminal in the store.",
+   "origin": "observed",
+   "cause": "The dot used the store block centre.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "Moved the dot onto the station between the JR tracks and the Tamaden Building; corrected the comment.",
+   "verification": "Re-rendered inset frames show the dot on the station.",
+   "prevention": "Place map markers from the mapped feature, not a nearby block.",
+   "source": "the shot workflow's group critic, re-rendered and confirmed in its report (scratchpad ginza-shots/final-hook.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G8",
+   "where": "map, 390-398",
+   "observation": "Preflight warned at 394: no subject guard.",
+   "origin": "observed",
+   "cause": "The Shibuya pin guard ended before the confluence guard began.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "The pin guard now runs until \"valley\".",
+   "verification": "Framing JSON empty for 262-503.",
+   "prevention": "Overlap guards at hand-overs.",
+   "source": "the shot workflow's group critic, re-rendered and confirmed in its report (scratchpad ginza-shots/final-map.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G9",
+   "where": "map, 351-470",
+   "observation": "The \"Shibuya\" label hung on the left frame edge.",
+   "origin": "observed",
+   "cause": "The route framing put the Shibuya pin near the frame edge.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "Moved the route and valley framings south; the label is centred under its pin and above y 590.",
+   "verification": "Re-rendered 351-470.",
+   "prevention": "Check label boxes against the frame edge, not only the pin.",
+   "source": "the shot workflow's group critic, re-rendered and confirmed in its report (scratchpad ginza-shots/final-map.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G10",
+   "where": "map, 446-470",
+   "observation": "The push on \"tip\" did not read: arms hung over a slight hunch.",
+   "origin": "observed",
+   "cause": "No push pose existed for the card.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "A real two-handed push (spin, plant, both palms at full stretch on \"Now\", lean and heave on \"tip\").",
+   "verification": "Contiguous strip 446-459 rendered and checked.",
+   "prevention": "Prototype every key gesture as a pose before timing it.",
+   "source": "the shot workflow's group critic, re-rendered and confirmed in its report (scratchpad ginza-shots/final-map.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G11",
+   "where": "map, 458-488",
+   "observation": "Labels piled up at partial alpha on the tilting board.",
+   "origin": "observed",
+   "cause": "Labels faded only by face angle, too late.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "Names and source tags fade with faceAlpha(0.62, 0.93): full to 471, gone by 481.",
+   "verification": "Re-rendered the swing every 2-4 frames.",
+   "prevention": "Fade text before a surface turns edge-on.",
+   "source": "the shot workflow's group critic, re-rendered and confirmed in its report (scratchpad ginza-shots/final-map.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G12",
+   "where": "map, 397-423",
+   "observation": "The push to the valley started on \"bottom\" instead of \"valley\".",
+   "origin": "observed",
+   "cause": "Camera key set from the wrong word frame.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "The push now runs 397-423, on \"valley\" to \"rivers\".",
+   "verification": "Word frames rechecked.",
+   "prevention": "Key camera moves from words.js, not by eye.",
+   "source": "the shot workflow's group critic, re-rendered and confirmed in its report (scratchpad ginza-shots/final-map.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G13",
+   "where": "map, 321-333",
+   "observation": "Turn, peer and smug face landed 4 frames after their words.",
+   "origin": "observed",
+   "cause": "Expression keys offset from the word frames.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "Moved to 328 and 321 (lead 1); the pan follows 5 frames later.",
+   "verification": "Re-rendered.",
+   "prevention": "Same as G12.",
+   "source": "the shot workflow's group critic, re-rendered and confirmed in its report (scratchpad ginza-shots/final-map.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G14",
+   "where": "map labels",
+   "observation": "\"Aoyama-dori\" was full for 1.1 s and the rivers tags for 1.3 s; the source line was 12 px.",
+   "origin": "observed",
+   "cause": "Fades tied to short word windows.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "Aoyama-dori full 1.8 s, rivers tags 1.53 s, source line 13 px.",
+   "verification": "Re-rendered; read times measured.",
+   "prevention": "Check every label against the 1.5 s read rule.",
+   "source": "the shot workflow's group critic, re-rendered and confirmed in its report (scratchpad ginza-shots/final-map.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G15",
+   "where": "map, 294-333",
+   "observation": "The creep was almost static (0.06% a frame).",
+   "origin": "observed",
+   "cause": "Creep rate too low.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "A visible push-in creep of 0.17% a frame.",
+   "verification": "Camera track recomputed per frame.",
+   "prevention": "Measure creep rates, not only start and end framings.",
+   "source": "the shot workflow's group critic, re-rendered and confirmed in its report (scratchpad ginza-shots/final-map.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G16",
+   "where": "section-wide, 588-614",
+   "observation": "The Omotesando label covered the onlooker's head and body while he dashed under it.",
+   "origin": "observed",
+   "cause": "Label placed in board space above its dot, in his path.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "Push lands at width 1050; the label is placed by screen y with 13-18 px clearance from his hat.",
+   "verification": "Re-rendered 580-614.",
+   "prevention": "Check label boxes against the path of moving characters.",
+   "source": "the shot workflow's group critic, re-rendered and confirmed in its report (scratchpad ginza-shots/final-section.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G17",
+   "where": "section-wide, 629",
+   "observation": "Preflight warned the tape B guard was inside its margin at the frame edge.",
+   "origin": "observed",
+   "cause": "Tape B was released with its case at the frame edge.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "The truck starts at 592 and tape B falls for 9 frames from 630; the clack stays on \"14.7\".",
+   "verification": "Preflight 503-949 returns [].",
+   "prevention": "Release props after the camera has framed them.",
+   "source": "the shot workflow's group critic, re-rendered and confirmed in its report (scratchpad ginza-shots/final-section.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G18",
+   "where": "section-wide, 505-532",
+   "observation": "Painted sky showed under the rising strata during the soil reveal.",
+   "origin": "observed",
+   "cause": "The reveal starts from the datum alone in the sky, so the sky card shows below the growing soil.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "Reveal shortened to ez(504,522) (builder); after integration a sand floor card behind the board matches the map's last frame (G44).",
+   "verification": "Frames 503-530 re-rendered: sand, not sky, below the strata.",
+   "prevention": "Give every diagram a floor behind it.",
+   "source": "the shot workflow's group critic, re-rendered and confirmed in its report (scratchpad ginza-shots/final-section.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G19",
+   "where": "section-run, 695-697",
+   "observation": "No subject guard (\"No subject guard supplied\").",
+   "origin": "observed",
+   "cause": "The pop spot had no guard before he appears.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "A \"pop spot\" sightline covers the frames before he appears.",
+   "verification": "Framing JSON empty.",
+   "prevention": "Guard every frame of a shot, including empty ones.",
+   "source": "the shot workflow's group critic, re-rendered and confirmed in its report (scratchpad ginza-shots/final-section.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G20",
+   "where": "section-run, 858-867",
+   "observation": "He sank about 80 units behind the portal headwall; only his hat showed.",
+   "origin": "observed",
+   "cause": "The long stride's forward foot reached past the deck edge and the walk stood him on the lower foot.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "runY holds the deck top past the edge until the hop.",
+   "verification": "Consecutive run 852-878 rendered.",
+   "prevention": "Clamp walk height to the surface under both feet.",
+   "source": "the shot workflow's group critic, re-rendered and confirmed in its report (scratchpad ginza-shots/final-section.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G21",
+   "where": "section-run, 868-877",
+   "observation": "His contact shadow floated under his feet as a line during the hop.",
+   "origin": "observed",
+   "cause": "The shadow stayed on during the airborne frames.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "Shadow hidden while airborne.",
+   "verification": "Re-rendered the hop.",
+   "prevention": "Hide contact shadows when feet leave the ground.",
+   "source": "the shot workflow's group critic, re-rendered and confirmed in its report (scratchpad ginza-shots/final-section.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G22",
+   "where": "section-run, 695-726",
+   "observation": "The schematic track was drawn through solid soil from the dissolve and popped in, giving away the cut-away.",
+   "origin": "observed",
+   "cause": "The track drew from the start of the shot.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "It draws itself from the Omotesando end at 723-735, just before the ground cuts away.",
+   "verification": "Re-rendered 696-740.",
+   "prevention": "Reveal diagram parts in story order.",
+   "source": "the shot workflow's group critic, re-rendered and confirmed in its report (scratchpad ginza-shots/final-section.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G23",
+   "where": "section-run, 785-891",
+   "observation": "The truck started before the car moved and peaked faster than both subjects; the car slid 124 px in frame.",
+   "origin": "observed",
+   "cause": "Camera keys not derived from the subjects' speeds.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "The camera drifts west before \"Head\", starts with the car at 787, ramps to 8.54 units a frame, eases to 4.5 by 891.",
+   "verification": "Re-rendered; the 892 cut still matches.",
+   "prevention": "Derive follow speeds from the subject.",
+   "source": "the shot workflow's group critic, re-rendered and confirmed in its report (scratchpad ginza-shots/final-section.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G24",
+   "where": "section-run, 698-699",
+   "observation": "The pop landed one frame after \"Omotesando,\".",
+   "origin": "observed",
+   "cause": "Off-by-one word frame.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "The pop lands on 698.",
+   "verification": "Word frame checked.",
+   "prevention": "Same as G12.",
+   "source": "the shot workflow's group critic, re-rendered and confirmed in its report (scratchpad ginza-shots/final-section.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G25",
+   "where": "viaduct-cross, 950-1036",
+   "observation": "The camera sat still then whipped to 3.6 m and 5.3 deg a frame in 2 frames, and brushed the stucco block west of Meiji-dori, occluding the car at 997.",
+   "origin": "observed",
+   "cause": "Keyframed camera with no speed continuity, path through a building.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "One pchip bearing path with continuous speed (1.0-2.0 m and at most 2.9 deg a frame), rising above the roofs before the swing.",
+   "verification": "Re-rendered every 2-8 frames.",
+   "prevention": "Compute per-frame camera speed; check the path against set geometry.",
+   "source": "the shot workflow's group critic, re-rendered and confirmed in its report (scratchpad ginza-shots/final-y1938.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G26",
+   "where": "viaduct-cross, 975-1036",
+   "observation": "His face crossed the caption band and bottom quarter after the face guard was dropped at 975.",
+   "origin": "observed",
+   "cause": "Guard ended early.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "His face stays above y 600 while on screen.",
+   "verification": "Re-rendered.",
+   "prevention": "Keep the face guard while the face is in frame.",
+   "source": "the shot workflow's group critic, re-rendered and confirmed in its report (scratchpad ginza-shots/final-y1938.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G27",
+   "where": "viaduct-cross, 981",
+   "observation": "The tram entered as a big shape in the bottom-right corner.",
+   "origin": "observed",
+   "cause": "Tram path started near the camera.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "It turns from the station-north street into Meiji-dori on the word, small and readable.",
+   "verification": "Re-rendered.",
+   "prevention": "Stage background events in the subject's depth band.",
+   "source": "the shot workflow's group critic, re-rendered and confirmed in its report (scratchpad ginza-shots/final-y1938.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G28",
+   "where": "viaduct-cross, 980",
+   "observation": "\"today's Meiji-dori\" showed for 0.6 s on the word.",
+   "origin": "observed",
+   "cause": "Label tied to the word window.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "Comes in on \"over\", full 980 to about 995.",
+   "verification": "Re-rendered.",
+   "prevention": "Same as G14.",
+   "source": "the shot workflow's group critic, re-rendered and confirmed in its report (scratchpad ginza-shots/final-y1938.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G29",
+   "where": "viaduct-cross guards, 968-1010",
+   "observation": "The jr guard was occluded by the store facade and the car guard sat at the frame edge (preflight warning at 968).",
+   "origin": "observed",
+   "cause": "Guards placed without visibility gating.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "jr guard moved to jrTrack(40) and edge-gated; car guard gated to 50 < x < 490.",
+   "verification": "Preflight 950-1036 reports 0.",
+   "prevention": "Gate guards by visibility.",
+   "source": "the shot workflow's group critic, re-rendered and confirmed in its report (scratchpad ginza-shots/final-y1938.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G30",
+   "where": "third-floor, 1037-1093",
+   "observation": "The car's stop in the 3rd-floor opening was illegible, the arrow foot sat at y 760 through the captions, and the tag was full only 0.73 s.",
+   "origin": "observed",
+   "cause": "Builder's camera and overlay placement.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "Re-staged: the car stands in the lit opening with the rails inside; the arrow spans 360-586; two-line tag full 1.57 s; braking softened to 20 frames, stop still on \"floor.\"",
+   "verification": "Re-rendered 1035-1094.",
+   "prevention": "Check the payoff frame of every shot at phone size.",
+   "source": "the shot workflow's group critic, re-rendered and confirmed in its report (scratchpad ginza-shots/final-y1938.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G31",
+   "where": "building, 1094-1262",
+   "observation": "The floors read as stripes (camera 21 m from the wall at fov 72, huge onlooker); the 1F tram was a sliver that appeared 16 frames early; the Tamagawa car was off frame; the 3F car stopped in under a second.",
+   "origin": "observed",
+   "cause": "Builder's staging.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "Re-staged 30 m back; tram slides out on \"trams\"; Tamagawa car framed on \"another line\"; the 3F car enters at 0.8 m a frame on \"the subway\" and stops at 1256.",
+   "verification": "Re-rendered every 2-8 frames.",
+   "prevention": "Stage cutaways so each level reads as a room.",
+   "source": "the shot workflow's group critic, re-rendered and confirmed in its report (scratchpad ginza-shots/final-y1938.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G32",
+   "where": "building, 1150-1240",
+   "observation": "The 2F fittings popped in; pointing raised \"sleeve crosses face\" at 1200 and 1232; the 2F target pointed at empty floor.",
+   "origin": "observed",
+   "cause": "Fittings not faded; targets set before the re-stage.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "Fittings fade with the tag (cloned materials); T2/T3 retargeted; 2F target on the car end.",
+   "verification": "Preflight warnings gone.",
+   "prevention": "Re-target gestures after any re-stage.",
+   "source": "the shot workflow's group critic, re-rendered and confirmed in its report (scratchpad ginza-shots/final-y1938.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G33",
+   "where": "platform-years / platform-last, 1263-1409",
+   "observation": "The globe lamp crowded the counter and the bogies sat in the caption band; the first two light clicks were invisible (those banks were behind the camera).",
+   "origin": "observed",
+   "cause": "Camera aim and switch-off order.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "Aim lowered about 6 deg; switch-off order far-west first with near and rear banks on the last click.",
+   "verification": "Re-rendered; all four clicks show.",
+   "prevention": "Check that every caused change is in frame.",
+   "source": "the shot workflow's group critic, re-rendered and confirmed in its report (scratchpad ginza-shots/final-y1938.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G34",
+   "where": "west-building, 1300-1340",
+   "observation": "\"from 1954\" appeared over the old Tamaden while the counter read 1950.",
+   "origin": "observed",
+   "cause": "Tag fade not tied to the counter.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "Fades in at 1304-1308 as the counter reaches 1954.",
+   "verification": "Re-rendered.",
+   "prevention": "Tie dated labels to the on-screen date.",
+   "source": "the shot workflow's group critic, re-rendered and confirmed in its report (scratchpad ginza-shots/final-y1938.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G35",
+   "where": "platform-air, moved, valley-end",
+   "observation": "Legs crossed on every card flip.",
+   "origin": "observed",
+   "cause": "pose() kept the planted soles of the old facing.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "pose() swaps the planted soles when the facing changes.",
+   "verification": "Re-rendered the three flips.",
+   "prevention": "Test card flips in the rig tests.",
+   "source": "the shot workflow's group critic, re-rendered and confirmed in its report (scratchpad ginza-shots/final-now.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G36",
+   "where": "platform-air, 1526-1565",
+   "observation": "Face and hands in the caption band during the tilt, blank pale ground mid-swing, an end frame with no station, and glass smear at 1546-1548.",
+   "origin": "observed",
+   "cause": "Builder's camera path.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "Camera rewritten: opens on the ribs, lands on him by \"up\", crane on \"air\" passing to his left, swing out under the last rib to the station's north flank and Meiji-dori.",
+   "verification": "Re-rendered every 1-3 frames.",
+   "prevention": "Plan the end view of a swing first.",
+   "source": "the shot workflow's group critic, re-rendered and confirmed in its report (scratchpad ginza-shots/final-now.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G37",
+   "where": "platform-air, 1540-1547",
+   "observation": "The look-down read for only 2 frames after the camera fix.",
+   "origin": "observed",
+   "cause": "Look-down keyed after the crane start.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "It starts 2 frames ahead of \"air\" and reads for 6 frames.",
+   "verification": "Re-rendered 1539-1550 every frame.",
+   "prevention": "Same as G12.",
+   "source": "the shot workflow's group critic, re-rendered and confirmed in its report (scratchpad ginza-shots/final-now.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G38",
+   "where": "platform-air guards",
+   "observation": "The \"view\" fallback guard mixed world and station-local coordinates: 6 framing warnings.",
+   "origin": "observed",
+   "cause": "Coordinate mix-up.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "Fixed coordinates; figure guard limited to before the crane leaves him.",
+   "verification": "Framing JSON empty.",
+   "prevention": "Name coordinate spaces in guard helpers.",
+   "source": "the shot workflow's group critic, re-rendered and confirmed in its report (scratchpad ginza-shots/final-now.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G39",
+   "where": "moved, 1566-1598",
+   "observation": "A railing post ran through his body, and his glance went away from the outline.",
+   "origin": "observed",
+   "cause": "Placement on a post; glance direction sign.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "Moved him between posts and moved the camera with him; glance goes up-left toward the outline.",
+   "verification": "Re-rendered 1565-1598.",
+   "prevention": "Check foreground props against the cast.",
+   "source": "the shot workflow's group critic, re-rendered and confirmed in its report (scratchpad ginza-shots/final-now.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G40",
+   "where": "valley-end, 1605-1619",
+   "observation": "The chalk line was a 130 px stub.",
+   "origin": "observed",
+   "cause": "Profile sampled over too short a span.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "Resampled from s 88 to -40 on the real terrain, edge to crest beside the portal.",
+   "verification": "Re-rendered.",
+   "prevention": "Size diagram strokes for phone viewing.",
+   "source": "the shot workflow's group critic, re-rendered and confirmed in its report (scratchpad ginza-shots/final-now.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G41",
+   "where": "valley-end, 1599-1607",
+   "observation": "The turn at 1601 fell inside the dissolve at 20-40% opacity and did not read.",
+   "origin": "observed",
+   "cause": "Action keyed inside the dissolve.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "He turns and looks up at the hill in one move on \"didn't\" (1607).",
+   "verification": "Re-rendered 1599-1608 every frame.",
+   "prevention": "Keep key actions out of dissolves.",
+   "source": "the shot workflow's group critic, re-rendered and confirmed in its report (scratchpad ginza-shots/final-now.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G42",
+   "where": "station-now, 1499-1531 (corner tag)",
+   "observation": "The corner tag rendered \"w station from 3 January 2020\", cut off at the left edge.",
+   "origin": "observed",
+   "cause": "corner() centred the tag at a fixed x 96, too far left for long text.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "corner() now measures the text and keeps the tag inside the frame (map group patch, integrated into src/common.js).",
+   "verification": "Re-rendered 1499 and 1505; full text inside the frame.",
+   "prevention": "Measure text width in shared overlay helpers.",
+   "source": "map group report and coordinator check",
+   "status": "verified"
+  },
+  {
+   "id": "G43",
+   "where": "all 1938 shots (viaduct-cross to platform-last)",
+   "observation": "The onlooker wore a red jacket in the y1938 shots and teal elsewhere.",
+   "origin": "observed",
+   "cause": "guide() took the jacket index from each pose; the y1938 group never passed j, so the default index 0 (red) was used.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "guide() defaults j to GUIDE.j for every pose (src/common.js).",
+   "verification": "Re-rendered 1280 and 1407; the full render shows teal in every shot.",
+   "prevention": "Make wardrobe part of the cast declaration, not of a pose.",
+   "source": "coordinator cut check (out-cuts sheets)",
+   "status": "verified"
+  },
+  {
+   "id": "G44",
+   "where": "cut 502/503",
+   "observation": "At the hard cut the map's last frame was a cloudless sky over sand, the section's first a pale lavender lower half with clouds.",
+   "origin": "observed",
+   "cause": "The two modules painted different backdrops; only the horizon line was matched.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "cutMatch() in shots-section.js: a sky card and a sand floor behind the board repaint the map frame (colours corrected for the section's grade), fading out 506-530 while the section clouds fade in.",
+   "verification": "Colour samples at x 360: 502 vs 503 within about 7 levels at every row (e.g. y 1000 #e9d2a6 vs #e8d2a9).",
+   "prevention": "Match colour, not only geometry, at a hard cut.",
+   "source": "coordinator cut check (pixel samples)",
+   "status": "verified"
+  },
+  {
+   "id": "G45",
+   "where": "sound, whole film",
+   "observation": "The provisional cue sheet put sounds where the picture had no cause (e.g. a girder boom at 30 where the car passes behind him, not over him).",
+   "origin": "observed",
+   "cause": "Cues were set from the plan before the shots existed.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "Rebuilt tools/build_mix.py from the event frames each group measured; girder boom moved to 110 in hook-locator; 121 cues.",
+   "verification": "mix.next.json regenerated; every cue cites its visible cause frame.",
+   "prevention": "Re-time cues from the rendered picture.",
+   "source": "coordinator mix pass",
+   "status": "verified"
+  },
+  {
+   "id": "G46",
+   "where": "render.mjs launch",
+   "observation": "Starting several render processes in the same second failed at render.mjs:73 (puppeteer.launch).",
+   "origin": "observed",
+   "cause": "Concurrent browser launches; the exact resource is not identified.",
+   "causeStatus": "suspected",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "Starts staggered by about 8 s.",
+   "verification": "Five staggered processes rendered all 1634 frames.",
+   "prevention": "Stagger parallel renders.",
+   "source": "coordinator render logs",
+   "status": "verified"
+  },
+  {
+   "id": "G47",
+   "where": "viaduct-cross 984",
+   "observation": "For one frame a flat unshaded slate slab replaced the viaduct girders and railing across the frame.",
+   "origin": "observed",
+   "cause": "The crane passed 0.30 m from the Meiji-dori span wire, inside the near plane.",
+   "causeStatus": "verified",
+   "missed": "The shot critics checked these frames for their own group but judged them at frame level; the whole-film and per-range review at delivery size caught them.",
+   "correction": "Camera path kept low on the west pavement, at least 4.2 m from every span or contact wire.",
+   "verification": "Camera-to-wire distance computed per frame 950-999; every frame 978-991 rendered and inspected.",
+   "prevention": "Compute the camera's distance to thin set elements (wires, poles) along every path.",
+   "source": "review round 1 finding C2, R950-01, confirmed by its verifier (scratchpad review1.json); fix by fixer A1 (fix1.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G48",
+   "where": "viaduct-cross 993-1036",
+   "observation": "The swing from Meiji-dori to the Yamanote whipped across the Toyoko store wall (grey difference 29-42 a frame) and lost the car from 1001.",
+   "origin": "observed",
+   "cause": "The store stands between the two subjects; no continuous move from one to the other avoids it.",
+   "causeStatus": "verified",
+   "missed": "The shot critics checked these frames for their own group but judged them at frame level; the whole-film and per-range review at delivery size caught them.",
+   "correction": "A motivated hard cut inside the shot at 1000 (on \"and\") to a second set-up of the car on the deck over the JNR tracks, with the period train under it; car continuous into third-floor via one helper.",
+   "verification": "Grey difference at most 25.3 inside each set-up, 63.3 only at the cut; car visible on every frame 950-1036.",
+   "prevention": "Cut rather than whip when a building stands between two subjects.",
+   "source": "review round 1 finding C3, R950-02, confirmed by its verifier (scratchpad review1.json); fix by fixer A1 (fix1.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G49",
+   "where": "viaduct-cross labels",
+   "observation": "\"today's Meiji-dori\" was full for 0.43 s and \"Yamanote Line\" was small.",
+   "origin": "observed",
+   "cause": "Label tied to a short window during a fast move; default size 17.",
+   "causeStatus": "verified",
+   "missed": "The shot critics checked these frames for their own group but judged them at frame level; the whole-film and per-range review at delivery size caught them.",
+   "correction": "Size 28; Meiji-dori label full 960-999 (1.33 s), Yamanote Line full 1003-1036 (1.13 s).",
+   "verification": "Label crops at 958-1036.",
+   "prevention": "Same as G14.",
+   "source": "review round 1 finding R950-03, confirmed by its verifier (scratchpad review1.json); fix by fixer A1 (fix1.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G50",
+   "where": "viaduct-cross 956-972",
+   "observation": "The car, the subject of \"A viaduct carries it\", was cut off by the top edge while he ducked.",
+   "origin": "observed",
+   "cause": "Camera too close and pitched for his face.",
+   "causeStatus": "verified",
+   "missed": "The shot critics checked these frames for their own group but judged them at frame level; the whole-film and per-range review at delivery size caught them.",
+   "correction": "Camera pulled back 5 m, wider lens; he stands 6 m in front.",
+   "verification": "Car body at overlay y 122-218 at 962-972; face at y 520-549.",
+   "prevention": "Frame the subject of the line first, then fit the onlooker.",
+   "source": "review round 1 finding R950-10, confirmed by its verifier (scratchpad review1.json); fix by fixer A1 (fix1.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G51",
+   "where": "third-floor 1050-1066",
+   "observation": "The 1-2-3 count was correct but tiny (onlooker about 10% of frame height).",
+   "origin": "observed",
+   "cause": "He stood at the far end of the deck.",
+   "causeStatus": "verified",
+   "missed": "The shot critics checked these frames for their own group but judged them at frame level; the whole-film and per-range review at delivery size caught them.",
+   "correction": "Moved him to the camera end of the south platform: about 22% of frame height; arrow and tag still in frame.",
+   "verification": "Every frame 1037-1093 rendered; 1, 2 and 3 fingers read at 1054, 1059 and 1064.",
+   "prevention": "Check gestures at phone size.",
+   "source": "review round 1 finding R950-09, confirmed by its verifier (scratchpad review1.json); fix by fixer A1 (fix1.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G52",
+   "where": "building 1147-1178",
+   "observation": "On \"trams at street level\" the 1F tram was hidden behind the foreground parapet; only a strip of windows showed.",
+   "origin": "observed",
+   "cause": "The camera sightline to the 1F bay crossed the onlooker's roof parapet.",
+   "causeStatus": "verified",
+   "missed": "The shot critics checked these frames for their own group but judged them at frame level; the whole-film and per-range review at delivery size caught them.",
+   "correction": "The camera moves down and west to clear the parapet; the 1F tag sits under the 1F slab, clear of the tram and his hand.",
+   "verification": "Rendered 1094-1262; the tram reads 1150-1176.",
+   "prevention": "Check sightlines to every subject the narration names.",
+   "source": "review round 1 finding C5, R950-06, confirmed by its verifier (scratchpad review1.json); fix by fixer A2 (fix1.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G53",
+   "where": "building 1225-1231",
+   "observation": "The 3F car first appeared 4 frames after \"subway\".",
+   "origin": "observed",
+   "cause": "Run-in too long for the word frame.",
+   "causeStatus": "verified",
+   "missed": "The shot critics checked these frames for their own group but judged them at frame level; the whole-film and per-range review at delivery size caught them.",
+   "correction": "The car's nose crosses the right edge at 1225; the stop stays at 1256.",
+   "verification": "Per-frame crops 1222-1258.",
+   "prevention": "Same as G12.",
+   "source": "review round 1 finding R950-05, confirmed by its verifier (scratchpad review1.json); fix by fixer A2 (fix1.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G54",
+   "where": "building and platform shots (Tamaden 3F)",
+   "observation": "A dark stub floated under each 3F column in front of the 3F slab fascia.",
+   "origin": "observed",
+   "cause": "tamaden() started the 3F columns at platform height; their soft shadows showed through a gap.",
+   "causeStatus": "verified",
+   "missed": "The shot critics checked these frames for their own group but judged them at frame level; the whole-film and per-range review at delivery size caught them.",
+   "correction": "Columns and fascia closed in tamaden() (src/stock.js).",
+   "verification": "Rendered building frames and third-floor 1060/1090.",
+   "prevention": "Inspect cutaway models at 3x zoom.",
+   "source": "review round 1 finding R950-11, confirmed by its verifier (scratchpad review1.json); fix by fixer A2 (fix1.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G55",
+   "where": "west-building 1301-1340",
+   "observation": "The block grew to 11 storeys while the counter ran 1955-1988 under a \"from 1954\" tag.",
+   "origin": "observed",
+   "cause": "Growth keyed after the tag, not with it.",
+   "causeStatus": "verified",
+   "missed": "The shot critics checked these frames for their own group but judged them at frame level; the whole-film and per-range review at delivery size caught them.",
+   "correction": "Growth 1301-1311 with the swell, camera tied to the height; tag lands with the growth; counter continuous across both cuts.",
+   "verification": "Rendered 1298-1342; counter continuous (1948 at the 1300 cut).",
+   "prevention": "Tie a dated change to the date on screen.",
+   "source": "review round 1 finding R950-04, confirmed by its verifier (scratchpad review1.json); fix by fixer A2 (fix1.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G56",
+   "where": "platform-last 1381",
+   "observation": "The first light click had no visible cause at delivery size.",
+   "origin": "observed",
+   "cause": "That bank lit only the far end of the shed.",
+   "causeStatus": "verified",
+   "missed": "The shot critics checked these frames for their own group but judged them at frame level; the whole-film and per-range review at delivery size caught them.",
+   "correction": "The far-end tubes, fill and sign lighting go dark at 1381; the other steps follow.",
+   "verification": "Mean luma steps measured at 1381, 1385, 1389, 1393.",
+   "prevention": "Check that each sound has a visible cause at phone size.",
+   "source": "review round 1 finding R950-07, confirmed by its verifier (scratchpad review1.json); fix by fixer A2 (fix1.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G57",
+   "where": "platform-years 1263-1300",
+   "observation": "The planned \"crowds blur\" was missing: the near platform was empty for \"81 years\".",
+   "origin": "observed",
+   "cause": "Not built by the shot builder.",
+   "causeStatus": "verified",
+   "missed": "The shot critics checked these frames for their own group but judged them at frame level; the whole-film and per-range review at delivery size caught them.",
+   "correction": "Seven generic blurred passers-by (no teal jacket or hat) after the dissolve, gone before 1300.",
+   "verification": "Rendered 1263-1300.",
+   "prevention": "Check every planned action against the render.",
+   "source": "review round 1 finding R950-08, confirmed by its verifier (scratchpad review1.json); fix by fixer A2 (fix1.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G58",
+   "where": "platform-air 1526-1534",
+   "observation": "The shot opened looking up at the ribs and snapped down to the platform in about 3 frames, his face at y 818 at 1530.",
+   "origin": "observed",
+   "cause": "A 60-degree tilt eased over 7 frames, landing after the dissolve.",
+   "causeStatus": "verified",
+   "missed": "The shot critics checked these frames for their own group but judged them at frame level; the whole-film and per-range review at delivery size caught them.",
+   "correction": "The shot opens on its level framing of him at the railing; the dissolve carries the roof into the interior.",
+   "verification": "Rendered 1524-1540.",
+   "prevention": "Keep big camera moves out of the first frames after a dissolve.",
+   "source": "review round 1 finding R-HE-01, C4, confirmed by its verifier (scratchpad review1.json); fix by fixer B1 (fix1.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G59",
+   "where": "platform-air 1541-1565",
+   "observation": "The look down over the railing did not read, and a 176-degree swing whipped at about 15 deg a frame into a cut that was still moving.",
+   "origin": "observed",
+   "cause": "Too large a turn for 17 frames.",
+   "causeStatus": "verified",
+   "missed": "The shot critics checked these frames for their own group but judged them at frame level; the whole-film and per-range review at delivery size caught them.",
+   "correction": "A smaller move: platform held while the doors open, then a turn and crane up over the end railing to a downward view onto Miyamasu-zaka and the street, settling before the cut.",
+   "verification": "Heading speed at most 2.5 deg a frame. After round 3 the crane gathers and eases once (block-flow peak 0.111 at 1549, lands 1557 and holds), checked on both delivered copies by the final acceptance check. The look-down part continues as G74 (open).",
+   "prevention": "Plan a swing's end view and its frame budget together.",
+   "source": "review round 1 finding R-HE-02, C4, confirmed by its verifier (scratchpad review1.json); fix by fixer B1 (fix1.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G60",
+   "where": "moved 1566-1600",
+   "observation": "The \"old station, 1938–2019\" tag was full for 0.77 s and printed over a dark hanging sign.",
+   "origin": "observed",
+   "cause": "Tag keyed after the outline, placed without checking the background.",
+   "causeStatus": "verified",
+   "missed": "The shot critics checked these frames for their own group but judged them at frame level; the whole-film and per-range review at delivery size caught them.",
+   "correction": "Outline and tag in from the cut (full from 1568), held to the dissolve, moved off the sign; glance moved with it.",
+   "verification": "Tag crops 1566-1603.",
+   "prevention": "Same as G14.",
+   "source": "review round 1 finding R-HE-03, C8, confirmed by its verifier (scratchpad review1.json); fix by fixer B1 (fix1.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G61",
+   "where": "sound cues 545, 632, 1179, 1526, 1571",
+   "observation": "Several cues fired 3-7 frames before their visible cause (ping before the outline, zip before tape B, rumbles before the cars).",
+   "origin": "observed",
+   "cause": "Cues placed from the builders' event frames, which named the start of an action rather than its first visible frame.",
+   "causeStatus": "verified",
+   "missed": "The shot critics checked these frames for their own group but judged them at frame level; the whole-film and per-range review at delivery size caught them.",
+   "correction": "Cues moved to the first visible frame: zips 545 and 632, rumbles 1186 and 1528, ping 1567, pencil 1606, plus the fixers' new frames.",
+   "verification": "mix.next.json rebuilt (122 cues).",
+   "prevention": "Report the first visible frame of each cause, not the keyframe.",
+   "source": "review round 1 finding R-HE-04, SND-01, confirmed by its verifier (scratchpad review1.json); fix by fixer coordinator (fix1.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G62",
+   "where": "stairs-hint 185-216",
+   "observation": "The stairs thought bubble had no \"Illustration\" tag, though the film's disclosure said it did.",
+   "origin": "observed",
+   "cause": "The shot code never called corner().",
+   "causeStatus": "verified",
+   "missed": "The shot critics checked these frames for their own group but judged them at frame level; the whole-film and per-range review at delivery size caught them.",
+   "correction": "corner('Illustration') from the bubble pop to its burst.",
+   "verification": "Rendered 183-218.",
+   "prevention": "Check the disclosure text against the frames.",
+   "source": "review round 1 finding R-HE-05, confirmed by its verifier (scratchpad review1.json); fix by fixer B2 (fix1.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G63",
+   "where": "hook-locator 116-150",
+   "observation": "The date card and the locator inset sat across the passing car.",
+   "origin": "observed",
+   "cause": "Overlay placed without the car's path.",
+   "causeStatus": "verified",
+   "missed": "The shot critics checked these frames for their own group but judged them at frame level; the whole-film and per-range review at delivery size caught them.",
+   "correction": "Card raised to overlay y 120; inset moved left of him over the street.",
+   "verification": "Rendered 87-162.",
+   "prevention": "Place overlays against the moving subject's path.",
+   "source": "review round 1 finding R-HE-06, confirmed by its verifier (scratchpad review1.json); fix by fixer B2 (fix1.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G64",
+   "where": "hook-portal 49-67",
+   "observation": "The count for \"third floor?\" happened with no building in frame.",
+   "origin": "observed",
+   "cause": "The swing reached the store only after the count.",
+   "causeStatus": "verified",
+   "missed": "The shot critics checked these frames for their own group but judged them at frame level; the whole-film and per-range review at delivery size caught them.",
+   "correction": "Swing profile reshaped (no faster peak) so the store facade is in frame by about 59; frame 0 unchanged for the loop.",
+   "verification": "Frame 0 identical to before; frames 44-89 rendered.",
+   "prevention": "Frame the counted object during the count.",
+   "source": "review round 1 finding C7, confirmed by its verifier (scratchpad review1.json); fix by fixer B2 (fix1.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G65",
+   "where": "stairs-hint 204-251",
+   "observation": "\"Look at the ground\" showed him looking at the camera, and his shrug hands sat in the caption band.",
+   "origin": "observed",
+   "cause": "Pose and framing.",
+   "causeStatus": "verified",
+   "missed": "The shot critics checked these frames for their own group but judged them at frame level; the whole-film and per-range review at delivery size caught them.",
+   "correction": "He looks down at the sloping pavement on \"ground\"; the MCU sits 21 px higher so the hands clear the band.",
+   "verification": "Rendered 200-252.",
+   "prevention": "Same as G12.",
+   "source": "review round 1 finding C10, confirmed by its verifier (scratchpad review1.json); fix by fixer B2 (fix1.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G66",
+   "where": "valley-end 1599-1633",
+   "observation": "His look did not lead to the hill, and the chalk line was thin.",
+   "origin": "observed",
+   "cause": "Pose kept facing the camera.",
+   "causeStatus": "verified",
+   "missed": "The shot critics checked these frames for their own group but judged them at frame level; the whole-film and per-range review at delivery size caught them.",
+   "correction": "From \"valley\" he turns and looks up at the hillside; the chalk is thicker; camera untouched for the loop.",
+   "verification": "Rendered 1597-1633; loop mouth unchanged.",
+   "prevention": "Same as G12.",
+   "source": "review round 1 finding C6, confirmed by its verifier (scratchpad review1.json); fix by fixer B1 (fix1.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G67",
+   "where": "map 477-513",
+   "observation": "The tipping map showed its own edges against empty space and then an empty plain to the horizon.",
+   "origin": "observed",
+   "cause": "The map was a finite board over a sand floor.",
+   "causeStatus": "verified",
+   "missed": "The shot critics checked these frames for their own group but judged them at frame level; the whole-film and per-range review at delivery size caught them.",
+   "correction": "The board is the top face of an earth block whose face is the section's strata; an apron and haze extend beyond its edges; the section has its strata in place at the 503 cut.",
+   "verification": "Rendered 458-540; grey difference at most 15.1 a frame; cut 502/503 mean difference 0.95.",
+   "prevention": "Build diagram transitions as one continuous object.",
+   "source": "review round 1 finding C1, MAP-03, confirmed by its verifier (scratchpad review1.json); fix by fixer C (fix1.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G68",
+   "where": "cut 502/503",
+   "observation": "The line itself changed at the cut: a solid tan band against a black dashed datum.",
+   "origin": "observed",
+   "cause": "Only the line's position was matched.",
+   "causeStatus": "verified",
+   "missed": "The shot critics checked these frames for their own group but judged them at frame level; the whole-film and per-range review at delivery size caught them.",
+   "correction": "cutBand(): the same tan band at 503-505, cross-fading into the dashed datum while the ground rises.",
+   "verification": "Band medians match to 0-1 levels.",
+   "prevention": "Same as G44.",
+   "source": "review round 1 finding CUT-503, confirmed by its verifier (scratchpad review1.json); fix by fixer C (fix1.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G69",
+   "where": "map 423-438",
+   "observation": "The rivers drew 6 frames after their word.",
+   "origin": "observed",
+   "cause": "The paths began off frame.",
+   "causeStatus": "verified",
+   "missed": "The shot critics checked these frames for their own group but judged them at frame level; the whole-film and per-range review at delivery size caught them.",
+   "correction": "The draw starts where each path enters the frame, on \"rivers\".",
+   "verification": "River pixel counts per frame 420-438.",
+   "prevention": "Start a drawn path where it becomes visible.",
+   "source": "review round 1 finding MAP-01, confirmed by its verifier (scratchpad review1.json); fix by fixer C (fix1.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G70",
+   "where": "map 471-481",
+   "observation": "The onlooker faded to a ghost while pushing.",
+   "origin": "observed",
+   "cause": "An alpha fade was used to remove him.",
+   "causeStatus": "verified",
+   "missed": "The shot critics checked these frames for their own group but judged them at frame level; the whole-film and per-range review at delivery size caught them.",
+   "correction": "He is thrown back as the board tips, clamps his hat and vanishes in a puff on \"side.\".",
+   "verification": "Rendered 448-488.",
+   "prevention": "Remove characters with a visible exit, not a fade.",
+   "source": "review round 1 finding MAP-02, confirmed by its verifier (scratchpad review1.json); fix by fixer C (fix1.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G71",
+   "where": "map scale bar",
+   "observation": "The scale bar label snapped between 100 m and 200 m.",
+   "origin": "observed",
+   "cause": "Automatic bar length rounding.",
+   "causeStatus": "verified",
+   "missed": "The shot critics checked these frames for their own group but judged them at frame level; the whole-film and per-range review at delivery size caught them.",
+   "correction": "Bar fixed at 100 m with its length following the zoom.",
+   "verification": "Bar crops 268-468.",
+   "prevention": "Fix map furniture for a moving camera.",
+   "source": "review round 1 finding TXT-01, confirmed by its verifier (scratchpad review1.json); fix by fixer C (fix1.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G72",
+   "where": "captions 238, 347, 498, 692, 723, 946, 1004, 1222, 1240",
+   "observation": "Caption cards of 2-4 frames blinked rather than read.",
+   "origin": "observed",
+   "cause": "captions.mjs splits on word timing without a minimum card length.",
+   "causeStatus": "verified",
+   "missed": "The shot critics checked these frames for their own group but judged them at frame level; the whole-film and per-range review at delivery size caught them.",
+   "correction": "tools/fix_captions.py merges short cards into the next word where they fit, holds \"Near\" to 698 and starts \"A viaduct\" on \"viaduct\".",
+   "verification": "check.mjs passes with no edit-timing advisory; shortest card 4 frames (no 2-3 frame cards).",
+   "prevention": "Set a minimum card length in the caption step.",
+   "source": "review round 1 finding CAP-01, confirmed by its verifier (scratchpad review1.json); fix by fixer coordinator (fix1.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G73",
+   "where": "moved 1566-1600 (and every present-day station shot with the boards)",
+   "observation": "The two hanging station boards z-fought and aliased frame to frame in the near-static telephoto creep; the board face went blank at 1580 and 1585.",
+   "origin": "observed",
+   "cause": "The sign faces sat e*0.045 off the box, so at fov 19 and this distance their depth fought with the box faces.",
+   "causeStatus": "verified",
+   "missed": "Round 1's verifier noted the sign in its R-HE-03 note, but the fixer kept to its own file list, so it stayed.",
+   "correction": "Both faces of all four present-day hanging boards moved to e*0.062 (about 2 cm off the box) in stock.js newStation(); 1938 signs untouched.",
+   "verification": "Orange icon pixel count per frame over 1566-1599: 806-1041 on every frame after (before 0-939, collapsing on the blank frames); board crops of every frame clean; 1060 and 1250 unchanged.",
+   "prevention": "Keep decal faces at least 2 cm off their base in sets seen through long lenses; scan held telephoto shots for A-B-A flicker.",
+   "source": "review round 2 finding critic R2-01 (major), ends R2-02 (scratchpad review2.json), confirmed by its verifier; fix by fixer B1, re-checked by an independent verifier (fix2.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G74",
+   "where": "platform-air 1541-1565",
+   "observation": "\"Still up in the air\": the end view looked across at a plaza level with the railing, so no drop read; the traffic was hidden behind trees.",
+   "origin": "observed",
+   "cause": "The set's east end is only about 6.4 m above a blank plaza and the deck's north edge curves away; the old end view also panned with the bus.",
+   "causeStatus": "verified",
+   "missed": "Round 1 reviewers sampled these frames, but the defect was either outside their finding list or hidden by a larger round 1 problem in the same frames.",
+   "correction": "Steeper end view (pitch -29 to -30, lens 50 to 60), the view settles by 1556, three street trees zero-scaled in this shot only so the bus and cars on Miyamasu-zaka read in the upper third.",
+   "verification": "Verifier: view settles 1556 (was 1558), traffic reads at full and phone size; no fascia, pier or gap to the street is in frame, so the drop is only implied by the look-down and the deck shadow.",
+   "prevention": "Check during Step 4 that the set can show each spoken claim from the planned camera (here: height above the street).",
+   "source": "review round 2 finding ends R2-R-HE-02, critic R2-C4 (scratchpad review2.json), confirmed by its verifier; fix by fixer B1, re-checked by an independent verifier (fix2.json)",
+   "status": "open"
+  },
+  {
+   "id": "G75",
+   "where": "valley-end 1605-1633",
+   "observation": "The chalk line read as a faint white tick on the pale bank and tower at phone size.",
+   "origin": "observed",
+   "cause": "White stroke with no edge on near-white ground, and only about 140 px long.",
+   "causeStatus": "verified",
+   "missed": "Round 1 reviewers sampled these frames, but the defect was either outside their finding list or hidden by a larger round 1 problem in the same frames.",
+   "correction": "The chalk now has a dark outline and runs on along the hilltop past the crest; start, draw timing and camera unchanged (loop match kept).",
+   "verification": "Verifier crops 1605-1633 at full and phone size: first dot 1606, complete 1618-1619, held; 1633->0 portal match unchanged.",
+   "prevention": "Check payoff marks against their background at phone size.",
+   "source": "review round 2 finding ends R2-C6 (scratchpad review2.json), confirmed by its verifier; fix by fixer B1, re-checked by an independent verifier (fix2.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G76",
+   "where": "moved 1584-1595",
+   "observation": "The shrug's open hands were hidden behind the front handrail.",
+   "origin": "observed",
+   "cause": "The shared ARMS.shrug pose puts the wrists at rail height in this framing.",
+   "causeStatus": "verified",
+   "missed": "Round 1 reviewers sampled these frames, but the defect was either outside their finding list or hidden by a larger round 1 problem in the same frames.",
+   "correction": "A local shrug pose with the wrists lifted; hands clear the rail at about overlay y 515.",
+   "verification": "Verifier crops 1583-1596 at full and half size.",
+   "prevention": "Check hand poses against foreground rails in each framing.",
+   "source": "review round 2 finding ends R2-03 (scratchpad review2.json), confirmed by its verifier; fix by fixer B1, re-checked by an independent verifier (fix2.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G77",
+   "where": "hook-portal 47-93",
+   "observation": "The two-finger step of the count vanished against the dark fence and ballast at phone size (57-62).",
+   "origin": "observed",
+   "cause": "Dark ink hand on mid-dark ground; the arm cannot reach the pale band above.",
+   "causeStatus": "verified",
+   "missed": "Round 1 reviewers sampled these frames, but the defect was either outside their finding list or hidden by a larger round 1 problem in the same frames.",
+   "correction": "A 2-unit cream keyline round the counting hand for the count only (47-93).",
+   "verification": "Verifier phone-size sheets (300 and 390 px) of 47-93: one, two and three fingers read; frame 0 and the camera unchanged.",
+   "prevention": "Check small gestures against their background at phone size.",
+   "source": "review round 2 finding ends R2-C7 (scratchpad review2.json), confirmed by its verifier; fix by fixer B2, re-checked by an independent verifier (fix2.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G78",
+   "where": "building 1184-1262",
+   "observation": "The \"1F\" tag ended on a bush outside the building, and the 1F tram showed only as a strip behind his parapet.",
+   "origin": "observed",
+   "cause": "The round 1 fix moved the tag only for the 1F beat and blended it back to its old anchor.",
+   "causeStatus": "verified",
+   "missed": "Round 1 reviewers sampled these frames, but the defect was either outside their finding list or hidden by a larger round 1 problem in the same frames.",
+   "correction": "The tram now parks between the bush and the onlooker and the 1F tag rides on it; its trolley pole is lowered under the 1F ceiling (it poked through the 2F floor).",
+   "verification": "Verifier template-tracked the tag 1150-1262: never on the bush, above overlay y 600, moving smoothly; pole poke-through gone.",
+   "prevention": "Track every tag over the whole shot, not just its key beat.",
+   "source": "review round 2 finding R950 reviewer R2-R950-06 (scratchpad review2.json), confirmed by its verifier; fix by fixer A2, re-checked by an independent verifier (fix2.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G79",
+   "where": "building 1110-1118",
+   "observation": "A shadow edge on a near window shimmered at 15 Hz while the camera held.",
+   "origin": "observed",
+   "cause": "Cascaded shadow maps size each cascade from the camera fov; a slow zoom (68 to 67.8 deg) resized the texels every frame, so the texel snap jumped.",
+   "causeStatus": "verified",
+   "missed": "Round 1 reviewers sampled these frames, but the defect was either outside their finding list or hidden by a larger round 1 problem in the same frames.",
+   "correction": "Opt-in steadyShadows(scene, 68) fits the cascades to a fixed fov in this shot (photoreal.js); other shots byte-identical.",
+   "verification": "A-B-A luma on the tile over 1094-1125: second difference 0.05 mean (was 8.83); identity renders of 960, 1060, 1530, 1093 byte-identical to base.",
+   "prevention": "For slow zoom holds in a CSM world, fix the cascade fit (candidate starter option).",
+   "source": "review round 2 finding R950 reviewer R2-01 (scratchpad review2.json), confirmed by its verifier; fix by fixer A2, re-checked by an independent verifier (fix2.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G80",
+   "where": "map 476-484",
+   "observation": "As the board tipped, its north edge showed as a straight seam where roads, rails and rivers stopped dead and the apron was lighter.",
+   "origin": "observed",
+   "cause": "The round 1 apron mirrored the terrain without the vector layers and at fixed tint, so the edge stepped.",
+   "causeStatus": "verified",
+   "missed": "Round 1 reviewers sampled these frames, but the defect was either outside their finding list or hidden by a larger round 1 problem in the same frames.",
+   "correction": "Vector layers fade and the tint and hillshade feather into the apron, scaled by the tip so the top-down framings are untouched.",
+   "verification": "Verifier: 264-468 identical to before (mean 0.000); seam gone on full and half-size crops 474-486.",
+   "prevention": "Tie edge treatments to the camera state that exposes the edge.",
+   "source": "review round 2 finding map reviewer R2-C1 (scratchpad review2.json), confirmed by its verifier; fix by fixer C, re-checked by an independent verifier (fix2.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G81",
+   "where": "map 486-494 (and section 503-517)",
+   "observation": "A second line ran across the sky above the horizon as the camera levelled.",
+   "origin": "observed",
+   "cause": "The sky dome's pow(h, 0.35) curve has a kink at the horizon (the verifier disproved the reviewer's haze diagnosis).",
+   "causeStatus": "verified",
+   "missed": "Round 1 reviewers sampled these frames, but the defect was either outside their finding list or hidden by a larger round 1 problem in the same frames.",
+   "correction": "Opt-in skyDome soft option used by both the map and the section dome, so the 502/503 match holds.",
+   "verification": "Row profiles: no step; 502/503 sky difference over rows 560-640 fell from 3.22 to 0.61.",
+   "prevention": "Measure a sky artefact's cause from row profiles before recolouring anything.",
+   "source": "review round 2 finding map reviewer R2-01 (scratchpad review2.json), confirmed by its verifier; fix by fixer C, re-checked by an independent verifier (fix2.json)",
+   "status": "verified"
+  },
+  {
+   "id": "G82",
+   "where": "captions 1336-1340",
+   "observation": "The 4-frame \"until\" card blinked before \"December\" (a card the round 1 merge left because a cut lies inside).",
+   "origin": "observed",
+   "cause": "The merge rule skipped 4-frame cards with a cut inside.",
+   "causeStatus": "verified",
+   "missed": "Round 1 reviewers sampled these frames, but the defect was either outside their finding list or hidden by a larger round 1 problem in the same frames.",
+   "correction": "tools/fix_captions.py merges \"until December\" (about 304 px drawn, under 320; onset 5 frames before the 1341 cut).",
+   "verification": "check.mjs passes with no edit-timing advisory. The merged card reached the picture only after G87: the decoded caption band of both delivered copies shows \"until December\" on every frame 1336-1350.",
+   "prevention": "Set a minimum card length in the caption step and measure drawn widths, not character estimates.",
+   "source": "review round 2 findings ends R2-01 and R950 R2-CAP-01 (critic R2-CAP refuted for the \"The\" cards)",
+   "status": "verified"
+  },
+  {
+   "id": "G83",
+   "where": "captions 1557-1560 and 1593-1596",
+   "observation": "Two 4-frame \"The\" cards remain.",
+   "origin": "observed",
+   "cause": "Kept on purpose.",
+   "causeStatus": "verified",
+   "missed": "Round 1 reviewers sampled these frames, but the defect was either outside their finding list or hidden by a larger round 1 problem in the same frames.",
+   "correction": "None: merged, each card's onset would sit 8-9 frames before the 1566 cut and the 1599 dissolve, against the 4-6 frame edit timing rule; 4 frames is the shortest card story 1 used.",
+   "verification": "check.mjs edit timing clean; critic's verifier judged them invisible to a viewer.",
+   "prevention": "Weigh caption merges against edit timing.",
+   "source": "review round 2 (ends R2-01, critic R2-CAP)",
+   "status": "intentional"
+  },
+  {
+   "id": "G84",
+   "where": "platform-air 1541-1557",
+   "observation": "After the round 2 re-path the crane lurched at 1548: the frame difference stepped up by 16.7 in one frame.",
+   "origin": "observed",
+   "cause": "The round 2 end view joined two camera segments whose speeds did not match at the join.",
+   "causeStatus": "verified",
+   "missed": "Introduced by a round 2 fix; the round 2 fix verifiers caught it before any encode was delivered.",
+   "correction": "One cubic Bezier crane walked by arc length with a quartic speed profile (peak 1.52 m a frame), landing at 1557 on the same end view.",
+   "verification": "Block-flow median rises once and falls once (peak 0.111 at 1549); the 1548 step is +8.0 (was +16.7); identical in film.mp4 and mobile.mp4 within 0.002.",
+   "prevention": "Derive camera speed per frame for every re-pathed move, not only its end views.",
+   "source": "found by the fix round 2 verifiers (fix2.json); fixed in fix round 3 and re-checked by its verifier (fix3.json); rechecked on both delivered copies by the final acceptance check on the decoded encodes (scratchpad ginza-final.js, run wf_55b2f34f-b4c)",
+   "status": "verified"
+  },
+  {
+   "id": "G85",
+   "where": "platform-air 1556-1565",
+   "observation": "The steeper end view showed the platform's north glass screen as a pale sheet with a vertical edge across the plaza.",
+   "origin": "observed",
+   "cause": "The new camera looked down through the glass screen near the lens.",
+   "causeStatus": "verified",
+   "missed": "Introduced by a round 2 fix; the round 2 fix verifiers caught it before any encode was delivered.",
+   "correction": "The screen gets its own material copy in this shot, fading from 1548 and hidden from 1552.",
+   "verification": "The old pane region matches the round 3 render at the codec floor in both copies; clean plaza at full and phone size.",
+   "prevention": "Check every new camera angle for near transparent surfaces.",
+   "source": "found by the fix round 2 verifiers (fix2.json); fixed in fix round 3 and re-checked by its verifier (fix3.json); rechecked on both delivered copies by the final acceptance check on the decoded encodes (scratchpad ginza-final.js, run wf_55b2f34f-b4c)",
+   "status": "verified"
+  },
+  {
+   "id": "G86",
+   "where": "building 1192-1222",
+   "observation": "The 1F tag, moved onto the tram in round 2, sat beside his hand and read as something he was holding.",
+   "origin": "observed",
+   "cause": "The round 2 move placed the tag at the tram's near end, next to his raised hand.",
+   "causeStatus": "verified",
+   "missed": "Introduced by a round 2 fix; the round 2 fix verifiers caught it before any encode was delivered.",
+   "correction": "The tag rides further along the tram; its offset blends out after 1220.",
+   "verification": "Template track 1153-1262 in both copies: 72-80 px from his fingertip over 1192-1222, never on the bush, above overlay y 600.",
+   "prevention": "Track tags against hands as well as against their targets.",
+   "source": "found by the fix round 2 verifiers (fix2.json); fixed in fix round 3 and re-checked by its verifier (fix3.json); rechecked on both delivered copies by the final acceptance check on the decoded encodes (scratchpad ginza-final.js, run wf_55b2f34f-b4c)",
+   "status": "verified"
+  },
+  {
+   "id": "G87",
+   "where": "captions 1336-1350 (west-building and platform-last)",
+   "observation": "The first final encode still showed the old split captions (\"until\" for 4 frames, then \"December\"), not the merged card G82 put in the plan.",
+   "origin": "observed",
+   "cause": "Captions are drawn into the frames at render time. out/1336-1351 were rendered at 07:06-07:07; the caption change was committed at 07:41 (ea5c61f); encode.mjs reused the frames, and neither it nor verify.py compares frames with the phrases they were drawn from.",
+   "causeStatus": "verified",
+   "missed": "The caption fix was checked on the plan (check.mjs), and my stale-frame survey compared render times with source changes for the stance cache, not with phrase changes.",
+   "correction": "Re-rendered 1301-1351 from the west-building shot's first frame (the onlooker first appears at 1341, platform-last's first frame) and 950-1000 as a control; re-encoded and re-verified both copies.",
+   "verification": "Only 1336-1350 changed, in the caption band (5-9 stray pixels a frame elsewhere, render noise); 950-1000 matched the earlier frames, so the \"A viaduct\" card was already current; the decoded caption band of both copies shows \"until December\" on 1336-1350.",
+   "prevention": "After any phrases change, list the frames whose caption changed and re-render them before encoding.",
+   "source": "fix confirmation in the final acceptance check on the decoded encodes (scratchpad ginza-final.js, run wf_55b2f34f-b4c), confirmed by re-rendering",
+   "status": "verified"
+  },
+  {
+   "id": "G88",
+   "where": "hook-portal 47-93",
+   "observation": "The counting hand is the only hand in the film drawn with a cream keyline.",
+   "origin": "observed",
+   "cause": "Added on purpose (G77): the dark ink hand vanished on dark ground at phone size, and the arm cannot reach paler ground.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "None: kept.",
+   "verification": "The fix round 2 verifier judged it reads as emphasis, not a style break, at full and phone size; it fades with the 90-93 dissolve.",
+   "prevention": "Stage a gesture against pale ground before adding an outline.",
+   "source": "fix round 2 verifier note on group B2 (fix2.json)",
+   "status": "intentional"
+  },
+  {
+   "id": "G89",
+   "where": "hook-portal 18-89, section-run 723-735, section-portal 946-949, building 1181-1262, station-map 1440-1498",
+   "observation": "Frames re-rendered in sessions that started mid-shot had the onlooker's feet 1-2 px off the frames around them.",
+   "origin": "observed",
+   "cause": "planted() and solesFor() cache the stance on the first frame a render session draws, so the result depends on where the session starts.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "Re-rendered every listed range from its shot's first frame; later re-renders always start at a shot start.",
+   "verification": "A survey of render start frames against shot starts found no remaining mid-shot starts; the re-rendered ranges sit flush with their neighbours.",
+   "prevention": "Render each changed shot from its first frame.",
+   "source": "coordinator frame survey (render logs and out/ file times)",
+   "status": "verified"
+  },
+  {
+   "id": "O1",
+   "where": "encode step (my command)",
+   "observation": "encode.mjs refused to overwrite film.mp4 (\"File already exists. Exiting\"); the output was piped to tail, so the chain went on and verify.py failed with \"Audio differs from approved mix\".",
+   "origin": "observed",
+   "cause": "encode.mjs never overwrites, and a pipe into tail hides the exit status.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "Old encodes moved aside before each encode; encode and verify run without pipes and each exit status is checked.",
+   "verification": "The 09:35 and 10:02 encodes and their verify runs all exited 0.",
+   "prevention": "Do not pipe commands whose exit status matters.",
+   "source": "coordinator logs",
+   "status": "verified"
+  },
+  {
+   "id": "O2",
+   "where": "review round 2 inputs (my process)",
+   "observation": "Review round 2 examined encodes made before the 946-947 caption re-render (its finding R2-02).",
+   "origin": "observed",
+   "cause": "I encoded before the last re-render of that range finished.",
+   "causeStatus": "verified",
+   "missed": "Found by the review step designed to find it, before delivery.",
+   "correction": "The final encodes came after every re-render.",
+   "verification": "The final acceptance check confirmed the encodes match out/ frame for frame (MAD 2.9-3.2).",
+   "prevention": "Encode only after every re-render has finished.",
+   "source": "review round 2 finding R2-02 (review2.json)",
+   "status": "verified"
+  }
+ ],
+ "lessons": [
+  {
+   "category": "render",
+   "scope": "reusable",
+   "lesson": "With cascaded shadows, a slow zoom in a held view resizes each cascade's shadow texels every frame, so three's texel snap jumps and hard shadow edges shimmer. Fitting the cascades to a fixed field of view holds them still.",
+   "evidence": "G79: A-B-A second difference on the shimmering tile 8.83 before, 0.05 after; sample frames of four other shots byte-identical.",
+   "action": "Released as Clyde 3.6.7 (steadyFov / steadyShadows), documented in world.md and the starter README.",
+   "issue": "G79",
+   "test": "steady.test.mjs: 2 of 3 tests fail on 3.6.6, 3 of 3 pass on 3.6.7; world.test.mjs rejects steadyFov 0 only on 3.6.7.",
+   "integrated": true
+  },
+  {
+   "category": "delivery",
+   "scope": "candidate",
+   "lesson": "Captions are drawn into frames at render time, and the encode reuses any frame on disk, so a caption-only change reaches the film only if the affected frames are re-rendered.",
+   "evidence": "G87: frames 1336-1350 rendered 35 minutes before the caption change went into the first final encode; caught only by the final check on the decoded files.",
+   "action": "After any phrases change, list the frames whose caption changed and re-render them. Candidate for the starter: a per-frame source signature, like the hand evidence, checked by encode.mjs.",
+   "issue": "G87"
+  },
+  {
+   "category": "render",
+   "scope": "candidate",
+   "lesson": "The inked cast's stance caches are set on the first frame a render session draws, so a re-render that starts mid-shot can shift feet by 1-2 px against neighbouring frames.",
+   "evidence": "G89: five ranges re-rendered from mid-shot starts were off by 1-2 px and were re-rendered from shot starts.",
+   "action": "Start every re-render at the shot's first frame; candidate: reset the caches per shot in the starter.",
+   "issue": "G89"
+  },
+  {
+   "category": "delivery",
+   "scope": "candidate",
+   "lesson": "Each fix round needs its own verification: fixes keep introducing regressions.",
+   "evidence": "G84-G86 came from fix round 2 and were caught by its own verifiers; story 1 saw the same pattern (C49, C50). Seen in two films now.",
+   "action": "Keep a verifier per fix group and re-review the changed ranges before encoding.",
+   "issue": "G84"
+  },
+  {
+   "category": "models",
+   "scope": "candidate",
+   "lesson": "Decal faces close to their base z-fight under long lenses.",
+   "evidence": "G73: sign faces 1.5 cm off their boxes went blank on frames of a fov 19 creep; at about 2 cm they held on every frame.",
+   "action": "Keep decal faces at least 2 cm off their base in sets seen through long lenses, and scan held telephoto shots for A-B-A flicker.",
+   "issue": "G73"
+  },
+  {
+   "category": "continuity",
+   "scope": "candidate",
+   "lesson": "A diagram that turns into another diagram across a cut should be built as one object, so both sides of the cut share sky, ground and framing.",
+   "evidence": "G44: the map and section first painted different backdrops at the 502/503 cut; after the section's first frame repainted the map's last, the difference fell to about 0.6 levels.",
+   "action": "Build the two as one scene or hand over the exact last frame.",
+   "issue": "G44"
+  },
+  {
+   "category": "sound",
+   "scope": "candidate",
+   "lesson": "Set each effect cue on the first frame its cause is visible, not on a guessed beat.",
+   "evidence": "G45: the provisional cue sheet had sounds with nothing on screen; every cue was moved to its event frame.",
+   "action": "Build the cue sheet from the picture's event frames after the picture is locked, and re-read it after each picture change.",
+   "issue": "G45"
+  },
+  {
+   "category": "sound",
+   "scope": "episode",
+   "lesson": "Merging short caption cards can pull a card's onset too far ahead of a cut.",
+   "evidence": "G83: merging the two \"The\" cards moved their onsets 8-9 frames before the 1566 cut and the 1599 dissolve.",
+   "action": "Weigh each merge against edit timing; keep the split where the merge breaks it.",
+   "issue": "G83"
+  },
+  {
+   "category": "references",
+   "scope": "candidate",
+   "lesson": "In Step 4, check that the set can show each spoken claim from the planned camera.",
+   "evidence": "G74: \"still up in the air\" needed a visible drop, but the set's east end sits only about 6.4 m above a blank plaza and about 40 cameras could not show one.",
+   "action": "Name the camera and the visible proof for each claim in the world plan and test it with a world plate.",
+   "issue": "G74"
+  },
+  {
+   "category": "delivery",
+   "scope": "candidate",
+   "lesson": "Parallel reviewers and fixers need their own scratch folders and unique finding IDs.",
+   "evidence": "In review round 2 several reviewers reused IDs (R2-01, R2-02), so verdicts had to be re-paired by ID list; fixers working in separate copies merged with git merge-file with no conflicts.",
+   "action": "Give every agent its own folder and an ID prefix."
+  },
+  {
+   "category": "render",
+   "scope": "candidate",
+   "lesson": "render.mjs --preflight writes its reports to review/preflight whatever DIR says.",
+   "evidence": "Every preflight in this film wrote review/preflight/framing-0-1633.json and hands.json regardless of DIR.",
+   "action": "Document it in the starter README or make preflight honour DIR."
+  },
+  {
+   "category": "animation",
+   "scope": "candidate",
+   "lesson": "The word helper returns the first occurrence of a word, so keys on a repeated word need its occurrence index or an explicit frame.",
+   "evidence": "Actions keyed by word on a word this take repeats landed on its first occurrence until keyed by frame.",
+   "action": "Check each word-keyed action against words.js when the word repeats."
+  }
+ ],
+ "checks": "npm run check: 18 shots, 1634 frames, 124 phrases, no advisories; node --test 210 of 210 after round 2. Full preflight on all 1634 frames: framing [] and hands 0 failures (257 samples, signature fb783d86...); all 257 hand sidecars match it. Both copies encoded and verified: 1634 frames, 54.467 s, H.264 720x1280 at 30 fps with AAC (audio SHA256 e017316d...); voice cross-correlation with the take: offset 0.0 ms, correlation 0.967 in film.mp4 and 0.0 ms, 0.967 in mobile.mp4. Every verify flag classified from decoded frames (film 13, mobile 15: dissolve middles, the planned 1000 set-up cut and the light-bank clicks). Final acceptance check on both decoded copies: 11 round 2 and 3 fixes confirmed with measurements, a whole-film critic watched all 1634 mobile frames at phone size plus every cut frame by frame (no findings), and its one finding (G87) was fixed, re-rendered and re-verified on both copies. Mix: I -16 LUFS, LRA 3.8 LU, peak -1.4 dBFS.",
+ "limits": "I cannot listen to the audio or play the film on an iPad; sound and sync were checked by decoding, correlation and cue frames. Reviews sampled frames and ranges plus full-frame scans; the whole-film critic viewed every second frame at phone size, not every frame at full size. G74 stays open: the platform-air end view implies the height only by looking down, with no visible drop to the street. Three single-word cards of 4-5 frames remain (\"at\" at 507-511 and the two \"The\" cards, G83). Re-rendering an unchanged frame moves 5-9 pixels on thin edges, far below visibility. Token use was not measured.",
+ "followUp": "Story 3 on the board (Seikan / Toya Maru) is next. G74 stays open: if revisited, give the platform-air end view a visible drop (fascia, pier or street gap). Candidate tooling: a per-frame render signature that encode.mjs checks, so frames drawn from older captions or source are refused. Still open from earlier films: porting the Clyde 3.6.4-3.6.7 starter fixes to Gwyn (suggested task), Yellow Bumps Y31 and story 1 C34.",
+ "release": {
+  "from": "3.6.6",
+  "to": "3.6.7",
+  "change": "3.6.7: opt-in steady cascaded shadows. realWorld({ shadow: { steadyFov } }) or steadyShadows(scene, fov) fits the cascades to the wider of that field of view and the camera's own, then gives the camera back its own field of view and projection, so a slow zoom no longer resizes the shadow texels every frame (G79). npm run check validates world.shadow.steadyFov (1-179 degrees). Without steadyFov, rendering is unchanged.",
+  "tests": "steady.test.mjs added to the starter: 2 of 3 fail on 3.6.6 and 3 of 3 pass on 3.6.7; five mutations each fail it. world.test.mjs accepts a steadyFov plan and rejects steadyFov 0 (the rejection fails on 3.6.6). Skill suite 80 of 80, also through the .agents link and from the unzipped package. Fresh portrait project on the final starter: npm run check 206 of 206; on the staged release motion_test 4 of 4, demo, preflight, render at 360x640, both encodes, verify on both (90 frames, 0 flags) and the viewer. Demo frames byte-identical on 3.6.6 and 3.6.7. Classic init-examples project: npm ci and npm run check 27 of 27; classic starter, examples and scripts byte-identical to 3.6.6. An independent verifier re-ran the tests and package checks; its wording corrections and the missing plan validation were applied before the final package.",
+  "installation": "Installed in place at .claude/skills/clyde (linked from .agents/skills/clyde) and matched against the package with diff -r; committed in 0238bc9 on claude/laughing-goodall-99w71p. This film carries the same option in its own src/photoreal.js.",
+  "package": "/tmp/claude-0/s/115293782050/scratchpad/clyde-release/clyde-3.6.7.zip (185 entries; SHA256 bb89c21bee0aef3fc04a01134e91d37b64d7f928c1e8454914b6d443deda98bf in clyde-3.6.7.zip.sha256)",
+  "backup": "/tmp/claude-0/s/115293782050/scratchpad/clyde-release/clyde-3.6.6-snapshot.tgz (the installed 3.6.6, identical to clyde-3.6.6.zip)",
+  "changelog": ".claude/skills/clyde/CHANGELOG.md, entry \"3.6.7 · 24 December 2026 · Steady cascaded shadows for slow zoom holds\""
+ }
+}
