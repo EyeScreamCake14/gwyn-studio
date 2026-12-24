@@ -70,13 +70,14 @@ function stationNow() {
 // creeping forward while the tail of the lemon-yellow 1000 series glides in on track 2 on the left and stops (1540);
 // the doors slide open on "the". On "air" he leans over the rail toward the drop (left, north-east), hand on the
 // rail, eyes down, and the camera cranes up past his shoulder (he leaves the frame on the right, above the caption
-// band) to 7.3 m over the end of the platform, under the last bay of the roof, and tilts down about 30 degrees
+// band) to 7.4 m over the end of the platform, under the last bay of the roof, and tilts down about 30 degrees
 // over the north-east corner: track 2's deck runs out under the lens to the end of the station's north wall and the
 // lattice railing, and past that edge the ground drops away to Miyamasu-zaka, its buses and cars seen from above
 // (it runs down to Meiji-dori at the station's north-west corner). The lens widens from 50 to 60 degrees on the way
-// up. Landed on 1555 (yaw never faster than about 4 degrees a frame), then a slow creep to the hard cut. The set's
-// traffic is one static mesh: here it is hidden and the streets get moving cars and buses; the street trees on the
-// near pavement in front of the cars are taken out of this shot.
+// up. Landed on 1557 (one smooth speed profile from 1547, peak about 1.5 m and 2.9 degrees of yaw a frame), then a
+// slow creep to the hard cut. The set's traffic is one static mesh: here it is hidden and the streets get moving
+// cars and buses; the street trees on the near pavement in front of the cars, and the north glass screen, are taken
+// out of this shot.
 function platformAir() {
   const w = nowSet(),
     st = w.stn,
@@ -89,6 +90,23 @@ function platformAir() {
   // The set's parked traffic is one static mesh; this shot looks down on the streets, so it gets moving cars instead:
   // Miyamasu-zaka down to its junction with Meiji-dori, Meiji-dori itself under the station, and the road beyond.
   w.set.traffic.visible = false
+  // The station's north glass screen (one pane along the whole platform, z -10.65) shows as a pale sheet over the plaza
+  // at the left edge of the end view: this shot gives it its own copy of the shared material and fades it out over
+  // 1548-1552, while the crane carries the view out past the north side (before that it is behind the train). Other
+  // shots build their own station with the shared material, untouched.
+  const screenN = st.children.filter(
+      (o) => o.isMesh && o.material?.transparent && o.material.depthWrite === false && Math.abs(o.position.z + 10.65) < 0.01,
+    )[0],
+    screenOp = screenN ? screenN.material.opacity : 0
+  if (screenN) {
+    // (cloned without the shared material's userData: that holds the CSM hook state of the shots that set it up,
+    // which clone()'s JSON copy of userData would mangle; this shot's CSM sets the copy up afresh)
+    const m = screenN.material,
+      ud = m.userData
+    m.userData = {}
+    screenN.material = m.clone()
+    m.userData = ud
+  }
   // The near (south) pavement trees of Miyamasu-zaka stand right in front of the traffic in the end view: take the
   // ones in that sightline out of this shot (crowns and trunks within 3.2 m of each tree's station-local x, z).
   {
@@ -161,11 +179,13 @@ function platformAir() {
   // and -90 = north) while the camera runs on low past his left side, so he leaves the right edge with his face
   // still near y 440 (by 1547: the path and the yaw up to 1547 are the earlier move's); only then does it
   // crane up, under the roof's last bay (ceiling about 9 m here; the camera stays below 7.8 m and west of the last
-  // rib at x 63), to 7.3 m over the end railing, the pitch easing from the aim on him to -29 and the lens from 50 to
-  // 60 (landed on 1555). Then a creep to the cut. The end view keeps the last rib above the top edge.
+  // rib at x 63), to 7.4 m over the end railing, the pitch easing from the aim on him to -29 and the lens from 50 to
+  // 60 (landed on 1557). Then a creep to the cut. The end view keeps the last rib above the top edge.
   const D2 = Math.PI / 180,
     fMove = fThe,
+    // the round 2 view keys' landing: it shapes yaw, pitch and lens up to 1547, and the pitch creep counts from it
     fLand = 1555,
+    fUp2 = 1557, // the crane lands here
     // Up to 1547 the path is the earlier move's (its keys, with the old landing at 1557 shaping the slope there); the
     // crane from 1547 starts at that path's speed.
     PK0 = [
@@ -174,46 +194,97 @@ function platformAir() {
       [1547, [52.0, 2.7, -4.95]], // he is out of the frame: the crane up starts
       [1557, [60.0, 6.1, -4.7]],
     ],
-    PK = [
-      [1547, PK0[2][1]],
-      [1549.7, [56.2, 4.62, -4.93]],
-      [1552.4, [59.75, 6.77, -4.91]],
-      [fLand, [60.85, 7.33, -4.9]],
-      [1567, [61.25, 7.52, -4.9]],
-    ],
-    // creep velocity in and out (m a frame) so the path's speed is continuous at both ends
+    // creep velocity in (m a frame) so the path's speed is continuous at the start
     v0 = PK0[1][1].map((v, i) => (v - PK0[0][1][i]) / (PK0[1][0] - PK0[0][0])),
     vOld = PK0[3][1].map((v, i) => (v - PK0[2][1][i]) / (PK0[3][0] - PK0[2][0])),
-    v1 = PK[4][1].map((v, i) => (v - PK[3][1][i]) / (PK[4][0] - PK[3][0])),
     // pchip's slope at the 1547 key of the earlier path: the harmonic mean of the secants either side
     vMid = [0, 1, 2].map((i) => {
       const a = (PK0[2][1][i] - PK0[1][1][i]) / (PK0[2][0] - PK0[1][0]),
         b = (PK0[3][1][i] - PK0[2][1][i]) / (PK0[3][0] - PK0[2][0])
       return a * b <= 0 ? 0 : (2 * a * b) / (a + b)
     }),
-    pathAt = (f) =>
-      [0, 1, 2].map((i) =>
-        f <= 1547 ? pchip(PK0.map(([n, p]) => [n, p[i]]), f, v0[i], vOld[i]) : pchip(PK.map(([n, p]) => [n, p[i]]), f, vMid[i], v1[i]),
-      ),
-    // The view from 'the': yaw on keys (to 1547 the values of the earlier cruise ease to -24 over 1540-1557, so his
-    // lean on 'air' holds in frame as before), on to -29 by 1555, easing out over its last four frames; pitch from the
-    // aim on him, blended over 10 frames into a smootherstep to -29 by 1555; lens 50 to 60 on the same smootherstep.
-    // Then the heading holds (a pan would ride along with the westbound bus and hide its motion) while the pitch
-    // creeps 0.1 degrees a frame and the camera drifts on 0.4 m. Peak yaw speed about 4 degrees a frame (0.12 of the
-    // frame width).
+    // A rate run over n frames (u = 0..1): the rate starts at r0 with acceleration a0 and arrives at r1 with
+    // acceleration a1 (a frame squared), covering d; the rate is a quartic in u, and the function returns the
+    // distance covered by u. Used from 1547 for the crane's arc length, the turn, the tilt and the lens.
+    run = (r0, a0, r1, a1, d, n) => {
+      const c1 = a0 * n,
+        P = r1 - r0 - c1,
+        Q = a1 * n - c1,
+        R = d / n - r0 - c1 / 2,
+        c4 = 30 * R - 15 * P + 2.5 * Q,
+        c3 = Q - 2 * P - 2 * c4,
+        c2 = P - c3 - c4
+      return (u) => n * (r0 * u + (c1 * u * u) / 2 + (c2 * u ** 3) / 3 + (c3 * u ** 4) / 4 + (c4 * u ** 5) / 5)
+    },
+    // The crane, 1547 to fUp2: one cubic Bezier from the 1547 point (leaving along that path's velocity) up to 7.4 m
+    // over the end of the platform, arriving along the creep direction, walked by arc length s(f). Its speed is one
+    // smooth profile: the 1547 speed (0.55 m a frame) at the start, gathering at 0.4 m a frame squared to a single
+    // peak near 1.5 m a frame about 1551-1552, and easing down to the creep (0.03 m a frame) at fUp2, where it goes on
+    // along the end tangent to the cut. No keys in between, so no wobble. The creep ends on E65, the 1565 camera of
+    // the round 2 move, so the last frame before the cut to 'moved' is unchanged.
+    C0 = PK0[2][1],
+    E65 = [61.19124, 7.49213, -4.9],
+    vIn = Math.hypot(...vMid),
+    tIn = vMid.map((v) => v / vIn),
+    tOut = (() => {
+      const d = [0.4, 0.19, 0],
+        n = Math.hypot(...d)
+      return d.map((v) => v / n)
+    })(),
+    CREEP = 0.03,
+    CE = E65.map((v, i) => v - CREEP * (1565 - fUp2) * tOut[i]),
+    NC = fUp2 - 1547,
+    bz = [C0, C0.map((v, i) => v + 3.0 * tIn[i]), CE.map((v, i) => v - 2.6 * tOut[i]), CE],
+    bzAt = (t) => [0, 1, 2].map((i) => (1 - t) ** 3 * bz[0][i] + 3 * t * (1 - t) ** 2 * bz[1][i] + 3 * t * t * (1 - t) * bz[2][i] + t ** 3 * bz[3][i]),
+    // arc-length table (deterministic, 600 chords)
+    ARC = (() => {
+      const n = 600,
+        out = [[0, 0]]
+      let prev = bzAt(0),
+        len = 0
+      for (let k = 1; k <= n; k++) {
+        const q = bzAt(k / n)
+        len += Math.hypot(q[0] - prev[0], q[1] - prev[1], q[2] - prev[2])
+        out.push([len, k / n])
+        prev = q
+      }
+      return out
+    })(),
+    SC = ARC[ARC.length - 1][0],
+    // arc length walked by u = (f - 1547) / NC: from the 1547 speed, gathering at 0.4 m a frame squared, easing into
+    // the creep at 0.15 m a frame squared
+    sAt = run(vIn, 0.4, CREEP, -0.15, SC, NC),
+    tOfS = (s) => {
+      if (s >= SC) return 1
+      let i = 1
+      while (ARC[i][0] < s) i++
+      const [l0, t0] = ARC[i - 1],
+        [l1, t1] = ARC[i]
+      return t0 + ((t1 - t0) * (s - l0)) / (l1 - l0)
+    },
+    pathAt = (f) => {
+      if (f <= 1547) return [0, 1, 2].map((i) => pchip(PK0.map(([n, p]) => [n, p[i]]), f, v0[i], vOld[i]))
+      if (f >= fUp2) return CE.map((v, i) => v + CREEP * (f - fUp2) * tOut[i])
+      return bzAt(tOfS(sAt((f - 1547) / NC)))
+    },
+    // The view from 'the' to 1547 (as round 2): yaw on keys (the values of the earlier cruise easing to -24 over
+    // 1540-1557, so his lean on 'air' holds in frame as before); pitch from the aim on him, blended over 10 frames
+    // into a smootherstep to -29; lens 50 to 60 on the same smootherstep. From 1547 each of the three runs on from its
+    // 1547 value and rate to the end view at fUp2 (see below). Then the heading holds (a pan would ride along with
+    // the westbound bus and hide its motion) while the pitch creeps 0.1 degrees a frame (counted from fLand, as
+    // before, so 1565 ends on -30) and the camera drifts on along the creep.
     END = [-29.2, -29],
     FOV = [50, 60],
     YAW = [
       [1540, 0], [1541, -0.041], [1542, -0.321], [1543, -1.026], [1544, -2.257], [1545, -4.0], [1546, -6.139], [1547, -8.471],
       [1548.8, -14.4], [1551.4, -24.0], [1553.3, -27.9], [fLand, END[0]],
     ],
-    viewAt = (f, pitchHim, pitch0) => {
-      const c = Math.max(0, f - fLand),
-        yaw = pchip(YAW, f, 0, 0),
-        pv = lerp(pitch0, END[1], ss5((f - fMove) / (fLand - fMove))) - 0.1 * c
+    view0 = (f, pitchHim, pitch0) => {
+      const yaw = pchip(YAW, f, 0, 0),
+        pv = lerp(pitch0, END[1], ss5((f - fMove) / (fLand - fMove)))
       return [yaw, lerp(pitchHim, pv, ss5((f - fMove) / 10))]
     },
-    fovAt = (f) => lerp(FOV[0], FOV[1], ss5((f - fMove) / (fLand - fMove))),
+    fov0 = (f) => lerp(FOV[0], FOV[1], ss5((f - fMove) / (fLand - fMove))),
     onGround = (x, z, h) => {
       const q = l(x, 0, z)
       return [q[0], G.terrainAt(q[0], q[2]) + h, q[2]]
@@ -228,16 +299,37 @@ function platformAir() {
     return [Math.cos(up), Math.sin(up), 0]
   }
   const dirOf = (yaw, pitch) => [Math.cos(pitch * D2) * Math.cos(yaw * D2), Math.sin(pitch * D2), Math.cos(pitch * D2) * Math.sin(yaw * D2)]
-  const feet = feetFrom(fig, P, { pos: l(...PK[1][1]), at: l(...PK[1][1].map((v, i) => v + 10 * toHim(PK[1][1], 50)[i])), fov: 50 }, -1)
+  // (the feet's reference camera is the round 2 crane's 1549.7 key, kept so the planted soles do not move)
+  const FREF = [56.2, 4.62, -4.93],
+    feet = feetFrom(fig, P, { pos: l(...FREF), at: l(...FREF.map((v, i) => v + 10 * toHim(FREF, 50)[i])), fov: 50 }, -1)
   const pitchOf = (d) => Math.asin(d[1]) / D2,
     pitch0 = pitchOf(toHim(pathAt(fMove), 50))
+  // From 1547 the turn, the tilt and the lens each run from their 1547 value and rate (taken just before 1547, so the
+  // frames up to 1547 are unchanged) to the end view at fUp2, with the crane: the yaw rate levels off under 3
+  // degrees a frame and eases out (arriving at 0.4 degrees a frame squared), the tilt slows from its 1547 rate into
+  // the creep, the lens eases to 60. No keys in between.
+  const view47 = (f) => view0(f, pitchOf(toHim(pathAt(f), 50)), pitch0),
+    hD = 1e-3,
+    V47 = view47(1547),
+    Vh = view47(1547 - hD),
+    F47 = fov0(1547),
+    runYaw = run((V47[0] - Vh[0]) / hD, -0.1, 0, 0.4, END[0] - V47[0], NC),
+    runPitch = run((V47[1] - Vh[1]) / hD, 0.1, -0.1, 0, END[1] - 0.1 * (fUp2 - fLand) - V47[1], NC),
+    runFov = run((F47 - fov0(1547 - hD)) / hD, -0.05, 0, 0, FOV[1] - F47, NC),
+    viewAt = (f, pitchHim) => {
+      if (f <= 1547) return view0(f, pitchHim, pitch0)
+      if (f >= fUp2) return [END[0], END[1] - 0.1 * (f - fLand)]
+      const u = (f - 1547) / NC
+      return [V47[0] + runYaw(u), V47[1] + runPitch(u)]
+    },
+    fovAt = (f) => (f <= 1547 ? fov0(f) : f >= fUp2 ? FOV[1] : F47 + runFov((f - 1547) / NC))
   // The street guard's blockers leave out the moving traffic: the cars are the subject there, not in its way.
   const still = [...w.blockers.filter((b) => b !== w.extra), ...w.extra.children.filter((c) => !cars.some((k) => k.group === c))]
   return () => {
     const pL = pathAt(F),
       fov = fovAt(F),
       him = toHim(pL, 50),
-      v = viewAt(F, pitchOf(him), pitch0),
+      v = viewAt(F, pitchOf(him)),
       dir = F < fMove ? him : dirOf(v[0], v[1])
     const pos = l(...pL),
       at = l(...pL.map((c, i) => c + 10 * dir[i]))
@@ -248,6 +340,11 @@ function platformAir() {
     trainAt(st, w.train, tail - TRAIN_LEN, -7.4)
     w.train.userData.setDoors(ss5((F - fThe + 1) / 6))
     for (const c of cars) c.update(F)
+    if (screenN) {
+      const k = 1 - ss5((F - 1548) / 4)
+      screenN.material.opacity = screenOp * k
+      screenN.visible = k > 0
+    }
     corner(TAG, 1 - ss5((F - 1531) / 8))
     // On "air" (landed a frame ahead) he leans over the rail toward the drop on his left (north-east, where the
     // camera turns), the near hand out on the rail top, head tipped, eyes down and left. bend and tilt are degrees;
@@ -274,8 +371,9 @@ function platformAir() {
       tailP = l(Math.min(tail, 61) - 1.2, 1.2, -6.2)
     if (F >= 1527 && F < fAir + 2 && seen(tailP)) out.push(sightline(cam, 'train', tailP, 24, w.blockers))
     if (F <= fAir + 2 && seen(face)) out.push(sightline(cam, 'figure', face, 26, w.blockers))
-    // the street is the subject once the crane has carried the view out over the end (from 1550)
-    if (F >= 1550 && seen(streetG)) out.push(sightline(cam, 'traffic', streetG, 40, still))
+    // the street is the subject once the crane has carried the view out over the end (from 1552, when the point is
+    // clear of the left edge)
+    if (F >= 1552 && seen(streetG)) out.push(sightline(cam, 'traffic', streetG, 40, still))
     // Mid-crane (between his face leaving and the street arriving) the subject is the view itself: the frame centre.
     if (!out.length) out.push(guard('view', ...pos.map((v, i) => v + 3 * (at[i] - v)), 30))
     return out

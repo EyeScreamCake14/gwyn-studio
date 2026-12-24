@@ -467,13 +467,15 @@ function buildingShot() {
         y = lim(q.y, 150, 580)
       if (k === 'f1') {
         // in the low 1F view it stands on the 1F floor edge just below the tram's front, clear of the tram and of
-        // his hand; as the camera climbs back for 2F it moves onto the parked tram's windows, 1.2 m from its west
-        // end (left of his raised hand, below the slab's edge; the tram rolls in under it by 1206), and as the
-        // camera pans east for 3F it slides 4 m along the tram, onto the windows just past the parapet's corner,
-        // so the tram's end stays in view between the tree and the corner (never on the tree, below overlay y 584)
+        // his hand; as the camera climbs back for 2F it moves onto the tram's west end at its stand, centred 0.4 m
+        // short of it (over the empty bay between the tree and the tram, below the slab's edge; the tram's nose
+        // rolls in under its right part by 1212), which keeps the box at least 60 px (delivery size) left of his
+        // raised fingertip all through "on the second floor,", and as the camera pans east for 3F it slides 5.6 m
+        // along the tram, onto the windows just past the parapet's corner, so the tram's end stays in view between
+        // the tree and the corner (never on the tree, below overlay y 584)
         const b = proj(...TL(-11, 0.1, 11.6)),
           j = ss5((F - 1164) / 30),
-          d = lerp(1.2, 5.2, ss5((F - 1220) / 20)),
+          d = lerp(-0.4, 5.2, ss5((F - 1220) / 20)),
           a = proj(...TL(park + d, 2.2, t1z))
         x = lerp(lim(b.x, 60, 480), a.x, j)
         y = lerp(lim(b.y - 12, 150, 570), Math.min(a.y + 3, 584), j)
