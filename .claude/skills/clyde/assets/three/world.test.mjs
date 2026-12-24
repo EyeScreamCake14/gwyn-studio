@@ -67,7 +67,7 @@ test('demo, sample, stylized and legacy plans are accepted', () => {
   const tuned = sample()
   Object.assign(tuned.world, {
     hdriSun: 'keep',
-    shadow: { area: 40, center: [0, 0, -5], map: 4096, cascades: 3, far: 300 },
+    shadow: { area: 40, center: [0, 0, -5], map: 4096, cascades: 3, far: 300, steadyFov: 68 },
     post: { supersample: 1, ao: 0.8, bloom: 0.1 },
   })
   assert.equal(checkWorld(tuned).shadow.cascades, 3)
@@ -99,6 +99,7 @@ for (const [name, change] of [
   ['fractional cascades', (w) => (w.shadow = { cascades: 2.5 })],
   ['odd shadow map', (w) => (w.shadow = { map: 3000 })],
   ['short shadow centre', (w) => (w.shadow = { center: [0, 0] })],
+  ['zero steadyFov', (w) => (w.shadow = { cascades: 3, steadyFov: 0 })],
   ['supersample 4', (w) => (w.post = { supersample: 4 })],
 ])
   test('rejects ' + name, () => {

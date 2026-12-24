@@ -301,6 +301,8 @@ export function realWorld(opt = {}) {
     dir,
     warnings,
     csm,
+    // Opt-in (shadow.steadyFov or steadyShadows()): fit the cascades to this field of view. See cascade().
+    steadyFov: shadow.steadyFov,
     hdri: hdriInfo,
     sky: hdri ? null : dome,
     lit: new WeakSet(),
@@ -781,8 +783,28 @@ function cascade(scene, cam, cfg) {
     l.color.copy(sun.color)
   }
   cam.updateMatrixWorld()
-  csm.updateFrustums()
+  // Steady cascades (opt-in). Three's CSM sizes each cascade's shadow box from the camera's field of view, so a
+  // slow zoom resized the shadow texels every frame and an edge crawled from texel to texel: a shadow on a wall
+  // shimmered in a held view. Fitted to one field of view (at least the camera's), the boxes keep one size and
+  // three's texel snap holds the shadow still in the world. Without steadyFov the cascades follow the camera.
+  const fov = cfg.steadyFov
+  if (fov && cam.isPerspectiveCamera) {
+    const own = cam.fov
+    cam.fov = max(own, fov)
+    cam.updateProjectionMatrix()
+    csm.updateFrustums()
+    cam.fov = own
+    cam.updateProjectionMatrix()
+  } else csm.updateFrustums()
   csm.update()
+}
+
+// Opt in to steady cascades for a world built elsewhere (a shared set builder). fov is in degrees, at least the
+// widest view of the shot. Worlds that never call it keep fitting their cascades to the camera every frame.
+export function steadyShadows(scene, fov) {
+  const cfg = scene.userData.photoreal
+  if (!cfg) throw Error('Call realWorld() before steadyShadows()')
+  cfg.steadyFov = fov
 }
 
 // Compose shader edits on one material. Three.js caches programs by customProgramCacheKey,
