@@ -12,12 +12,11 @@ def signature():
     # Match hand-pass.mjs, including file names and their order.
     src = sorted(p.as_posix() for p in Path('src').rglob('*')
                  if p.is_file() and p.suffix in ('.js', '.mjs'))
-    # hand-pass.mjs also hashes every file under assets/world (photoreal worlds), sorted by full path.
-    world = Path('assets/world')
-    assets = sorted('assets/world/' + p.relative_to(world).as_posix()
-                    for p in world.rglob('*') if p.is_file()) if world.is_dir() else []
+    # hand-pass.mjs also signs every file under assets/world (the Step 4 world), in sorted order.
+    world = sorted(p.as_posix() for p in Path('assets/world').rglob('*')
+                   if p.is_file()) if Path('assets/world').is_dir() else []
     h = hashlib.sha256()
-    for name in ['assets/timing.json', 'index.html', 'render.mjs', 'hand-pass.mjs', *assets, *src]:
+    for name in ['assets/timing.json', 'index.html', 'render.mjs', 'hand-pass.mjs', *world, *src]:
         h.update(name.encode())
         h.update(Path(name).read_bytes())
     return h.hexdigest()

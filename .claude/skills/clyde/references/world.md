@@ -1,6 +1,6 @@
 # Step 4 · World generation
 
-This guide is for **Photorealistic** films. Ricks films use [their own world](ricks.md#the-world).
+This guide is for **Photorealistic** and **Funny Clyde** films. Ricks films use [their own world](ricks.md#the-world).
 
 Build one photorealistic Three.js world for the film before planning shots. Physically based materials, a real sky and sun, scanned surfaces and models, real shadows and lens-like post-processing make the setting read as a photograph. The inked CLYDE cast stays drawn and is lit, shadowed and graded into that world. This is the default for every new Three.js film. Use the stylized look or the painted [toon look](#toon-look) only on request. Existing episodes keep their own look and renderer.
 
@@ -12,7 +12,7 @@ Fill the `world` object in assets/timing.json. The factual initializer creates a
 
 | Field | Decision |
 |---|---|
-| look | `photoreal` for a Photorealistic film. `ricks` for a [Ricks film](ricks.md), which brings its own world and needs nothing else here. `stylized` when the user asks for the classic look, or `toon` when the user asks for a painted cel look. A stylized record needs nothing else. A toon record needs everything a photoreal one does, because it is the same world drawn differently. |
+| look | `photoreal` for a Photorealistic or Funny Clyde film. `ricks` for a [Ricks film](ricks.md), which brings its own world and needs nothing else here. `stylized` when the user asks for the classic look, or `toon` when the user asks for a painted cel look. A stylized record needs nothing else. A toon record needs everything a photoreal one does, because it is the same world drawn differently. |
 | toon | Only with look `toon`, all optional: `{outline, ink, fill}`. `outline` is the ink line width in pixels at 720 wide, 0–8, default 2; 0 turns the lines off. It scales with the output, so it is 1 px at 360 wide and 3 px at 1080. `ink` is the line colour as `#rrggbb`, default `#20192a`, the cast's own ink. `fill` scales the light in the shade, 0–4, default 1. |
 | place, period | The real location and era, or the invented setting. |
 | date, time, lat, lon | For a documented event, the local date and clock time and the site in degrees. Optional for fiction. |
@@ -24,7 +24,7 @@ Fill the `world` object in assets/timing.json. The factual initializer creates a
 | assets | Every external file, recorded by the helper. Use `[]` for a fully procedural draft. |
 | hdri, hdriRotation | Optional photographed sky. Leave hdriRotation unset to turn the sky automatically so its sun stands behind the key light. |
 | hdriSun | `clamp` (default) or `keep`. See "One sun" below. |
-| shadow | `{area, center, map}` for one shadow box, or `{cascades: 2–4, far}` for cascaded shadows over wide views. |
+| shadow | `{area, center, map}` for one shadow box, or `{cascades: 2–4, far, steadyFov}` for cascaded shadows over wide views. |
 | post | `{ao, aoRadius, bloom, supersample}`, or `false`. `supersample` is 2 by default for final photoreal renders and 1 for toon (1, 1.5, 2 or 3). Toon ignores `ao` and `bloom`. |
 | exposure, toneMapping, environment, sunIntensity, fog, sky | Optional film-wide light settings. A shot can override any of them, and shadow and post, in `realWorld()`. |
 
@@ -94,10 +94,10 @@ Rules for a believable set:
 - **One light.** All shots share the sun, sky, exposure and fog unless the story changes them. Shadows must fall the same way across cuts.
 - **One sun.** A photographed sky has the sun in it, and a shadowed key light adds the sun again. Counted twice, the sun fills every shadow. By default (`hdriSun: 'clamp'`) the sky's lighting copy has its sun and the bright ring around it taken out. The key light then gets exactly that energy, in the sun's own colour, so shadow contrast matches the photograph. The visible sky keeps its sun. Setting `sunIntensity` overrides the measured energy. If the sky's sun is weak or clipped, as in many low-cost captures, the renderer warns, and `sunIntensity` must be set by matching shadow contrast in the references. `keep` restores the old double light. Do not use it for sunny skies.
 - **Shadow box.** Sun shadows cover a square of `shadow.area` metres around `shadow.center`. Size it to the ground that matters in each shot and move the centre with the action. Outside it nothing casts a shadow. Terrain casts no shadow by default, because a hill's shadow would end in a straight line at the box edge.
-- **Cascaded shadows.** For wide views, landscapes and long camera moves, set `shadow: { cascades: 3, far: 250 }`. Several shadow maps split the view by distance: sharp near the camera, coarser far away, with no box to place or move. Everything up to `far` metres casts and receives shadows, and terrain casts by default. Keep one box for tight shots, where it gives the sharpest shadow per pixel.
+- **Cascaded shadows.** For wide views, landscapes and long camera moves, set `shadow: { cascades: 3, far: 250 }`. Several shadow maps split the view by distance: sharp near the camera, coarser far away, with no box to place or move. Everything up to `far` metres casts and receives shadows, and terrain casts by default. Keep one box for tight shots, where it gives the sharpest shadow per pixel. If a slow zoom (or a dolly whose lens zooms) makes cascade shadow edges shimmer, add `steadyFov` (or call `steadyShadows(scene, fov)` after `realWorld()`) with a field of view at least as wide as the shot's widest. The cascades then keep one size and the shadows hold still.
 - **Materials.** Use `surface()` for ground, stone, wood and painted surfaces, and `physical()` for glass, car paint, cloth, brushed metal, glazed ceramic and wet surfaces. Glass does not show the inked cast behind it, because the transmission pass sees only solid meshes. Stage characters in front of glass, never behind it.
 - **Light sources.** Use emissive materials with bloom and real `PointLight` or `SpotLight` practicals. The painted `halo()` glows belong to the stylized look.
-- **Tone.** `neutral` tone mapping keeps the cast's costume colours and suits daylight. `agx` holds sunsets and bright skies better but mutes saturated costumes, so check the cast. Adjust `exposure` rather than individual lights.
+- **Tone.** `neutral` tone mapping keeps the cast's costume colours and suits daylight. `agx` holds sunsets and bright skies better but mutes saturated costumes, so check the cast. Adjust `exposure` rather than individual lights. With post-processing on and no depth of field, the inked cards are drawn over the finished set after ambient occlusion, bloom and tone mapping, so they keep their drawn colours whatever the tone mapping and exposure; with depth of field or `post: false` they are tone-mapped with the set.
 - **Procedural surfaces** are for drafts, distant ground and offline work. Use photographed texture sets and scanned models for anything the camera studies.
 
 ## 4 · Check the world before Steps 5–8

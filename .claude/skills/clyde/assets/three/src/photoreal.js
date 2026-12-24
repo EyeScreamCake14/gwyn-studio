@@ -301,6 +301,8 @@ export function realWorld(opt = {}) {
     dir,
     warnings,
     csm,
+    // Opt-in (shadow.steadyFov or steadyShadows()): fit the cascades to this field of view. See cascade().
+    steadyFov: shadow.steadyFov,
     hdri: hdriInfo,
     sky: hdri ? null : dome,
     lit: new WeakSet(),
@@ -507,9 +509,10 @@ function compose(scene, cam, post, dof, frame) {
     composer.setSize(w, h)
     composer.addPass(new RenderPass(scene, cam))
     let lens
+    // Both buffers keep their depth: the lens reads it, and the cast is depth-tested against the set (castOver).
+    for (const buffer of [composer.readBuffer, composer.writeBuffer])
+      buffer.depthTexture = new T.DepthTexture(w, h)
     if (dof) {
-      for (const buffer of [composer.readBuffer, composer.writeBuffer])
-        buffer.depthTexture = new T.DepthTexture(w, h)
       lens = lensPass(cam, w, h, dof)
       composer.addPass(lens)
     }
@@ -544,7 +547,96 @@ function compose(scene, cam, post, dof, frame) {
       }
     })
   }
-  pipe.composer.render()
+  // The cast is drawn last (castOver), so the set renders without it. Without a lens the cards are left out of
+  // the set pass; with one they stay in, so the lens can blur them with the set.
+  const set = pipe.composer.readBuffer,
+    hidden = []
+  if (!pipe.lens)
+    scene.traverseVisible((o) => {
+      if (o.isSprite && o.userData.inked) hidden.push(o)
+    })
+  for (const o of hidden) o.visible = false
+  try {
+    pipe.composer.render()
+  } finally {
+    for (const o of hidden) o.visible = true
+  }
+  if (hidden.length) castOver(scene, cam, set.depthTexture, hidden)
+}
+
+// The inked cast over the finished set. Drawn after ambient occlusion, bloom and tone mapping, so the cards keep
+// the colours they were drawn in (Neutral tone mapping darkens ink and caps skin; GTAO, which hides sprites
+// while it measures occlusion, would multiply the set's occlusion over them). Each card is tested against the
+// set's own depth, so walls, rails and the ground still hide it; cards never write depth, so they overlap
+// back to front as in the set pass.
+const CAST_LAYER = 30,
+  castCopies = new WeakMap(),
+  castBuffer = new T.Vector2()
+function castOver(scene, cam, depth, cards) {
+  renderer.getDrawingBufferSize(castBuffer)
+  const swaps = []
+  for (const s of cards) {
+    const base = s.material
+    let m = castCopies.get(base)
+    if (!m) {
+      m = base.clone()
+      m.toneMapped = false
+      // Occlusion comes from the set's depth texture below. The canvas's own depth buffer is not the set's, and
+      // testing against it dropped every textured card, so the hardware test is off; the cards are sorted back to
+      // front as transparent sprites, so overlaps still composite in order.
+      m.depthTest = false
+      const uniforms = { castDepth: { value: null }, castSize: { value: new T.Vector2() } }
+      m.userData.cast = uniforms
+      m.onBeforeCompile = (shader) => {
+        Object.assign(shader.uniforms, uniforms)
+        shader.fragmentShader =
+          'uniform sampler2D castDepth;\nuniform vec2 castSize;\n' +
+          shader.fragmentShader.replace(
+            'void main() {',
+            'void main() {\n\tif (gl_FragCoord.z > texture2D(castDepth, gl_FragCoord.xy / castSize).r + 1e-6) discard;',
+          )
+      }
+      m.customProgramCacheKey = () => 'cast-over'
+      castCopies.set(base, m)
+    }
+    // Follow the live card: its drawing, tint (grade, shade under a deck), opacity and fog.
+    m.map = base.map
+    m.color.copy(base.color)
+    m.opacity = base.opacity
+    m.alphaTest = base.alphaTest
+    m.fog = base.fog
+    m.visible = base.visible
+    m.rotation = base.rotation
+    m.userData.cast.castDepth.value = depth
+    m.userData.cast.castSize.value.copy(castBuffer)
+    swaps.push([s, base])
+    s.material = m
+    s.layers.enable(CAST_LAYER)
+  }
+  const mask = cam.layers.mask,
+    autoClear = renderer.autoClear,
+    tone = renderer.toneMapping,
+    shadows = renderer.shadowMap.autoUpdate,
+    background = scene.background
+  try {
+    cam.layers.set(CAST_LAYER)
+    renderer.autoClear = false
+    renderer.toneMapping = T.NoToneMapping
+    renderer.shadowMap.autoUpdate = false
+    scene.background = null
+    renderer.setRenderTarget(null)
+    renderer.render(scene, cam)
+  } finally {
+    cam.layers.mask = mask
+    renderer.autoClear = autoClear
+    renderer.toneMapping = tone
+    renderer.shadowMap.autoUpdate = shadows
+    scene.background = background
+    for (const [s, base] of swaps) {
+      s.material = base
+      s.layers.disable(CAST_LAYER)
+    }
+  }
 }
 
 // ---------- Toon look ----------
@@ -669,14 +761,23 @@ function cascade(scene, cam, cfg) {
       )
         if (!cfg.lit.has(m)) {
           cfg.lit.add(m)
+          // mat(), procedural() and a set's own material cache share one material between shots, and each
+          // shot has its own CSM. setupMaterial() replaces onBeforeCompile, which would drop the edits hooked
+          // on earlier (the cascade chunks among them). A program built from that takes the full sun from every
+          // cascade light and loses the cascade shadows. Keep the hook runner and point it at this shot's CSM.
+          const runner = m.onBeforeCompile
           csm.setupMaterial(m)
-          const uniforms = m.onBeforeCompile
+          m.userData.csmUniforms = m.onBeforeCompile
+          m.onBeforeCompile = runner
           hook(m, 'csm', (shader, r) => {
-            uniforms(shader, r)
+            m.userData.csmUniforms(shader, r)
+            m.userData.csmShader = shader
             for (const k of ['lights_fragment_begin', 'lights_pars_begin'])
               for (const stage of ['vertexShader', 'fragmentShader'])
                 shader[stage] = shader[stage].replace('#include <' + k + '>', CSMShader[k])
           })
+          // A program compiled in an earlier shot keeps its uniforms: let this shot's CSM update them.
+          if (m.userData.csmShader) csm.shaders.set(m, m.userData.csmShader)
         }
   })
   for (const l of csm.lights) {
@@ -684,8 +785,28 @@ function cascade(scene, cam, cfg) {
     l.color.copy(sun.color)
   }
   cam.updateMatrixWorld()
-  csm.updateFrustums()
+  // Steady cascades (opt-in). Three's CSM sizes each cascade's shadow box from the camera's field of view, so a
+  // slow zoom resized the shadow texels every frame and an edge crawled from texel to texel: a shadow on a wall
+  // shimmered in a held view. Fitted to one field of view (at least the camera's), the boxes keep one size and
+  // three's texel snap holds the shadow still in the world. Without steadyFov the cascades follow the camera.
+  const fov = cfg.steadyFov
+  if (fov && cam.isPerspectiveCamera) {
+    const own = cam.fov
+    cam.fov = max(own, fov)
+    cam.updateProjectionMatrix()
+    csm.updateFrustums()
+    cam.fov = own
+    cam.updateProjectionMatrix()
+  } else csm.updateFrustums()
   csm.update()
+}
+
+// Opt in to steady cascades for a world built elsewhere (a shared set builder). fov is in degrees, at least the
+// widest view of the shot. Worlds that never call it keep fitting their cascades to the camera every frame.
+export function steadyShadows(scene, fov) {
+  const cfg = scene.userData.photoreal
+  if (!cfg) throw Error('Call realWorld() before steadyShadows()')
+  cfg.steadyFov = fov
 }
 
 // Compose shader edits on one material. Three.js caches programs by customProgramCacheKey,

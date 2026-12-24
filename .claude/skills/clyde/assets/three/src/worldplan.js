@@ -77,6 +77,8 @@ export function checkWorld(plan) {
     if (sh.cascades !== undefined)
       ok(Number.isInteger(sh.cascades) && num(sh.cascades, 1, 4), 'shadow.cascades is 1 to 4')
     if (sh.far !== undefined) ok(num(sh.far, 10, 5000), 'shadow.far is the cascade reach in metres (10–5000)')
+    if (sh.steadyFov !== undefined)
+      ok(num(sh.steadyFov, 1, 179), 'shadow.steadyFov is a field of view in degrees (1–179)')
   }
   if (w.post !== undefined && w.post !== false) {
     const p = w.post

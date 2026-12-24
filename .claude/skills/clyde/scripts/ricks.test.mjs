@@ -30,11 +30,12 @@ function board() {
   return b
 }
 
-test('Step 1 offers exactly two story types and waits, in the skill and in the launcher', () => {
+test('Step 1 offers exactly three story types and waits, in the skill and in the launcher', () => {
   const step1 = read('SKILL.md').split('### Step 1 ·')[1].split('\n### ')[0]
-  assert.deepEqual([...step1.matchAll(/^\d\. \*\*([^*]+)\*\*/gm)].map((m) => m[1]), ['Photorealistic', 'Ricks'])
+  assert.deepEqual([...step1.matchAll(/^\d\. \*\*([^*]+)\*\*/gm)].map((m) => m[1]), ['Photorealistic', 'Ricks', 'Funny Clyde'])
+  assert.match(step1, /offer exactly these three/)
   assert.match(step1, /wait for the (?:user's )?answer/i)
-  assert.match(read('agents/openai.yaml'), /Photorealistic or Ricks/)
+  assert.match(read('agents/openai.yaml'), /Photorealistic, Ricks or Funny Clyde/)
 })
 
 test('A Ricks board keeps the look from the first file to the finished selection', (t) => {

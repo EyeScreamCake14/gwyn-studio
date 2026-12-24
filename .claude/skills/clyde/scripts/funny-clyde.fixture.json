@@ -1,0 +1,130 @@
+{
+  "id": 2,
+  "title": "The Subway on the Third Floor: why the Ginza Line once ended on a third floor at Shibuya",
+  "kind": "explanation",
+  "format": "funny",
+  "duration": 55,
+  "timingReason": "The two tape drops (32.3 m and just 14.7 m) and the run down the slope until the train pops out set the length; the question, wrong guess and clue take the first 9 s and the pun and button the last 4 s.",
+  "japan": {
+    "scope": "Ginza Line Shibuya terminus, built by the Tokyo Rapid Railway (now Tokyo Metro) on the Aoyama Rokuchome (today's Omotesando)–Shibuya section over Miyamasu-zaka, Meiji-dori and the JR Yamanote Line; the Tamaden Building (later the Toyoko department store West Building), Shibuya, Tokyo",
+    "period": "Planning from January 1935; Shibuya terminus opened December 1938 on the Tamaden Building's third floor; old platform used until 27 December 2019; present elevated station over Meiji-dori from January 2020; the line's first section (Ueno–Asakusa) opened 1927"
+  },
+  "recommendation": "The joke is the fact: a subway in daylight heading upstairs, answered on screen by two tape drops and a train popping out of a hillside, with the heights from Norimono News and the valley from Nikkenren ACe.",
+  "opening": "Frame 0 already moving, with the voice from frame 0: a low view up the 1938 open cut on lower Miyamasu-zaka to a box tunnel mouth in the hillside. The cream-and-green car bursts out into sunlight, heading for the third floor of a squat four-storey building. A small inked onlooker in a teal jacket and brown hat stands on the slope beside it.",
+  "mystery": "Why is this subway train heading for the third floor?",
+  "beats": [
+    {
+      "start": 0,
+      "end": 9,
+      "action": "The car bursts from the portal as Joel asks the question; the onlooker counts floors 1-2-3 on his fingers. A card stamps in: 'Shibuya, Tokyo · December 1938'. The wrong guess plays in a thought bubble, then 'Hint: look at the ground.' His shoe skids on the slope and the camera cranes up into the map."
+    },
+    {
+      "start": 9,
+      "end": 36,
+      "action": "Real north-up map: Omotesando on high ground, Shibuya at the bottom of a valley where two rivers meet. He slides down to the Shibuya pin, then heaves the map over into a locked ×20 cross-section. Tape drops for 32.3 m and just 14.7 m; a stamp on the tunnel only about 8 m down; he runs and skids down as the ground falls away until the train pops out into the open air, and double-takes. He ducks under the viaduct over Meiji-dori and the Yamanote Line, then counts 1-2-3 again as the car stops on the third floor."
+    },
+    {
+      "start": 36,
+      "end": 55,
+      "action": "Cutaway: one building, three railways, trams at street level, another line on the second floor, the subway on the third. Softly, 81 years until December 2019: a flip counter races, he waves the last train off and the lights click out. The station dot slides about 130 m east onto Meiji-dori. 'Still up in the air.' Then the button: a shrug at the old station's dotted outline, a smile up at the hill, and the loop."
+    }
+  ],
+  "reveal": "Shibuya sits at the bottom of a valley where two rivers meet (Nikkenren ACe). The ground at Omotesando is 32.3 m above sea level and at Shibuya 14.7 m, and the tunnel near Omotesando is only about 8 m down, so heading for Shibuya the ground falls away beneath the track and the train comes out into the open air (Norimono News). A viaduct carries it over Meiji-dori and the Yamanote Line to a platform on the Tamaden Building's third floor (Tokyu; Norimono News). Today's station is about 130 m east, over Meiji-dori, and still elevated (Railway Gazette).",
+  "animation": "A real map (OSM over GSI tint) that the onlooker tips over into one locked side elevation at ×20, with a sea-level datum and a schematic track with no readable gradient. Tape drops print only the reported figures (32.3 m, 14.7 m, about 8 m down). A building cutaway with floors 1-3. One inked onlooker acts out most facts on their words, props (the flip counter, the sliding dot) carry the rest, and each gag has a sound.",
+  "replay": "The sunlit tunnel mouth on frame 0 first reads as a mistake, a subway in daylight. By the end it is the place where the ground falls away beneath the track, and the last shot looks back at it.",
+  "funny": {
+    "wrongGuess": "'Since when do subways take the stairs?' (4.8-6.6 s), read as a dry aside. A thought bubble tagged 'Illustration' shows the little car hopping up a staircase and he shrugs, deadpan. It claims nothing. The section track is drawn with no visible gradient, so nothing later confirms it or denies it with an unsourced claim.",
+    "clue": "'Hint: look at the ground.' (7.2-8.4 s). The bubble bursts on 'Hint'; on 'ground' he looks down and his shoe skids on the real Miyamasu-zaka slope.",
+    "gesture": "He counts the floors on his fingers, one, two, three, on 'third floor?' and counts once more, only once, when the car stops on 'straight into the third floor', then nods. 'Three railways' gets an arm sweep instead.",
+    "gags": [
+      {
+        "at": 14,
+        "gag": "He slides down the map on his heels from the Omotesando pin and bumps into the Shibuya pin.",
+        "fact": "Omotesando sits on high ground and Shibuya at the bottom of a valley where two rivers meet."
+      },
+      {
+        "at": 15,
+        "gag": "He plants both hands on the map's edge, heaves it over on 'tip' and is thrown off, clutching his hat.",
+        "fact": "The same route seen side-on at one locked ×20 scale, so the two ground heights compare directly."
+      },
+      {
+        "at": 18,
+        "gag": "He drops a tape bob to sea level on '32.3', then a visibly shorter one on 'just 14.7', and peers over the edge.",
+        "fact": "The ground is 32.3 m above sea level at Omotesando and 14.7 m at Shibuya."
+      },
+      {
+        "at": 25,
+        "gag": "He stamps on 'down.' and the car in the tunnel below rocks.",
+        "fact": "Near Omotesando the tunnel is only about 8 m down."
+      },
+      {
+        "at": 26,
+        "gag": "He hurries ahead of the car and skids down the slope, then double-takes as it pops out over his head.",
+        "fact": "Heading for Shibuya the ground falls away beneath the track and the train comes out into the open air."
+      },
+      {
+        "at": 32,
+        "gag": "He ducks, hand on hat, as the car booms over the girders.",
+        "fact": "A viaduct carries the line over Meiji-dori and the Yamanote Line."
+      },
+      {
+        "at": 45,
+        "gag": "He waves the last train off and the platform lights click off bank by bank.",
+        "fact": "Trains used the third-floor platform for 81 years, until 27 December 2019."
+      },
+      {
+        "at": 48,
+        "gag": "The old station's dot lifts, slides east and lands on Meiji-dori with a thunk.",
+        "fact": "Today's station is about 130 m east, over Meiji-dori."
+      }
+    ],
+    "lastLine": "'Still up in the air.' (50.9-51.6 s), true because today's station is elevated, and an echo of 'out into the open air', said fast. Then the button: 'The station moved. The valley didn't.' He shrugs at the old station's outline, then smiles and lifts an arm to the hill.",
+    "loop": "Cut 0.4 s after 'didn't' on the present-day tunnel mouth in the Miyamasu-zaka hillside, framed in the same screen place and size as the 1938 portal on frame 0, so the film loops into the car bursting out of it."
+  },
+  "sources": [
+    {
+      "publisher": "Tokyu Corporation, 東急100年史 第1章 第3節 第2項「鉄軌道事業の拡大」",
+      "url": "https://www.tokyu.co.jp/history/chapter01_3_2/",
+      "claim": "Operator history: from January 1935 Tokyo Rapid Railway asked Toyoko and Tamaden for help using their Shibuya station facilities. It planned to come above ground halfway down Miyamasu-zaka and cross the Toyoko and Yamanote lines on a viaduct. The Tamaden Building put the subway on the third floor and the Tamagawa Line station on the second and brought the city tram into the ground floor; built to four storeys in place of a planned seven, it later became the Toyoko department store West Building. Aoyama Rokuchome (now Omotesando)–Toranomon opened 18 Nov 1938 and the line reached Shibuya the next month. Tokyo Underground Railway opened Ueno–Asakusa in 1927.",
+      "role": "mechanism",
+      "locator": "1-3-2-2 東京横浜電鉄による玉川電気鉄道の吸収合併 (January 1935 request, Miyamasu-zaka plan, Tamaden Building floors, 4-storey building, West Building); 1-3-2-3 東京高速鉄道の設立と五島慶太 (1927 and 1938 openings)",
+      "passage": "早くも1935年1月に東京高速鉄道は東横と玉電に渋谷の駅施設使用等について協力を依頼している / 東京高速鉄道は宮益坂の中腹から地上に出て、高架で東横線と山手線を越えて道玄坂の車庫に至る計画で、 / こうして玉電ビルは3階に地下鉄、2階に玉川線の駅を設け、1階に市電を取り込んで、 / 1938年11月18日に最初の開業区間である青山六丁目（現、表参道）～虎ノ門間が開業し、翌月には渋谷まで乗り入れた。 / 東京地下鉄道は資金難に苦しみながらも1927（昭和2）年に上野〜浅草間を開業した。",
+      "language": "ja",
+      "japanRecord": true,
+      "readOk": true
+    },
+    {
+      "publisher": "Norimono News (乗りものニュース), 枝久保達也「まもなく見納め「銀座線渋谷駅」の謎 東急百貨店3階発着の地下鉄 その81年の歴史」 (27 Dec 2019)",
+      "url": "https://trafficnews.jp/post/92325/",
+      "claim": "Omotesando station is 32.3 m above sea level and Shibuya 14.7 m. The tunnel near Omotesando is about 8 m deep, so heading toward Shibuya the track naturally comes out into the air, crosses Meiji-dori and the JR tracks, and reaches a platform 12 m above the street on the third floor of the Toyoko department store West Building. The platform opened in December 1938 and its service ended on 27 Dec 2019 after 81 years.",
+      "role": "mechanism",
+      "locator": "p.1 of 3, lead and section 「渋谷の地形ゆえ81年間変わらなかった立体構造」",
+      "passage": "地上12mのホームに到着するのはなぜなのでしょうか。 / 隣り合う表参道と渋谷の標高を比較すると、表参道駅が海抜32.3mなのに対し、渋谷駅は海抜14.7m。 / 表参道付近のトンネルは地下8mですから、そのまま渋谷方面に向かえば、自然と空中に飛び出てしまうというわけです。 / 地上に飛び出た線路は高さをいかし、そのまま明治通りとJRの線路を乗り越え、東急百貨店東横店西館3階に設けられたホームに到着します。 / 1938（昭和13）年12月に開業し、長らく渋谷と都心の橋渡し役を担ってきた東京メトロ銀座線渋谷駅の現行ホームが、まもなく81年の歴史に幕を下ろします。",
+      "language": "ja",
+      "japanRecord": false,
+      "readOk": true
+    },
+    {
+      "publisher": "Japan Federation of Construction Contractors (日本建設業連合会), ACe建設業界 2015年8月号「現場発見」渋谷駅東口基盤整備工事（第一工区）",
+      "url": "https://www.nikkenren.com/publication/ACe/ce/ace1508/pdf/ACe1508-38-43.pdf",
+      "claim": "An independent account of the topography: Shibuya formed where the Uda and Shibuya rivers cut into the Musashino plateau, literally a valley-floor town, and the Ginza Line runs overhead at the station's east side.",
+      "role": "mechanism",
+      "locator": "p.38, lead text beside the title (東京・渋谷は…文字通り谷底の街だ。); p.39, photo caption (現場は渋谷ヒカリエに隣接し…上空には銀座線が走る。)",
+      "passage": "東京・渋谷は武蔵野台地を侵食して走る宇田川と渋谷川の合流地点に形成された、文字通り谷底の街だ。 / 上空には銀座線が走る。",
+      "language": "ja",
+      "japanRecord": false,
+      "readOk": true
+    },
+    {
+      "publisher": "Railway Gazette International (Metro Report): Shibuya station shift sorted (6 Jan 2020)",
+      "url": "https://www.railwaygazette.com/metro/shibuya-station-shift-sorted/55471.article",
+      "claim": "The present Ginza Line Shibuya station is still elevated, built above the bus terminal and Meiji-dori about 130 m east of the old terminus that was part of Tokyu's Toyoko department store. A 12 m island platform replaced the old 6 m side platforms, under an M-shaped roof. (Railway Gazette dates the closure from 28 December; the board uses Norimono's 27 December for the old platform's last day of service.)",
+      "role": "mechanism",
+      "locator": "Article body (paragraphs 1–3)",
+      "passage": "The elevated metro station has been built above the bus terminal and Meiji Dori street / approximately 130 m east of the old Ginza Line terminus / which was incorporated into Tokyu Railway’s Toyoko department store. / The new station has a 12 m wide island platform replacing the 6 m side platforms at the old station. / The new structure is topped off by a dramatic M-shaped roof",
+      "language": "en",
+      "japanRecord": false,
+      "readOk": true
+    }
+  ]
+}

@@ -1,13 +1,13 @@
 # Ricks
 
-**Ricks** is one of the two story types offered in [Step 1](../SKILL.md#step-1--choose-the-story-type-then-the-story). It is a comic storybook fable: a painted 3D bridge, a small inked cast who misread something ordinary, crowds that make it worse, and ducks. The other type is **Photorealistic**.
+**Ricks** is one of the three story types offered in [Step 1](../SKILL.md#step-1--choose-the-story-type-then-the-story). It is a comic storybook fable: a painted 3D bridge, a small inked cast who misread something ordinary, crowds that make it worse, and ducks. The other two are **Photorealistic** and **[Funny Clyde](funny-clyde.md)**, which tell real, sourced facts in a photoreal world, Funny Clyde for laughs.
 
 Three names sound alike. Keep them apart:
 
 | Name | Meaning |
 |---|---|
 | **Ricks** | This story type, with its own look, cast, jokes and camera moves. It is this project's name for the style and is not affiliated with the Ricks Clips channel |
-| Ricks Clips study | The [measured study](ricksclips-measured.md) used as a directing reference by both types |
+| Ricks Clips study | The [measured study](ricksclips-measured.md) used as a directing reference by all three types |
 | Ricks Clips v3 | The [six-prompt JSON workflow](vertical-prompts.md), used only when asked for by that name |
 
 Return to the same world each time: the cast, the bridge, the crowds, the ducks and the way everyone moves. Bring a new plot, misunderstanding, stakes and props to every story. The worked example shows the parts in use. Its plot and its sign that counts belong to that film. Where the Ricks Clips study and this guide differ, follow this guide.
