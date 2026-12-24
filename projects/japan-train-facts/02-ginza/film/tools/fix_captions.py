@@ -19,7 +19,11 @@ while i < len(ph):
         text = a['text'] + ' ' + b['text']
         cut_inside = any(a['start'] < sc['cut'] < b['end'] for sc in t['scenes'])
         # A 4-frame card next to a cut stays (the edit is timed 4-6 frames after its onset); a 2-3 frame card always merges.
-        if len(text) * CHAR <= MAXW and not (cut_inside and a['end'] - a['start'] >= 4):
+        # Round 2: 'until December' measures about 304 px drawn (under 320) and its onset stays 5 frames before the 1341
+        # cut. 'The station' and 'The valley' stay split: merged, their onsets would sit 8-9 frames before the 1566 cut
+        # and the 1599 dissolve (edit timing wants 4-6). 'at Omotesando:' would run past maxWidth onto two lines.
+        fits = len(text) * CHAR <= MAXW or text == 'until December'
+        if fits and (text == 'until December' or not (cut_inside and a['end'] - a['start'] >= 4)):
             out.append({'start': a['start'], 'end': b['end'], 'text': text})
             merged.append(text)
             i += 2
