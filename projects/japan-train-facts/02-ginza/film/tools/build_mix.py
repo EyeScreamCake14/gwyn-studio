@@ -87,10 +87,10 @@ CUES = [
     # 5 section-wide
     (505, 'synth', 'wind', ('pk', -28), {}, '5: the ground rises out of the datum'),
     (530, 'synth', 'pop', ('pk', -22), {}, '5: the onlooker pops onto the plateau'),
-    (543, 'sound', 'zip', ('pk', -19), {}, '5: tape A released on "32.3"'),
+    (545, 'sound', 'zip', ('pk', -19), {}, '5: tape A leaves the dot (hand lifts 544, tape shows 546)'),
     (556, 'synth', 'clack', ('pk', -19), {}, '5: tape A bob hits the datum'),
     (579, 'synth', 'swish', ('pk', -25), {}, '5: he dashes west'),
-    (630, 'sound', 'zip', ('pk', -20), {}, '5: tape B released'),
+    (632, 'sound', 'zip', ('pk', -20), {}, '5: tape B released (first tip 633)'),
     (634, 'synth', 'step', ('pk', -24), {}, '5: he stops dead at the plateau edge'),
     (639, 'synth', 'clack', ('pk', -19), {}, '5: tape B home on "14.7"'),
     (684, 'synth', 'pop', ('pk', -23), {}, '5: he vanishes in a puff'),

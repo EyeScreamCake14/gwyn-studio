@@ -267,13 +267,8 @@
   },
   {
    "start": 238,
-   "end": 241,
-   "text": "the"
-  },
-  {
-   "start": 241,
    "end": 263,
-   "text": "ground."
+   "text": "the ground."
   },
   {
    "start": 263,
@@ -307,13 +302,8 @@
   },
   {
    "start": 347,
-   "end": 351,
-   "text": "And"
-  },
-  {
-   "start": 351,
    "end": 373,
-   "text": "Shibuya?"
+   "text": "And Shibuya?"
   },
   {
    "start": 373,
@@ -372,13 +362,8 @@
   },
   {
    "start": 498,
-   "end": 501,
-   "text": "The"
-  },
-  {
-   "start": 501,
    "end": 507,
-   "text": "ground"
+   "text": "The ground"
   },
   {
    "start": 507,
@@ -437,23 +422,18 @@
   },
   {
    "start": 692,
-   "end": 695,
+   "end": 698,
    "text": "Near"
   },
   {
-   "start": 695,
+   "start": 698,
    "end": 723,
    "text": "Omotesando,"
   },
   {
    "start": 723,
-   "end": 727,
-   "text": "the"
-  },
-  {
-   "start": 727,
    "end": 735,
-   "text": "tunnel's"
+   "text": "the tunnel's"
   },
   {
    "start": 735,
@@ -552,13 +532,8 @@
   },
   {
    "start": 946,
-   "end": 948,
-   "text": "A"
-  },
-  {
-   "start": 948,
    "end": 962,
-   "text": "viaduct"
+   "text": "A viaduct"
   },
   {
    "start": 962,
@@ -582,13 +557,8 @@
   },
   {
    "start": 1004,
-   "end": 1008,
-   "text": "the"
-  },
-  {
-   "start": 1008,
    "end": 1019,
-   "text": "Yamanote"
+   "text": "the Yamanote"
   },
   {
    "start": 1019,
@@ -677,13 +647,8 @@
   },
   {
    "start": 1222,
-   "end": 1225,
-   "text": "the"
-  },
-  {
-   "start": 1225,
    "end": 1233,
-   "text": "subway"
+   "text": "the subway"
   },
   {
    "start": 1233,
@@ -692,13 +657,8 @@
   },
   {
    "start": 1240,
-   "end": 1243,
-   "text": "the"
-  },
-  {
-   "start": 1243,
    "end": 1262,
-   "text": "third."
+   "text": "the third."
   },
   {
    "start": 1262,
