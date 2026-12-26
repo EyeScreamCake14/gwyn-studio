@@ -31,7 +31,7 @@ Funny Clyde researches, times and sources its stories the same way Photorealisti
 
 ## Install
 
-The skill is already in this repository at `.claude/skills/clyde`, and Codex finds it through `.agents/skills/clyde`. The attached `clyde-3.8.0.zip` holds the same 229 files in a `clyde/` folder, for installing elsewhere.
+The skill is already in this repository at `.claude/skills/clyde`, and Codex finds it through `.agents/skills/clyde`. The attached `clyde-3.8.0.zip` holds the same 205 files (229 entries with folders) in a `clyde/` folder, for installing elsewhere.
 
 SHA-256 of `clyde-3.8.0.zip`: `1e2b35adf2d48ba227a53ff95cdf31798f797adfa3f6176c1f320fb30bd7362b`
 
